@@ -97,6 +97,17 @@ describe('gestos', () => {
     while (nav.avanzar(1 / 60) && pasos < 1000) pasos++
     return pasos
   }
+  it('la distancia es de quien la ha puesto a mano, también tras pasar a una vecina', () => {
+    const { nav } = crear()
+    expect(nav.aMano).toBe(false)
+    nav.rueda({ x: 195, y: 422 }, -0.4)
+    expect(nav.aMano).toBe(true)
+    nav.pasearA({ ...nav.camara, x: nav.camara.x + 20 })
+    expect(nav.aMano).toBe(true)
+    nav.volarA(isla)
+    expect(nav.destino).toEqual(isla)
+    expect(nav.aMano).toBe(false)
+  })
   it('un dedo quieto es un toque y uno que se mueve, no', () => {
     const { nav, onToque } = crear()
     nav.baja(1, { x: 100, y: 100 }, 0)

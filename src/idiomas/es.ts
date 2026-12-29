@@ -42,10 +42,10 @@ export const es = {
   cerrar: 'Cerrar',
   fuente: (titulo: string) => `Fuente: ${titulo}`,
 
-  buscarPueblo: 'Buscar un pueblo',
+  buscarPueblo: 'Buscar un barrio',
   ningunPueblo: 'Ningún pueblo se llama así.',
   creditos:
-    'Relieve EU-DEM: datos de Copernicus financiados por la Unión Europea. Límites y detalle: obra derivada de BTIB 2021 y del modelo LIDAR, CC BY icgib.org. Pueblos y barrios: contornos aproximados de IBESTAT e IDEIB, CC BY. Figuras de algunos escudos: Lorc, Delapouite y otros, game-icons.net, CC BY 3.0.',
+    'Barriadas: elaboración propia con las zonas estadísticas del Ajuntament de Palma (IMI, 2018). Calles, manzanas y sombras: obra derivada de BTIB 2021 y del modelo LIDAR, CC BY icgib.org. Edificios, caminos y parques: © colaboradores de OpenStreetMap y otros, a través de Overture Maps, ODbL. Árboles y color de los tejados: medidos en la ortofoto PNOA 2024, CC BY 4.0 scne.es. Relieve EU-DEM: datos de Copernicus financiados por la Unión Europea. Ventanas y colores de fachada, inventados.',
 
   mapa: {
     pueblos: 'Pueblos de Mallorca',

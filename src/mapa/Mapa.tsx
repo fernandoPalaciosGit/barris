@@ -44,7 +44,7 @@ const ASOMA = 0.03
 
 /** Un pueblo pequeño se enseña con algo de su comarca alrededor. */
 const conAire = ([x0, z0, x1, z1]: Caja): Caja => {
-  const lado = Math.max(130, (x1 - x0) * 1.25, (z1 - z0) * 1.25) / 2
+  const lado = Math.max(48, (x1 - x0) * 1.25, (z1 - z0) * 1.25) / 2
   const [x, z] = [(x0 + x1) / 2, (z0 + z1) / 2]
   return [x - lado, z - lado, x + lado, z + lado]
 }
@@ -98,6 +98,7 @@ export function Mapa({ lienzo, zona, elegido, latido, onElegir }: Props) {
     return new Navegador(encuadrar(ISLA, lienzo, { ...zona, x0: zona.x0 - sale, x1: zona.x1 + sale }), limites)
   })
   useEffect(() => {
+    if (import.meta.env.DEV) Object.assign(window, { __nav: nav, __pinta: () => escena.current?.repintar() })
     nav.conectar({
       limites,
       sinMovimiento: quieto,

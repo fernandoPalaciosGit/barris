@@ -12,12 +12,13 @@ import type { Nucleo } from '../nucleos/nucleos.ts'
 import type { Isla } from './piezas.ts'
 import type { Volumen } from './relieve.ts'
 import { Sombra } from './Sombra.ts'
+import { Ciudad } from './Ciudad.ts'
 import { Detalle } from './Detalle.ts'
 import { ALTO, ANCHO } from './marco.ts'
 import { pueblo } from '../pueblos/pueblos.ts'
 
 /** La isla asoma un poco del agua y deja ver su canto de marés. */
-export const ORILLA = 2.5
+export const ORILLA = 1.2
 
 // Tiempos en milisegundos.
 const SUBIDA = 1100 // lo que tarda la isla en levantarse al abrir
@@ -27,10 +28,10 @@ const ESPERA_GUIA = 700
 const DERRAME = 1300
 const RETIRADA = 600
 /** La guía solo insinúa el levantamiento: entero queda para el toque de verdad. */
-const INSINUA = 0.4
+const INSINUA = 0.3
 
 /** Cuánto se levanta una pieza: las grandes más, para que se note igual. */
-const levante = (id: string) => Math.min(24, Math.max(10, Math.sqrt(pueblo(id).area) * 0.22))
+const levante = (id: string) => Math.min(14, Math.max(4, Math.sqrt(pueblo(id).area) * 0.14))
 
 /** Vaivén de la pieza al quedar en el aire, en segundos y en parte de su altura. Se apaga solo, y el mapa descansa. */
 const VAIVEN = { ciclo: 2.8, calma: 2.6, dura: 10, alto: 0.13 }
@@ -51,6 +52,7 @@ const lineas = (posiciones: Float32Array, material: LineMaterial) => new LineSeg
 export class Maqueta {
   readonly piezas
   readonly lindes: LineSegments2
+  readonly ciudad: Ciudad
   readonly mar: Mesh
   readonly detalle: Detalle
   alza = 0
@@ -64,8 +66,9 @@ export class Maqueta {
   private inicio = 0
   private onda = 0
 
-  constructor({ formas, interiores, orilla }: Isla, relieve: Texture, costa: Texture, lindes: Texture, avisar: () => void) {
+  constructor({ formas, interiores, orilla }: Isla, relieve: Texture, costa: Texture, lindes: Texture, entorno: Texture, ladera: Texture, avisar: () => void) {
     uniformes.uLindes.value = lindes
+    uniformes.uLadera.value = ladera
     this.piezas = formas.map(({ id, malla, linde }) => {
       const pieza = new Mesh(malla, materialPieza(relieve, pueblo(id).caja))
       const contorno = new LineSegments2(linde, this.realce)
@@ -77,10 +80,11 @@ export class Maqueta {
       hueco.visible = false
       return { id, pieza, hueco, contorno, aire: 0, y: 0, v: 0, derrame: 0, marca: 0, nucleos: null as Nucleos | null }
     })
+    this.ciudad = new Ciudad(this.piezas.map(({ pieza }) => pieza), avisar)
     this.detalle = new Detalle(this.piezas.map(({ id, pieza: { material } }) => ({ id, uniforms: material.uniforms })), avisar)
     this.lindes = lineas(interiores, trazo('#ffffff', 1.25))
     this.lindes.add(lineas(orilla, trazo('#fbfdf6', 0.8)))
-    this.mar = new Mesh(new PlaneGeometry(16000, 16000).rotateX(-Math.PI / 2).translate(ANCHO / 2, 0, ALTO / 2), materialMar(costa))
+    this.mar = new Mesh(new PlaneGeometry(16000, 16000).rotateX(-Math.PI / 2).translate(ANCHO / 2, 0, ALTO / 2), materialMar(costa, entorno))
     this.mar.renderOrder = -1
   }
 
@@ -143,7 +147,8 @@ export class Maqueta {
     const { d } = nav.camara
     const { entera } = nav.limites
     // Mar adentro no hay nombres que señalar.
-    const puede = !elegido && !nav.siguiendo && d <= entera * 1.15 && (!this.estrenada || d >= entera * DE_LEJOS)
+    // De cerca, el dedo taparía las calles.
+    const puede = !elegido && !nav.siguiendo && d <= entera * 1.15 && d > entera * 0.45 && (!this.estrenada || d >= entera * DE_LEJOS)
     this.oleaje.avanzar(ahora, quieto)
     uniformes.uOleaje.value = this.oleaje.tiempo
     const tocaba = this.guia.dedo?.toca
@@ -167,8 +172,9 @@ export class Maqueta {
 
     const moviendo = this.moverPiezas(segundos, elegido, quieto)
     const afinando = this.detalle.avanzar(gl, segundos, nav, elegido)
+    const creciendo = this.ciudad.avanzar(segundos, nav, elegido)
     const marcando = this.marcar(segundos, toca, elegido, quieto)
-    return subida < 1 || guiando || this.onda > 0 || calmando || moviendo || marcando || afinando
+    return subida < 1 || guiando || this.onda > 0 || calmando || moviendo || marcando || afinando || creciendo
   }
 
   private moverPiezas(segundos: number, elegido: string | null, quieto: boolean) {

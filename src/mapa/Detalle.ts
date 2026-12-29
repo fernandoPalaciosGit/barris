@@ -5,7 +5,8 @@ import type { Corte, Entrega, Pedido } from './cortes.worker.ts'
 import { uniformes } from './materiales.ts'
 import type { Navegador } from './Navegador.ts'
 import { pueblo } from '../pueblos/pueblos.ts'
-import { ASOMA, CORTES, HOJA, huecos, LADO, NIVELES, PLENO, quererTeselas, type Tesela } from './teselas.ts'
+import type { PedidoSuelo } from './suelo.worker.ts'
+import { ASOMA, CORTES, DIBUJADAS, HOJA, huecos, LADO, MARGEN, NIVELES, PLENO, quererTeselas, type Tesela } from './teselas.ts'
 
 /** Descargas a la vez. */
 const DESCARGAS = 6
@@ -44,6 +45,8 @@ export class Detalle {
   private llegadas: { ruta: string; trozos: ImageBitmap[] }[] = []
   private turno = 0
   private lector: Worker | null = null
+  /** Dibuja las teselas de cerca. */
+  private pintor: Worker | null = null
   private readonly avisar: () => void
   private piezas: { id: string; uniforms: Record<string, IUniform> }[]
 
@@ -58,7 +61,10 @@ export class Detalle {
   }
 
   private encender() {
-    const lector = new Worker(new URL('./cortes.worker.ts', import.meta.url), { type: 'module' })
+    return this.escuchar(new Worker(new URL('./cortes.worker.ts', import.meta.url), { type: 'module' }), (ruta) => !esDibujada(ruta), () => (this.lector = null))
+  }
+
+  private escuchar(lector: Worker, suya: (ruta: string) => boolean, olvidar: () => void) {
     lector.onmessage = ({ data: { ruta, trozos } }: MessageEvent<Entrega>) => {
       if (trozos) this.fallidas.delete(ruta)
       if (trozos && ruta === HOJA.ruta) this.franjas = trozos
@@ -70,9 +76,9 @@ export class Detalle {
     lector.onerror = (e) => {
       registrar('detalle', new Error(`No arranca el lector de teselas: ${e.message ?? 'no llega'}`))
       lector.terminate()
-      this.lector = null
+      olvidar()
       const llegadas = new Set(this.llegadas.map(({ ruta }) => ruta))
-      for (const ruta of this.pedidas) if (!llegadas.has(ruta) && !(ruta === HOJA.ruta && this.franjas.length)) this.fallar(ruta)
+      for (const ruta of this.pedidas) if (suya(ruta) && !llegadas.has(ruta) && !(ruta === HOJA.ruta && this.franjas.length)) this.fallar(ruta)
       this.avisar()
     }
     return lector
@@ -101,6 +107,7 @@ export class Detalle {
     for (const ruta of quiere.keys()) {
       const puesta = this.puestas.get(ruta)
       if (puesta) puesta.vista = this.turno
+      else if (DIBUJADAS.has(quiere.get(ruta)!.nivel)) this.pintar(quiere.get(ruta)!)
       else this.pedir(ruta, CORTES)
     }
     // Una descarga fallida se reintenta la próxima vez que haga falta.
@@ -151,6 +158,16 @@ export class Detalle {
     this.pedidas.add(ruta)
     this.lector ??= this.encender()
     this.lector.postMessage({ ruta, cortes } satisfies Pedido)
+  }
+
+  /** Las de cerca se dibujan aquí mismo. En un navegador sin lienzos aparte, se queda la tesela fina. */
+  private pintar({ ruta, nivel, c, f }: Tesela) {
+    if (typeof OffscreenCanvas === 'undefined' || performance.now() < (this.fallidas.get(ruta)?.desde ?? 0)) return
+    if (this.pedidas.has(ruta) || this.pedidas.size >= DESCARGAS) return
+    this.pedidas.add(ruta)
+    this.pintor ??= this.escuchar(new Worker(new URL('./suelo.worker.ts', import.meta.url), { type: 'module' }), esDibujada, () => (this.pintor = null))
+    const { mide } = NIVELES[nivel]
+    this.pintor.postMessage({ ruta, x: c * mide, z: f * mide, mide, lado: LADO, margen: MARGEN, niveles: CORTES.length } satisfies PedidoSuelo)
   }
 
   private reservar(lienzo: Lienzo) {
@@ -219,8 +236,11 @@ export class Detalle {
   }
 }
 
+const esDibujada = (ruta: string) => DIBUJADAS.has(ruta.split('/')[3])
+const INDICES = { media: 'uIndiceMedia', fina: 'uIndiceFina', calle: 'uIndiceCalle', acera: 'uIndiceAcera' } as const
+
 const escribir = ({ nivel, c, f }: Tesela, valores: number[]) => {
-  const indice = uniformes[nivel === 'media' ? 'uIndiceMedia' : 'uIndiceFina'].value
+  const indice = uniformes[INDICES[nivel]].value
   ;(indice.image.data as Uint8Array).set(valores, (f * NIVELES[nivel].hay[0].length + c) * 4)
   indice.needsUpdate = true
 }

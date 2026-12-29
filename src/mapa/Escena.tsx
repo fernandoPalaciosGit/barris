@@ -34,6 +34,7 @@ export function Escena({ ref, nav, elegido, nucleos, dianas, onPulso }: Props) {
   const datos = use(isla())
   const { invalidate, get } = useThree()
   const maqueta = useMemo(() => new Maqueta(...datos, invalidate), [datos, invalidate])
+  if (import.meta.env.DEV) Object.assign(window, { __maqueta: maqueta, __gl: get().gl })
   useEffect(() => invalidate(), [elegido, invalidate])
   useEffect(() => {
     if (!elegido || !Array.isArray(nucleos)) return

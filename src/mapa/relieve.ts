@@ -1,11 +1,11 @@
 // Lectura del relieve, sin three ni React: la hace relieve.worker.ts, para no parar la página al abrir.
 
 /** El relieve se exagera: a escala real la Tramuntana apenas se levantaría de la mesa. */
-export const EXAGERACION = 2.6
+export const EXAGERACION = 1.7
 /** Metros de altitud a unidades del mapa. */
-export const aUnidades = (metros: number) => (metros / 100) * EXAGERACION
+export const aUnidades = (metros: number) => (metros / 25) * EXAGERACION
 /** Grosor de la pieza por debajo de la orilla: fina, para que al levantarse deje ver el hueco. */
-export const FONDO = 5
+export const FONDO = 2.5
 
 /** Malla de una pieza y cuánto se levanta. */
 export type Volumen = { puntos: ArrayLike<number>; caras: ArrayLike<number>; alto: number }

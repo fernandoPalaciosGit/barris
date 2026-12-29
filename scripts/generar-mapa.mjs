@@ -16,7 +16,7 @@ import sharp from 'sharp'
 import { ALTO, ANCHO, ESCALA as escala, LON0 as lon0, MER0 as mer0, mercator } from './marco.mjs'
 
 const PASO = 2.6 // separación de la malla, en unidades de mapa (1 unidad ≈ 100 m)
-const ZOOM = 12
+const ZOOM = 13
 const TESELA = 256
 const raiz = new URL('..', import.meta.url)
 const ruta = (r) => new URL(r, raiz)
@@ -126,7 +126,7 @@ const dentro = ([x, y], anillos) => {
 
 const pueblos = crudos
   .map(({ id, nombre, poligonos }) => {
-    const partes = poligonos.map((anillos) => anillos.map((anillo) => densificar(anillo.slice(0, -1).map(aMapa))))
+    const partes = poligonos.map((anillos) => anillos.map((anillo) => densificar(anillo.slice(0, -1).map(aMapa).filter(([x, y], i, t) => { const [a, b] = t.at(i - 1); return x !== a || y !== b }))))
     // El polígono mayor: así el nombre de Palma cae en Palma y no en Cabrera.
     const mayor = partes.map(([exterior]) => exterior).sort((a, b) => medir(b).area - medir(a).area)[0]
     const puntos = []
@@ -241,8 +241,8 @@ for (let j = 0; j < ladoAlto; j++) {
   for (let i = 0; i < LADO; i++) {
     const x = (i + 0.5) * u
     const y = (j + 0.5) * u
-    let dx = (altitud(x + u, y) - altitud(x - u, y)) / (200 * u)
-    let dy = (altitud(x, y + u) - altitud(x, y - u)) / (200 * u)
+    let dx = (altitud(x + u, y) - altitud(x - u, y)) / (50 * u)
+    let dy = (altitud(x, y + u) - altitud(x, y - u)) / (50 * u)
     // Realza más las lomas del llano que los barrancos de la sierra.
     const realce = 1.11 * Math.max(Math.hypot(dx, dy), 1e-4) ** -0.25
     dx *= realce

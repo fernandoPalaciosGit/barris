@@ -73,7 +73,49 @@ export const uniformes = {
   uHuecos: { value: new Vector2(1, 1) },
   uIndiceMedia: { value: indice('media') },
   uIndiceFina: { value: indice('fina') },
+  uIndiceCalle: { value: indice('calle') },
+  uIndiceAcera: { value: indice('acera') },
+  /** Sombras del terreno: 0,5 deja el color como está. */
+  uLadera: { value: null as Texture | null },
 } satisfies Record<string, IUniform>
+
+/** Busca en las teselas el dibujo de un sitio del mapa. Lo usan el suelo y los tejados. */
+const pintado = /* glsl */ `
+  uniform sampler2D uHoja, uAtlas, uIndiceMedia, uIndiceFina, uIndiceCalle, uIndiceAcera, uLadera;
+  uniform vec2 uHuecos;
+  uniform float uConHoja;
+  const vec2 MAPA = vec2(${ANCHO}.0, ${ALTO}.0);
+  const float UTIL = ${((LADO - MARGEN_TESELA * 2) / LADO).toFixed(6)};
+  /** La tesela que cubre un sitio y cuánto se ve. t cuenta teselas; escala, unidades del mapa por píxel, en log2. */
+  vec4 tesela(sampler2D indice, vec2 t, float escala) {
+    ivec2 casilla = ivec2(floor(t));
+    if (any(lessThan(casilla, ivec2(0))) || any(greaterThanEqual(casilla, textureSize(indice, 0)))) return vec4(0.0);
+    vec4 i = texelFetch(indice, casilla, 0);
+    if (i.a == 0.0) return vec4(0.0);
+    vec2 uv = (floor(i.rg * 255.0 + 0.5) + ${(MARGEN_TESELA / LADO).toFixed(6)} + fract(t) * UTIL) / uHuecos;
+    return vec4(textureLod(uAtlas, uv, escala).rgb, i.a);
+  }
+  /** El tamaño se elige a mano y no por las derivadas de la textura, que saltan en cada junta. */
+  float escalaDe(vec2 p) { return 0.5 * log2(max(1e-9, length(dFdx(p)) * length(dFdy(p)))); }
+  /** De la capa más fina a la más basta: lo que tapa una no se busca en las de debajo. */
+  vec3 dibujoEn(vec2 p, float escala, vec3 debajo) {
+    vec3 c = vec3(0.0);
+    float falta = 1.0;
+    vec4 t;
+    ${(['acera', 'calle', 'fina', 'media'] as const)
+      .map((nivel) => {
+        const { mide } = NIVELES[nivel]
+        const indice = `uIndice${nivel[0].toUpperCase()}${nivel.slice(1)}`
+        return `if (falta > 0.0) { t = tesela(${indice}, p / ${mide}.0, escala + ${enLog(mide)}); c += t.rgb * t.a * falta; falta *= 1.0 - t.a; }`
+      })
+      .join('\n    ')}
+    if (falta > 0.0) c += mix(debajo, textureLod(uHoja, p / MAPA, escala + ${Math.log2(HOJA.ancho / ANCHO).toFixed(4)}).rgb, uConHoja) * falta;
+    return c;
+  }
+  uniform float uGrano;
+  /** De cerca la sombra del terreno se ampliaría hasta ser una mancha: casi se va. */
+  float ladera(vec2 p) { return min(1.16, 1.0 + (texture2D(uLadera, vec2(p.x / MAPA.x, 1.0 - p.y / MAPA.y)).r * 2.0 - 1.0) * mix(0.14, 0.85, smoothstep(0.03, 0.2, uGrano))); }
+`
 
 export const materialPieza = (relieve: Texture, [x0, z0, x1, z1]: Caja) =>
   new ShaderMaterial({
@@ -115,26 +157,18 @@ export const materialPieza = (relieve: Texture, [x0, z0, x1, z1]: Caja) =>
       }`,
     fragmentShader: /* glsl */ `
       ${comun}
-      uniform sampler2D uRelieve, uLindes, uHoja, uAtlas, uIndiceMedia, uIndiceFina;
+      ${pintado}
+      uniform sampler2D uRelieve, uLindes;
       uniform vec4 uCaja;
-      uniform vec2 uHuecos;
-      uniform float uDibujo, uConHoja;
+      uniform float uDibujo;
       uniform vec2 uMapa;
       uniform vec3 uMares, uMaresHondo, uPapel, uLuz;
       uniform vec2 uOrigen, uMarca;
-      uniform float uElegido, uVuela, uCalma, uGrano;
+      uniform float uElegido, uVuela, uCalma;
       varying vec3 vSitio;
       varying float vPared;
       varying float vNivel;
-      const float METROS = ${(100 / EXAGERACION).toFixed(3)};
-      const float UTIL = ${((LADO - MARGEN_TESELA * 2) / LADO).toFixed(6)};
-      /** La tesela que cubre un sitio y cuánto se ve. t cuenta teselas; escala, unidades del mapa por píxel, en log2. */
-      vec4 tesela(sampler2D indice, vec2 t, float escala) {
-        vec4 i = texelFetch(indice, ivec2(floor(t)), 0);
-        if (i.a == 0.0) return vec4(0.0);
-        vec2 uv = (floor(i.rg * 255.0 + 0.5) + ${(MARGEN_TESELA / LADO).toFixed(6)} + fract(t) * UTIL) / uHuecos;
-        return vec4(textureLod(uAtlas, uv, escala).rgb, i.a);
-      }
+      const float METROS = ${(25 / EXAGERACION).toFixed(3)};
       void main() {
         // El mar se pinta sin profundidad, así que lo sumergido se descarta aquí.
         if (vNivel < 0.0) discard;
@@ -152,24 +186,10 @@ export const materialPieza = (relieve: Texture, [x0, z0, x1, z1]: Caja) =>
         bool tapado = uDibujo == 1.0 && uConHoja == 1.0;
         if (!tapado) c = texture2D(uRelieve, enRelieve).rgb;
         if (uDibujo > 0.0) {
-          // El tamaño se elige a mano y no por las derivadas de la textura, que saltan en cada junta.
-          float escala = 0.5 * log2(length(dFdx(vSitio.xz)) * length(dFdy(vSitio.xz)));
-          // El dibujo cubre la caja del pueblo; un islote alejado, como Cabrera, se queda con el relieve.
+          float escala = escalaDe(vSitio.xz);
           vec2 enCaja = (vSitio.xz - uCaja.xy) / (uCaja.zw - uCaja.xy);
           if (enCaja == clamp(enCaja, 0.0, 1.0)) {
-            // De la capa más fina a la más basta: lo que tapa una no se busca en las de debajo.
-            vec4 fina = tesela(uIndiceFina, vSitio.xz / ${NIVELES.fina.mide}.0, escala + ${enLog(NIVELES.fina.mide)});
-            vec3 dibujo = fina.rgb * fina.a;
-            float falta = 1.0 - fina.a;
-            if (falta > 0.0) {
-              vec4 media = tesela(uIndiceMedia, vSitio.xz / ${NIVELES.media.mide}.0, escala + ${enLog(NIVELES.media.mide)});
-              dibujo += media.rgb * media.a * falta;
-              falta *= 1.0 - media.a;
-            }
-            if (falta > 0.0) dibujo += mix(c, textureLod(uHoja, vSitio.xz / uMapa, escala + ${Math.log2(HOJA.ancho / ANCHO).toFixed(4)}).rgb, uConHoja) * falta;
-            // La sierra del dibujo es oscura: se aclara con la altura, como el relieve, para que no salte al acercarse.
-            float cima = smoothstep(260.0, 950.0, vSitio.y * METROS);
-            dibujo = 1.0 - (1.0 - dibujo) * (1.0 - vec3(0.42, 0.36, 0.25) * cima);
+            vec3 dibujo = dibujoEn(vSitio.xz, escala, c) * ladera(vSitio.xz);
             c = mix(c, dibujo, uDibujo);
           } else if (tapado) {
             c = textureLod(uRelieve, enRelieve, escala + 1.6).rgb;
@@ -197,7 +217,6 @@ export const materialPieza = (relieve: Texture, [x0, z0, x1, z1]: Caja) =>
         gl_FragColor = vec4(c, 1.0);
       }`,
   })
-
 /** Hueco que deja la pieza al levantarse: el tablero, con su sombra. Usa la misma malla, aplastada. */
 export const materialHueco = new ShaderMaterial({
   uniforms: { ...uniformes, uTablero: { value: color('#3f97a0') } },
@@ -222,15 +241,16 @@ export const materialHueco = new ShaderMaterial({
 })
 
 /** Margen de mar que cubre costa.webp a cada lado. */
-const MARGEN = 300
+const MARGEN = 1200
 
-export const materialMar = (costa: Texture) =>
+export const materialMar = (costa: Texture, entorno: Texture) =>
   new ShaderMaterial({
     depthTest: false,
     depthWrite: false,
     uniforms: {
       ...uniformes,
       uCosta: { value: costa },
+      uEntorno: { value: entorno },
       uOrilla: { value: color('#8fd6cd') },
       uMedio: { value: color('#2f97a0') },
       uHondo: { value: color('#0b5468') },
@@ -243,7 +263,7 @@ export const materialMar = (costa: Texture) =>
       }`,
     fragmentShader: /* glsl */ `
       ${comun}
-      uniform sampler2D uCosta;
+      uniform sampler2D uCosta, uEntorno;
       uniform vec3 uOrilla, uMedio, uHondo;
       varying vec2 vSitio;
       uniform float uOleaje, uGrano;
@@ -293,7 +313,112 @@ export const materialMar = (costa: Texture) =>
         // Líneas de agua paralelas a la costa, como en las cartas náuticas grabadas.
         float agua = curvas(pow(lejos, 0.62) * 9.0, 1.2) * (1.0 - smoothstep(0.35, 0.95, lejos));
         c = mix(c, vec3(1.0), agua * clamp(0.14 + l * 0.5 + o * 0.6, 0.0, 1.0));
+        vec4 e = texture2D(uEntorno, uv) * dentro.x * dentro.y;
+        vec3 vecinos = mix(e.rgb, vec3(0.80, 0.86, 0.80), 0.28) * (1.0 - 0.5 * sombra(vSitio));
+        c = mix(c, vecinos, smoothstep(0.35, 0.65, e.a));
         gl_FragColor = vec4(c, 1.0);
       }`,
   })
+/** Lo que apaga a los vecinos del elegido, igual que en su suelo. */
+const calmar = /* glsl */ `
+  uniform float uCalma, uElegido;
+  vec3 calmar(vec3 c) {
+    float g = dot(c, vec3(0.3, 0.59, 0.11));
+    return mix(c, mix(vec3(g), vec3(0.933, 0.953, 0.918), 0.35), uCalma * (1.0 - uElegido) * 0.62) + vec3(1.0, 0.97, 0.86) * uElegido * 0.04;
+  }`
 
+/** Edificios. El tejado enseña el mismo dibujo que el suelo, y las ventanas se pintan aquí: así no pesan nada. */
+export const materialEdificio = () =>
+  new ShaderMaterial({
+    side: DoubleSide,
+    uniforms: { ...uniformes, uCrece: { value: 0 }, uElegido: { value: 0 } },
+    vertexShader: /* glsl */ `
+      attribute float aPie;
+      attribute vec2 aFachada;
+      attribute vec4 aTinta;
+      uniform float uCrece;
+      varying vec2 vFachada, vSitio;
+      varying vec4 vTinta;
+      varying float vAlto;
+      void main() {
+        vFachada = aFachada;
+        vTinta = aTinta;
+        vec3 p = position;
+        vAlto = max(0.0, p.y - aPie);
+        if (p.y > aPie) p.y = mix(aPie - 0.05, p.y, uCrece);
+        vSitio = p.xz;
+        gl_Position = projectionMatrix * modelViewMatrix * vec4(p, 1.0);
+      }`,
+    fragmentShader: /* glsl */ `
+      ${pintado}
+      ${calmar}
+      varying vec2 vFachada, vSitio;
+      varying vec4 vTinta;
+      varying float vAlto;
+      /** 1 dentro de un recuadro de la casilla, con el borde suave. */
+      float hueco(vec2 f, vec2 a, vec2 b, vec2 suave) {
+        vec2 d = smoothstep(a - suave, a + suave, f) * (1.0 - smoothstep(b - suave, b + suave, f));
+        return d.x * d.y;
+      }
+      void main() {
+        float escala = escalaDe(vSitio);
+        if (vFachada.x < -0.5) {
+          gl_FragColor = vec4(calmar(dibujoEn(vSitio, escala, vec3(0.84, 0.72, 0.58)) * ladera(vSitio) * 1.03), 1.0);
+          return;
+        }
+        vec3 muro = vTinta.rgb;
+        vec2 suave = clamp(fwidth(vFachada), 0.001, 0.5);
+        // Cuando una ventana ocupa menos de unos píxeles, se funde con el muro en vez de centellear.
+        float nitido = 1.0 - smoothstep(0.22, 0.6, max(suave.x, suave.y));
+        vec2 f = fract(vFachada);
+        float planta = floor(vFachada.y);
+        if (nitido > 0.0 && planta >= 0.0 && vFachada.x > 0.0) {
+          suave *= 0.7;
+          float bajos = 1.0 - step(0.5, planta);
+          float ventana = hueco(f, vec2(0.34, mix(0.3, 0.02, bajos)), vec2(0.66, mix(0.8, 0.78, bajos)), suave);
+          float persiana = hueco(f, vec2(0.17, 0.28), vec2(0.83, 0.82), suave) * (1.0 - bajos);
+          // Persianas verdes, marrones o de madera, según la casa.
+          float azar = fract(vTinta.r * 37.0 + vTinta.b * 91.0);
+          vec3 madera = azar < 0.6 ? vec3(0.33, 0.47, 0.36) : azar < 0.8 ? vec3(0.55, 0.38, 0.26) : vec3(0.62, 0.60, 0.54);
+          muro = mix(muro, madera, persiana * nitido * 0.85);
+          muro = mix(muro, vec3(0.27, 0.32, 0.37), ventana * nitido * 0.9);
+          muro *= 1.0 - (1.0 - smoothstep(0.0, 0.06 + suave.y, f.y)) * 0.12 * nitido * (1.0 - bajos);
+        } else if (vFachada.x > 0.0) muro *= mix(0.9, 1.0, smoothstep(0.0, 1.0, nitido));
+        // La calle da sombra al pie de la fachada.
+        muro *= 0.82 + 0.18 * smoothstep(0.0, 0.5, vAlto);
+        muro *= mix(vec3(0.62, 0.60, 0.68), vec3(1.04, 1.01, 0.96), smoothstep(0.58, 0.98, vTinta.a));
+        gl_FragColor = vec4(calmar(muro), 1.0);
+      }`,
+  })
+
+/** Copas de los árboles: una por instancia, con su sitio, su radio y su verde. */
+export const materialArbol = () =>
+  new ShaderMaterial({
+    uniforms: { ...uniformes, uCrece: { value: 0 }, uElegido: { value: 0 } },
+    vertexShader: /* glsl */ `
+      attribute vec4 aArbol;
+      attribute float aTono;
+      uniform float uCrece;
+      varying vec3 vNormal;
+      varying float vTono;
+      void main() {
+        vNormal = position;
+        vTono = aTono;
+        // Ninguna copa es redonda del todo.
+        float bulto = 1.0 + 0.16 * sin(position.x * 5.0 + aArbol.x * 9.0) * cos(position.z * 4.0 + aArbol.z * 7.0);
+        vec3 p = position * aArbol.w * bulto * uCrece;
+        p.y = p.y * 1.25 + aArbol.w * 1.15 * uCrece;
+        gl_Position = projectionMatrix * modelViewMatrix * vec4(p + aArbol.xyz, 1.0);
+      }`,
+    fragmentShader: /* glsl */ `
+      ${calmar}
+      varying vec3 vNormal;
+      varying float vTono;
+      void main() {
+        vec3 n = normalize(vNormal);
+        float luz = dot(n, normalize(vec3(-0.55, 0.75, -0.2))) * 0.5 + 0.5;
+        vec3 claro = mix(vec3(0.44, 0.63, 0.34), vec3(0.67, 0.74, 0.41), vTono);
+        vec3 hondo = mix(vec3(0.19, 0.36, 0.26), vec3(0.34, 0.43, 0.24), vTono);
+        gl_FragColor = vec4(calmar(mix(hondo, claro, smoothstep(0.25, 0.95, luz))), 1.0);
+      }`,
+  })

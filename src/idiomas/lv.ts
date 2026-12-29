@@ -63,6 +63,19 @@ export const lv: Textos = {
     sinGrafica: 'Šī pārlūkprogramma nevar uzzīmēt karti. Šeit ir apkaimes.',
   },
 
+  ubicacion: {
+    encender: 'Rādīt, kur esmu',
+    apagar: 'Vairs nerādīt, kur esmu',
+    centrar: 'Atpakaļ pie manis',
+    buscando: 'Meklē tevi…',
+    en: (barrio) => `Tu esi šeit: ${barrio}`,
+    aqui: 'Tu esi šeit',
+    margen: (metros) => `ar ${metros} m precizitāti`,
+    denegada: 'Telefons nerāda, kur tu esi. Iestatījumos atļauj barris izmantot atrašanās vietu un pieskaries vēlreiz.',
+    sinSenal: 'Nav signāla. Pamēģini ārā.',
+    fuera: 'Šobrīd tu esi ārpus šīs kartes.',
+  },
+
   leyendas: {
     figuras: 'Figūras jūrā',
     clases: { leyenda: 'Leģenda', historia: 'Vēsture', dicho: 'Ko mēdz teikt' },

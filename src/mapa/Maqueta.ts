@@ -1,4 +1,4 @@
-import { Mesh, PlaneGeometry, Raycaster, Vector2, type Camera, type Texture, type WebGLRenderer } from 'three'
+import { Mesh, PlaneGeometry, Raycaster, Vector2, Vector3, type Camera, type Texture, type WebGLRenderer } from 'three'
 import { LineMaterial } from 'three/addons/lines/LineMaterial.js'
 import { LineSegments2 } from 'three/addons/lines/LineSegments2.js'
 import { LineSegmentsGeometry } from 'three/addons/lines/LineSegmentsGeometry.js'
@@ -117,6 +117,16 @@ export class Maqueta {
     return toque?.object.name ?? null
   }
 
+  /** El suelo bajo un sitio, como si su pieza estuviera encajada. */
+  sueloEn({ x, z }: { x: number; z: number }): { id: string; y: number } | null {
+    const rayo = new Raycaster(new Vector3(x, 1000, z), new Vector3(0, -1, 0))
+    const [toque] = rayo.intersectObjects(
+      this.piezas.map((p) => p.pieza),
+      false,
+    )
+    return toque ? { id: toque.object.name, y: toque.point.y - this.altura(toque.object.name) } : null
+  }
+
   ondaEn({ x, z }: { x: number; z: number }) {
     uniformes.uOnda.value.set(x, z, 0)
     this.onda = performance.now()
@@ -138,7 +148,7 @@ export class Maqueta {
     const { entera } = nav.limites
     // Mar adentro no hay nombres que señalar.
     // De cerca, el dedo taparía las calles.
-    const puede = !elegido && d <= entera * 1.15 && d > entera * 0.45 && (!this.estrenada || d >= entera * DE_LEJOS)
+    const puede = !elegido && !nav.siguiendo && d <= entera * 1.15 && d > entera * 0.45 && (!this.estrenada || d >= entera * DE_LEJOS)
     this.oleaje.avanzar(ahora, quieto)
     uniformes.uOleaje.value = this.oleaje.tiempo
     const tocaba = this.guia.dedo?.toca

@@ -13,7 +13,10 @@ export type Pulso = { camara: Camara; alza: number; levantado: (id: string) => n
 export type ManejoEscena = {
   puebloEn: (punto: Punto) => string | null
   ondaEn: (sitio: { x: number; z: number }) => void
+  sueloEn: (sitio: { x: number; z: number }) => { id: string; y: number } | null
   repintar: () => void
+  /** Un fotograma más, sin despertar nada: no lo ha pedido una persona. */
+  pintar: () => void
 }
 type Props = {
   ref: Ref<ManejoEscena>
@@ -60,6 +63,8 @@ export function Escena({ ref, nav, elegido, nucleos, dianas, onPulso }: Props) {
         maqueta.ondaEn(sitio)
         invalidate()
       },
+      sueloEn: (sitio) => maqueta.sueloEn(sitio),
+      pintar: () => invalidate(),
       repintar: () => {
         maqueta.guia.interrumpir(performance.now())
         maqueta.oleaje.despertar(performance.now())

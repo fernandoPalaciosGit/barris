@@ -1,0 +1,57 @@
+/* Sobre los tejados rojizos, las calles crema y el mar: lo que late es blanco con borde de mar hondo, y el murciélago, oscuro con borde blanco.
+   El punto (0, 0) es el sitio donde se está. Todo se mueve en la gráfica del navegador: el mapa no se repinta para que lata. */
+.aqui { --tumba: 1; --halo: 0px; --rumbo: 0deg; position: absolute; left: 0; top: 0; width: 0; height: 0; pointer-events: none; will-change: transform; }
+.aqui-suelo { position: absolute; width: 0; height: 0; transform: scaleY(var(--tumba)); }
+.aqui i, .aqui svg { position: absolute; }
+.aqui i { border-radius: 50%; }
+.aqui .halo { left: calc(var(--halo) * -1); top: calc(var(--halo) * -1); width: calc(var(--halo) * 2); height: calc(var(--halo) * 2); background: rgb(255 255 255 / 0.2); box-shadow: inset 0 0 0 1.5px rgb(255 255 255 / 0.55), 0 0 0 1px rgb(11 84 104 / 0.3); transition: left 0.6s, top 0.6s, width 0.6s, height 0.6s; }
+/* El sitio exacto, bajo el murciélago. */
+.aqui .sombra { left: -7px; top: -7px; width: 14px; height: 14px; border: 2.5px solid #fff; background: #0b4a5e; box-shadow: 0 0 0 1px rgb(11 74 94 / 0.6), 0 0 12px 5px rgb(15 46 58 / 0.4); }
+/* Un golpe con tres ondas que se van, y una que vuelve justo antes del siguiente: así ve un murciélago. */
+.aqui .eco { left: -74px; top: -74px; width: 148px; height: 148px; border: 4px solid #fff; box-shadow: 0 0 0 2px var(--mar-hondo), inset 0 0 0 1.5px rgb(11 84 104 / 0.55), 0 0 16px rgb(143 214 205 / 0.9); opacity: 0; animation: eco 3.2s cubic-bezier(0.16, 0.6, 0.4, 1) infinite; }
+.aqui .eco:nth-of-type(3) { animation-delay: 0.28s; }
+.aqui .eco:nth-of-type(4) { animation-delay: 0.56s; }
+.aqui .eco.vuelta { border-width: 2px; box-shadow: 0 0 0 1px var(--mar-hondo); animation: vuelta 3.2s ease-in infinite; }
+@keyframes eco { 0% { opacity: 0; transform: scale(0.14); } 6% { opacity: 0.95; } 62%, 100% { opacity: 0; transform: scale(1); } }
+@keyframes vuelta { 0%, 64% { opacity: 0; transform: scale(0.8); } 78% { opacity: 0.6; } 97%, 100% { opacity: 0; transform: scale(0.16); } }
+.aqui .rumbo { left: -46px; top: -46px; width: 92px; height: 92px; opacity: 0; transform: rotate(var(--rumbo)); transition: opacity 0.4s; }
+.aqui.anda .rumbo { opacity: 1; }
+.rumbo path { fill: #fff; fill-opacity: 0.72; stroke: var(--mar-hondo); stroke-width: 1.6; stroke-opacity: 0.8; stroke-linejoin: round; }
+/* Vuela un poco por encima de su sombra, que marca el sitio exacto. */
+.aqui .murcielago { left: -31px; top: -44px; width: 62px; overflow: visible; animation: planear 3.2s ease-in-out infinite; }
+@keyframes planear { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+.murcielago .borde { fill: #fff; stroke: #fff; stroke-width: 3.6; stroke-linejoin: round; }
+.murcielago .cuerpo { fill: #0b4a5e; }
+.murcielago .ojos { stroke: #ffd97a; stroke-width: 2; stroke-linecap: round; }
+/* Tres aletazos al lanzar el eco, y después planea. El origen es el centro del cuerpo. */
+.murcielago .ala { animation: aletear 3.2s ease-in-out infinite; }
+.murcielago .izquierda { animation-name: aletear-izquierda; transform: scaleX(-1); }
+@keyframes aletear { 0%, 10%, 20%, 30%, 100% { transform: none; } 5%, 15%, 25% { transform: scaleX(0.6) skewY(-14deg); } }
+@keyframes aletear-izquierda { 0%, 10%, 20%, 30%, 100% { transform: scaleX(-1); } 5%, 15%, 25% { transform: scaleX(-0.6) skewY(-14deg); } }
+.huellas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; fill: none; stroke: #fff; stroke-width: 6; stroke-linecap: round; filter: drop-shadow(0 0 1px var(--mar-hondo)) drop-shadow(0 0 1px var(--mar-hondo)); }
+.huellas path:nth-child(1) { opacity: 0.9; }
+.huellas path:nth-child(2) { opacity: 0.55; }
+.huellas path:nth-child(3) { opacity: 0.25; }
+
+/* Abajo a la derecha, donde llega el pulgar de quien va andando. */
+.donde { position: fixed; right: calc(12px + env(safe-area-inset-right)); bottom: calc(16px + env(safe-area-inset-bottom)); left: 12px; display: flex; align-items: center; justify-content: flex-end; gap: 8px; pointer-events: none; transition: opacity 0.25s, visibility 0.25s; }
+.donde.oculta { visibility: hidden; }
+.donde p { max-width: 290px; padding: 9px 15px; border-radius: 20px; background: rgb(15 46 58 / 0.86); color: #fff; font-size: 0.9375rem; font-weight: 600; line-height: 1.3; }
+.donde p:empty { display: none; }
+.localizar { flex: none; width: 56px; height: 56px; border-radius: 50%; background: rgb(15 46 58 / 0.82); pointer-events: auto; }
+.localizar:focus-visible { outline-color: #fff; }
+.localizar svg { display: block; fill: none; stroke: #fff; stroke-width: 2.4; stroke-linecap: round; }
+.localizar .nucleo-eco { fill: #fff; stroke: none; }
+.localizar.viva .nucleo-eco { fill: #ffd97a; }
+.localizar.sigue { background: #ffd97a; }
+.localizar.sigue svg { stroke: #0b4a5e; }
+.localizar.sigue .nucleo-eco { fill: #0b4a5e; }
+.localizar.buscando .onda { animation: buscar 1.2s ease-in-out infinite; }
+.localizar.buscando .dos { animation-delay: 0.2s; }
+@keyframes buscar { 0%, 100% { opacity: 0.2; } 40% { opacity: 1; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .aqui .eco, .aqui .eco.vuelta, .aqui .murcielago, .murcielago .ala, .localizar .onda { animation: none !important; }
+  .aqui .eco:nth-of-type(2) { opacity: 0.7; transform: scale(0.4); }
+  .aqui .eco:nth-of-type(3) { opacity: 0.35; transform: scale(0.7); }
+}

@@ -2,6 +2,7 @@
   Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; manifest-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
   X-Content-Type-Options: nosniff
   Referrer-Policy: no-referrer
+  Permissions-Policy: geolocation=(self)
 
 # Volver a un sitio del mapa no vuelve a preguntar por cada tesela.
 /mapa/teselas/*

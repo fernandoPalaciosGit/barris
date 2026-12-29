@@ -67,6 +67,19 @@ export const es = {
     sinGrafica: 'Este navegador no puede dibujar el mapa. Aquí están los barrios.',
   },
 
+  ubicacion: {
+    encender: 'Ver dónde estoy',
+    apagar: 'Dejar de ver dónde estoy',
+    centrar: 'Volver a donde estoy',
+    buscando: 'Buscándote…',
+    en: (barrio: string) => `Estás en ${barrio}`,
+    aqui: 'Estás aquí',
+    margen: (metros: number) => `con un margen de ${metros} m`,
+    denegada: 'El móvil no deja ver dónde estás. Permite la ubicación para barris en los ajustes y vuelve a tocar.',
+    sinSenal: 'No llega la señal. Prueba al aire libre.',
+    fuera: 'Ahora mismo estás fuera de este mapa.',
+  },
+
   leyendas: {
     figuras: 'Figuras en el mar',
     clases: { leyenda: 'Leyenda', historia: 'Historia', dicho: 'Lo que se dice' },

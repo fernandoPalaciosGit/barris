@@ -2,11 +2,12 @@
 import Anthropic from '@anthropic-ai/sdk'
 import { afterEach, expect, it, vi } from 'vitest'
 import type { Aviso, Busqueda } from '../src/consulta/protocolo.ts'
+import { BARRIADAS } from '../src/pueblos/pueblos.ts'
 import { consultar } from './consultar.ts'
-import { BUSQUEDAS_WEB } from './prompt.ts'
+import { BUSQUEDAS_WEB, mensaje, SISTEMA } from './prompt.ts'
 
 const peticion: Busqueda = {
-  pueblo: 'Petra',
+  pueblo: 'Pere Garau',
   desde: '2027-01-02',
   hasta: '2027-01-03',
   compania: 'Con mis padres',
@@ -29,7 +30,7 @@ const final = (stop_reason: string) => [
 ]
 const busqueda = [
   { type: 'content_block_start', index: 0, content_block: { type: 'server_tool_use', id: 's', name: 'web_search', input: {} } },
-  { type: 'content_block_delta', index: 0, delta: { type: 'input_json_delta', partial_json: '{"query":"Petra molins"}' } },
+  { type: 'content_block_delta', index: 0, delta: { type: 'input_json_delta', partial_json: '{"query":"Pere Garau molins"}' } },
   { type: 'content_block_stop', index: 0 },
 ]
 const texto = [
@@ -67,7 +68,7 @@ it('sigue tras una pausa y cuenta búsquedas, texto y citas', async () => {
     return respuestas.shift()
   })
   expect(await recoger()).toEqual([
-    { tipo: 'busca', consulta: 'Petra molins' },
+    { tipo: 'busca', consulta: 'Pere Garau molins' },
     { tipo: 'texto', texto: '## Molinos' },
     { tipo: 'cita', url: 'https://a.es', titulo: 'A', fragmento: 'c' },
     { tipo: 'fin' },
@@ -119,6 +120,7 @@ it('busca pistas cuando Claude las pide y devuelve el resultado citable', async 
   const cuerpos: { messages: { role: string; content: unknown }[] }[] = []
   vi.stubGlobal('fetch', async (url: string, init: { body: string }) => {
     if (new URL(url).host === 'ideib.caib.es') {
+      if (!url.includes('NGIB')) return Response.json({ features: [] })
       return Response.json({ features: [{ attributes: { GRAFIA: "s'Alzinar", TIPUS_LOCAL: 3009 }, geometry: { x: 3.1, y: 39.6 } }] })
     }
     cuerpos.push(JSON.parse(init.body))
@@ -150,4 +152,11 @@ it('al gastar las búsquedas web se lo dice a Claude, con las mismas herramienta
   await recoger({ entrada: 0, salida: 0, busquedas: BUSQUEDAS_WEB })
   expect(cuerpos[1].messages.at(-1)!.content).toMatchObject([{ type: 'tool_result' }, { type: 'text', text: expect.stringContaining('No busques más en la web') }])
   expect(cuerpos[1].tools).toEqual(cuerpos[0].tools)
+})
+
+it('las instrucciones hablan de barriadas de Palma, no de pueblos', () => {
+  for (const { nombre } of BARRIADAS) expect(SISTEMA).toContain(nombre)
+  expect(SISTEMA).not.toMatch(/pueblo|municipios|Aeroport/)
+  const texto = mensaje({ ...peticion, pueblo: 'Bons Aires i Arxiduc' }, '2026-12-27', [])
+  expect(texto).toContain('Barriada: Bons Aires i Arxiduc\nZonas que la forman: Bons Aires; Plaça de Toros; Arxiduc\n')
 })

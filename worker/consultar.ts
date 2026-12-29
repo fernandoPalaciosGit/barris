@@ -14,7 +14,7 @@ type Opciones = {
   modelo: string
   hoy: string
   senal: AbortSignal
-  /** Lo que ya se conoce del pueblo, para no repetirlo. */
+  /** Lo que ya se conoce de la barriada, para no repetirlo. */
   sabido: string[]
   /** Se va sumando aquí, para saber lo gastado aunque la consulta se corte. */
   gasto: Gasto
@@ -98,7 +98,7 @@ export async function* consultar(peticion: Busqueda, { cliente, modelo, hoy, sen
     )
     const aviso = { type: 'text' as const, text: 'No quedan más búsquedas. Escribe ya la respuesta con lo que tienes.' }
     // Se le dice, y no se le quita la herramienta: cambiarla obligaría a pagar otra vez todo lo que ya está en la caché.
-    const sinWeb = { type: 'text' as const, text: 'No busques más en la web. Te quedan los topónimos y las especies.' }
+    const sinWeb = { type: 'text' as const, text: 'No busques más en la web. Te quedan los nombres de lugar y las especies.' }
     mensajes.push({ role: 'user', content: ultima ? [...resultados, aviso] : gasto.busquedas >= BUSQUEDAS_WEB ? [...resultados, sinWeb] : resultados })
   }
   yield { tipo: 'error', motivo: 'corte' }

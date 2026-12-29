@@ -2,8 +2,6 @@
 
 La app de los barrios de Palma. Nace de una copia de [pobles](https://github.com/fernandoPalaciosGit/pobles) (f2acb08): el mapa, los textos y la consulta todavía son los de los pueblos de Mallorca y se irán cambiando. Hasta entonces no se indexa (`noindex` en `index.html`).
 
-Antes de conectar Cloudflare hay que poner los identificadores de las bases en `wrangler.jsonc` y `wrangler.preview-migrations.jsonc`; ahora son ceros a propósito, para no escribir en las de pobles.
-
 Del detalle del mapa solo están las teselas de Palma.
 
 Mapa en relieve de Mallorca que se recorre pueblo a pueblo. React, TypeScript, three.js y Vite, con un Worker de Cloudflare que pregunta a Claude.
@@ -42,7 +40,7 @@ Para probar las consultas, copia `.dev.vars.example` como `.dev.vars`. Viene con
 - `src/fallos/`: qué pasa cuando algo falla. `Cortafuegos.tsx` aísla cada parte de la pantalla, `reintentar.ts` repite descargas y `registro.ts` manda los fallos al Worker (`worker/fallos.ts`).
 - `src/memoria.ts`: único acceso a `localStorage`, que el navegador puede negar.
 - `worker/prompt.ts`: el prompt. Si cambia el formato, cambia también `enPropuestas` y `trocear`.
-- `worker/almacen.ts`: todo el SQL. `migrations/` tiene el esquema; una migración ya aplicada no se edita, se añade otra.
+- `worker/almacen.ts`: todo el SQL. `migrations/` tiene el esquema; una migración ya aplicada no se edita, se añade otra. La base guarda el identificador de la barriada (`idDe`), no su nombre. En `consultas`, `motivo` dice por qué se cortó una y `dudosos`, cuántos hallazgos se guardaron sin enseñarse.
 - `worker/comprobar.ts`: separa los hallazgos de la respuesta y pide a Haiku que los clasifique y compruebe antes de guardarlos.
 - `worker/traducir.ts`: traduce los hallazgos firmes a las demás lenguas. Corre cada 5 minutos (`triggers` en `wrangler.jsonc`), hasta dos hallazgos por pasada, y no guarda una traducción que haya tocado etiquetas, citas, pueblos o coordenadas.
 - `src/visitas/hallados.ts`: junta en la lista de un pueblo las visitas fijas y los hallazgos.
@@ -84,7 +82,7 @@ Cada push a `main` se publica en https://barris.estoyenello.app con Cloudflare W
 
 - Nombre del proyecto en Cloudflare: `barris`, igual que `name` en `wrangler.jsonc`.
 - Build command: `pnpm test && pnpm build`. Deploy command: `pnpm publicar`. Aplica las migraciones antes de publicar.
-- Preview command: `pnpm publicar:rama || npx wrangler preview`. La segunda parte es para ramas anteriores a `publicar:rama`; también publica si falla la migración: sin tablas la búsqueda responde `sin-base`, y si falta una columna contesta pero no guarda nada. Se pone en Previews Base, que es una plantilla: solo la copian las vistas previas nuevas. En una que ya existe hay que cambiarlo en sus propios Settings. Para saber cuál de las dos corrió, mira la línea `Executing user deploy command` del registro de la compilación y si debajo salen las migraciones.
+- Preview command: `pnpm publicar:rama`. Se pone en Previews Base, que es una plantilla: solo la copian las vistas previas nuevas. En una que ya existe hay que cambiarlo en sus propios Settings.
 - Bases D1: `barris` y, para las vistas previas, `barris-pruebas`. El token de Workers Builds necesita el permiso «D1: Edit».
 - Secretos, una sola vez, en Settings > Variables and Secrets: `ANTHROPIC_API_KEY` y `CODIGO_FAMILIAR`. Sin ellos el mapa funciona, pero la consulta responde `sin-configurar`.
 

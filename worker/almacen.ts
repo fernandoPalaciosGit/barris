@@ -1,6 +1,6 @@
 import { ANDARES, type Idioma } from '@pobles/textos'
-import type { Aviso, Busqueda, Guardado } from '../src/consulta/protocolo.ts'
-import { sumar, VACIA } from '../src/consulta/respuesta.ts'
+import type { Aviso, Busqueda, Guardado, MotivoCorte } from '../src/consulta/protocolo.ts'
+import { lugarEn, sumar, VACIA } from '../src/consulta/respuesta.ts'
 
 /** Todo el SQL vive aquí. El esquema está en migrations/. */
 export type Vigencia =
@@ -27,6 +27,8 @@ export type Hallazgo = {
 export type Conocido = { id: number; titulo: string; firme: boolean; caduca: string; avisos: Aviso[] }
 /** Tokens y búsquedas. Lo que pasa por la caché de Claude tiene otro precio y no está en `entrada`. */
 export type Gasto = { entrada: number; salida: number; busquedas: number; cacheEscrita?: number; cacheLeida?: number }
+/** «abandonada»: la persona cerró la web. «comprobacion»: Haiku o la base fallaron con la respuesta ya entera. */
+export type MotivoSinGuardar = MotivoCorte | 'abandonada' | 'comprobacion'
 export type Uso = { respuesta: Gasto; comprobacion?: Gasto }
 
 const MESES_SIEMPRE = 12
@@ -47,21 +49,21 @@ const caducidad = (vigencia: Vigencia, hoy: string) =>
   vigencia.tipo === 'fechas' ? vigencia.hasta : sumarMeses(hoy, vigencia.tipo === 'siempre' ? MESES_SIEMPRE : MESES_TEMPORADA)
 
 /** Aparta una de las consultas del día. En una sola sentencia, para que dos móviles a la vez no pasen del tope. */
-export const reservar = (db: D1Database, hoy: string, { pueblo, ...resto }: Busqueda, tope: number) =>
+export const reservar = (db: D1Database, hoy: string, barriada: string, peticion: Omit<Busqueda, 'pueblo'>, tope: number) =>
   db
     .prepare(
-      `INSERT INTO consultas (dia, pueblo, peticion)
+      `INSERT INTO consultas (dia, barriada, peticion)
        SELECT ?1, ?2, ?3 WHERE (SELECT count(*) FROM consultas WHERE dia = ?1) < ?4
        RETURNING id`,
     )
-    .bind(hoy, pueblo, JSON.stringify(resto), tope)
+    .bind(hoy, barriada, JSON.stringify(peticion), tope)
     .first<number>('id')
 
-/** Lo guardado de un pueblo, lo último primero. Incluye lo dudoso y lo caducado, que puede volver a comprobarse. */
-export const conocidos = async (db: D1Database, pueblo: string): Promise<Conocido[]> => {
+/** Lo guardado de una barriada, lo último primero. Incluye lo dudoso y lo caducado, que puede volver a comprobarse. */
+export const conocidos = async (db: D1Database, barriada: string): Promise<Conocido[]> => {
   const { results } = await db
-    .prepare('SELECT id, titulo, firme, caduca, avisos FROM hallazgos WHERE pueblo = ? ORDER BY comprobado DESC, id DESC LIMIT ?')
-    .bind(pueblo, MAX_CONOCIDOS)
+    .prepare('SELECT id, titulo, firme, caduca, avisos FROM hallazgos WHERE barriada = ? ORDER BY comprobado DESC, id DESC LIMIT ?')
+    .bind(barriada, MAX_CONOCIDOS)
     .all<{ id: number; titulo: string; firme: number; caduca: string; avisos: string }>()
   return results.map((h) => ({ ...h, firme: h.firme === 1, avisos: JSON.parse(h.avisos) as Aviso[] }))
 }
@@ -69,17 +71,20 @@ export const conocidos = async (db: D1Database, pueblo: string): Promise<Conocid
 export const vigente = (h: Conocido, hoy: string) => h.firme && h.caduca >= hoy
 
 /** Consulta sin resultado que comparar: no llegó al final o no se pudo comprobar. Cuenta para el tope porque ya ha gastado. */
-export const cortar = (db: D1Database, consulta: number, uso: Uso) =>
-  db.prepare("UPDATE consultas SET estado = 'cortada', uso = ? WHERE id = ?").bind(JSON.stringify(uso), consulta).run()
+export const cortar = (db: D1Database, consulta: number, uso: Uso, motivo: MotivoSinGuardar) =>
+  db.prepare("UPDATE consultas SET estado = 'cortada', motivo = ?, uso = ? WHERE id = ?").bind(motivo, JSON.stringify(uso), consulta).run()
 
 /** Guarda los hallazgos y cierra la consulta en un solo lote: o entra todo o no entra nada. */
-export const guardar = async (db: D1Database, consulta: number, pueblo: string, hoy: string, hallazgos: Hallazgo[], uso: Uso) => {
+export const guardar = async (db: D1Database, consulta: number, barriada: string, hoy: string, hallazgos: Hallazgo[], uso: Uso) => {
   const cambios = hallazgos.flatMap((h) => {
     const { vigencia: v, repetido } = h
     const firme = h.reparos.length === 0
+    const [latitud, longitud] = lugarEn(h.avisos.map((a) => (a.tipo === 'texto' ? a.texto : '')).join('')) ?? [null, null]
     const columnas = {
       consulta,
-      pueblo,
+      barriada,
+      latitud,
+      longitud,
       titulo: h.titulo,
       temas: JSON.stringify(h.temas),
       compania: h.compania,
@@ -110,21 +115,22 @@ export const guardar = async (db: D1Database, consulta: number, pueblo: string, 
     ]
   })
   const nuevos = hallazgos.filter((h) => h.reparos.length === 0 && !(h.repetido && vigente(h.repetido, hoy))).length
-  const cierre = db.prepare("UPDATE consultas SET estado = 'hecha', nuevos = ?, uso = ? WHERE id = ?").bind(nuevos, JSON.stringify(uso), consulta)
+  const dudosos = hallazgos.filter((h) => h.reparos.length > 0 && !h.repetido?.firme).length
+  const cierre = db.prepare("UPDATE consultas SET estado = 'hecha', nuevos = ?, dudosos = ?, uso = ? WHERE id = ?").bind(nuevos, dudosos, JSON.stringify(uso), consulta)
   await db.batch([...cambios, cierre])
 }
 
-/** Lo firme y vigente de un pueblo en una lengua, lo último primero. Es lo que ve todo el mundo. */
-export const publicados = async (db: D1Database, pueblo: string, idioma: Idioma, hoy: string): Promise<Guardado[]> => {
+/** Lo firme y vigente de una barriada en una lengua, lo último primero. Es lo que ve todo el mundo. */
+export const publicados = async (db: D1Database, barriada: string, idioma: Idioma, hoy: string): Promise<Guardado[]> => {
   type Fila = { id: number; temas: string; compania: string; andar: number; meses: string | null; desde: string | null; hasta: string | null; avisos: string; traducido: string | null }
   const { results } = await db
     .prepare(
       `SELECT h.id, h.temas, h.compania, h.andar, h.meses, h.desde, h.hasta, h.avisos, t.texto AS traducido
        FROM hallazgos h LEFT JOIN traducciones t ON t.hallazgo = h.id AND t.idioma = ?2
-       WHERE h.pueblo = ?1 AND h.firme = 1 AND h.caduca >= ?3 AND (h.idioma = ?2 OR t.texto IS NOT NULL)
+       WHERE h.barriada = ?1 AND h.firme = 1 AND h.caduca >= ?3 AND (h.idioma = ?2 OR t.texto IS NOT NULL)
        ORDER BY h.comprobado DESC, h.id DESC LIMIT ?4`,
     )
-    .bind(pueblo, idioma, hoy, MAX_CONOCIDOS)
+    .bind(barriada, idioma, hoy, MAX_CONOCIDOS)
     .all<Fila>()
   return results.map((h) => {
     const { texto, fuentes } = (JSON.parse(h.avisos) as Aviso[]).reduce(sumar, VACIA)

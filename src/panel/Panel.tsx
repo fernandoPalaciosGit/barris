@@ -3,7 +3,6 @@ import { useRef, useState } from 'react'
 import type { Gustos } from '../consulta/protocolo.ts'
 import { useIdioma, useTextos } from '../idiomas/idioma.ts'
 import { pueblo } from '../pueblos/pueblos.ts'
-import { Escudo } from '../pueblos/Escudo.tsx'
 import { repartir } from '../visitas/visitas.ts'
 import { juntar } from '../visitas/hallados.ts'
 import { useFicha, type Ficha } from '../visitas/useFicha.ts'
@@ -152,7 +151,6 @@ function Contenido({ id, lateral, hoy, gustos, ajustada, consulta, buscandoEn, c
     <>
       <div className="asa" />
       <header className="cabecera">
-        <Escudo id={id} />
         <div>
           <Drawer.Title>{nombre}</Drawer.Title>
           {presentacion && (
@@ -160,7 +158,7 @@ function Contenido({ id, lateral, hoy, gustos, ajustada, consulta, buscandoEn, c
               <p className="lema" lang={presentacion.idioma}>
                 {presentacion.lema}
               </p>
-              <Lectura nombre={nombre} id={id} lateral={lateral} {...presentacion} />
+              <Lectura nombre={nombre} lateral={lateral} {...presentacion} />
             </>
           )}
         </div>
@@ -218,8 +216,9 @@ function Contenido({ id, lateral, hoy, gustos, ajustada, consulta, buscandoEn, c
           </>
         )}
       </Drawer.Content>
+      {/* Sin visitas escritas no hay nada que filtrar. */}
       {/* Con los filtros a la vista no queda nada que pulsar: la lista ya está cambiada. */}
-      {(vista !== 'siempre' || ajustando || !ajustada) && (
+      {(vista !== 'siempre' || ajustando || !ajustada) && !(vista === 'siempre' && Array.isArray(lista) && lista.length === 0) && (
         <footer className="pie">
           <Brujula
             etiqueta={ajustando && encajan > 0 ? t.panel.verTantas(encajan) : ajustando || ajustada || vista !== 'siempre' ? (enCurso && !ajustando ? t.panel.verMientras : t.panel.ver) : t.panel.filtrar}
@@ -237,10 +236,10 @@ function Contenido({ id, lateral, hoy, gustos, ajustada, consulta, buscandoEn, c
   )
 }
 
-type LecturaProps = NonNullable<Ficha['presentacion']> & { id: string; nombre: string; lateral: boolean }
+type LecturaProps = NonNullable<Ficha['presentacion']> & { nombre: string; lateral: boolean }
 
 /** Segundo panel, para leer con calma. */
-function Lectura({ id, nombre, lema, parrafos, figuras, idioma, lateral }: LecturaProps) {
+function Lectura({ nombre, lema, parrafos, idioma, lateral }: LecturaProps) {
   const t = useTextos()
   return (
     <Drawer.Root swipeDirection={lateral ? 'left' : 'down'}>
@@ -256,10 +255,6 @@ function Lectura({ id, nombre, lema, parrafos, figuras, idioma, lateral }: Lectu
               </svg>
             </Drawer.Close>
             <Drawer.Content className="cuerpo" lang={idioma}>
-              <figure className="blason">
-                <Escudo id={id} />
-                <figcaption>{figuras}.</figcaption>
-              </figure>
               <p className="lugar">{nombre}</p>
               <Drawer.Title>{lema}</Drawer.Title>
               {parrafos.map((p) => (

@@ -1,6 +1,6 @@
 import { pueblo } from '../pueblos/pueblos.ts'
 
-/** Un sitio poblado de un término: pueblo, pedanía o barrio. Los genera scripts/traer-nucleos.mjs. */
+/** Una zona estadística de una barriada. Las genera scripts/traer-nucleos.mjs. */
 export type Nucleo = {
   nombre: string
   /** En hectáreas, más o menos. */
@@ -18,10 +18,10 @@ export const nucleosDe = async (id: string): Promise<Nucleo[]> => {
   return lista
 }
 
-/** «Benestar / Sa Cabana» no cabe en el mapa: se queda con el primer nombre. */
-export const corto = ({ nombre }: Nucleo) => nombre.split(' / ')[0]
+/** «La Llotja - el Born» va en el mapa con el primer nombre. */
+export const corto = ({ nombre }: Nucleo) => nombre.split(' - ')[0]
 
-/** El que da nombre al municipio. Marratxí, por ejemplo, no tiene ninguno. */
+/** La que da nombre a la barriada. Son Rapinya i Son Vida lo toma de la primera. */
 export const esCabeza = (id: string, { nombre }: Nucleo) => pueblo(id).nombre.toLowerCase().startsWith(nombre.toLowerCase())
 
 /** Centro del contorno mayor, en unidades del mapa, y su altitud media en metros. */

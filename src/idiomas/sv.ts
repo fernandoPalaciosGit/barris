@@ -29,16 +29,16 @@ export const sv: Textos = {
   cerrar: 'Stäng',
   fuente: (titulo) => `Källa: ${titulo}`,
 
-  buscarPueblo: 'Sök en by',
-  ningunPueblo: 'Ingen by heter så.',
+  buscarPueblo: 'Sök en stadsdel',
+  ningunPueblo: 'Ingen stadsdel heter så.',
   creditos:
-    'Relief EU-DEM: Copernicusdata finansierade av Europeiska unionen. Gränser och detaljer: bearbetning av BTIB 2021 och LIDAR-modellen, CC BY icgib.org. Byar och stadsdelar: ungefärliga konturer från IBESTAT och IDEIB, CC BY. Figurer i några vapen: Lorc, Delapouite med flera, game-icons.net, CC BY 3.0.',
+    'Stadsdelar: egen indelning av de statistiska områdena från Ajuntament de Palma (IMI, 2018). Gator, kvarter och skuggor: bearbetning av BTIB 2021 och LIDAR-modellen, CC BY icgib.org. Byggnader, stigar och parker: © OpenStreetMaps bidragsgivare med flera, via Overture Maps, ODbL. Träd och takfärger: uppmätta i ortofotot PNOA 2024, CC BY 4.0 scne.es. Relief EU-DEM: Copernicusdata finansierade av Europeiska unionen. Fönster och fasadfärger är påhittade.',
 
   mapa: {
-    pueblos: 'Byar på Mallorca',
-    nucleos: (pueblo) => `Byar och stadsdelar i ${pueblo}`,
-    sinRelieve: 'Kartan kunde inte laddas. Här är byarna så länge.',
-    sinGrafica: 'Den här webbläsaren kan inte rita kartan. Här är byarna.',
+    pueblos: 'Stadsdelar i Palma',
+    nucleos: (pueblo) => `Områden i ${pueblo}`,
+    sinRelieve: 'Kartan kunde inte laddas. Här är stadsdelarna så länge.',
+    sinGrafica: 'Den här webbläsaren kan inte rita kartan. Här är stadsdelarna.',
   },
 
   leyendas: {
@@ -169,7 +169,7 @@ export const sv: Textos = {
     guardando: (porciento) => `Sparar, ${porciento} %`,
     porciento: (n) => `${n} %`,
     notas: {
-      'sin-copia': 'Spara kartan och alla byar för att öppna dem utan nät. Helst på wifi.',
+      'sin-copia': 'Spara kartan och alla stadsdelar för att öppna dem utan nät. Helst på wifi.',
       bajando: 'Sparar. Låt barris vara öppen tills det är klart.',
       lista: 'Kartan, historierna och platserna öppnas utan nät. Bara sökningen behöver nät.',
       'hay-nueva': 'Det finns en ny version av kartan, helst på wifi. Så länge gäller den sparade.',

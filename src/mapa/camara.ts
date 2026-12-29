@@ -12,9 +12,9 @@ export type Zona = { x0: number; y0: number; x1: number; y1: number }
 export const CAMPO = 32
 const TAN = Math.tan((CAMPO / 2) * (Math.PI / 180))
 const LEJOS = 3200
-export const CERCA = 140
+export const CERCA = 14
 /** Desde aquí la vista ya no se tumba más, para no mirar a través de las montañas. */
-const TUMBADA = 230
+const TUMBADA = 120
 /** Desde esta parte de la distancia máxima, se está viendo la isla entera. */
 export const DE_LEJOS = 0.8
 /** Hasta dónde se puede uno alejar, contando en veces la isla entera. En el mar de alrededor están las leyendas. */

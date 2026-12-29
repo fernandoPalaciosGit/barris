@@ -3,6 +3,8 @@ type Punto = [x: number, y: number]
 const RAYOS = 120
 /** Rayos vecinos que se promedian a cada lado: redondean las esquinas sin perder la forma. */
 const VECINOS = 3
+/** Una cala o un muelle estrecho no llega al centro: pellizcaría el dibujo. */
+const MINIMO = 0.42
 
 const leer = (silueta: string) => silueta.slice(1, -1).split('L').map((p) => p.split(' ').map(Number) as Punto)
 
@@ -36,9 +38,9 @@ const alcance = ([x, y]: Punto, borde: Punto[], angulo: number): number => {
 }
 
 /**
- * Contorno redondeado de un término, con radio medio 1 y centrado en su punto más interior.
+ * Contorno redondeado de una barriada, con radio medio 1 y centrado en su punto más interior.
  * Visto desde ahí solo hay un borde en cada dirección, así que repetido a varios tamaños nunca
- * se cruza, tampoco en los términos muy cóncavos, como el de Palma.
+ * se cruza, tampoco en las barriadas muy cóncavas.
  */
 export const contorno = (silueta: string): string => {
   const borde = leer(silueta)
@@ -56,7 +58,7 @@ export const contorno = (silueta: string): string => {
     let suma = 0
     for (let j = -VECINOS; j <= VECINOS; j++) suma += radios[(i + j + RAYOS) % RAYOS]
     // La raíz recoge las puntas largas, que si no se irían de la pantalla.
-    const r = Math.sqrt(suma / (2 * VECINOS + 1) / media)
+    const r = Math.max(MINIMO, Math.sqrt(suma / (2 * VECINOS + 1) / media))
     const a = (i / RAYOS) * 2 * Math.PI
     return `${(r * Math.cos(a)).toFixed(3)} ${(r * Math.sin(a)).toFixed(3)}`
   })

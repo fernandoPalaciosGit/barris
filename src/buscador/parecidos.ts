@@ -1,35 +1,34 @@
 import { PUEBLOS, type Pueblo } from '../pueblos/pueblos.ts'
 
-/** Cómo se llaman en castellano los que no se encontrarían por parecido. Mucha gente mayor los recuerda así. */
-const EN_CASTELLANO: Record<string, string> = {
-  Andratx: 'Andraitx',
-  Banyalbufar: 'Bañalbufar',
-  Bunyola: 'Buñola',
-  Deià: 'Deyá',
-  'Lloret de Vistalegre': 'Llorito',
-  Llucmajor: 'Lluchmayor',
-  'Mancor de la Vall': 'Mancor del Valle',
-  'Maria de la Salut': 'María de la Salud',
-  Marratxí: 'Marrachí',
-  Pollença: 'Pollensa',
-  Puigpunyent: 'Puigpuñent',
-  'Sa Pobla': 'La Puebla',
-  'Sant Joan': 'San Juan',
-  'Sant Llorenç des Cardassar': 'San Lorenzo',
-  'Santa Margalida': 'Santa Margarita',
-  'Santa Maria del Camí': 'Santa María del Camino',
-  Santanyí: 'Santañy',
-  Sencelles: 'Sancellas',
-  'Ses Salines': 'Las Salinas',
-  'Vilafranca de Bonany': 'Villafranca',
+/** Cómo se llaman en castellano las que no se encontrarían por parecido. */
+const EN_CASTELLANO: Record<string, string[]> = {
+  aeroport: ['Aeropuerto', 'Son Sant Joan'],
+  port: ['Puerto', 'Muelle'],
+  'cort-i-la-seu': ['Catedral', 'Ayuntamiento'],
+  'la-llotja-i-el-puig-de-sant-pere': ['La Lonja', 'Puig de San Pedro'],
+  'sant-jaume-i-sant-nicolau': ['San Jaime', 'San Nicolás', 'Jaime III'],
+  'sindicat-mercat-i-missio': ['Sindicato', 'Mercado', 'Misión'],
+  'cala-major-i-portopi': ['San Agustín', 'Cala Mayor'],
+  'bons-aires-i-arxiduc': ['Buenos Aires', 'Archiduque', 'Plaza de Toros'],
+  'el-forti-i-el-camp-d-en-serralta': ['Plaza de los Patines'],
+  'son-sardina-i-son-espanyol': ['Son Español'],
+  'son-espanyolet': ['Son Españolet'],
+  'els-hostalets': ['Los Hostalets', 'Marqués de la Fuensanta'],
+  'l-arenal-i-les-meravelles': ['El Arenal', 'Las Maravillas'],
+  'el-viver-i-son-cladera': ['El Vivero', 'Virgen de Lluc'],
+  'el-pillari': ['El Pilar'],
+  'sant-jordi': ['San Jorge', 'La Aranjasa'],
+  'pere-garau': ['Pedro Garau'],
+  'la-soledat': ['La Soledad'],
 }
 
-/** Sin tildes, mayúsculas ni signos. */
+/** Sin tildes, mayúsculas ni signos. El apóstrofo separa: «arenal» encuentra «l'Arenal». */
 const llano = (texto: string) =>
   texto
     .normalize('NFD')
     .replace(/\p{M}/gu, '')
     .toLowerCase()
+    .replace(/['’-]/g, ' ')
     .replace(/[^a-z ]/g, '')
     .replace(/ +/g, ' ')
     .trim()
@@ -49,12 +48,12 @@ const erratas = (texto: string, nombre: string) => {
 
 const FICHAS = [...PUEBLOS]
   .sort((a, b) => a.nombre.localeCompare(b.nombre, 'ca'))
-  .map((pueblo) => ({ pueblo, nombres: [pueblo.nombre, EN_CASTELLANO[pueblo.nombre] ?? ''].map(llano).filter(Boolean) }))
+  .map((pueblo) => ({ pueblo, nombres: [pueblo.nombre, ...pueblo.zonas, ...(EN_CASTELLANO[pueblo.id] ?? [])].map(llano).filter(Boolean) }))
 
-/** Puesto de cada pueblo en la lista entera. No cambia al escribir. */
+/** Puesto de cada barriada en la lista entera. No cambia al escribir. */
 export const PUESTOS = new Map(FICHAS.map(({ pueblo }, i) => [pueblo.id, i + 1]))
 
-/** Pueblos que pueden ser el que se escribe. Las erratas solo cuentan si nada encaja tal cual. */
+/** Barriadas que pueden ser la que se escribe, por su nombre o por el de una de sus zonas. Las erratas solo cuentan si nada encaja tal cual. */
 export const parecidos = (texto: string): Pueblo[] => {
   const t = llano(texto)
   const los = (vale: (nombre: string) => boolean) => FICHAS.filter(({ nombres }) => nombres.some(vale)).map(({ pueblo }) => pueblo)

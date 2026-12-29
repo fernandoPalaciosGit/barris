@@ -61,11 +61,11 @@ export type Traduccion = Omit<Presentacion, 'fuentes'> & {
   visitas: Record<string, Pick<Visita, 'titulo' | 'dato' | 'historia' | 'donde' | 'antes'>>
 }
 
-/** En castellano y por código de municipio. Va con la app, sin esperar. */
-export const PRESENTACIONES = originales as unknown as Record<string, Presentacion>
+/** En castellano y por código. Va con la app, sin esperar. Falta en los sitios que están por escribir. */
+export const PRESENTACIONES = originales as unknown as Record<string, Presentacion | undefined>
 
-/** En castellano. Se descargan aparte, pueblo a pueblo. */
-export const visitasDe = async (pueblo: string): Promise<Visita[]> => (await import(`./original/visitas/${pueblo}.json`)).default
+/** En castellano. Se descargan aparte, pueblo a pueblo. Sin escribir, no hay ninguna. */
+export const visitasDe = async (pueblo: string): Promise<Visita[]> => (!PRESENTACIONES[pueblo] ? [] : (await import(`./original/visitas/${pueblo}.json`)).default)
 
 /** Se descarga aparte, por pueblo e idioma. */
 export const traduccionDe = async (idioma: Exclude<Idioma, 'es'>, pueblo: string): Promise<Traduccion> =>

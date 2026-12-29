@@ -60,6 +60,8 @@ export const ca: Textos = {
     encender: 'Veure on soc',
     apagar: 'Deixar de veure on soc',
     centrar: 'Tornar on soc',
+    despertar: 'Tornar-me a cercar',
+    dormida: 'Descans per no gastar bateria. Toca el botó i et cerc.',
     buscando: 'Cercant-te…',
     en: (barrio) => `Ets a ${barrio}`,
     aqui: 'Ets aquí',

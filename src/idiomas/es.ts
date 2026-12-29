@@ -71,6 +71,8 @@ export const es = {
     encender: 'Ver dónde estoy',
     apagar: 'Dejar de ver dónde estoy',
     centrar: 'Volver a donde estoy',
+    despertar: 'Volver a buscarme',
+    dormida: 'Descanso para no gastar batería. Toca el botón y te busco.',
     buscando: 'Buscándote…',
     en: (barrio: string) => `Estás en ${barrio}`,
     aqui: 'Estás aquí',

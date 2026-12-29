@@ -58,6 +58,8 @@ export const sv: Textos = {
     encender: 'Visa var jag är',
     apagar: 'Sluta visa var jag är',
     centrar: 'Tillbaka till mig',
+    despertar: 'Hitta mig igen',
+    dormida: 'Vilar för att spara batteri. Tryck på knappen så letar jag upp dig.',
     buscando: 'Letar efter dig…',
     en: (barrio) => `Du är i ${barrio}`,
     aqui: 'Du är här',

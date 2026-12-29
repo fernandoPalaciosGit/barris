@@ -33,6 +33,15 @@
 .huellas path:nth-child(2) { opacity: 0.55; }
 .huellas path:nth-child(3) { opacity: 0.25; }
 
+/* Dormido: alas plegadas, ojos cerrados y ni un eco. Nada se mueve, así que tampoco gasta la gráfica. */
+.aqui.duerme .eco, .aqui.duerme .halo, .aqui.duerme .rumbo, .huellas.dormidas { display: none; }
+.aqui.duerme .murcielago, .duerme .ala { animation: none; }
+.aqui.duerme .murcielago { top: -36px; }
+.duerme .ala { transform: rotate(38deg) scaleX(0.5); }
+.duerme .izquierda { transform: scaleX(-1) rotate(38deg) scaleX(0.5); }
+.duerme .cuerpo { fill: #3d6877; }
+.duerme .ojos { stroke-width: 0.9; fill: none; }
+
 /* Abajo a la derecha, donde llega el pulgar de quien va andando, y por encima de la esquina de la pegatina (.cp-asa). */
 .donde { position: fixed; right: calc(12px + env(safe-area-inset-right)); bottom: calc(68px + env(safe-area-inset-bottom)); left: 12px; display: flex; align-items: center; justify-content: flex-end; gap: 8px; pointer-events: none; transition: opacity 0.25s, visibility 0.25s; }
 .donde.oculta { visibility: hidden; }

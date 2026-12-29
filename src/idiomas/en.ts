@@ -58,6 +58,8 @@ export const en: Textos = {
     encender: 'See where I am',
     apagar: 'Stop showing where I am',
     centrar: 'Back to where I am',
+    despertar: 'Find me again',
+    dormida: 'Resting to save battery. Tap the button and I’ll find you.',
     buscando: 'Finding you…',
     en: (barrio) => `You are in ${barrio}`,
     aqui: 'You are here',

@@ -60,6 +60,8 @@ export const de: Textos = {
     encender: 'Zeigen, wo ich bin',
     apagar: 'Nicht mehr zeigen, wo ich bin',
     centrar: 'Zurück zu mir',
+    despertar: 'Mich wieder suchen',
+    dormida: 'Ich ruhe, um Akku zu sparen. Tippe auf den Knopf, dann suche ich dich.',
     buscando: 'Du wirst gesucht…',
     en: (barrio) => `Du bist in ${barrio}`,
     aqui: 'Du bist hier',

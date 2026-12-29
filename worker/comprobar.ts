@@ -9,9 +9,9 @@ import type { Conocido, Gasto, Hallazgo, Vigencia } from './almacen.ts'
 const MODELO = 'claude-haiku-5-5'
 /** Si la persona cierra la web, Cloudflare solo concede 30 segundos más. */
 const ESPERA_MS = 25_000
-const MIN_SITIOS = 2
+export const MIN_SITIOS = 2
 
-type Contenido = Extract<Aviso, { tipo: 'texto' | 'cita' }>
+export type Contenido = Extract<Aviso, { tipo: 'texto' | 'cita' }>
 type Borrador = { titulo: string; avisos: Contenido[] }
 
 const escrito = (linea: Contenido[]) => linea.map((a) => (a.tipo === 'texto' ? a.texto : '')).join('')
@@ -68,8 +68,10 @@ export const resumir = ({ titulo, avisos }: Pick<Conocido, 'titulo' | 'avisos'>)
   return `${titulo}. ${cuerpo.split('\n').slice(1).join(' ').slice(0, 300)}`
 }
 
-const sitios = (avisos: Contenido[]) =>
-  new Set(avisos.flatMap((a) => (a.tipo === 'cita' && URL.canParse(a.url) ? [new URL(a.url).hostname.replace(/^www\./, '')] : [])))
+const sitio = (url: string) => (URL.canParse(url) ? new URL(url).hostname.replace(/^www\./, '') : null)
+
+/** De cuántos sitios web distintos son las citas. */
+export const cuantosSitios = (avisos: Contenido[]) => new Set(avisos.flatMap((a) => (a.tipo === 'cita' ? (sitio(a.url) ?? []) : []))).size
 
 const FORMATO = jsonSchemaOutputFormat({
   type: 'object',
@@ -166,7 +168,7 @@ export const comprobar = async (
         compania: peticion.compania,
         idioma: peticion.idioma,
         vigencia,
-        reparos: [...(sitios(avisos).size < MIN_SITIOS ? ['Menos de dos fuentes de sitios distintos'] : []), ...ficha.sin_respaldo],
+        reparos: [...(cuantosSitios(avisos) < MIN_SITIOS ? ['Menos de dos fuentes de sitios distintos'] : []), ...ficha.sin_respaldo],
         repetido: guardados.find((g) => g.id === ficha.repetido) ?? null,
       },
     ]

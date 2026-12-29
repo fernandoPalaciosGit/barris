@@ -1,13 +1,14 @@
 // @vitest-environment node
 import { readdirSync, readFileSync } from 'node:fs'
 import Anthropic from '@anthropic-ai/sdk'
-import { afterAll, beforeEach, expect, it, vi } from 'vitest'
+import { afterAll, beforeEach, describe, expect, it, vi } from 'vitest'
 import { getPlatformProxy } from 'wrangler'
 import type { Aviso, Busqueda } from '../src/consulta/protocolo.ts'
 import { conocidos, guardar, publicados, reservar, vigente, type Hallazgo } from './almacen.ts'
 import { comprobar, separar } from './comprobar.ts'
 import worker, { type Entorno } from './index.ts'
-import { traducirPendientes } from './traducir.ts'
+import { enAvisos, revisarDudoso, soloRecorta } from './revisar.ts'
+import { enTexto, traducirPendientes } from './traducir.ts'
 
 // Una D1 local y vacía, con las migraciones de verdad.
 const { env, dispose } = await getPlatformProxy<{ PREVIEW_DB: D1Database }>({ configPath: 'wrangler.preview-migrations.jsonc', persist: false })
@@ -309,4 +310,70 @@ it('la lista de un pueblo se pide sin palabra', async () => {
   expect((await pedirLista('pueblo=Otro&idioma=es')).status).toBe(400)
   expect((await pedirLista('pueblo=Pere+Garau&idioma=xx')).status).toBe(400)
   expect((await pedirLista('pueblo=Pere+Garau&idioma=es', false)).status).toBe(429)
+})
+
+const FICHA = '## La mina\nTiene 48 m de galería.[1] Paró en mayo de 2024.[1] La abrió Pere Puig cerca de [[Sineu]].[2]\n- Dónde: Es Pou\n- Vigencia: todo el año'
+const citas = [cita('https://a.es/1'), cita('https://b.es/2')] as Extract<Aviso, { tipo: 'cita' }>[]
+const FUENTES = citas.map(({ url, titulo }) => ({ url, titulo }))
+const RECORTADA = FICHA.replace(' Paró en mayo de 2024.[1]', '')
+
+it('quien revisa solo puede quitar', () => {
+  expect(soloRecorta(FICHA, RECORTADA)).toBe(true)
+  expect(soloRecorta(FICHA, RECORTADA.replace('48', '46'))).toBe(false)
+  expect(soloRecorta(FICHA, RECORTADA.replace('Pere', 'Joan'))).toBe(false)
+  expect(soloRecorta(FICHA, RECORTADA.replace('[[Sineu]]', '[[Mina]]'))).toBe(false)
+  expect(soloRecorta(FICHA, RECORTADA.replace('[2]', '[3]'))).toBe(false)
+  expect(soloRecorta(FICHA, RECORTADA.replace('- Vigencia: todo el año', ''))).toBe(false)
+  expect(soloRecorta(FICHA, '## La mina\n- Vigencia: todo el año')).toBe(false)
+})
+it('las citas vuelven a su sitio', () => {
+  expect(enTexto(enAvisos(FICHA, FUENTES, citas))).toEqual({ texto: FICHA, fuentes: FUENTES })
+})
+
+describe('segunda revisión de lo dudoso', () => {
+  const dudoso: Hallazgo = { ...firme, titulo: 'La mina', avisos: enAvisos(FICHA, FUENTES, citas), reparos: ['paró en mayo de 2024'] }
+  const revisor = (veredicto: object, pagina: object = { type: 'web_fetch_result' }) => {
+    const cuerpos: string[] = []
+    const fetch = async (_: unknown, init?: { body?: unknown }) => {
+      cuerpos.push(String(init?.body))
+      const content = [{ type: 'web_fetch_tool_result', tool_use_id: 'x', content: pagina }, { type: 'text', text: 'Leído.' }, { type: 'text', text: JSON.stringify(veredicto) }]
+      return Response.json({ type: 'message', content, stop_reason: 'end_turn', usage: { input_tokens: 1, output_tokens: 1 } })
+    }
+    return { cuerpos, cliente: new Anthropic({ apiKey: 'x', fetch: fetch as typeof globalThis.fetch }) }
+  }
+  const quedan = () => db.prepare('SELECT por_revisar FROM hallazgos').first('por_revisar')
+  beforeEach(() => void vi.spyOn(console, 'log').mockImplementation(() => {}))
+
+  it('publica lo que se sostiene al leer las páginas', async () => {
+    await anotar(dudoso)
+    const { cuerpos, cliente } = revisor({ sirve: true, quitado: ['paró en mayo de 2024'], ficha: RECORTADA }, { type: 'web_fetch_tool_result_error', error_code: 'url_not_accessible' })
+    await revisarDudoso(db, cliente, HOY)
+    // Los fragmentos también son prueba: hay páginas que no se dejan abrir.
+    expect(JSON.parse(cuerpos[0]).messages[0].content).toContain('https://a.es/1\n  «f»\nhttps://b.es/2')
+    expect((await publicados(db, PERE_GARAU, 'es', HOY)).map((h) => h.texto)).toEqual([RECORTADA])
+    await revisarDudoso(db, cliente, HOY)
+    expect(cuerpos).toHaveLength(1)
+  })
+  it.each([
+    ['si no sirve, no se insiste', { sirve: false, quitado: [], ficha: '' }, undefined, 0],
+    ['si se queda con una sola fuente, tampoco', { sirve: true, quitado: ['x'], ficha: FICHA.replace(/ La abrió.*\[2\]/, '') }, undefined, 0],
+    ['si añade algo, se repite una vez', { sirve: true, quitado: [], ficha: RECORTADA.replace('48', '50') }, undefined, 1],
+  ])('%s', async (_, veredicto, pagina, intentos) => {
+    await anotar(dudoso)
+    await revisarDudoso(db, revisor(veredicto, pagina).cliente, HOY)
+    expect(await publicados(db, PERE_GARAU, 'es', HOY)).toEqual([])
+    expect(await quedan()).toBe(intentos)
+  })
+  it('con un solo sitio citado no gasta, y una caída no quita intentos', async () => {
+    await anotar({ ...dudoso, avisos: enAvisos(FICHA, FUENTES, [citas[0]]) })
+    const { cuerpos, cliente } = revisor({})
+    await revisarDudoso(db, cliente, HOY)
+    expect([cuerpos.length, await quedan()]).toEqual([0, 0])
+
+    await db.prepare('DELETE FROM hallazgos').run()
+    await anotar(dudoso)
+    const caido = new Anthropic({ apiKey: 'x', fetch: async () => new Response('{}', { status: 529 }) })
+    await expect(revisarDudoso(db, caido, HOY)).rejects.toThrow()
+    expect(await quedan()).toBe(2)
+  })
 })

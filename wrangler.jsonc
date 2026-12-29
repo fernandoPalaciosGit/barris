@@ -30,7 +30,7 @@
     { "name": "LIMITE_FALLOS", "namespace_id": "4203", "simple": { "limit": 20, "period": 60 } },
     { "name": "LIMITE_LECTURA", "namespace_id": "4205", "simple": { "limit": 60, "period": 60 } }
   ],
-  // Traduce los hallazgos nuevos a las demás lenguas. Sin nada pendiente, solo mira la base.
+  // Revisa los hallazgos dudosos y traduce los firmes a las demás lenguas. Sin nada pendiente, solo mira la base.
   "triggers": { "crons": ["*/5 * * * *"] },
   // Registro de fallos y de cada consulta, en Observability del panel. Se guarda 7 días.
   "observability": { "enabled": true },

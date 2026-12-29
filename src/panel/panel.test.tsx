@@ -17,9 +17,16 @@ import { atajos, decir, semanas, tocarDia } from './plazos.ts'
 import { Secreto } from './Secreto.tsx'
 import { guardarFrase, recordarFrase, useFrase } from './useFrase.ts'
 
+// Las barriadas están por escribir: estas dos se prueban con textos que ya existen.
+vi.mock('@pobles/textos', async (original) => {
+  const textos = await original<typeof import('@pobles/textos')>()
+  const muestras: Record<string, string> = { 'pere-garau': '07060', 'el-rafal': '07019' }
+  return { ...textos, visitasDe: (id: string) => textos.visitasDe(muestras[id] ?? id) }
+})
+
 afterEach(cleanup)
 
-const BUSQUEDA: Busqueda = { pueblo: 'Sineu', desde: '2027-01-02', hasta: '2027-01-03', compania: 'En pareja', andar: 'Un paseo', temas: [TEMAS[0]], hondura: 'A fondo', idioma: 'es' }
+const BUSQUEDA: Busqueda = { pueblo: 'Pere Garau', desde: '2027-01-02', hasta: '2027-01-03', compania: 'En pareja', andar: 'Un paseo', temas: [TEMAS[0]], hondura: 'A fondo', idioma: 'es' }
 
 it('un toque en la brújula basta, también con teclado o lector de pantalla', () => {
   const onToque = vi.fn()
@@ -31,23 +38,23 @@ it('un toque en la brújula basta, también con teclado o lector de pantalla', (
 describe('hallazgos', () => {
   it('solo enlaza pueblos que existen, y nunca el propio', () => {
     const onPueblo = vi.fn()
-    const texto = '## Título\nEntre [[Sineu]], [[Petra]] y [[Atlántida]].'
-    render(<Hallazgos pueblo="Sineu" consulta={{ busqueda: BUSQUEDA, respuesta: { ...VACIA, texto, estado: 'lista' } }} onPueblo={onPueblo} />)
+    const texto = '## Título\nEntre [[Pere Garau]], [[Son Gotleu]] y [[Atlántida]].'
+    render(<Hallazgos pueblo="Pere Garau" consulta={{ busqueda: BUSQUEDA, respuesta: { ...VACIA, texto, estado: 'lista' } }} onPueblo={onPueblo} />)
     const enlaces = screen.getAllByRole('button')
-    expect(enlaces.map((e) => e.textContent)).toEqual(['Petra'])
+    expect(enlaces.map((e) => e.textContent)).toEqual(['Son Gotleu'])
     fireEvent.click(enlaces[0])
-    expect(onPueblo).toHaveBeenCalledWith(puebloLlamado('Petra')!.id)
-    expect(screen.getByText(/Atlántida/).textContent).toBe('Entre Sineu, Petra y Atlántida.')
+    expect(onPueblo).toHaveBeenCalledWith(puebloLlamado('Son Gotleu')!.id)
+    expect(screen.getByText(/Atlántida/).textContent).toBe('Entre Pere Garau, Son Gotleu y Atlántida.')
   })
   it('cada cita abre su página, sin números ni lista de fuentes', () => {
     const respuesta = { ...VACIA, texto: '## Título\nUn dato.[1]', fuentes: [{ url: 'https://uno.example', titulo: 'Uno' }], estado: 'lista' as const }
-    render(<Hallazgos pueblo="Sineu" consulta={{ busqueda: BUSQUEDA, respuesta }} onPueblo={() => {}} />)
+    render(<Hallazgos pueblo="Pere Garau" consulta={{ busqueda: BUSQUEDA, respuesta }} onPueblo={() => {}} />)
     expect(screen.getAllByRole('link').map((e) => e.getAttribute('href'))).toEqual(['https://uno.example'])
     expect(screen.getByRole('link', { name: 'Fuente: Uno' }).textContent).toBe('↗')
     expect(screen.queryByText('Fuentes')).toBeNull()
   })
   it('un motivo que esta versión no conoce también se explica', () => {
-    render(<Hallazgos pueblo="Sineu" consulta={{ busqueda: BUSQUEDA, respuesta: VACIA, error: 'nuevo' as 'red' }} onPueblo={() => {}} />)
+    render(<Hallazgos pueblo="Pere Garau" consulta={{ busqueda: BUSQUEDA, respuesta: VACIA, error: 'nuevo' as 'red' }} onPueblo={() => {}} />)
     expect(screen.getByText(/Recarga la página/)).toBeTruthy()
   })
 })
@@ -55,7 +62,7 @@ describe('hallazgos', () => {
 describe('entrada secreta', () => {
   const montar = (props: { conocida: boolean; abierto?: boolean; fallida?: boolean }) => {
     const onBuscar = vi.fn()
-    render(<Secreto pueblo="Sineu" silueta={puebloLlamado('Sineu')!.silueta} peticion="En pareja, hoy." onBuscar={onBuscar} {...props} />)
+    render(<Secreto pueblo="Pere Garau" silueta={puebloLlamado('Pere Garau')!.silueta} peticion="En pareja, hoy." onBuscar={onBuscar} {...props} />)
     return onBuscar
   }
   it('pide la palabra antes de buscar', () => {
@@ -142,7 +149,7 @@ it('al elegir una respuesta, las preguntas se recogen en etiquetas y no queda na
   vi.stubGlobal('fetch', vi.fn())
   // jsdom no sabe desplazar.
   Element.prototype.scrollTo = vi.fn()
-  render(<Panel id="07019" lateral={false} onCerrar={vi.fn()} onPueblo={vi.fn()} onLanzar={vi.fn()} />)
+  render(<Panel id="el-rafal" lateral={false} onCerrar={vi.fn()} onPueblo={vi.fn()} onLanzar={vi.fn()} />)
   const elegir = async (pregunta: RegExp, opcion: string) => {
     const pestana = screen.getByRole('combobox', { name: pregunta })
     fireEvent.click(pestana)
@@ -169,12 +176,20 @@ it('al elegir una respuesta, las preguntas se recogen en etiquetas y no queda na
 it('si nada coincide del todo, la lista habla sola', async () => {
   localStorage.clear()
   guardarFrase({ ...BUSQUEDA, compania: 'Con mis padres' }, '2026-12-30')
-  // Sineu no tiene ninguna visita de naturaleza escondida.
-  render(<Panel id="07060" lateral={false} onCerrar={vi.fn()} onPueblo={vi.fn()} onLanzar={vi.fn()} />)
+  // La muestra no tiene ninguna visita de naturaleza escondida.
+  render(<Panel id="pere-garau" lateral={false} onCerrar={vi.fn()} onPueblo={vi.fn()} onLanzar={vi.fn()} />)
   await waitFor(() => expect(document.querySelectorAll('.visitas article').length).toBeGreaterThan(0))
   expect(screen.queryByText(/encaja|parecido/)).toBeNull()
   expect(document.querySelectorAll('.visitas .reparo')).toHaveLength(document.querySelectorAll('.visitas article').length)
   localStorage.clear()
+})
+
+it('una barriada por escribir lo dice, y no ofrece filtrar', async () => {
+  localStorage.clear()
+  render(<Panel id="son-gotleu" lateral={false} onCerrar={vi.fn()} onPueblo={vi.fn()} onLanzar={vi.fn()} />)
+  expect(await screen.findByText('Las visitas de Son Gotleu están por escribir.')).toBeTruthy()
+  expect(screen.queryByRole('button', { name: 'Filtrar visitas' })).toBeNull()
+  expect(screen.queryByRole('button', { name: 'Leer su historia' })).toBeNull()
 })
 
 describe('lo guardado en la base', () => {
@@ -188,7 +203,7 @@ describe('lo guardado en la base', () => {
   })
   const lineas = (...avisos: Aviso[]) => avisos.map((a) => JSON.stringify(a) + '\n').join('')
   const titulos = () => [...document.querySelectorAll('.visitas h3')].map((h) => h.textContent)
-  const montar = () => render(<Panel id="07060" lateral={false} onCerrar={vi.fn()} onPueblo={vi.fn()} onLanzar={vi.fn()} />)
+  const montar = () => render(<Panel id="pere-garau" lateral={false} onCerrar={vi.fn()} onPueblo={vi.fn()} onLanzar={vi.fn()} />)
   beforeEach(() => {
     localStorage.clear()
     Element.prototype.scrollTo = vi.fn()
@@ -229,7 +244,7 @@ describe('lo guardado en la base', () => {
     fireEvent.click(await screen.findByRole('button', { name: 'Buscar lo escondido' }))
     fireEvent.submit(screen.getByRole('button', { name: 'Buscar' }).closest('form')!)
     fireEvent.click(await screen.findByRole('button', { name: 'Ver visitas mientras tanto' }))
-    expect((await screen.findByRole('status')).textContent).toBe('Buscando en Sineu…')
+    expect((await screen.findByRole('status')).textContent).toBe('Buscando en Pere Garau…')
     // No se ofrece otra búsqueda, que cortaría esta.
     expect(document.querySelector('.secreto')).toBeNull()
     expect(titulos().length).toBeGreaterThan(0)

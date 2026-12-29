@@ -20,9 +20,9 @@ beforeEach(() => db.batch([db.prepare('DELETE FROM hallazgos'), db.prepare('DELE
 afterAll(dispose)
 
 const HOY = '2026-12-27'
-const PETRA = '07041'
+const PERE_GARAU = 'pere-garau'
 const peticion: Busqueda = {
-  pueblo: 'Petra',
+  pueblo: 'Pere Garau',
   desde: '2027-01-02',
   hasta: '2027-01-03',
   compania: 'Con mis padres',
@@ -46,15 +46,15 @@ const firme: Hallazgo = {
 }
 const consultas = async () => (await db.prepare('SELECT estado, motivo, nuevos, dudosos, uso FROM consultas ORDER BY id').all()).results
 const anotar = async (...hallazgos: Hallazgo[]) => {
-  const id = (await reservar(db, HOY, PETRA, peticion, 100))!
-  await guardar(db, id, PETRA, HOY, hallazgos, uso)
+  const id = (await reservar(db, HOY, PERE_GARAU, peticion, 100))!
+  await guardar(db, id, PERE_GARAU, HOY, hallazgos, uso)
   return (await consultas()).at(-1)!.nuevos
 }
 
 it('el tope aguanta consultas simultáneas y se renueva cada día', async () => {
-  const ids = await Promise.all(Array.from({ length: 25 }, () => reservar(db, HOY, PETRA, peticion, 10)))
+  const ids = await Promise.all(Array.from({ length: 25 }, () => reservar(db, HOY, PERE_GARAU, peticion, 10)))
   expect(ids.filter((id) => id !== null)).toHaveLength(10)
-  expect(await reservar(db, '2026-12-28', PETRA, peticion, 10)).not.toBeNull()
+  expect(await reservar(db, '2026-12-28', PERE_GARAU, peticion, 10)).not.toBeNull()
 })
 
 it('calcula la caducidad según la vigencia', async () => {
@@ -63,39 +63,39 @@ it('calcula la caducidad según la vigencia', async () => {
     { ...firme, vigencia: { tipo: 'temporada', meses: [11, 12] } },
     { ...firme, vigencia: { tipo: 'fechas', desde: '2027-01-16', hasta: '2027-01-17' } },
   )
-  expect((await conocidos(db, PETRA)).map((h) => h.caduca).sort()).toEqual(['2027-01-17', '2027-12-27', '2028-06-27'])
+  expect((await conocidos(db, PERE_GARAU)).map((h) => h.caduca).sort()).toEqual(['2027-01-17', '2027-12-27', '2028-06-27'])
 })
 
 it('lo dudoso no pisa a lo firme, y solo cuenta como nuevo lo firme que no se tenía', async () => {
   const dudoso = { ...firme, reparos: ['Sin cita'] }
   expect(await anotar(dudoso)).toBe(0)
-  let [guardado] = await conocidos(db, PETRA)
+  let [guardado] = await conocidos(db, PERE_GARAU)
   expect(vigente(guardado, HOY)).toBe(false)
 
   expect(await anotar({ ...firme, titulo: 'Confirmado', repetido: guardado })).toBe(1)
-  ;[guardado] = await conocidos(db, PETRA)
+  ;[guardado] = await conocidos(db, PERE_GARAU)
   expect(guardado).toMatchObject({ titulo: 'Confirmado', firme: true })
 
   expect(await anotar({ ...dudoso, titulo: 'Peor', repetido: guardado }, { ...firme, titulo: 'Al día', repetido: guardado })).toBe(0)
-  expect((await conocidos(db, PETRA)).map((h) => h.titulo)).toEqual(['Al día'])
+  expect((await conocidos(db, PERE_GARAU)).map((h) => h.titulo)).toEqual(['Al día'])
 })
 
 it('una lengua no pisa a otra mientras lo guardado siga valiendo', async () => {
   await anotar(firme)
-  let [guardado] = await conocidos(db, PETRA)
+  let [guardado] = await conocidos(db, PERE_GARAU)
   const enCatalan: Hallazgo = { ...firme, titulo: 'Mostra', idioma: 'ca', repetido: guardado }
   await anotar(enCatalan)
-  expect((await conocidos(db, PETRA)).map((h) => h.titulo)).toEqual(['Muestra'])
+  expect((await conocidos(db, PERE_GARAU)).map((h) => h.titulo)).toEqual(['Muestra'])
   await db.prepare("UPDATE hallazgos SET caduca = '2026-01-01'").run()
-  ;[guardado] = await conocidos(db, PETRA)
+  ;[guardado] = await conocidos(db, PERE_GARAU)
   expect(await anotar({ ...enCatalan, repetido: guardado })).toBe(1)
   expect(await db.prepare('SELECT titulo, idioma FROM hallazgos').all()).toMatchObject({ results: [{ titulo: 'Mostra', idioma: 'ca' }] })
 })
 
 it('si algo falla al guardar, no queda nada a medias', async () => {
-  const id = (await reservar(db, HOY, PETRA, peticion, 100))!
-  await expect(guardar(db, id, PETRA, HOY, [firme, { ...firme, andar: 9 }], uso)).rejects.toThrow()
-  expect(await conocidos(db, PETRA)).toEqual([])
+  const id = (await reservar(db, HOY, PERE_GARAU, peticion, 100))!
+  await expect(guardar(db, id, PERE_GARAU, HOY, [firme, { ...firme, andar: 9 }], uso)).rejects.toThrow()
+  expect(await conocidos(db, PERE_GARAU)).toEqual([])
   expect((await consultas())[0].estado).toBe('en-curso')
 })
 
@@ -103,14 +103,14 @@ it('guarda el identificador y no el nombre, y las coordenadas en columnas cuando
   await anotar(firme, { ...firme, avisos: [{ tipo: 'texto', texto: '## Muestra\nTexto.\n- Dónde: la plaza (39.6123, 3.1141)' }] })
   const { results } = await db.prepare('SELECT barriada, latitud, longitud FROM hallazgos ORDER BY id').all()
   expect(results).toEqual([
-    { barriada: PETRA, latitud: null, longitud: null },
-    { barriada: PETRA, latitud: 39.6123, longitud: 3.1141 },
+    { barriada: PERE_GARAU, latitud: null, longitud: null },
+    { barriada: PERE_GARAU, latitud: 39.6123, longitud: 3.1141 },
   ])
 })
 
 it('cuenta como dudoso solo lo que queda guardado sin enseñarse', async () => {
   await anotar(firme)
-  const [repetido] = await conocidos(db, PETRA)
+  const [repetido] = await conocidos(db, PERE_GARAU)
   const dudoso = { ...firme, reparos: ['Sin cita'] }
   // El segundo repite uno firme, que se queda como estaba.
   await anotar(dudoso, { ...dudoso, repetido })
@@ -188,7 +188,7 @@ it('de punta a punta con la respuesta grabada: contesta, guarda y corta al llega
   const { estado, cuerpo } = await pedir()
   expect(estado).toBe(200)
   expect(cuerpo.trimEnd().endsWith('{"tipo":"fin"}')).toBe(true)
-  expect((await conocidos(db, PETRA)).map((h) => h.firme).sort()).toEqual([false, true])
+  expect((await conocidos(db, PERE_GARAU)).map((h) => h.firme).sort()).toEqual([false, true])
   expect(await consultas()).toEqual([
     {
       estado: 'hecha',
@@ -262,7 +262,7 @@ const traductor = (responder = (texto: string, lengua: string) => texto.replace(
   }
   return { pedidas, cliente: new Anthropic({ apiKey: 'x', fetch: fetch as typeof globalThis.fetch }) }
 }
-const titulo = async (idioma: 'es' | 'ca' | 'de') => (await publicados(db, PETRA, idioma, HOY)).map((h) => h.texto.split('\n')[0])
+const titulo = async (idioma: 'es' | 'ca' | 'de') => (await publicados(db, PERE_GARAU, idioma, HOY)).map((h) => h.texto.split('\n')[0])
 
 it('cualquiera lee lo firme y vigente, en su lengua cuando está traducido', async () => {
   vi.spyOn(console, 'log').mockImplementation(() => {})
@@ -278,7 +278,7 @@ it('cualquiera lee lo firme y vigente, en su lengua cuando está traducido', asy
   expect(pedidas).toHaveLength(5)
 
   // Si otra búsqueda lo cambia, la traducción de antes se va y se hace otra.
-  const [guardado] = (await conocidos(db, PETRA)).filter((h) => h.titulo === 'Muestra')
+  const [guardado] = (await conocidos(db, PERE_GARAU)).filter((h) => h.titulo === 'Muestra')
   await anotar({ ...firme, avisos: [{ tipo: 'texto', texto: '## Al día\nTexto.' }], repetido: guardado })
   expect(await titulo('de')).toEqual([])
   await traducirPendientes(db, cliente, HOY)
@@ -302,11 +302,11 @@ it('la lista de un pueblo se pide sin palabra', async () => {
   await anotar(firme)
   const pedirLista = (consulta: string, success = true) =>
     worker.fetch(new Request(`https://x.es/api/hallazgos?${consulta}`) as never, { DB: db, LIMITE_LECTURA: { limit: async () => ({ success }) } } as unknown as Entorno, {} as ExecutionContext)
-  const respuesta = await pedirLista('pueblo=Petra&idioma=es')
+  const respuesta = await pedirLista('pueblo=Pere+Garau&idioma=es')
   const [uno] = (await respuesta.json()) as object[]
   // Ni los reparos ni nada de quien buscó.
   expect(Object.keys(uno).sort()).toEqual(['andar', 'compania', 'fuentes', 'id', 'temas', 'texto'])
   expect((await pedirLista('pueblo=Otro&idioma=es')).status).toBe(400)
-  expect((await pedirLista('pueblo=Petra&idioma=xx')).status).toBe(400)
-  expect((await pedirLista('pueblo=Petra&idioma=es', false)).status).toBe(429)
+  expect((await pedirLista('pueblo=Pere+Garau&idioma=xx')).status).toBe(400)
+  expect((await pedirLista('pueblo=Pere+Garau&idioma=es', false)).status).toBe(429)
 })

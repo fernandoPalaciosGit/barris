@@ -1,5 +1,4 @@
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore, type PointerEvent } from 'react'
-import { Escudo } from '../pueblos/Escudo.tsx'
 import { DE_LEJOS, encuadrar, MAR_ADENTRO, proyectar, type Lienzo, type Zona } from './camara.ts'
 import { ErrorDeCarga, olvidarCarga } from './carga.ts'
 import { Escena, type ManejoEscena, type Pulso } from './Escena.tsx'
@@ -11,11 +10,11 @@ import { Lienzo3D } from './Lienzo3D.tsx'
 import { Mano } from './Mano.tsx'
 import { Navegador } from './Navegador.ts'
 import { ISLA, MAPA } from './marco.ts'
-import { pueblo, PUEBLOS, type Caja } from '../pueblos/pueblos.ts'
+import { pueblo, PUEBLOS, seElige, type Caja } from '../pueblos/pueblos.ts'
 import { useTextos } from '../idiomas/idioma.ts'
 import { Ubicacion, type ManejoUbicacion } from '../ubicacion/Ubicacion.tsx'
 import { useNucleos } from '../nucleos/useNucleos.ts'
-import { anchoEscudo, centrada, CON_ESCUDO, enPlano, escudoEn, MAYOR, nucleosVisibles, pisados, rotularNucleos, situar, visibles, type Rotulo, type Vistos } from './rotulos.ts'
+import { centrada, enPlano, GRANDES, nucleosVisibles, pisados, rotularNucleos, situar, visibles, type Rotulo, type Vistos } from './rotulos.ts'
 
 type Props = {
   lienzo: Lienzo
@@ -68,8 +67,6 @@ export function Mapa({ lienzo, zona, elegido, latido, onElegir }: Props) {
   const rotulados = useMemo(() => (elegido && Array.isArray(nucleos) ? rotularNucleos(elegido, nucleos) : null), [elegido, nucleos])
   const listaNucleos = useRef<HTMLUListElement>(null)
   const [cerca, setCerca] = useState(false)
-  // Los 53 dibujos no se piden hasta que hacen falta.
-  const [conEscudos, setConEscudos] = useState(false)
   /** Sin gráfica o sin relieve quedan los nombres, como lista. Lo segundo tiene arreglo. */
   const [sinMapa, setSinMapa] = useState<'sin-grafica' | 'sin-relieve' | null>(null)
   const [intento, setIntento] = useState(0)
@@ -89,7 +86,7 @@ export function Mapa({ lienzo, zona, elegido, latido, onElegir }: Props) {
   }, [sinMapa, recargar])
 
   /** Lo último que se pintó. `d` y `de` dicen con qué distancia y elegido se decidieron los `vistos`. */
-  const memoria = useRef({ rotulos: [] as Rotulo[], vistos: new Map() as Vistos, t: 0, d: 0, de: '', escala: '' })
+  const memoria = useRef({ rotulos: [] as Rotulo[], vistos: new Set() as Vistos, t: 0, d: 0, de: '' })
 
   const isla = encuadrar(ISLA, lienzo, zona)
   const limites = { caja: MAPA, entera: isla.d * 1.05, lejos: isla.d * 1.05 * MAR_ADENTRO, lienzo, zona }
@@ -105,10 +102,9 @@ export function Mapa({ lienzo, zona, elegido, latido, onElegir }: Props) {
       onCambio: () => escena.current?.repintar(),
       onToque: (punto) => {
         if (mar.current?.cerrar()) return
-        const { rotulos, vistos } = memoria.current
-        const id = escudoEn(rotulos, vistos, nav.camara.d, elegido, punto) ?? escena.current?.puebloEn(punto)
+        const id = escena.current?.puebloEn(punto)
         escena.current?.ondaEn(nav.dedo)
-        if (!id) return
+        if (!id || !seElige(id)) return
         navigator.vibrate?.(12)
         onElegir(id)
       },
@@ -133,7 +129,7 @@ export function Mapa({ lienzo, zona, elegido, latido, onElegir }: Props) {
   const dianas = useCallback(() => {
     const { lienzo, zona } = nav.limites
     return situar(nav.camara, lienzo, 1, () => 0)
-      .filter(({ id }) => memoria.current.vistos.has(id))
+      .filter(({ id }) => seElige(id) && memoria.current.vistos.has(id))
       .map((r) => ({ ...r, y: r.y + BAJO_NOMBRE }))
       .filter(({ x, y }) => x > zona.x0 + 20 && x < zona.x1 - 20 && y > zona.y0 && y < zona.y1)
   }, [nav])
@@ -151,9 +147,6 @@ export function Mapa({ lienzo, zona, elegido, latido, onElegir }: Props) {
       const nitidez = Math.min(1, Math.max(0, (1.45 - camara.d / nav.limites.entera) / 0.2)).toFixed(2)
       nombresCaja.current?.style.setProperty('opacity', nitidez)
       if (alza === 1) setConMar(true)
-      const escala = (anchoEscudo(camara.d) / MAYOR).toFixed(3)
-      if (escala !== memoria.current.escala) nombresCaja.current?.style.setProperty('--escala', escala)
-      memoria.current.escala = escala
       mano.current?.classList.toggle('visible', !!guia)
       if (guia) {
         // Sube con la pieza que toca.
@@ -170,7 +163,7 @@ export function Mapa({ lienzo, zona, elegido, latido, onElegir }: Props) {
       })
       const ahora = performance.now()
       if (!parado && ahora - memoria.current.t < 110) return
-      const deCerca = camara.d < CON_ESCUDO
+      const deCerca = camara.d < GRANDES
       // Los nombres que caben dependen del zoom y del elegido, no de por dónde se va: arrastrar no los cambia.
       const { d, de } = memoria.current
       const clave = `${nav.limites.lienzo.ancho} ${actual} ${rotulados?.length ?? ''} ${parado ? alto.toFixed(1) : ''}`
@@ -191,11 +184,7 @@ export function Mapa({ lienzo, zona, elegido, latido, onElegir }: Props) {
       }
       const { vistos } = memoria.current
       nombresCaja.current?.classList.toggle('de-cerca', deCerca)
-      if (deCerca) setConEscudos(true)
-      for (const [id, boton] of nombres.current) {
-        boton.classList.toggle('visible', vistos.has(id))
-        boton.classList.toggle('con-escudo', !!vistos.get(id))
-      }
+      for (const [id, boton] of nombres.current) boton.classList.toggle('visible', vistos.has(id))
       setCerca(camara.d < nav.limites.entera * DE_LEJOS)
     },
     [nav, rotulados],
@@ -274,13 +263,13 @@ export function Mapa({ lienzo, zona, elegido, latido, onElegir }: Props) {
             type="button"
             className={id === elegido ? 'nombre elegido' : 'nombre'}
             aria-pressed={id === elegido}
+            disabled={!seElige(id)}
             ref={(boton) => {
               if (boton) nombres.current.set(id, boton)
               return () => void nombres.current.delete(id)
             }}
             onClick={() => onElegir(id)}
           >
-            {(conEscudos || id === elegido) && <Escudo id={id} />}
             <span>{nombre}</span>
           </button>
         ))}

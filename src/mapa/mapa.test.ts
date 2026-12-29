@@ -9,7 +9,7 @@ import { ISLA, MAPA } from './marco.ts'
 import { montarIsla } from './piezas.ts'
 import { PUEBLOS, puebloLlamado } from '../pueblos/pueblos.ts'
 import { leerRelieve } from './relieve.ts'
-import { anchoEscudo, centrada, enPlano, escudoEn, pisados, situar, visibles } from './rotulos.ts'
+import { centrada, enPlano, pisados, situar, visibles } from './rotulos.ts'
 import { enPantalla, huecos, NIVELES, quererTeselas, type Nivel, type Tesela } from './teselas.ts'
 
 const lienzo = { ancho: 390, alto: 844 }
@@ -185,28 +185,19 @@ describe('rótulos', () => {
     visibles(situar(camara, lienzo, 1, () => 0), { d: camara.d, elegido, antes: new Set() })
   it('de lejos caben algunos y al acercarse, más', () => {
     const [lejos, junto] = [ver(isla).size, ver(cerca).size]
-    expect(lejos).toBeGreaterThan(8)
+    expect(lejos).toBeGreaterThan(5)
     expect(junto).toBeGreaterThan(lejos)
   })
-  it('de cerca salen todos los nombres: ningún escudo borra a un vecino', () => {
+  it('de cerca salen todos los nombres', () => {
     const salen = (d: number) => visibles(enPlano(d, lienzo, () => 0), { d, elegido: null, antes: new Set() })
-    expect(salen(500).has(puebloLlamado('Lloseta')!.id)).toBe(true)
-    expect(salen(300).size).toBe(PUEBLOS.length)
-    expect([...salen(300).values()].filter(Boolean).length).toBeGreaterThan(30)
+    expect(salen(300).size).toBeGreaterThan(30)
+    // En el centro antiguo las barriadas son pequeñas y sus nombres largos: hay que acercarse más.
+    expect(salen(100).size).toBe(PUEBLOS.length)
   })
   it('el elegido se ve siempre', () => {
-    const { id } = puebloLlamado('Búger')!
+    const { id } = puebloLlamado('La Calatrava')!
     expect(ver(isla).has(id)).toBe(false)
-    expect(ver(isla, id).get(id)).toBe(true)
-  })
-  it('el escudo sale al acercarse, crece y recibe el toque', () => {
-    expect([...ver(isla).values()]).not.toContain(true)
-    expect(anchoEscudo(500)).toBeGreaterThan(anchoEscudo(1500))
-    const rotulos = situar(cerca, lienzo, 1, () => 0)
-    const vistos = ver(cerca)
-    const suyo = rotulos.find(({ id }) => vistos.get(id))!
-    expect(escudoEn(rotulos, vistos, cerca.d, null, { x: suyo.x, y: suyo.y - 30 })).toBe(suyo.id)
-    expect(escudoEn(rotulos, vistos, cerca.d, null, { x: -999, y: 0 })).toBeNull()
+    expect(ver(isla, id).has(id)).toBe(true)
   })
 })
 
@@ -223,18 +214,11 @@ describe('vecinos de la pieza levantada', () => {
     const pisa = pisados(camara, lienzo, id, volumen(id))
     return { pisa, vistos: visibles(enPlano(d, lienzo, () => 0), { d, elegido: id, antes: new Set(), nucleos: [], pisados: pisa }) }
   }
-  it('Mancor no se escribe sobre Selva', () => {
-    const { pisa, vistos } = mirar('Selva', 420)
-    const { id } = puebloLlamado('Mancor de la Vall')!
-    expect(pisa.get(id)).toEqual({ nombre: true, escudo: true })
-    expect(vistos.has(id)).toBe(false)
-  })
-  it('si solo estorba el escudo, queda el nombre, y los de lejos ni se enteran', () => {
-    const { pisa, vistos } = mirar('Selva', 700)
-    const soloEscudo = [...pisa].filter(([, p]) => p.escudo && !p.nombre).map(([id]) => id)
-    expect(soloEscudo.some((id) => vistos.get(id) === false)).toBe(true)
-    for (const id of soloEscudo) expect(vistos.get(id)).not.toBe(true)
-    expect(pisa.get(puebloLlamado('Andratx')!.id)).toEqual({ nombre: false, escudo: false })
+  it('los vecinos que caerían sobre la pieza levantada no se escriben, y los de lejos ni se enteran', () => {
+    const { pisa, vistos } = mirar('Son Gotleu', 420)
+    expect(pisa.size).toBeGreaterThan(0)
+    for (const id of pisa) expect(vistos.has(id)).toBe(false)
+    expect(pisa.has(puebloLlamado('Establiments')!.id)).toBe(false)
   })
 })
 

@@ -1,7 +1,7 @@
 import type Anthropic from '@anthropic-ai/sdk'
 import { enPropuestas, type Fuente } from '../src/consulta/respuesta.ts'
 import { confirmar, descartar, porRevisar } from './almacen.ts'
-import { cuantosSitios, MIN_SITIOS, type Contenido } from './comprobar.ts'
+import { cuantosSitios, SITIOS_SIN_ABRIR, type Contenido } from './comprobar.ts'
 import { enTexto, sinGasto } from './traducir.ts'
 
 const MODELO = 'claude-haiku-5-5'
@@ -73,6 +73,9 @@ export const enAvisos = (texto: string, fuentes: Fuente[], originales: Contenido
       return cita ? [cita] : []
     })
 
+const misma = (a: string, b: string) => a === b || (URL.canParse(a) && URL.canParse(b) && new URL(a).href === new URL(b).href)
+
+type Visita = { url: string; estado: string }
 type Veredicto = { sirve: boolean; quitado: string[]; ficha: string }
 
 const leerPaginas = async (cliente: Anthropic, hoy: string, texto: string, reparos: string[], paginas: string) => {
@@ -100,9 +103,13 @@ const leerPaginas = async (cliente: Anthropic, hoy: string, texto: string, repar
     }
     // Antes de la respuesta puede haber texto suelto entre página y página.
     const ultimo = content.findLast((b) => b.type === 'text')
-    const visitas = [...messages.flatMap((m) => (Array.isArray(m.content) ? m.content : [])), ...content].flatMap((b) =>
-      b.type === 'web_fetch_tool_result' ? [b.content.type === 'web_fetch_tool_result_error' ? b.content.error_code : 'abierta'] : [],
-    )
+    const bloques = [...messages.flatMap((m) => (Array.isArray(m.content) ? m.content : [])), ...content]
+    const visitas = bloques.flatMap((b): Visita[] => {
+      if (b.type !== 'web_fetch_tool_result') return []
+      const pedida = bloques.find((p) => p.type === 'server_tool_use' && p.id === b.tool_use_id)
+      const { url } = (pedida?.type === 'server_tool_use' ? pedida.input : {}) as { url?: unknown }
+      return [{ url: String(url), estado: b.content.type === 'web_fetch_tool_result_error' ? b.content.error_code : 'abierta' }]
+    })
     return { veredicto: stop_reason === 'end_turn' && ultimo ? (JSON.parse(ultimo.text) as Veredicto) : null, visitas, gasto }
   }
   return { veredicto: null, visitas: [], gasto }
@@ -113,12 +120,11 @@ export const revisarDudoso = async (db: D1Database, cliente: Anthropic, hoy: str
   const dudoso = await porRevisar(db, hoy)
   if (!dudoso) return
   const { id, consulta, avisos, reparos } = dudoso
-  // Leer no arregla que falten fuentes: se ahorra el gasto.
-  if (cuantosSitios(avisos) < MIN_SITIOS) return void (await descartar(db, id, consulta, reparos, true))
-
   const { texto, fuentes } = enTexto(avisos)
   // De un PDF no se puede leer solo una parte, y uno largo cuesta más que toda la revisión.
   const seAbre = (url: string) => !/\.pdf($|[?#])/i.test(url)
+  // Con un solo sitio hay que abrirlo. Si no se puede, se ahorra el gasto.
+  if (cuantosSitios(avisos) < SITIOS_SIN_ABRIR && !fuentes.some(({ url }) => seAbre(url))) return void (await descartar(db, id, consulta, reparos, true))
   const paginas = fuentes
     .map(({ url }) => {
       const fragmentos = new Set(avisos.flatMap((a) => (a.tipo === 'cita' && a.url === url && a.fragmento ? [`  «${a.fragmento}»`] : [])))
@@ -131,8 +137,10 @@ export const revisarDudoso = async (db: D1Database, cliente: Anthropic, hoy: str
     const recortados = enAvisos(ficha, fuentes, avisos)
     const vale = veredicto !== null && veredicto.sirve && soloRecorta(texto, ficha)
     const sitios = cuantosSitios(recortados)
-    const firme = vale && sitios >= MIN_SITIOS
-    console.log(JSON.stringify({ tipo: 'revision', hallazgo: id, firme, sirve: veredicto?.sirve ?? null, valida: vale, sitios, citadas: fuentes.length, visitas, quitados: veredicto?.quitado.length ?? null, ...gasto }))
+    // Basta una página citada que se haya abierto. Si ninguna abre, los fragmentos valen cuando son de dos sitios.
+    const abierta = recortados.some((a) => a.tipo === 'cita' && visitas.some((v) => v.estado === 'abierta' && misma(v.url, a.url)))
+    const firme = vale && (abierta || sitios >= SITIOS_SIN_ABRIR)
+    console.log(JSON.stringify({ tipo: 'revision', hallazgo: id, firme, sirve: veredicto?.sirve ?? null, valida: vale, sitios, abierta, citadas: fuentes.length, visitas: visitas.map((v) => v.estado), quitados: veredicto?.quitado.length ?? null, ...gasto }))
     if (firme) await confirmar(db, id, consulta, recortados)
     // Un «no» razonado es definitivo; una respuesta que no se entiende, no.
     else await descartar(db, id, consulta, veredicto?.quitado.length ? veredicto.quitado : reparos, vale || veredicto?.sirve === false)

@@ -345,3 +345,5 @@ h1, h2, h3 { font-family: 'Gabarito Variable', sans-serif; line-height: 1.1; tex
   .leer:hover, .a-pueblo:hover { text-decoration-color: currentColor; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition-duration: 0s !important; } }
+
+.nombre .escudo { display: none }

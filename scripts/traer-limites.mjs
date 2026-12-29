@@ -13,14 +13,15 @@ const ruta = (r) => new URL(`../${r}`, import.meta.url)
 const RADIO = 6378137 * (Math.PI / 180)
 const COS = Math.cos((39.6 * Math.PI) / 180)
 /** Quita los puntos que forman triángulos menores que esto, en m². Se prueban por orden. */
-const AFINAR = [900, 1000, 800, 1200, 700, 600, 500, 400]
+const AFINAR = [35, 50, 40, 70, 30, 20, 10]
 /** Los islotes más pequeños no se verían, en m². */
 const ISLOTE = 40_000
 
-const consulta = new URLSearchParams({ f: 'json', where: "NOM_CONSELL_ILLA='Mallorca'", outFields: 'ID,NOM', outSR: 4326, geometryPrecision: 6 })
-const r = await fetch(`${URL_LIMITES}?${consulta}`)
-const { features } = await r.json()
-if (features?.length !== 53) throw new Error(`Llegan ${features?.length} municipios`)
+const consulta0 = new URLSearchParams({ f: 'json', where: "NOM_CONSELL_ILLA='Mallorca'", outFields: 'ID,NOM', outSR: 4326, geometryPrecision: 6 })
+import { readFileSync } from 'node:fs'
+const entrada = JSON.parse(readFileSync('/tmp/barrios.json'))
+const features = entrada.features
+if (features?.length !== 38) throw new Error(`Llegan ${features?.length} municipios`)
 
 /** En m², con signo: ArcGIS dibuja los contornos en un sentido y los huecos en el contrario. */
 const area = (anillo) =>
@@ -44,15 +45,11 @@ const enPoligonos = (anillos) => {
 
 const municipios = {
   type: 'FeatureCollection',
-  features: features.map(({ attributes, geometry }) => ({
-    type: 'Feature',
-    properties: attributes,
-    geometry: { type: 'MultiPolygon', coordinates: enPoligonos(geometry.rings) },
-  })),
+  features: features,
 }
 // La topología guarda una sola vez cada linde, así que al aligerarla los dos vecinos reciben los mismos puntos.
 const completa = presimplify(topology({ municipios }))
-const cinco = (n) => Math.round(n * 1e5) / 1e5
+const cinco = (n) => Math.round(n * 1e6) / 1e6
 const aligerar = (metros2) => {
   const ligera = simplify(completa, metros2 / (RADIO ** 2 * COS))
   const salida = feature(ligera, ligera.objects.municipios)

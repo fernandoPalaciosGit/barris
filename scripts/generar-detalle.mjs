@@ -13,8 +13,8 @@ const raiz = new URL('..', import.meta.url)
 const ruta = (r) => new URL(r, raiz)
 const SERVICIO = 'https://ideib.caib.es/geoserveis/rest/services/'
 const BTIB = `${SERVICIO}public/2021BTIB5000/MapServer/`
-const LADO = 3072 // tope de píxeles por lado
-const DETALLE = 4.5 // metros por píxel, si cabe
+const LADO = 7000 // tope de píxeles por lado
+const DETALLE = 1.25 // metros por píxel, si cabe
 
 const pedidos = process.argv.slice(2)
 const { pueblos } = JSON.parse(readFileSync(ruta('src/pueblos/pueblos.json')))
@@ -90,10 +90,10 @@ const tramas = (m) =>
 
 // Clases de vía de la BTIB: autopista o autovía, carretera, calle y camino. El resto no lleva clase y no se dibuja.
 const VIAS = [
-  { es: ({ CLASE }) => CLASE === '3001', tinta: '#fbf6e2', ancho: 7, opaco: 0.7 },
-  { es: ({ CLASE }) => CLASE === '2000', tinta: '#fffdf3', ancho: 9, opaco: 0.9 },
-  { es: ({ CLASE }) => CLASE === '1003', tinta: '#fffdf3', ancho: 17, borde: 27 },
-  { es: ({ CLASE }) => CLASE === '1001', tinta: '#ffe9ad', ancho: 24, borde: 36 },
+  { es: ({ CLASE }) => CLASE === '3001', tinta: '#fbf6e2', ancho: 3.5, opaco: 0.7 },
+  { es: ({ CLASE }) => CLASE === '2000', tinta: '#fffdf3', ancho: 7, opaco: 0.95 },
+  { es: ({ CLASE }) => CLASE === '1003', tinta: '#fffdf3', ancho: 10, borde: 13 },
+  { es: ({ CLASE }) => CLASE === '1001', tinta: '#ffe9ad', ancho: 13, borde: 17 },
 ]
 
 const dibujar = async ({ id, caja }, W, H, m) => {
@@ -104,15 +104,15 @@ const dibujar = async ({ id, caja }, W, H, m) => {
   const capa = async (n, campos) => {
     const cuerpo = await pedir(`${id}-${n}-${caja.join('_')}.json`, `${BTIB}${n}/query`, {
       f: 'json', where: '1=1', geometry: marco, geometryType: 'esriGeometryEnvelope', inSR: 4326, outSR: 4326,
-      maxAllowableOffset: 0.00002, geometryPrecision: 5, outFields: campos,
+      maxAllowableOffset: 0.000004, geometryPrecision: 6, outFields: campos,
     })
     const { features, exceededTransferLimit } = JSON.parse(cuerpo)
     if (exceededTransferLimit) throw new Error(`${id}: la capa ${n} llega cortada`)
     return features.filter((f) => f.geometry)
   }
-  const [usos, urbano, vias, tren, torrentes, agua, casas] = await Promise.all([
+  const [usos, urbano, vias, tren, torrentes, agua, casas, obras, servicios] = await Promise.all([
     capa(26, 'TIPO_1999'), capa(10, 'TIPO_1999'), capa(11, 'CLASE'), capa(13, 'ESTADOFIS'),
-    capa(18, 'CATE_0012B'), capa(21, 'NOMBRE_OG'), capa(19, 'OBJECTID'),
+    capa(18, 'CATE_0012B'), capa(21, 'NOMBRE_OG'), capa(19, 'OBJECTID'), capa(22, 'NOMBRE_OG'), capa(24, 'NOMBRE_OG'),
   ])
   const punto = ([a, b]) => `${(((a - lon0) * escala - x0) / (x1 - x0) * W).toFixed(1)} ${(((mercator([a, b])[1] - mer0) * escala - z0) / (z1 - z0) * H).toFixed(1)}`
   const trazo = (features) =>
@@ -121,18 +121,25 @@ const dibujar = async ({ id, caja }, W, H, m) => {
   const linea = (features, tinta, metros, mas = '') =>
     `<path d="${trazo(features)}" fill="none" stroke="${tinta}" stroke-width="${Math.max(0.9, metros * m).toFixed(2)}" stroke-linecap="round" stroke-linejoin="round" ${mas}/>`
 
+  const de = (lista, cual) => lista.filter((f) => cual.test(f.attributes.NOMBRE_OG))
   const porUso = Object.groupBy(usos, (f) => f.attributes.TIPO_1999)
   const clases = VIAS.map((v) => ({ ...v, tramos: vias.filter((f) => v.es(f.attributes)) }))
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}"><defs>${tramas(m)}</defs>
     <rect width="${W}" height="${H}" fill="${SUELO}"/>
     ${Object.entries(porUso).map(([uso, f]) => mancha(f, USOS[uso]?.[1] ? `url(#${uso})` : (USOS[uso]?.[0] ?? SUELO))).join('')}
-    ${mancha(urbano, '#e4d6b8')}
+    ${mancha(urbano, '#f3e9d0')}
     ${linea(torrentes, '#5aa9ad', 9, 'opacity="0.85"')}
     ${mancha(agua.filter((f) => !/piscina|mar_s/.test(f.attributes.NOMBRE_OG)), '#5fb0b3')}
     ${clases.filter((c) => c.borde).map((c) => linea(c.tramos, '#a58a5c', c.borde)).join('')}
     ${clases.map((c) => linea(c.tramos, c.tinta, c.ancho, c.opaco ? `opacity="${c.opaco}"` : '')).join('')}
+    ${mancha(de(obras, /manzana/), '#e7d7b2')}
+    ${mancha(de(servicios, /parquejardin/), '#a3c07a')}
+    ${mancha(de(servicios, /deportiva|educativa/), '#d9d3a0')}
+    ${mancha(de(obras, /pistadeportiva/), '#8fb98a', 'stroke="#fffdf3" stroke-width="1"')}
+    ${mancha(de(obras, /muralla/), '#8c6b48')}
+    ${mancha(de(obras, /puente/), '#fffdf3')}
     ${linea(tren, '#6d5a43', 7, `stroke-dasharray="${40 * m} ${26 * m}"`)}
-    ${mancha(casas, '#b5714c', `stroke="#b5714c" stroke-width="${2 * m}"`)}
+    ${mancha(casas, '#cb8f69', `stroke="#a86a45" stroke-width="${0.7 * m}"`)}
   </svg>`
   return sharp(Buffer.from(svg), { unlimited: true }).removeAlpha().raw().toBuffer()
 }
@@ -145,11 +152,12 @@ const hacer = async (pueblo) => {
   const [x0, z0, x1, z1] = pueblo.caja
   const m = 1 / Math.max(DETALLE, (Math.max(x1 - x0, z1 - z0) * METROS) / LADO) // píxeles por metro
   const [W, H] = [x1 - x0, z1 - z0].map((n) => Math.round(n * METROS * m))
-  const medidas = `${W}x${H}`
+  const g = Math.min(1, 2000 / Math.max(W, H))
+  const medidas = `${Math.round(W * g)}x${Math.round(H * g)}`
   const [color, luz] = await Promise.all([
     dibujar(pueblo, W, H, m),
-    pedir(`${pueblo.id}-luz-${pueblo.caja.join('_')}-${medidas}.png`, `${SERVICIO}public/GOIB_Altimetria_IB/MapServer/export`, { ...imagen(pueblo.caja, W, H), layers: 'show:15', format: 'png24' })
-      .then((b) => sharp(b).removeAlpha().greyscale().raw().toBuffer()),
+    pedir(`${pueblo.id}-luz-${pueblo.caja.join('_')}-${medidas}.png`, `${SERVICIO}public/GOIB_Altimetria_IB/MapServer/export`, { ...imagen(pueblo.caja, Math.round(W * g), Math.round(H * g)), layers: 'show:15', format: 'png24' })
+      .then((b) => sharp(b).removeAlpha().greyscale().resize(W, H, { fit: 'fill' }).raw().toBuffer()),
   ])
   if (color.length !== W * H * 3 || luz.length !== W * H) throw new Error(`${pueblo.nombre}: medidas inesperadas`)
   // El llano da un gris de 160: ahí el color queda como está.
@@ -162,8 +170,8 @@ const hacer = async (pueblo) => {
 }
 
 mkdirSync(new URL('dibujo/', cache), { recursive: true })
-const cola = pueblos.filter((p) => !pedidos.length || pedidos.includes(p.id))
+const cola = pueblos.toReversed().filter((p) => !pedidos.length || pedidos.includes(p.id))
 // De dos en dos: cada pueblo ya hace ocho peticiones.
-await Promise.all([0, 1].map(async () => {
+await Promise.all([0, 1, 2].map(async () => {
   while (cola.length) await hacer(cola.shift())
 }))

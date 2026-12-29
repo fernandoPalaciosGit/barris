@@ -10,7 +10,7 @@ import { montarIsla } from './piezas.ts'
 import { PUEBLOS, puebloLlamado } from '../pueblos/pueblos.ts'
 import { leerRelieve } from './relieve.ts'
 import { anchoEscudo, centrada, enPlano, escudoEn, pisados, situar, visibles } from './rotulos.ts'
-import { enPantalla, huecos, NIVELES, quererTeselas, type Tesela } from './teselas.ts'
+import { enPantalla, huecos, NIVELES, quererTeselas, type Nivel, type Tesela } from './teselas.ts'
 
 const lienzo = { ancho: 390, alto: 844 }
 const zona = { x0: 0, y0: 84, x1: 390, y1: 760 }
@@ -36,7 +36,7 @@ describe('cámara', () => {
     }
   })
   it('la isla entera cabe en la zona libre', () => {
-    for (const [x, z] of [[0, 0], [1000, 0], [0, 780], [1000, 780]]) {
+    for (const [x, z] of [[ISLA[0], ISLA[1]], [ISLA[2], ISLA[1]], [ISLA[0], ISLA[3]], [ISLA[2], ISLA[3]]]) {
       const p = proyectar(isla, lienzo, x, 0, z)
       expect(p.x).toBeGreaterThanOrEqual(-0.5)
       expect(p.x).toBeLessThanOrEqual(390.5)
@@ -148,8 +148,8 @@ describe('gestos', () => {
 describe('pueblos y piezas', () => {
   const { buffer, byteOffset, byteLength } = gunzipSync(readFileSync('public/mapa/piezas.bin'))
   const { formas, interiores, orilla } = montarIsla(leerRelieve({ datos: buffer.slice(byteOffset, byteOffset + byteLength) as ArrayBuffer, ids: PUEBLOS.map((p) => p.id) }))
-  it('están los 53 municipios, cada uno con su pieza', () => {
-    expect(PUEBLOS).toHaveLength(53)
+  it('están las 36 barriadas, el aeropuerto y el puerto, cada uno con su pieza', () => {
+    expect(PUEBLOS).toHaveLength(38)
     expect(formas.map((f) => f.id)).toEqual(PUEBLOS.map((p) => p.id))
     for (const { malla } of formas) {
       expect(Math.max(...malla.index!.array)).toBeLessThan(malla.attributes.position.count)
@@ -159,11 +159,11 @@ describe('pueblos y piezas', () => {
     const total = formas.reduce((n, { linde }) => n + linde.attributes.instanceStart.array.length, 0)
     expect(interiores.length * 2 + orilla.length).toBe(total)
     expect(interiores.length).toBeGreaterThan(0)
-    // Algaida no toca el mar: ninguno de sus lados es costa.
+    // Pere Garau no toca el mar: ninguno de sus lados es costa.
     const claves = (t: ArrayLike<number>) => Array.from({ length: t.length / 6 }, (_, i) => [0, 2, 3, 5].map((k) => t[i * 6 + k]).join())
     const enCosta = new Set(claves(orilla))
-    const algaida = formas.find(({ id }) => id === puebloLlamado('Algaida')!.id)!
-    expect(claves(algaida.linde.attributes.instanceStart.array).filter((c) => enCosta.has(c))).toEqual([])
+    const pereGarau = formas.find(({ id }) => id === puebloLlamado('Pere Garau')!.id)!
+    expect(claves(pereGarau.linde.attributes.instanceStart.array).filter((c) => enCosta.has(c))).toEqual([])
   })
   it('ninguna pieza tiene agujeros: sus caras cubren todo el término', () => {
     for (const { id, malla } of formas) {
@@ -248,24 +248,24 @@ describe('teselas', () => {
     teselas.some(({ nivel, c, f }) => c === Math.floor(x / NIVELES[nivel].mide) && f === Math.floor(z / NIVELES[nivel].mide))
   it('no se pide ninguna hasta acercarse, y entonces solo lo que se ve', () => {
     expect(quererTeselas(isla, lienzo, null, 80)).toEqual([])
-    const vistas = quererTeselas(sobre('Palma', 200), lienzo, null, 80)
-    expect(contiene(vistas, puebloLlamado('Palma')!.centro)).toBe(true)
-    expect(contiene(vistas, puebloLlamado('Andratx')!.centro)).toBe(false)
+    const vistas = quererTeselas(sobre('Pere Garau', 120), lienzo, null, 80)
+    expect(contiene(vistas, puebloLlamado('Pere Garau')!.centro)).toBe(true)
+    expect(contiene(vistas, puebloLlamado('Sant Jordi')!.centro)).toBe(false)
     expect(new Set(vistas.map((t) => t.ruta)).size).toBe(vistas.length)
   })
   it('de lejos solo enseña el pueblo elegido', () => {
-    const { caja, centro } = puebloLlamado('Palma')!
-    const vistas = quererTeselas(sobre('Palma', 820), lienzo, caja, 80)
+    const { caja, centro } = puebloLlamado('Pere Garau')!
+    const vistas = quererTeselas(sobre('Pere Garau', 820), lienzo, caja, 80)
     expect(contiene(vistas, centro)).toBe(true)
-    expect(contiene(vistas, puebloLlamado('Petra')!.centro)).toBe(false)
+    expect(contiene(vistas, puebloLlamado('Sant Jordi')!.centro)).toBe(false)
   })
   it('todo lo que se ve cabe siempre en la gráfica: si no, se quitaría y pondría al arrastrar', () => {
     for (const pantalla of [lienzo, { ancho: 320, alto: 568 }, { ancho: 820, alto: 1180 }, { ancho: 1920, alto: 1080 }]) {
       const { columnas, filas } = huecos(pantalla)
-      for (const d of [140, 200, 260, 320, 420, 560, 680, 799])
+      for (const d of [14, 20, 30, 45, 60, 80, 99, 140, 200, 260, 320, 420, 560, 680, 799])
         for (let x = 60; x < 1000; x += 90)
           for (let z = 60; z < 1100; z += 90) {
-            const seVen = new Set([...enPantalla({ x, z, d }, pantalla, 'media'), ...enPantalla({ x, z, d }, pantalla, 'fina')].map((t) => t.ruta))
+            const seVen = new Set((Object.keys(NIVELES) as Nivel[]).flatMap((nivel) => enPantalla({ x, z, d }, pantalla, nivel)).map((t) => t.ruta))
             expect(seVen.size).toBeLessThanOrEqual(columnas * filas)
           }
     }

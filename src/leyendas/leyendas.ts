@@ -21,8 +21,8 @@ const SON_SUNYER: Sitio = [375, 500]
 
 /** Por orden de aparición: la primera solo pide un toque y se ve nada más abrir. */
 export const LEYENDAS: Leyenda[] = [
-  { id: 'vapor', clase: 'historia', gesto: 'tocar', ancho: 138, dePie: [250, -190], tumbada: [0, 90] },
-  { id: 'dragon', clase: 'dicho', gesto: 'frotar', ancho: 126, dePie: [130, 890], tumbada: [60, 690] },
+  { id: 'vapor', clase: 'historia', gesto: 'tocar', ancho: 138, dePie: [330, 640], tumbada: [360, 560] },
+  { id: 'dragon', clase: 'dicho', gesto: 'frotar', ancho: 126, dePie: [120, 860], tumbada: [130, 640] },
   { id: 'capa', clase: 'leyenda', gesto: 'empujar', ancho: 120, dePie: [640, -330], tumbada: [270, -60], hacia: BARCELONA },
   { id: 'hondero', clase: 'historia', gesto: 'tensar', ancho: 136, dePie: [400, 1120], tumbada: [1080, 660] },
   { id: 'avion', clase: 'historia', gesto: 'empujar', ancho: 128, dePie: [240, -520], tumbada: [-330, 330], hacia: SON_SUNYER },

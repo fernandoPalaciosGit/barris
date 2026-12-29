@@ -1,0 +1,49 @@
+/* El punto (0, 0) es el sitio donde se está. Todo se mueve en la gráfica del navegador: el mapa no se repinta para que lata. */
+.aqui { --tumba: 1; --halo: 0px; --rumbo: 0deg; position: absolute; left: 0; top: 0; width: 0; height: 0; pointer-events: none; will-change: transform; }
+.aqui-suelo { position: absolute; width: 0; height: 0; transform: scaleY(var(--tumba)); }
+.aqui i, .aqui svg { position: absolute; }
+.aqui i { border-radius: 50%; }
+.aqui .halo { left: calc(var(--halo) * -1); top: calc(var(--halo) * -1); width: calc(var(--halo) * 2); height: calc(var(--halo) * 2); background: rgb(226 73 47 / 0.1); box-shadow: inset 0 0 0 1px rgb(226 73 47 / 0.28); transition: left 0.6s, top 0.6s, width 0.6s, height 0.6s; }
+.aqui .sombra { left: -8px; top: -5px; width: 18px; height: 14px; background: rgb(15 46 58 / 0.42); filter: blur(2.5px); }
+/* Un golpe con tres ondas que se van, y una que vuelve justo antes del siguiente: así ve un murciélago. */
+.aqui .eco { left: -74px; top: -74px; width: 148px; height: 148px; border: 3px solid var(--madrono); box-shadow: 0 0 0 1.5px rgb(255 255 255 / 0.75), inset 0 0 0 1.5px rgb(255 255 255 / 0.55); opacity: 0; animation: eco 3.2s cubic-bezier(0.16, 0.6, 0.4, 1) infinite; }
+.aqui .eco:nth-of-type(3) { animation-delay: 0.28s; }
+.aqui .eco:nth-of-type(4) { animation-delay: 0.56s; }
+.aqui .eco.vuelta { border-width: 1.5px; box-shadow: none; animation: vuelta 3.2s ease-in infinite; }
+@keyframes eco { 0% { opacity: 0; transform: scale(0.14); } 6% { opacity: 0.95; } 62%, 100% { opacity: 0; transform: scale(1); } }
+@keyframes vuelta { 0%, 64% { opacity: 0; transform: scale(0.8); } 78% { opacity: 0.6; } 97%, 100% { opacity: 0; transform: scale(0.16); } }
+.aqui .rumbo { left: -46px; top: -46px; width: 92px; height: 92px; opacity: 0; transform: rotate(var(--rumbo)); transition: opacity 0.4s; }
+.aqui.anda .rumbo { opacity: 1; }
+.rumbo path { fill: var(--madrono); fill-opacity: 0.5; stroke: #fff; stroke-width: 1.5; stroke-opacity: 0.8; stroke-linejoin: round; }
+.aqui .madrono { left: -14px; top: -18px; width: 28px; height: 28px; overflow: visible; animation: golpe 3.2s ease-out infinite; }
+@keyframes golpe { 0%, 22%, 100% { transform: none; } 5% { transform: scale(1.24); } 12% { transform: scale(0.95); } }
+.madrono .borde { fill: #fff; }
+.madrono .fruto { fill: var(--madrono); }
+.madrono .granos { fill: none; stroke: var(--madrono-hondo); stroke-width: 2.1; stroke-linecap: round; }
+.madrono .brillo { fill: none; stroke: #fff; stroke-width: 1.8; stroke-linecap: round; opacity: 0.85; }
+.huellas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; fill: none; stroke: var(--madrono); stroke-width: 6; stroke-linecap: round; filter: drop-shadow(0 0 1px #fff) drop-shadow(0 0 1px #fff); }
+.huellas path:nth-child(1) { opacity: 0.9; }
+.huellas path:nth-child(2) { opacity: 0.55; }
+.huellas path:nth-child(3) { opacity: 0.25; }
+
+/* Abajo a la derecha, donde llega el pulgar de quien va andando. */
+.donde { position: fixed; right: calc(12px + env(safe-area-inset-right)); bottom: calc(16px + env(safe-area-inset-bottom)); left: 12px; display: flex; align-items: center; justify-content: flex-end; gap: 8px; pointer-events: none; transition: opacity 0.25s, visibility 0.25s; }
+.donde.oculta { visibility: hidden; }
+.donde p { max-width: 290px; padding: 9px 15px; border-radius: 20px; background: rgb(15 46 58 / 0.86); color: #fff; font-size: 0.9375rem; font-weight: 600; line-height: 1.3; }
+.donde p:empty { display: none; }
+.localizar { flex: none; width: 56px; height: 56px; border-radius: 50%; background: rgb(15 46 58 / 0.82); pointer-events: auto; }
+.localizar:focus-visible { outline-color: #fff; }
+.localizar svg { display: block; fill: none; stroke: #fff; stroke-width: 2.4; stroke-linecap: round; }
+.localizar .nucleo-eco { fill: #fff; stroke: none; }
+.localizar.viva .nucleo-eco { fill: #ff8a70; }
+.localizar.sigue { background: var(--madrono-hondo); }
+.localizar.sigue .nucleo-eco { fill: #fff; }
+.localizar.buscando .onda { animation: buscar 1.2s ease-in-out infinite; }
+.localizar.buscando .dos { animation-delay: 0.2s; }
+@keyframes buscar { 0%, 100% { opacity: 0.2; } 40% { opacity: 1; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .aqui .eco, .aqui .eco.vuelta, .aqui .madrono, .localizar .onda { animation: none !important; }
+  .aqui .eco:nth-of-type(2) { opacity: 0.7; transform: scale(0.4); }
+  .aqui .eco:nth-of-type(3) { opacity: 0.35; transform: scale(0.7); }
+}

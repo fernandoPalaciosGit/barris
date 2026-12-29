@@ -1,4 +1,4 @@
-import { ceder, llevar, retener, suelo, vuelo, type Camara, type Limites, type Punto } from './camara.ts'
+import { ceder, grano, llevar, proyectar, retener, suelo, vuelo, type Camara, type Limites, type Punto } from './camara.ts'
 
 const TOLERANCIA = 9 // píxeles que puede moverse un dedo sin dejar de ser un toque
 const FRENO = 0.3 // segundos que tarda la inercia en perder dos tercios
@@ -20,6 +20,9 @@ export class Navegador {
   /** Sitio del suelo que se toca, y con qué fuerza se ilumina. */
   dedo = { x: 0, z: 0, fuerza: 0 }
   sinMovimiento = false
+  /** Sitio que la vista lleva en el centro mientras nadie arrastre el mapa. */
+  private seguido: { x: number; y: number; z: number } | null = null
+  private alDejarDeSeguir = () => {}
 
   private avisos: Pick<Conexion, 'onCambio' | 'onToque'> = { onCambio: () => {}, onToque: () => {} }
   private dedos = new Map<number, Punto>()
@@ -30,6 +33,8 @@ export class Navegador {
   private inercia = { x: 0, z: 0, d: 0 }
   private viaje: { en: (t: number) => Camara; duracion: number; va: number } | null = null
   private encima = false
+  /** En este gesto ha habido dos dedos: es un zoom, no un paseo por el mapa. */
+  private pellizco = false
   /** Zoom de la rueda que falta por hacer, y el píxel que no debe moverse. */
   private giro = { x: 0, y: 0, queda: 0 }
 
@@ -45,6 +50,7 @@ export class Navegador {
   }
 
   volarA(destino: Camara) {
+    this.dejarDeSeguir()
     this.giro.queda = 0
     this.inercia = { x: 0, z: 0, d: 0 }
     if (this.sinMovimiento) this.camara = destino
@@ -58,6 +64,7 @@ export class Navegador {
     this.inercia = { x: 0, z: 0, d: 0 }
     this.libre = this.camara
     this.dedos.set(id, punto)
+    this.pellizco = this.dedos.size > 1
     this.rastro = []
     this.inicio = this.dedos.size === 1 ? { ...punto, t } : null
     this.senalar(this.medio())
@@ -76,6 +83,7 @@ export class Navegador {
     }
     if (this.inicio && Math.hypot(punto.x - this.inicio.x, punto.y - this.inicio.y) < TOLERANCIA) return
     this.inicio = null
+    if (!this.pellizco) this.dejarDeSeguir()
     const [antes, abiertos] = [this.medio(), this.apertura()]
     this.dedos.set(id, punto)
     const zoom = abiertos ? abiertos / Math.max(1, this.apertura()) : 1
@@ -143,7 +151,41 @@ export class Navegador {
       return true
     }
     if (this.dedos.size > 0) return brilla
+    if (this.seguido) return this.seguir(segundos, this.seguido) || brilla
     return this.deslizar(segundos) || brilla
+  }
+
+  get siguiendo() {
+    return this.seguido !== null
+  }
+
+  /** Empieza a seguir un sitio, o dice que se ha movido. */
+  seguirA(sitio: { x: number; y: number; z: number }) {
+    this.seguido = sitio
+  }
+
+  /** `avisar` se llama cuando la vista deja de seguir porque alguien ha movido el mapa o lo ha llevado a otra parte. */
+  vigilarSeguimiento(avisar: () => void) {
+    this.alDejarDeSeguir = avisar
+    return () => void (this.alDejarDeSeguir = () => {})
+  }
+
+  dejarDeSeguir() {
+    if (!this.seguido) return
+    this.seguido = null
+    this.alDejarDeSeguir()
+  }
+
+  /** Lleva la vista detrás de lo que se sigue. Devuelve si aún se nota que se mueve. */
+  private seguir(segundos: number, { x, y, z }: { x: number; y: number; z: number }) {
+    const { lienzo, zona } = this.limites
+    const antes = this.camara
+    const centro = { x: (zona.x0 + zona.x1) / 2, y: (zona.y0 + zona.y1) / 2 }
+    const meta = retener(llevar(antes, lienzo, proyectar(antes, lienzo, x, y, z), centro), this.limites)
+    const s = this.sinMovimiento ? 1 : 1 - Math.exp(-segundos / 0.25)
+    this.inercia = { x: 0, z: 0, d: 0 }
+    this.camara = this.libre = { x: antes.x + (meta.x - antes.x) * s, z: antes.z + (meta.z - antes.z) * s, d: antes.d + (meta.d - antes.d) * s }
+    return Math.hypot(meta.x - this.camara.x, meta.z - this.camara.z) > grano(meta.d, lienzo) * 0.25 || Math.abs(meta.d - this.camara.d) > meta.d * 0.001
   }
 
   private deslizar(segundos: number) {

@@ -41,6 +41,19 @@ export const sv: Textos = {
     sinGrafica: 'Den här webbläsaren kan inte rita kartan. Här är byarna.',
   },
 
+  ubicacion: {
+    encender: 'Visa var jag är',
+    apagar: 'Sluta visa var jag är',
+    centrar: 'Tillbaka till mig',
+    buscando: 'Letar efter dig…',
+    en: (barrio) => `Du är i ${barrio}`,
+    aqui: 'Du är här',
+    margen: (metros) => `med ${metros} m marginal`,
+    denegada: 'Mobilen visar inte var du är. Tillåt plats för barris i inställningarna och tryck igen.',
+    sinSenal: 'Ingen signal. Prova utomhus.',
+    fuera: 'Just nu är du utanför den här kartan.',
+  },
+
   leyendas: {
     figuras: 'Figurer i havet',
     clases: { leyenda: 'Legend', historia: 'Historia', dicho: 'Det som sägs' },

@@ -13,6 +13,7 @@ import { Navegador } from './Navegador.ts'
 import { ISLA, MAPA } from './marco.ts'
 import { pueblo, PUEBLOS, type Caja } from '../pueblos/pueblos.ts'
 import { useTextos } from '../idiomas/idioma.ts'
+import { Ubicacion, type ManejoUbicacion } from '../ubicacion/Ubicacion.tsx'
 import { useNucleos } from '../nucleos/useNucleos.ts'
 import { anchoEscudo, centrada, CON_ESCUDO, enPlano, escudoEn, MAYOR, nucleosVisibles, pisados, rotularNucleos, situar, visibles, type Rotulo, type Vistos } from './rotulos.ts'
 
@@ -57,6 +58,7 @@ export function Mapa({ lienzo, zona, elegido, latido, onElegir }: Props) {
   const nombresCaja = useRef<HTMLElement>(null)
   const mano = useRef<HTMLDivElement>(null)
   const mar = useRef<ManejoMar>(null)
+  const ubicacion = useRef<ManejoUbicacion>(null)
   const alListo = useCallback(() => escena.current?.repintar(), [])
   /** El dedo que está usando una figura del mar, y los que mueven el mapa. */
   const enFigura = useRef<number | null>(null)
@@ -143,6 +145,7 @@ export function Mapa({ lienzo, zona, elegido, latido, onElegir }: Props) {
       }
       memoria.current.rotulos = rotulos
       mar.current?.mover(camara, nav.limites.lienzo, nav.limites.entera)
+      ubicacion.current?.mover(levantado)
       // Mar adentro los nombres se apagan: no cabrían.
       const nitidez = Math.min(1, Math.max(0, (1.45 - camara.d / nav.limites.entera) / 0.2)).toFixed(2)
       nombresCaja.current?.style.setProperty('opacity', nitidez)
@@ -295,6 +298,19 @@ export function Mapa({ lienzo, zona, elegido, latido, onElegir }: Props) {
           <Suspense fallback={null}>
             <Mar ref={mar} oculto={elegido !== null} onListo={alListo} />
           </Suspense>
+        </Cortafuegos>
+      )}
+      {!sinMapa && (
+        <Cortafuegos sitio="pantalla">
+          <Ubicacion
+            ref={ubicacion}
+            nav={nav}
+            oculto={elegido !== null}
+            quieto={quieto}
+            nombre={(id) => pueblo(id).nombre}
+            sueloEn={(sitio) => escena.current?.sueloEn(sitio) ?? null}
+            pintar={() => escena.current?.pintar()}
+          />
         </Cortafuegos>
       )}
       <Mano ref={mano} />

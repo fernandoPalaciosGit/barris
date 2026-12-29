@@ -41,6 +41,19 @@ export const en: Textos = {
     sinGrafica: 'This browser cannot draw the map. Here are the villages.',
   },
 
+  ubicacion: {
+    encender: 'See where I am',
+    apagar: 'Stop showing where I am',
+    centrar: 'Back to where I am',
+    buscando: 'Finding you…',
+    en: (barrio) => `You are in ${barrio}`,
+    aqui: 'You are here',
+    margen: (metros) => `give or take ${metros} m`,
+    denegada: 'Your phone is not sharing where you are. Allow location for barris in the settings and tap again.',
+    sinSenal: 'No signal. Try outdoors.',
+    fuera: 'Right now you are outside this map.',
+  },
+
   leyendas: {
     figuras: 'Figures in the sea',
     clases: { leyenda: 'Legend', historia: 'History', dicho: 'What people say' },

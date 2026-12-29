@@ -43,6 +43,19 @@ export const ca: Textos = {
     sinGrafica: 'Aquest navegador no pot dibuixar el mapa. Aquí tens els pobles.',
   },
 
+  ubicacion: {
+    encender: 'Veure on soc',
+    apagar: 'Deixar de veure on soc',
+    centrar: 'Tornar on soc',
+    buscando: 'Cercant-te…',
+    en: (barrio) => `Ets a ${barrio}`,
+    aqui: 'Ets aquí',
+    margen: (metros) => `amb un marge de ${metros} m`,
+    denegada: 'El mòbil no deixa veure on ets. Permet la ubicació per a barris als ajustos i torna a tocar.',
+    sinSenal: 'No arriba el senyal. Prova-ho a l’aire lliure.',
+    fuera: 'Ara mateix ets fora d’aquest mapa.',
+  },
+
   leyendas: {
     figuras: 'Figures en la mar',
     clases: { leyenda: 'Llegenda', historia: 'Història', dicho: 'El que es diu' },

@@ -43,6 +43,19 @@ export const de: Textos = {
     sinGrafica: 'Dieser Browser kann die Karte nicht zeichnen. Hier sind die Dörfer.',
   },
 
+  ubicacion: {
+    encender: 'Zeigen, wo ich bin',
+    apagar: 'Nicht mehr zeigen, wo ich bin',
+    centrar: 'Zurück zu mir',
+    buscando: 'Du wirst gesucht…',
+    en: (barrio) => `Du bist in ${barrio}`,
+    aqui: 'Du bist hier',
+    margen: (metros) => `auf ${metros} m genau`,
+    denegada: 'Das Handy gibt deinen Standort nicht frei. Erlaube ihn für barris in den Einstellungen und tippe noch einmal.',
+    sinSenal: 'Kein Signal. Versuch es im Freien.',
+    fuera: 'Du bist gerade außerhalb dieser Karte.',
+  },
+
   leyendas: {
     figuras: 'Figuren im Meer',
     clases: { leyenda: 'Legende', historia: 'Geschichte', dicho: 'Was man sagt' },

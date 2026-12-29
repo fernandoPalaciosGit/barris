@@ -33,6 +33,9 @@ const MARGEN_CLARO = 60
 /** Píxeles que tiene que moverse el punto para volver a pintar el mapa que lo sigue. */
 const NOTABLE = 0.25
 const TRAMOS = 3
+/** El ala derecha de un murciélago; la izquierda es su reflejo. Es el que corona el escudo de Palma, y ve con ecos. */
+const ALA = 'M1.200-2.500C5-9 12-11 20-7C17-5 16.500-2 17.500 2C14-.5 11.500.5 10.500 4C8 1.800 5 2.500 3.500 6L.5 4Z'
+const CUERPO = 'M-3.200-9Q-2-8.200-1.500-6.900H1.500Q2-8.200 3.200-9Q4.200-6.500 3.900-4C4.400 1 2.600 6.500 0 9C-2.600 6.500-4.400 1-3.900-4Q-4.200-6.500-3.200-9Z'
 /** Cada cuánto se envejecen las huellas, en milisegundos. */
 const REPASO = 5000
 
@@ -211,11 +214,16 @@ export function Ubicacion({ ref, nav, oculto, quieto, nombre, sueloEn, pintar }:
               <i className="eco vuelta" />
               <i className="sombra" />
             </div>
-            <svg className="madrono" viewBox="-14 -14 28 28">
-              <circle className="borde" r="12.500" />
-              <circle className="fruto" r="10" />
-              <path className="granos" d="M-5-5h0M0-7h0M5-5h0M-7 0h0M-2.500-2h0M2.500-2h0M7 0h0M-5 4h0M0 3h0M5 4h0M0 7.500h0" />
-              <path className="brillo" d="M-6.500-3.500A7.500 7.500 0 0 1-2-7.200" />
+            <svg className="murcielago" viewBox="-24 -16 48 32">
+              {/* La misma silueta dos veces: debajo, el borde claro. */}
+              {['borde', 'cuerpo'].map((capa) => (
+                <g key={capa} className={capa}>
+                  <path className="ala izquierda" d={ALA} />
+                  <path className="ala" d={ALA} />
+                  <path d={CUERPO} />
+                </g>
+              ))}
+              <path className="ojos" d="M-1.600-3.600h0M1.600-3.600h0" />
             </svg>
           </div>
         </>

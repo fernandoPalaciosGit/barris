@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { encuadrar } from '../mapa/camara.ts'
 import { pueblo, PUEBLOS } from '../pueblos/pueblos.ts'
 import { nucleosVisibles, rotularNucleos, visibles, enPlano } from '../mapa/rotulos.ts'
+import { entreZonas } from '../mapa/Nucleos.ts'
 import { centroDe, esCabeza, nucleosDe } from './nucleos.ts'
 
 const lienzo = { ancho: 390, alto: 844 }
@@ -24,6 +25,14 @@ describe('núcleos', () => {
     expect(await cabezas('son-gotleu')).toEqual(['Son Gotleu'])
     // Sus zonas llevan artículo: «el Sindicat», «el Mercat» y «la Missió».
     expect((await nucleosDe('sindicat-mercat-i-missio')).some((n) => esCabeza('sindicat-mercat-i-missio', n))).toBe(false)
+  })
+
+  it('entre dos zonas hay una sola linde, y una zona sola no tiene ninguna', async () => {
+    for (const { id, zonas } of PUEBLOS) {
+      const lados = entreZonas(await nucleosDe(id))
+      if (zonas.length > 1) expect(lados.length, id).toBeGreaterThan(0)
+      else expect(lados, id).toEqual([])
+    }
   })
 
   it('al acercarse caben más nombres, y sustituyen al rótulo de la barriada', async () => {

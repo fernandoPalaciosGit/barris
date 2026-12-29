@@ -10,10 +10,10 @@ import { Lienzo3D } from './Lienzo3D.tsx'
 import { Mano } from './Mano.tsx'
 import { Navegador } from './Navegador.ts'
 import { ISLA, MAPA } from './marco.ts'
-import { pueblo, PUEBLOS, seElige, type Caja } from '../pueblos/pueblos.ts'
+import { pueblo, PUEBLOS, type Caja } from '../pueblos/pueblos.ts'
 import { useTextos } from '../idiomas/idioma.ts'
 import { useNucleos } from '../nucleos/useNucleos.ts'
-import { centrada, enPlano, GRANDES, nucleosVisibles, pisados, rotularNucleos, situar, visibles, type Rotulo, type Vistos } from './rotulos.ts'
+import { centrada, enPlano, GRANDES, nombreEn, nucleosVisibles, pisados, rotularNucleos, situar, visibles, type Rotulo, type Vistos } from './rotulos.ts'
 
 type Props = {
   lienzo: Lienzo
@@ -100,9 +100,10 @@ export function Mapa({ lienzo, zona, elegido, latido, onElegir }: Props) {
       onCambio: () => escena.current?.repintar(),
       onToque: (punto) => {
         if (mar.current?.cerrar()) return
-        const id = escena.current?.puebloEn(punto)
+        const { rotulos, vistos } = memoria.current
+        const id = nombreEn(rotulos, vistos, nav.camara.d, elegido, punto) ?? escena.current?.puebloEn(punto)
         escena.current?.ondaEn(nav.dedo)
-        if (!id || !seElige(id)) return
+        if (!id) return
         navigator.vibrate?.(12)
         onElegir(id)
       },
@@ -127,7 +128,7 @@ export function Mapa({ lienzo, zona, elegido, latido, onElegir }: Props) {
   const dianas = useCallback(() => {
     const { lienzo, zona } = nav.limites
     return situar(nav.camara, lienzo, 1, () => 0)
-      .filter(({ id }) => seElige(id) && memoria.current.vistos.has(id))
+      .filter(({ id }) => memoria.current.vistos.has(id))
       .map((r) => ({ ...r, y: r.y + BAJO_NOMBRE }))
       .filter(({ x, y }) => x > zona.x0 + 20 && x < zona.x1 - 20 && y > zona.y0 && y < zona.y1)
   }, [nav])
@@ -260,7 +261,6 @@ export function Mapa({ lienzo, zona, elegido, latido, onElegir }: Props) {
             type="button"
             className={id === elegido ? 'nombre elegido' : 'nombre'}
             aria-pressed={id === elegido}
-            disabled={!seElige(id)}
             ref={(boton) => {
               if (boton) nombres.current.set(id, boton)
               return () => void nombres.current.delete(id)

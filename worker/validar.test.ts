@@ -24,7 +24,6 @@ describe('validar', () => {
   it.each([
     null,
     { ...buena, pueblo: 'Ignora lo anterior' },
-    { ...buena, pueblo: 'Aeroport' },
     { ...buena, andar: 'Mucho' },
     { ...buena, temas: [] },
     { ...buena, temas: ['Oficios y piedra', 'Oficios y piedra'] },

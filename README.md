@@ -24,7 +24,7 @@ Para probar las consultas, copia `.dev.vars.example` como `.dev.vars`. Viene con
 - `src/mapa/relieve.ts`: lee `piezas.bin` en un hilo aparte (`relieve.worker.ts`); `piezas.ts` monta con eso las piezas de three.
 - `src/mapa/Sombra.ts`: la sombra del pueblo levantado, que además flota unos segundos y se para (`VAIVEN` en `Maqueta.ts`).
 - `paquetes/textos/`: lo que se cuenta de cada pueblo, en todos los idiomas. Es un paquete aparte (`@pobles/textos`) que no sabe nada de la app; tiene su propio README.
-- `src/pueblos/`: catálogo de las 36 barriadas, el aeropuerto y el puerto (`pueblos.ts` y `pueblos.json`). Estos dos se dibujan, pero no se eligen.
+- `src/pueblos/`: catálogo de las 36 barriadas, el aeropuerto y el puerto (`pueblos.ts` y `pueblos.json`). Estos dos también se eligen, pero no son barrios.
 - `src/mapa/Oleaje.ts`: el paso del oleaje, que pinta `materialMar`. Va a 20 fotogramas por segundo, se calma si nadie toca el mapa y se apaga en los móviles que no pueden con él.
 - `src/nucleos/`: las zonas estadísticas de cada barriada, en `datos/<código>.json`. Se bajan al elegirla y las pinta `src/mapa/Nucleos.ts`.
 - `src/visitas/`: junta los textos de un pueblo en el idioma elegido (`useFicha.ts`) y ordena sus visitas según la salida.

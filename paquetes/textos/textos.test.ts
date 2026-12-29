@@ -15,7 +15,8 @@ import {
   type Visita,
 } from './index.ts'
 
-const PUEBLOS = Object.keys(PRESENTACIONES)
+const ESCRITAS = PRESENTACIONES as Record<string, Presentacion>
+const PUEBLOS = Object.keys(ESCRITAS)
 const enCarpeta = (carpeta: string) => readdirSync(new URL(carpeta, import.meta.url)).sort()
 const suyos = [...PUEBLOS].sort().map((id) => `${id}.json`)
 
@@ -32,11 +33,15 @@ it('las carpetas tienen un archivo por pueblo, y ninguno de más', () => {
   for (const idioma of enCarpeta('traducciones')) expect(enCarpeta(`traducciones/${idioma}`), idioma).toEqual(suyos)
 })
 
+it('un sitio por escribir no tiene visitas, y no es un fallo', async () => {
+  expect(await visitasDe('sin-escribir')).toEqual([])
+})
+
 // Los fallos nombran el archivo y la posición, nunca el lugar.
 it('el original cumple las reglas', async () => {
   const fallos: string[] = []
   for (const id of PUEBLOS) {
-    const { lema, parrafos, figuras, fuentes } = PRESENTACIONES[id]
+    const { lema, parrafos, figuras, fuentes } = ESCRITAS[id]
     if (!parrafos.length || ![lema, figuras, ...parrafos].every(lleno) || !sonWeb(fuentes)) fallos.push(`${id}: presentación`)
     const visitas = await visitasDe(id)
     if (visitas.length < 3 || visitas.length > 6) fallos.push(`${id}: ${visitas.length} visitas, deben ser de 3 a 6`)
@@ -77,7 +82,7 @@ const cifras = (textos: (string | undefined)[]) => textos.join(' ').replace(SIGL
 it.each(IDIOMAS.filter((i) => i !== 'es'))('las traducciones a %s están completas y al día', async (idioma) => {
   const fallos: string[] = []
   for (const id of PUEBLOS) {
-    const original = PRESENTACIONES[id]
+    const original = ESCRITAS[id]
     const [visitas, suya] = await Promise.all([visitasDe(id), traduccionDe(idioma, id)])
     const huella = huellaDe(original, visitas)
     if (suya.huella !== huella) fallos.push(`${id}: ha cambiado el castellano. Repasa la traducción y pon la huella ${huella}`)

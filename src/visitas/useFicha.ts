@@ -6,7 +6,7 @@ import { useIdioma } from '../idiomas/idioma.ts'
 
 export type Carga = Visita[] | 'cargando' | 'fallo'
 export type Ficha = {
-  /** Falta mientras llega su traducción. */
+  /** Falta mientras llega su traducción, y si está por escribir. */
   presentacion: (Presentacion & { idioma: string }) | null
   visitas: Carga
   recargar: () => void
@@ -30,16 +30,17 @@ export function useFicha(id: string): Ficha {
       registrar('visitas', causa)
       return null
     }
+    const original = PRESENTACIONES[id]
     const traer = async () => {
       const [visitas, traduccion] = await Promise.all([
         reintentar(() => visitasDe(id), [800]).catch(apuntar),
-        idioma === 'es' ? null : conPaciencia(reintentar(() => traduccionDe(idioma, id), [800])).catch(apuntar),
+        idioma === 'es' || !original ? null : conPaciencia(reintentar(() => traduccionDe(idioma, id), [800])).catch(apuntar),
       ])
       if (!vigente) return
       setLlegado({
         clave,
         visitas: visitas ? (traduccion ? traducirVisitas(visitas, traduccion) : visitas) : 'fallo',
-        presentacion: traduccion ? { ...traducirPresentacion(PRESENTACIONES[id], traduccion), idioma } : { ...PRESENTACIONES[id], idioma: 'es' },
+        presentacion: !original ? null : traduccion ? { ...traducirPresentacion(original, traduccion), idioma } : { ...original, idioma: 'es' },
       })
     }
     void traer()
@@ -49,5 +50,6 @@ export function useFicha(id: string): Ficha {
   const recargar = () => setIntento((n) => n + 1)
   if (llegado?.clave === clave) return { ...llegado, recargar }
   // El castellano viene con la app: no hay que esperarlo.
-  return { presentacion: idioma === 'es' ? { ...PRESENTACIONES[id], idioma } : null, visitas: 'cargando', recargar }
+  const original = PRESENTACIONES[id]
+  return { presentacion: idioma === 'es' && original ? { ...original, idioma } : null, visitas: 'cargando', recargar }
 }

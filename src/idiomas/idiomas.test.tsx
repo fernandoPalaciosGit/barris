@@ -3,7 +3,7 @@ import { afterEach, expect, it, vi } from 'vitest'
 import { ANDARES, COMPANIAS, IDIOMAS, PRESENTACIONES, TEMAS, type Visita } from '@pobles/textos'
 import { HONDURAS } from '../consulta/protocolo.ts'
 import { decir } from '../panel/plazos.ts'
-import { PUEBLOS } from '../pueblos/pueblos.ts'
+import { BARRIADAS } from '../pueblos/pueblos.ts'
 import { useFicha } from '../visitas/useFicha.ts'
 import { enPlural } from './formatos.ts'
 import { deEntrada, elegirIdioma, useTextos } from './idioma.ts'
@@ -36,14 +36,14 @@ it('elegir cambia los textos al momento, lo dice la página y se recuerda', asyn
   const opcion = await screen.findByRole('option', { name: 'Català' })
   fireEvent.mouseMove(opcion)
   fireEvent.click(opcion)
-  await waitFor(() => expect(screen.getByText('Cercar un poble')).toBeTruthy())
+  await waitFor(() => expect(screen.getByText('Cercar un barri')).toBeTruthy())
   expect(document.documentElement.lang).toBe('ca')
   expect(localStorage.getItem('barris:idioma')).toBe('ca')
 })
 
 it('la ficha de un pueblo llega traducida, con los datos del original', async () => {
   const { result } = renderHook(() => useFicha('07019'))
-  expect(result.current.presentacion?.lema).toBe(PRESENTACIONES['07019'].lema)
+  expect(result.current.presentacion?.lema).toBe(PRESENTACIONES['07019']!.lema)
   await waitFor(() => expect(result.current.visitas).toBeInstanceOf(Array))
   const enCastellano = result.current.visitas as Visita[]
   act(() => elegirIdioma('ca'))
@@ -53,7 +53,7 @@ it('la ficha de un pueblo llega traducida, con los datos del original', async ()
   const enCatalan = result.current.visitas as Visita[]
   expect(enCatalan[0].dato).not.toBe(enCastellano[0].dato)
   expect(enCatalan.map((v) => [v.lugar, v.temas, v.fuentes])).toEqual(enCastellano.map((v) => [v.lugar, v.temas, v.fuentes]))
-  expect(result.current.presentacion).toMatchObject({ idioma: 'ca', fuentes: PRESENTACIONES['07019'].fuentes })
+  expect(result.current.presentacion).toMatchObject({ idioma: 'ca', fuentes: PRESENTACIONES['07019']!.fuentes })
 })
 
 /** Todos los textos de un idioma, con las funciones ya llamadas. */
@@ -118,8 +118,13 @@ it('dice las fechas como se dicen en cada lengua', () => {
   `)
 })
 
-it('cada pueblo del mapa tiene sus textos', () => {
-  expect(Object.keys(PRESENTACIONES).sort()).toEqual(PUEBLOS.map(({ id }) => id).sort())
+it.each(IDIOMAS)('una barriada por escribir no falla ni enseña textos de otro sitio: %s', async (idioma) => {
+  act(() => elegirIdioma(idioma))
+  const porEscribir = BARRIADAS.filter(({ id }) => !PRESENTACIONES[id])
+  for (const { id } of porEscribir.slice(0, 2)) {
+    const { result } = renderHook(() => useFicha(id))
+    await waitFor(() => expect(result.current).toMatchObject({ presentacion: null, visitas: [] }))
+  }
 })
 
 it('los plurales siguen las reglas de cada lengua', () => {

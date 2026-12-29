@@ -38,16 +38,16 @@ export const lv: Textos = {
   cerrar: 'Aizvērt',
   fuente: (titulo) => `Avots: ${titulo}`,
 
-  buscarPueblo: 'Meklēt ciemu',
-  ningunPueblo: 'Neviena ciema tā nesauc.',
+  buscarPueblo: 'Meklēt apkaimi',
+  ningunPueblo: 'Neviena apkaime tā nesaucas.',
   creditos:
-    'Reljefs EU-DEM: Copernicus dati, ko finansē Eiropas Savienība. Robežas un detaļas: atvasināts darbs no BTIB 2021 un LIDAR modeļa, CC BY icgib.org. Ciemi un rajoni: aptuvenas IBESTAT un IDEIB kontūras, CC BY. Dažu ģerboņu figūras: Lorc, Delapouite un citi, game-icons.net, CC BY 3.0.',
+    'Apkaimes: pašu veidots Ajuntament de Palma (IMI, 2018) statistikas zonu sadalījums. Ielas, kvartāli un ēnas: atvasināts darbs no BTIB 2021 un LIDAR modeļa, CC BY icgib.org. Ēkas, celiņi un parki: © OpenStreetMap dalībnieki un citi, ar Overture Maps starpniecību, ODbL. Koki un jumtu krāsas: izmērīti PNOA 2024 ortofoto, CC BY 4.0 scne.es. Reljefs EU-DEM: Copernicus dati, ko finansē Eiropas Savienība. Logi un fasāžu krāsas ir izdomātas.',
 
   mapa: {
-    pueblos: 'Maljorkas ciemi',
-    nucleos: (pueblo) => `Ciemi un rajoni: ${pueblo}`,
-    sinRelieve: 'Karti neizdevās ielādēt. Pagaidām šeit ir ciemi.',
-    sinGrafica: 'Šī pārlūkprogramma nevar uzzīmēt karti. Šeit ir ciemi.',
+    pueblos: 'Palmas apkaimes',
+    nucleos: (pueblo) => `Zonas: ${pueblo}`,
+    sinRelieve: 'Karti neizdevās ielādēt. Pagaidām šeit ir apkaimes.',
+    sinGrafica: 'Šī pārlūkprogramma nevar uzzīmēt karti. Šeit ir apkaimes.',
   },
 
   leyendas: {
@@ -172,7 +172,7 @@ export const lv: Textos = {
     guardando: (porciento) => `Saglabā, ${porciento} %`,
     porciento: (n) => `${n} %`,
     notas: {
-      'sin-copia': 'Saglabā karti un visus ciemus, lai tos atvērtu bez tīkla. Vislabāk ar wifi.',
+      'sin-copia': 'Saglabā karti un visas apkaimes, lai tās atvērtu bez tīkla. Vislabāk ar wifi.',
       bajando: 'Saglabā. Atstāj barris atvērtu, līdz tas ir pabeigts.',
       lista: 'Karte, stāsti un vietas atveras bez tīkla. Meklēšanai tas ir vajadzīgs.',
       'hay-nueva': 'Ir jauna kartes versija, vislabāk ar wifi. Pagaidām der saglabātā.',

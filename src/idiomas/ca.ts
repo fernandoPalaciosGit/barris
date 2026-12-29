@@ -31,16 +31,16 @@ export const ca: Textos = {
   cerrar: 'Tancar',
   fuente: (titulo) => `Font: ${titulo}`,
 
-  buscarPueblo: 'Cercar un poble',
-  ningunPueblo: 'Cap poble no es diu així.',
+  buscarPueblo: 'Cercar un barri',
+  ningunPueblo: 'Cap barri no es diu així.',
   creditos:
-    'Relleu EU-DEM: dades de Copernicus finançades per la Unió Europea. Límits i detall: obra derivada de BTIB 2021 i del model LIDAR, CC BY icgib.org. Pobles i barris: contorns aproximats d’IBESTAT i IDEIB, CC BY. Figures d’alguns escuts: Lorc, Delapouite i altres, game-icons.net, CC BY 3.0.',
+    'Barriades: elaboració pròpia amb les zones estadístiques de l’Ajuntament de Palma (IMI, 2018). Carrers, illes de cases i ombres: obra derivada de BTIB 2021 i del model LIDAR, CC BY icgib.org. Edificis, camins i parcs: © col·laboradors d’OpenStreetMap i altres, a través d’Overture Maps, ODbL. Arbres i color de les teulades: mesurats a l’ortofoto PNOA 2024, CC BY 4.0 scne.es. Relleu EU-DEM: dades de Copernicus finançades per la Unió Europea. Finestres i colors de façana, inventats.',
 
   mapa: {
-    pueblos: 'Pobles de Mallorca',
-    nucleos: (pueblo) => `Pobles i barris ${de(pueblo)}`,
-    sinRelieve: 'El mapa no ha arribat. Mentrestant, aquí tens els pobles.',
-    sinGrafica: 'Aquest navegador no pot dibuixar el mapa. Aquí tens els pobles.',
+    pueblos: 'Barris de Palma',
+    nucleos: (pueblo) => `Zones ${de(pueblo)}`,
+    sinRelieve: 'El mapa no ha arribat. Mentrestant, aquí tens els barris.',
+    sinGrafica: 'Aquest navegador no pot dibuixar el mapa. Aquí tens els barris.',
   },
 
   leyendas: {
@@ -171,7 +171,7 @@ export const ca: Textos = {
     guardando: (porciento) => `Desant, ${porciento} %`,
     porciento: (n) => `${n} %`,
     notas: {
-      'sin-copia': 'Desa el mapa i tots els pobles per obrir-los sense xarxa. Millor amb wifi.',
+      'sin-copia': 'Desa el mapa i tots els barris per obrir-los sense xarxa. Millor amb wifi.',
       bajando: 'Desant. Deixa barris obert fins que acabi.',
       lista: 'El mapa, les lectures i les visites s’obren sense xarxa. La cerca sí que la necessita.',
       'hay-nueva': 'Hi ha una versió nova del mapa, millor amb wifi. Mentrestant, val la desada.',

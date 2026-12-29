@@ -29,16 +29,16 @@ export const en: Textos = {
   cerrar: 'Close',
   fuente: (titulo) => `Source: ${titulo}`,
 
-  buscarPueblo: 'Find a village',
-  ningunPueblo: 'No village has that name.',
+  buscarPueblo: 'Find a neighbourhood',
+  ningunPueblo: 'No neighbourhood has that name.',
   creditos:
-    'EU-DEM relief: Copernicus data funded by the European Union. Boundaries and detail: work derived from BTIB 2021 and the LIDAR model, CC BY icgib.org. Villages and districts: approximate outlines from IBESTAT and IDEIB, CC BY. Figures on some coats of arms: Lorc, Delapouite and others, game-icons.net, CC BY 3.0.',
+    'Neighbourhoods: our own grouping of the statistical areas of Ajuntament de Palma (IMI, 2018). Streets, blocks and shading: work derived from BTIB 2021 and the LIDAR model, CC BY icgib.org. Buildings, paths and parks: © OpenStreetMap contributors and others, via Overture Maps, ODbL. Trees and roof colours: measured on the PNOA 2024 orthophoto, CC BY 4.0 scne.es. EU-DEM relief: Copernicus data funded by the European Union. Windows and façade colours are invented.',
 
   mapa: {
-    pueblos: 'Villages of Mallorca',
-    nucleos: (pueblo) => `Villages and districts of ${pueblo}`,
-    sinRelieve: 'The map has not loaded. Meanwhile, here are the villages.',
-    sinGrafica: 'This browser cannot draw the map. Here are the villages.',
+    pueblos: 'Neighbourhoods of Palma',
+    nucleos: (pueblo) => `Areas of ${pueblo}`,
+    sinRelieve: 'The map has not loaded. Meanwhile, here are the neighbourhoods.',
+    sinGrafica: 'This browser cannot draw the map. Here are the neighbourhoods.',
   },
 
   leyendas: {
@@ -169,7 +169,7 @@ export const en: Textos = {
     guardando: (porciento) => `Saving, ${porciento}%`,
     porciento: (n) => `${n}%`,
     notas: {
-      'sin-copia': 'Save the map and all the villages to open them without a connection. Best on wifi.',
+      'sin-copia': 'Save the map and all the neighbourhoods to open them without a connection. Best on wifi.',
       bajando: 'Saving. Leave barris open until it finishes.',
       lista: 'The map, the stories and the places open without a connection. The search does need one.',
       'hay-nueva': 'There is a new version of the map, best on wifi. Meanwhile, the saved one works.',

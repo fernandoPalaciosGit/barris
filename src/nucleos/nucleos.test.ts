@@ -7,10 +7,10 @@ import { centroDe, esCabeza, nucleosDe } from './nucleos.ts'
 const lienzo = { ancho: 390, alto: 844 }
 
 describe('núcleos', () => {
-  it('cada municipio tiene los suyos, dentro de su término y sin nombres repetidos', async () => {
-    for (const { id, caja: [x0, z0, x1, z1] } of PUEBLOS) {
+  it('cada barriada tiene sus zonas, dentro de ella y sin nombres repetidos', async () => {
+    for (const { id, zonas, caja: [x0, z0, x1, z1] } of PUEBLOS) {
       const lista = await nucleosDe(id)
-      expect(lista.length, id).toBeGreaterThan(0)
+      expect(lista.map((n) => n.nombre).sort(), id).toEqual([...zonas].sort())
       expect(new Set(rotularNucleos(id, lista).map((n) => n.nombre)).size, id).toBe(lista.length)
       for (const n of lista) {
         const { x, z } = centroDe(n)
@@ -19,20 +19,20 @@ describe('núcleos', () => {
     }
   })
 
-  it('Pòrtol es de Marratxí, y ningún núcleo se llama como el municipio', async () => {
-    const lista = await nucleosDe('07036')
-    expect(pueblo('07036').nombre).toBe('Marratxí')
-    expect(lista.map((n) => n.nombre)).toContain('Pòrtol')
-    expect(lista.some((n) => esCabeza('07036', n))).toBe(false)
+  it('la zona que da nombre a la barriada va primero, si la hay', async () => {
+    const cabezas = async (id: string) => rotularNucleos(id, await nucleosDe(id)).filter((n) => n.cabeza).map((n) => n.nombre)
+    expect(await cabezas('son-gotleu')).toEqual(['Son Gotleu'])
+    // Sus zonas llevan artículo: «el Sindicat», «el Mercat» y «la Missió».
+    expect((await nucleosDe('sindicat-mercat-i-missio')).some((n) => esCabeza('sindicat-mercat-i-missio', n))).toBe(false)
   })
 
-  it('al acercarse caben más nombres, y sustituyen al rótulo del municipio', async () => {
-    const rotulos = rotularNucleos('07036', await nucleosDe('07036'))
-    const { d } = encuadrar(pueblo('07036').caja, lienzo, { x0: 24, y0: 100, x1: 366, y1: 400 })
+  it('al acercarse caben más nombres, y sustituyen al rótulo de la barriada', async () => {
+    const rotulos = rotularNucleos('el-viver-i-son-cladera', await nucleosDe('el-viver-i-son-cladera'))
+    const { d } = encuadrar(pueblo('el-viver-i-son-cladera').caja, lienzo, { x0: 24, y0: 100, x1: 366, y1: 400 })
     const cuantos = (d: number) => nucleosVisibles(rotulos, d, lienzo, 0).vistos.filter(Boolean).length
-    expect(cuantos(d)).toBeGreaterThan(3)
+    expect(cuantos(d)).toBeGreaterThan(0)
     expect(cuantos(d / 3)).toBeGreaterThan(cuantos(d))
     const { puestas } = nucleosVisibles(rotulos, d, lienzo, 0)
-    expect(visibles(enPlano(d, lienzo, () => 0), { d, elegido: '07036', antes: new Set(), nucleos: puestas }).has('07036')).toBe(false)
+    expect(visibles(enPlano(d, lienzo, () => 0), { d, elegido: 'el-viver-i-son-cladera', antes: new Set(), nucleos: puestas }).has('el-viver-i-son-cladera')).toBe(false)
   })
 })

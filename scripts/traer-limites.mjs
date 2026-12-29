@@ -1,51 +1,24 @@
-// Descarga los límites municipales de Mallorca y los aligera sin separar a los pueblos vecinos.
+// Aligera los límites de las barriadas de Palma sin separar a las vecinas.
 //
 //   node scripts/traer-limites.mjs     escribe scripts/limites-ideib-2021.json
 //
-// Límites y costa a escala 1:5000: Institut Cartogràfic i Geogràfic de les Illes Balears, servidos por IDEIB.
-import { writeFileSync } from 'node:fs'
+// Barriadas: elaboración propia a partir de las zonas estadísticas del Ajuntament de Palma (IMI, 2018).
+import { readFileSync, writeFileSync } from 'node:fs'
 import { feature } from 'topojson-client'
 import { topology } from 'topojson-server'
 import { presimplify, simplify } from 'topojson-simplify'
 
-const URL_LIMITES = 'https://ideib.caib.es/geoserveis/rest/services/public/GOIB_UnitAdm_IB/MapServer/1/query'
 const ruta = (r) => new URL(`../${r}`, import.meta.url)
 const RADIO = 6378137 * (Math.PI / 180)
 const COS = Math.cos((39.6 * Math.PI) / 180)
 /** Quita los puntos que forman triángulos menores que esto, en m². Se prueban por orden. */
 const AFINAR = [35, 50, 40, 70, 30, 20, 10]
-/** Los islotes más pequeños no se verían, en m². */
-const ISLOTE = 40_000
 
-const consulta0 = new URLSearchParams({ f: 'json', where: "NOM_CONSELL_ILLA='Mallorca'", outFields: 'ID,NOM', outSR: 4326, geometryPrecision: 6 })
-import { readFileSync } from 'node:fs'
-const entrada = JSON.parse(readFileSync('/tmp/barrios.json'))
-const features = entrada.features
-if (features?.length !== 38) throw new Error(`Llegan ${features?.length} municipios`)
-
-/** En m², con signo: ArcGIS dibuja los contornos en un sentido y los huecos en el contrario. */
-const area = (anillo) =>
-  anillo.reduce((s, [ax, ay], i) => {
-    const [bx, by] = anillo[(i + 1) % anillo.length]
-    return s + (ax * by - bx * ay) / 2
-  }, 0) * -(RADIO ** 2) * COS
-const dentro = ([x, y], anillo) => {
-  let si = false
-  for (let i = 0, j = anillo.length - 1; i < anillo.length; j = i++) {
-    const [[ax, ay], [bx, by]] = [anillo[i], anillo[j]]
-    if (ay > y !== by > y && x < ((bx - ax) * (y - ay)) / (by - ay) + ax) si = !si
-  }
-  return si
-}
-const enPoligonos = (anillos) => {
-  const poligonos = anillos.filter((a) => area(a) > ISLOTE).map((a) => [a])
-  for (const hueco of anillos.filter((a) => area(a) < -ISLOTE)) poligonos.find(([p]) => dentro(hueco[0], p))?.push(hueco)
-  return poligonos
-}
+const { features } = JSON.parse(readFileSync(ruta('scripts/palma/barriadas.geojson')))
 
 const municipios = {
   type: 'FeatureCollection',
-  features: features,
+  features,
 }
 // La topología guarda una sola vez cada linde, así que al aligerarla los dos vecinos reciben los mismos puntos.
 const completa = presimplify(topology({ municipios }))
@@ -79,4 +52,4 @@ const salida = AFINAR.map(aligerar).find(({ features }) => !features.some((f) =>
 if (!salida) throw new Error('Algún contorno se cruza con cualquier grado de detalle')
 writeFileSync(ruta('scripts/limites-ideib-2021.json'), JSON.stringify(salida))
 const puntos = salida.features.flatMap((f) => f.geometry.coordinates.flat(2)).length
-console.log(`${salida.features.length} municipios, ${puntos} puntos`)
+console.log(`${salida.features.length} barriadas, ${puntos} puntos`)

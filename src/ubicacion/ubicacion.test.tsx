@@ -43,6 +43,13 @@ it('andando hacia el este, el punto avanza, apunta al este y deja huellas que se
   expect(paso.huellas).toHaveLength(1)
 })
 
+it('en bici no se queda atrás', () => {
+  const paso = new Paso()
+  for (let i = 0; i <= 40; i++) paso.llega({ x: 500 + (i * 6) / METROS, z: 400 }, 10, i * 1000)
+  paso.avanzar(1, true)
+  expect(240 - (paso.sitio!.x - 500) * METROS).toBeLessThan(18)
+})
+
 it('el mapa va detrás hasta que alguien lo arrastra; un pellizco no lo suelta', () => {
   const nav = new Navegador(todo, limites)
   const suelta = vi.fn()

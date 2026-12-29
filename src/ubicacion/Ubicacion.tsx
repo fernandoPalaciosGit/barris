@@ -27,7 +27,7 @@ type Props = {
 }
 
 /** Metros que se ven a cada lado al llegar: unas manzanas. */
-const ALREDEDOR = 220
+const ALREDEDOR = 150
 /** Con un margen mayor, el punto puede estar en otra calle, y se dice. */
 const MARGEN_CLARO = 60
 /** Píxeles que tiene que moverse el punto para volver a pintar el mapa que lo sigue. */
@@ -75,7 +75,7 @@ export function Ubicacion({ ref, nav, oculto, quieto, nombre, sueloEn, pintar }:
     const tramos = Array.from({ length: TRAMOS }, () => '')
     for (const h of pisadas) {
       const q = proyectar(camara, lienzo, h.x, alto, h.z)
-      if (Math.hypot(q.x - p.x, q.y - p.y) < 15) continue
+      if (Math.hypot(q.x - p.x, q.y - p.y) < 18) continue
       tramos[Math.min(TRAMOS - 1, Math.floor(((ahora - h.t) / MEMORIA) * TRAMOS))] += `M${q.x.toFixed(1)} ${q.y.toFixed(1)}h0`
     }
     tramos.forEach((d, i) => huellas.current?.children[i].setAttribute('d', d))

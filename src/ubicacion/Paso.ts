@@ -39,6 +39,9 @@ export class Paso {
       this.huellas = [{ ...sitio, t: ahora }]
     } else {
       this.error += (ANDAR * Math.max(0, ahora - this.t) / 1000) ** 2
+      // Muy lejos de lo esperado no es ruido: va en bici o en autobús, y el punto no debe quedarse atrás.
+      const salto = Math.hypot(sitio.x - this.meta.x, sitio.z - this.meta.z) * METROS
+      if (salto > precision * 1.5) this.error += (salto / 2) ** 2
       const caso = this.error / (this.error + ruido)
       this.error *= 1 - caso
       this.meta = { x: this.meta.x + (sitio.x - this.meta.x) * caso, z: this.meta.z + (sitio.z - this.meta.z) * caso }

@@ -1,6 +1,6 @@
 import { cleanup, fireEvent, render, screen } from '@testing-library/react'
 import { afterEach, describe, expect, it, vi } from 'vitest'
-import { BARRIADAS, puebloLlamado } from '../pueblos/pueblos.ts'
+import { PUEBLOS, puebloLlamado } from '../pueblos/pueblos.ts'
 import { Buscador } from './Buscador.tsx'
 import { parecidos } from './parecidos.ts'
 
@@ -9,23 +9,24 @@ afterEach(cleanup)
 const nombres = (texto: string) => parecidos(texto).map((p) => p.nombre)
 
 describe('parecidos', () => {
-  it('sin escribir nada están las 36, por orden alfabético, sin el aeropuerto ni el puerto', () => {
-    expect(nombres('')).toHaveLength(36)
-    expect(nombres(' ').slice(0, 2)).toEqual(['Bons Aires i Arxiduc', 'Cala Major i Portopí'])
-    expect(nombres('')).not.toContain('Aeroport')
+  it('sin escribir nada están todos, por orden alfabético', () => {
+    expect(nombres('')).toHaveLength(PUEBLOS.length)
+    expect(nombres(' ').slice(0, 2)).toEqual(['Aeroport', 'Bons Aires i Arxiduc'])
   })
   it('cada barriada se encuentra por su nombre, también sin tildes', () => {
-    for (const { nombre } of BARRIADAS) {
+    for (const { nombre } of PUEBLOS) {
       expect(nombres(nombre)).toContain(nombre)
       expect(nombres(nombre.normalize('NFD').replace(/\p{M}/gu, '').toUpperCase())).toContain(nombre)
     }
   })
   it('cada zona lleva a su barriada', () => {
-    for (const { nombre, zonas } of BARRIADAS) for (const zona of zonas) expect(nombres(zona), zona).toContain(nombre)
+    for (const { nombre, zonas } of PUEBLOS) for (const zona of zonas) expect(nombres(zona), zona).toContain(nombre)
     expect(nombres('bellver')).toEqual(['El Terreno i Bellver'])
   })
   it('entiende los nombres en castellano', () => {
     const casos = {
+      aeropuerto: 'Aeroport',
+      puerto: 'Port',
       'la lonja': 'La Llotja i el Puig de Sant Pere',
       catedral: 'Cort i la Seu',
       'San Agustín': 'Cala Major i Portopí',
@@ -70,11 +71,11 @@ describe('buscador', () => {
     expect(screen.queryAllByRole('button')).toHaveLength(0)
     expect(campo.value).toBe('')
   })
-  it('al abrirse están las 36 numeradas, y al escribir cada una conserva su número', () => {
+  it('al abrirse están todas numeradas, y al escribir cada una conserva su número', () => {
     const { campo } = montar()
     fireEvent.focus(campo)
     const numeros = () => screen.getAllByRole('button').map((b) => Number(b.querySelector('span')!.textContent))
-    expect(numeros()).toEqual(BARRIADAS.map((_, i) => i + 1))
+    expect(numeros()).toEqual(PUEBLOS.map((_, i) => i + 1))
     const suyo = numeros()[screen.getAllByRole('button').findIndex((b) => b.textContent?.endsWith('Son Gotleu'))]
     fireEvent.change(campo, { target: { value: 'gotleu' } })
     expect(numeros()).toEqual([suyo])

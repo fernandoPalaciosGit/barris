@@ -9,7 +9,7 @@ import { ISLA, MAPA } from './marco.ts'
 import { montarIsla } from './piezas.ts'
 import { PUEBLOS, puebloLlamado } from '../pueblos/pueblos.ts'
 import { leerRelieve } from './relieve.ts'
-import { centrada, enPlano, pisados, situar, visibles } from './rotulos.ts'
+import { centrada, enPlano, nombreEn, pisados, situar, visibles } from './rotulos.ts'
 import { enPantalla, huecos, NIVELES, quererTeselas, type Nivel, type Tesela } from './teselas.ts'
 
 const lienzo = { ancho: 390, alto: 844 }
@@ -193,6 +193,12 @@ describe('rótulos', () => {
     expect(salen(300).size).toBeGreaterThan(30)
     // En el centro antiguo las barriadas son pequeñas y sus nombres largos: hay que acercarse más.
     expect(salen(100).size).toBe(PUEBLOS.length)
+  })
+  it('tocar un nombre elige su barriada, aunque la pieza sea más pequeña', () => {
+    const rotulos = situar(isla, lienzo, 1, () => 0)
+    const vistos = ver(isla)
+    for (const r of rotulos.filter(({ id }) => vistos.has(id))) expect(nombreEn(rotulos, vistos, isla.d, null, r)).toBe(r.id)
+    expect(nombreEn(rotulos, new Set(), isla.d, null, rotulos[0])).toBeNull()
   })
   it('el elegido se ve siempre', () => {
     const { id } = puebloLlamado('La Calatrava')!

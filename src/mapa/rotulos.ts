@@ -123,6 +123,16 @@ export const visibles = (rotulos: Rotulo[], { d, elegido, antes, nucleos, pisado
   return vistos
 }
 
+/** Alto mínimo que se deja al dedo sobre un nombre, a cada lado. */
+const DEDO = 16
+/** Barriada cuyo nombre está bajo el dedo: de lejos la pieza es más pequeña que su nombre, y el toque iría a la vecina. */
+export const nombreEn = (rotulos: Rotulo[], vistos: Vistos, d: number, elegido: string | null, { x, y }: Punto) =>
+  rotulos.find((r, i) => {
+    if (!vistos.has(r.id)) return false
+    const [x0, , x1] = cajaNombre(r, PUEBLOS[i], d < GRANDES, r.id === elegido)
+    return x > x0 && x < x1 && Math.abs(y - r.y) < DEDO
+  })?.id ?? null
+
 /** Nombre de un núcleo sobre el mapa. */
 export type RotuloNucleo = { nombre: string; cabeza: boolean; x: number; y: number; z: number }
 

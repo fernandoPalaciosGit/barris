@@ -1,7 +1,9 @@
-import { BARRIADAS, type Pueblo } from '../pueblos/pueblos.ts'
+import { PUEBLOS, type Pueblo } from '../pueblos/pueblos.ts'
 
 /** Cómo se llaman en castellano las que no se encontrarían por parecido. */
 const EN_CASTELLANO: Record<string, string[]> = {
+  aeroport: ['Aeropuerto', 'Son Sant Joan'],
+  port: ['Puerto', 'Muelle'],
   'cort-i-la-seu': ['Catedral', 'Ayuntamiento'],
   'la-llotja-i-el-puig-de-sant-pere': ['La Lonja', 'Puig de San Pedro'],
   'sant-jaume-i-sant-nicolau': ['San Jaime', 'San Nicolás', 'Jaime III'],
@@ -44,7 +46,7 @@ const erratas = (texto: string, nombre: string) => {
   return Math.min(...fila)
 }
 
-const FICHAS = [...BARRIADAS]
+const FICHAS = [...PUEBLOS]
   .sort((a, b) => a.nombre.localeCompare(b.nombre, 'ca'))
   .map((pueblo) => ({ pueblo, nombres: [pueblo.nombre, ...pueblo.zonas, ...(EN_CASTELLANO[pueblo.id] ?? [])].map(llano).filter(Boolean) }))
 

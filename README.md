@@ -41,6 +41,7 @@ Para probar las consultas, copia `.dev.vars.example` como `.dev.vars`. Viene con
 - `worker/prompt.ts`: el prompt. Si cambia el formato, cambia también `enPropuestas` y `trocear`.
 - `worker/almacen.ts`: todo el SQL. `migrations/` tiene el esquema; una migración ya aplicada no se edita, se añade otra. La base guarda el identificador de la barriada (`idDe`), no su nombre. En `consultas`, `motivo` dice por qué se cortó una y `dudosos`, cuántos hallazgos se guardaron sin enseñarse.
 - `worker/comprobar.ts`: separa los hallazgos de la respuesta y pide a Haiku que los clasifique y compruebe antes de guardarlos.
+- `worker/revisar.ts`: lo dudoso con dos sitios o más se revisa otra vez. Haiku abre las páginas citadas y quita lo que no respaldan ni ellas ni los fragmentos que se copiaron al buscar; si queda historia, pasa a firme y se publica. Corre con la misma tarea que las traducciones, un hallazgo por pasada.
 - `worker/traducir.ts`: traduce los hallazgos firmes a las demás lenguas. Corre cada 5 minutos (`triggers` en `wrangler.jsonc`), hasta dos hallazgos por pasada, y no guarda una traducción que haya tocado etiquetas, citas, pueblos o coordenadas.
 - `src/visitas/hallados.ts`: junta en la lista de un pueblo las visitas fijas y los hallazgos.
 - `worker/grabado.ts`: respuestas de muestra para local y vistas previas.
@@ -74,6 +75,7 @@ En el panel de Cloudflare, el Worker `barris` > Observability guarda 7 días de 
 
 - `"tipo":"navegador"`: un fallo en el móvil de alguien, con la parte de la app, la versión y el navegador. No lleva el pueblo, la salida ni la palabra.
 - `"tipo":"consulta"`: una línea por búsqueda, con cómo acabó (`completa`, `abandonada`, `cuenta`, `servicio`, `rechazo` o `corte`), los segundos y el gasto en tokens (`entrada`, `salida`, `cacheEscrita` y `cacheLeida`, cada uno con su precio) y en búsquedas. `cuenta` es que la clave no vale o no queda saldo.
+- `"tipo":"revision"`: una línea por hallazgo dudoso revisado, con lo que pasó al abrir cada página (`visitas`), los sitios que quedan citados, los datos quitados y los tokens.
 - `"tipo":"traduccion"`: una línea por hallazgo traducido, con las lenguas que faltaban, las hechas y los tokens.
 
 ## Publicación

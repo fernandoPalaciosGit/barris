@@ -7,6 +7,7 @@ import { consultar } from './consultar.ts'
 import { anotarFallo } from './fallos.ts'
 import { hoyEnMallorca } from '../src/consulta/fechas.ts'
 import { grabado, grabadoLento } from './grabado.ts'
+import { revisarDudoso } from './revisar.ts'
 import { traducirPendientes } from './traducir.ts'
 import { esIdioma, esPueblo, idDe, validar } from './validar.ts'
 import visitas from './visitas.json' with { type: 'json' }
@@ -180,10 +181,10 @@ export default {
   },
   async scheduled(_, env) {
     if (!env.ANTHROPIC_API_KEY) return
-    try {
-      await traducirPendientes(env.DB, new Anthropic({ apiKey: env.ANTHROPIC_API_KEY }), hoyEnMallorca())
-    } catch (error) {
-      console.error('traducir', error)
-    }
+    const cliente = new Anthropic({ apiKey: env.ANTHROPIC_API_KEY })
+    const hoy = hoyEnMallorca()
+    // En este orden, lo que se confirma se traduce en la misma pasada.
+    await revisarDudoso(env.DB, cliente, hoy).catch((error: unknown) => console.error('revisar', error))
+    await traducirPendientes(env.DB, cliente, hoy).catch((error: unknown) => console.error('traducir', error))
   },
 } satisfies ExportedHandler<Entorno>

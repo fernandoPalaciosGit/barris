@@ -38,6 +38,7 @@ const MAX_CONOCIDOS = 60
 /** Hallazgos por pasada: cinco lenguas cada uno, y Cloudflare da 50 peticiones. */
 const MAX_POR_PASADA = 2
 const INTENTOS = 3
+const REVISIONES = 2
 
 const sumarMeses = (fecha: string, meses: number) => {
   const dia = new Date(fecha)
@@ -101,6 +102,7 @@ export const guardar = async (db: D1Database, consulta: number, barriada: string
       reparos: JSON.stringify(h.reparos),
       avisos: JSON.stringify(h.avisos),
       por_traducir: INTENTOS,
+      por_revisar: REVISIONES,
     }
     const nombres = Object.keys(columnas)
     const valores = Object.values(columnas)
@@ -169,3 +171,28 @@ export const guardarTraduccion = (db: D1Database, hallazgo: number, consulta: nu
 
 export const apuntarIntento = (db: D1Database, hallazgo: number, consulta: number, terminado: boolean) =>
   db.prepare('UPDATE hallazgos SET por_traducir = iif(?3, 0, por_traducir - 1) WHERE id = ?1 AND consulta = ?2').bind(hallazgo, consulta, Number(terminado)).run()
+
+type Citado = Extract<Aviso, { tipo: 'texto' | 'cita' }>
+type PorRevisar = { id: number; consulta: number; avisos: Citado[]; reparos: string[] }
+
+export const porRevisar = async (db: D1Database, hoy: string): Promise<PorRevisar | null> => {
+  const fila = await db
+    .prepare('SELECT id, consulta, avisos, reparos FROM hallazgos WHERE firme = 0 AND por_revisar > 0 AND caduca >= ? ORDER BY id LIMIT 1')
+    .bind(hoy)
+    .first<{ id: number; consulta: number; avisos: string; reparos: string }>()
+  return fila && { ...fila, avisos: JSON.parse(fila.avisos) as Citado[], reparos: JSON.parse(fila.reparos) as string[] }
+}
+
+/** Pasa a firme, y por tanto a publicado, con el texto ya recortado. */
+export const confirmar = (db: D1Database, hallazgo: number, consulta: number, avisos: Citado[]) =>
+  db
+    .prepare("UPDATE hallazgos SET firme = 1, reparos = '[]', avisos = ?3, por_revisar = 0, por_traducir = ?4 WHERE id = ?1 AND consulta = ?2")
+    .bind(hallazgo, consulta, JSON.stringify(avisos), INTENTOS)
+    .run()
+
+/** Sigue dudoso. Si es definitivo, no se vuelve a revisar. */
+export const descartar = (db: D1Database, hallazgo: number, consulta: number, reparos: string[], definitivo: boolean) =>
+  db
+    .prepare('UPDATE hallazgos SET reparos = ?3, por_revisar = iif(?4, 0, por_revisar - 1) WHERE id = ?1 AND consulta = ?2')
+    .bind(hallazgo, consulta, JSON.stringify(reparos), Number(definitivo))
+    .run()

@@ -1,4 +1,4 @@
-import type Anthropic from '@anthropic-ai/sdk'
+import Anthropic from '@anthropic-ai/sdk'
 import { IDIOMAS, type Idioma } from '@pobles/textos'
 import type { Aviso } from '../src/consulta/protocolo.ts'
 import { sumar, VACIA } from '../src/consulta/respuesta.ts'
@@ -42,6 +42,9 @@ const traducir = async (cliente: Anthropic, texto: string, idioma: Idioma) => {
   return { traducido: respuesta.stop_reason === 'end_turn' && equivale(texto, traducido) ? traducido : null, uso: respuesta.usage }
 }
 
+/** La API ha contestado que no puede: no se ha gastado y se puede repetir. Un plazo agotado sí puede haber gastado. */
+export const sinGasto = (error: unknown) => error instanceof Anthropic.APIError && error.status !== undefined && error.status !== 400
+
 /** Traduce los hallazgos firmes a los que les falte alguna lengua. Si Claude no responde, lanza y queda para la próxima vez. */
 export const traducirPendientes = async (db: D1Database, cliente: Anthropic, hoy: string) => {
   for (const { id, consulta, idioma, avisos, hechas } of await porTraducir(db, hoy)) {
@@ -60,7 +63,7 @@ export const traducirPendientes = async (db: D1Database, cliente: Anthropic, hoy
     const hechasAhora = intentos.filter((r) => r.status === 'fulfilled' && r.value).length
     console.log(JSON.stringify({ tipo: 'traduccion', hallazgo: id, hechas: hechasAhora, faltaban: faltan.length, ...gasto }))
     const caida = intentos.find((r) => r.status === 'rejected')
-    if (caida) throw caida.reason
+    if (caida && sinGasto(caida.reason)) throw caida.reason
     await apuntarIntento(db, id, consulta, hechasAhora === faltan.length)
   }
 }

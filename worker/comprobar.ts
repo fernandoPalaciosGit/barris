@@ -9,7 +9,8 @@ import type { Conocido, Gasto, Hallazgo, Vigencia } from './almacen.ts'
 const MODELO = 'claude-haiku-5-5'
 /** Si la persona cierra la web, Cloudflare solo concede 30 segundos más. */
 const ESPERA_MS = 25_000
-export const MIN_SITIOS = 2
+/** Con menos sitios citados, alguien tiene que abrir la página antes de publicar: lo hace revisar.ts. */
+export const SITIOS_SIN_ABRIR = 2
 
 export type Contenido = Extract<Aviso, { tipo: 'texto' | 'cita' }>
 type Borrador = { titulo: string; avisos: Contenido[] }
@@ -168,7 +169,7 @@ export const comprobar = async (
         compania: peticion.compania,
         idioma: peticion.idioma,
         vigencia,
-        reparos: [...(cuantosSitios(avisos) < MIN_SITIOS ? ['Menos de dos fuentes de sitios distintos'] : []), ...ficha.sin_respaldo],
+        reparos: [...(cuantosSitios(avisos) < SITIOS_SIN_ABRIR ? ['Cita menos de dos sitios: hay que leer la página entera'] : []), ...ficha.sin_respaldo],
         repetido: guardados.find((g) => g.id === ficha.repetido) ?? null,
       },
     ]

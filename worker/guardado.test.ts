@@ -166,7 +166,7 @@ it('duda si las fuentes son del mismo sitio o falta respaldo, y descarta una vig
     HOY,
     [guardado],
   )
-  expect(hallazgos.map((h) => h.reparos)).toEqual([[], ['Menos de dos fuentes de sitios distintos'], ['el año']])
+  expect(hallazgos.map((h) => h.reparos)).toEqual([[], ['Cita menos de dos sitios: hay que leer la página entera'], ['el año']])
   expect(hallazgos.map((h) => h.repetido)).toEqual([guardado, null, guardado])
   expect(hallazgos[0].temas).toEqual(peticion.temas)
   expect(gasto).toEqual({ entrada: 5, salida: 6, busquedas: 0 })
@@ -216,6 +216,22 @@ it('mientras Claude piensa, la conexión no se queda callada', async () => {
   const { cuerpo } = await respuesta
   expect(/^\n*/.exec(cuerpo)![0].length).toBeGreaterThan(15)
   expect(cuerpo.trimEnd().endsWith('{"tipo":"fin"}')).toBe(true)
+})
+
+it('la búsqueda siguiente sabe lo publicado del pueblo, y no lo dudoso', async () => {
+  vi.spyOn(console, 'error').mockImplementation(() => {})
+  Object.assign(crypto.subtle, { timingSafeEqual: () => true })
+  await anotar({ ...firme, titulo: 'La mina' }, { ...firme, titulo: 'El pozo', reparos: ['Sin cita'] })
+  const cuerpos: string[] = []
+  vi.stubGlobal('fetch', async (_: unknown, init?: { body?: unknown }) => {
+    cuerpos.push(String(init?.body))
+    return Response.json({ type: 'error', error: { type: 'authentication_error', message: 'x' } }, { status: 401 })
+  })
+  await pedir({ CLAUDE: undefined, ANTHROPIC_API_KEY: 'x', CODIGO_FAMILIAR: 'muestra', CONSULTAS_AL_DIA: 100 })
+  vi.unstubAllGlobals()
+  const { content } = JSON.parse(cuerpos[0]).messages[0] as { content: string }
+  expect(content).toContain('- La mina. Texto.')
+  expect(content).not.toContain('El pozo')
 })
 
 it('sin base no se consulta', async () => {
@@ -315,6 +331,8 @@ it('la lista de un pueblo se pide sin palabra', async () => {
 const FICHA = '## La mina\nTiene 48 m de galería.[1] Paró en mayo de 2024.[1] La abrió Pere Puig cerca de [[Sineu]].[2]\n- Dónde: Es Pou\n- Vigencia: todo el año'
 const citas = [cita('https://a.es/1'), cita('https://b.es/2')] as Extract<Aviso, { tipo: 'cita' }>[]
 const FUENTES = citas.map(({ url, titulo }) => ({ url, titulo }))
+const UNA_FUENTE = FICHA.replace(/ La abrió.*\[2\]/, '')
+const NO_ABRE = { type: 'web_fetch_tool_result_error', error_code: 'url_not_accessible' }
 const RECORTADA = FICHA.replace(' Paró en mayo de 2024.[1]', '')
 
 it('quien revisa solo puede quitar', () => {
@@ -332,11 +350,11 @@ it('las citas vuelven a su sitio', () => {
 
 describe('segunda revisión de lo dudoso', () => {
   const dudoso: Hallazgo = { ...firme, titulo: 'La mina', avisos: enAvisos(FICHA, FUENTES, citas), reparos: ['paró en mayo de 2024'] }
-  const revisor = (veredicto: object, pagina: object = { type: 'web_fetch_result' }) => {
+  const revisor = (veredicto: object, pagina: object = { type: 'web_fetch_result' }, url = 'https://a.es/1') => {
     const cuerpos: string[] = []
     const fetch = async (_: unknown, init?: { body?: unknown }) => {
       cuerpos.push(String(init?.body))
-      const content = [{ type: 'web_fetch_tool_result', tool_use_id: 'x', content: pagina }, { type: 'text', text: 'Leído.' }, { type: 'text', text: JSON.stringify(veredicto) }]
+      const content = [{ type: 'server_tool_use', id: 'x', name: 'web_fetch', input: { url } }, { type: 'web_fetch_tool_result', tool_use_id: 'x', content: pagina }, { type: 'text', text: 'Leído.' }, { type: 'text', text: JSON.stringify(veredicto) }]
       return Response.json({ type: 'message', content, stop_reason: 'end_turn', usage: { input_tokens: 1, output_tokens: 1 } })
     }
     return { cuerpos, cliente: new Anthropic({ apiKey: 'x', fetch: fetch as typeof globalThis.fetch }) }
@@ -356,7 +374,7 @@ describe('segunda revisión de lo dudoso', () => {
   })
   it.each([
     ['si no sirve, no se insiste', { sirve: false, quitado: [], ficha: '' }, undefined, 0],
-    ['si se queda con una sola fuente, tampoco', { sirve: true, quitado: ['x'], ficha: FICHA.replace(/ La abrió.*\[2\]/, '') }, undefined, 0],
+    ['si se queda con un solo sitio y no se abrió, tampoco', { sirve: true, quitado: ['x'], ficha: UNA_FUENTE }, NO_ABRE, 0],
     ['si añade algo, se repite una vez', { sirve: true, quitado: [], ficha: RECORTADA.replace('48', '50') }, undefined, 1],
   ])('%s', async (_, veredicto, pagina, intentos) => {
     await anotar(dudoso)
@@ -364,8 +382,18 @@ describe('segunda revisión de lo dudoso', () => {
     expect(await publicados(db, PERE_GARAU, 'es', HOY)).toEqual([])
     expect(await quedan()).toBe(intentos)
   })
-  it('con un solo sitio citado no gasta, y una caída no quita intentos', async () => {
-    await anotar({ ...dudoso, avisos: enAvisos(FICHA, FUENTES, [citas[0]]) })
+  it('basta una página citada si se ha abierto, y tiene que ser la que se cita', async () => {
+    const veredicto = { sirve: true, quitado: ['x'], ficha: UNA_FUENTE }
+    await anotar(dudoso)
+    await revisarDudoso(db, revisor(veredicto, undefined, 'https://b.es/2').cliente, HOY)
+    expect(await publicados(db, PERE_GARAU, 'es', HOY)).toEqual([])
+    await db.prepare('DELETE FROM hallazgos').run()
+    await anotar({ ...dudoso, avisos: enAvisos(UNA_FUENTE, FUENTES, citas) })
+    await revisarDudoso(db, revisor(veredicto).cliente, HOY)
+    expect((await publicados(db, PERE_GARAU, 'es', HOY)).map((h) => h.texto)).toEqual([UNA_FUENTE])
+  })
+  it('si lo único citado es un PDF no gasta, y una caída no quita intentos', async () => {
+    await anotar({ ...dudoso, avisos: [texto('## La mina\nTexto.'), cita('https://a.es/1.pdf'), texto('\n- Vigencia: todo el año')] })
     const { cuerpos, cliente } = revisor({})
     await revisarDudoso(db, cliente, HOY)
     expect([cuerpos.length, await quedan()]).toEqual([0, 0])

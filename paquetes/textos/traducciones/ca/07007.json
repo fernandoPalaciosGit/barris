@@ -1,0 +1,33 @@
+{
+  "huella": "ffd4379bfdf8",
+  "lema": "La construcció devora la mar",
+  "parrafos": [
+    "Gaspar Valero considera molt versemblant que Banyalbufar vengui de l’àrab: «banyal», construcció, i «bahar», mar.",
+    "L’escut pren les barres reials i les envolta amb una orla blava on brillen cinc estrelles de plata, de sis puntes cada una. Un diccionari de 1858 diu que les concedí el rei Sanç el 19 de gener de 1312.",
+    "De les estrelles no hi ha explicació. Valero en proposa una, i avisa que és seva: el cel de nit damunt la mar."
+  ],
+  "figuras": "Les quatre barres, amb orla blava i cinc estrelles de plata",
+  "visitas": {
+    "la-torre-mas-pequena": {
+      "titulo": "La torre més petita",
+      "dato": "La torre des Verger és tan petita que els vigilants no hi cabien per viure: dormien en una caseta a uns cent metres.",
+      "historia": "S’encarregà el 1579, després de dos atacs pirates, i el 1597 ja estava dreta. El 1715 fou la primera a veure arribar la flota de Felip V. Al segle XIX la comprà l’arxiduc Lluís Salvador per les vistes. El seu altre nom, torre de ses Ànimes, ve d’una llegenda: diuen que, amb un cert vent, se senten els laments d’un home que caigué pel penya-segat.",
+      "donde": "Mirador a la carretera entre Banyalbufar i Estellencs.",
+      "antes": "És a la vora del penya-segat. A darrera hora de l’horabaixa hi ha molt de trànsit."
+    },
+    "doscientos-kilometros-de-pared": {
+      "titulo": "Dos-cents quilòmetres de paret",
+      "dato": "Els murs de pedra en sec que aguanten els horts de Banyalbufar sumen uns 200 km. Caben en un poble de poc més de cinc-cents veïns.",
+      "historia": "L’aigua surt sobretot de la Font de la Vila, baixa tota sola per dues síquies i es guarda en uns 190 safareigs. Es reparteix per torns: 168 torns entre 125 propietaris, segons l’estudi que els comptà. El sistema ve d’època islàmica, tot i que la xarxa d’ara prengué forma entre 1915 i 1930. Aquí creixen la malvasia i la tomàtiga de ramellet.",
+      "donde": "Des de la Plaça de la Vila, carrer avall cap a la cala. Es baixa bé; la tornada és tota de pujada.",
+      "antes": "Les marjades són privades: es miren des del carrer."
+    },
+    "el-patio-de-los-barones": {
+      "titulo": "El pati dels barons",
+      "dato": "Al costat de la plaça hi ha un pati amb l’escut dels Cotoner. Avui acull exposicions i concerts.",
+      "historia": "La Baronia fou el senyoriu que comandava a Banyalbufar, creat després de la conquesta de 1229. La casa té torre de defensa i es data al segle XVI o al XVII, segons la font. Una part és hotel i el pati és espai cultural.",
+      "donde": "Carrer Baronia, 16, a una passa de l’església.",
+      "antes": "Confirma amb l’ajuntament si el pati està obert."
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "huella": "a71285e8db58",
+  "lema": "Pollentias arvtagare",
+  "parrafos": [
+    "Pollentia var den romerska staden, och den låg där Alcúdia ligger i dag. Namnet överlevde staden: det gick över till hela trakten och blev, efter den katalanska erövringen, kvar i den här byn.",
+    "Församlingen är från 1236, och kort därefter tog tempelriddarna över den.",
+    "År 1550 gick korsaren Dragut i land här. Byn minns det varje 2 augusti med Moros i Cristians."
+  ],
+  "figuras": "Tre träd, en stjärna och en tupp, med blå bård",
+  "visitas": {
+    "365-escalones": {
+      "titulo": "365 trappsteg",
+      "dato": "Trappan upp till Calvari har 365 steg, ett för varje dag på året.",
+      "historia": "Tidigare hette höjden Puig del Temple. Den tillhörde tempelriddarna, som styrde i Pollença från 1240 till början av 1300-talet.",
+      "donde": "El Calvari, från centrala Pollença."
+    },
+    "un-monasterio-en-la-cumbre": {
+      "titulo": "Ett kloster på toppen",
+      "dato": "Högst uppe på Puig de Maria, på 333 meter, fanns ett kloster på 1400-talet. Man går dit upp från Pollença.",
+      "historia": "Det är ett av byns två berg; det andra är Calvari.",
+      "donde": "Puig de Maria, söder om Pollença."
+    },
+    "donde-acaba-la-sierra": {
+      "titulo": "Där bergen tar slut",
+      "dato": "Vid Formentor går Serra de Tramuntana ut i havet med enorma stup.",
+      "historia": "Hotellet öppnade 1928. Hit kom Churchill, Audrey Hepburn och Grace Kelly, och här träffades också författare. Alldeles i närheten, i Pollença, föddes poeten Miquel Costa i Llobera.",
+      "donde": "Halvön Formentor. Vägen slutar vid fyren.",
+      "antes": "Kolla först om vägen är öppen för bilar."
+    },
+    "un-puente-con-dudas": {
+      "titulo": "En bro med frågetecken",
+      "dato": "Den kallas Pont Romà, romerska bron, men ingen är säker på hur gammal den är.",
+      "historia": "Romarna fanns i alla fall i närheten: i vall de Bóquer finns resterna av en stad som hette Bocchorum.",
+      "donde": "Pont Romà, norr om centrala Pollença."
+    },
+    "domingo-de-mercado": {
+      "titulo": "Söndag är marknadsdag",
+      "dato": "På söndagen fylls Plaça Major i Pollença av stånd.",
+      "historia": "Konstnärerna började komma till Pollença i början av 1900-talet, för landskapets skull.",
+      "donde": "Plaça Major i Pollença.",
+      "antes": "Marknaden hålls på förmiddagen. Infaller den på en helgdag, kolla med kommunen."
+    }
+  }
+}

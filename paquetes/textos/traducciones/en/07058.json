@@ -1,0 +1,39 @@
+{
+  "huella": "5454f5bc9c79",
+  "lema": "The wood that was once Xílvar",
+  "parrafos": [
+    "In Catalan, “selva” is a wood. The old name of the place was Xílvar.",
+    "The parish of Sant Llorenç is from 1248, and Jaume II made the village a town in 1300. The church burned down in 1855 and was rebuilt larger.",
+    "Mancor was part of it until 1925."
+  ],
+  "figuras": "A blue orb with a red cross, between laurel branches",
+  "visitas": {
+    "cuarenta-y-dos-escalones": {
+      "titulo": "Forty-two steps",
+      "dato": "You reach the church of Selva by climbing 42 steps. At the top there is a terrace with views over the roofs, the fields and the mountains.",
+      "historia": "It is dedicated to Sant Llorenç and has a Gothic front. Inside there is an altarpiece of Calvary from the 15th century, by Gabriel Mòger.",
+      "donde": "Church of Sant Llorenç, at the top of Selva.",
+      "antes": "It may be closed outside Mass times."
+    },
+    "oficios-que-ya-no-estan": {
+      "titulo": "Trades that are gone",
+      "dato": "In Caimari they have rebuilt in the open air what used to be in the woods: a charcoal burner’s hut, a lime kiln, a snow house and hunting traps.",
+      "historia": "A sitja is the ring of stones where charcoal was made. The park opened in 2002, during the olive fair.",
+      "donde": "Parc Etnològic de Caimari, at the entrance to the village, beside the swimming pool."
+    },
+    "la-feria-de-las-hierbas": {
+      "titulo": "The herb fair",
+      "dato": "In June, Selva holds a fair for the herbs that heal, give scent and add flavour. Myrtle water is distilled there in a copper still.",
+      "historia": "It is usually the second Sunday of the month. There are workshops, music and dancing, and an evening of tapas.",
+      "donde": "Centre of Selva.",
+      "antes": "Check the date with the town hall."
+    },
+    "miercoles-en-selva": {
+      "titulo": "Wednesday in Selva",
+      "dato": "On Wednesday there is a market in the square: fruit, bread, oil, cheese and cured meats.",
+      "historia": "One guide says Saturday, but the Government’s list and two others say Wednesday. The municipality has three more villages, Caimari, Moscari and Biniamar.",
+      "donde": "Plaça Major in Selva.",
+      "antes": "The market is in the morning. If it falls on a public holiday, check with the town hall."
+    }
+  }
+}

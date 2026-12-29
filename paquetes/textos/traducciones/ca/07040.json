@@ -1,0 +1,40 @@
+{
+  "huella": "a61ae81fbc8d",
+  "lema": "La ciutat que recuperà el nom romà",
+  "parrafos": [
+    "Els romans fundaren la ciutat el 123 aC i l’anomenaren Palma. El 902 passà a ser Madina Mayurqa, i des del 1229, amb Jaume I, Ciutat de Mallorca. Molts de mallorquins encara li diuen Ciutat.",
+    "El nom antic tornà després de 1715, quan les tropes de Felip V prengueren la ciutat.",
+    "L’escut es reparteix entre les barres del rei i un castell damunt la mar, amb una palmera que treu el cap al darrere."
+  ],
+  "figuras": "Un castell sobre la mar amb la seva palmera, i les quatre barres",
+  "visitas": {
+    "el-dragon-era-un-cocodrilo": {
+      "titulo": "El drac era un cocodril",
+      "dato": "Diuen que al segle XVII un drac sortia de nit de les clavegueres de Palma i s’enduia els infants. El matà el capità Bartomeu Coch.",
+      "historia": "La bèstia existeix: és un cocodril dissecat, i és al museu de la diòcesi, devora la catedral. Pogué arribar en un vaixell des d’Àfrica. La història conta que en Coch el trobà quan anava a veure la seva estimada, i li’n dugué el cos com a regal.",
+      "donde": "Museu Diocesà, darrere la catedral.",
+      "antes": "Confirma l’horari del museu i demana si el Drac de na Coca està exposat."
+    },
+    "el-castillo-redondo": {
+      "titulo": "El castell rodó",
+      "dato": "La presó de Bellver es deia l’Olla. Era al soterrani de la torre grossa, separada del castell per un pont.",
+      "historia": "El castell es començà cap al 1300 com a casa del rei Jaume II. És rodó, i una guia diu que no n’hi ha cap altre d’igual a Espanya. Després fou presó: Jovellanos hi passà sis anys, fins al 1808. A la terrassa de dalt queden dibuixos i lletres dels presos. Tot al voltant és un bosc de pins.",
+      "donde": "Castell de Bellver, enmig del Bosc de Bellver.",
+      "antes": "El bosc és lliure. Per entrar al castell cal entrada."
+    },
+    "doce-columnas-de-segunda-mano": {
+      "titulo": "Dotze columnes de segona mà",
+      "dato": "Els Banys Àrabs són uns banys de la Palma musulmana, de fa uns mil anys. La cúpula es recolza en dotze columnes, i no n’hi ha dues d’iguals.",
+      "historia": "Es creu que les tragueren d’edificis més antics, potser romans. La llum entra pels forats rodons de la cúpula. A fora hi ha un jardí, que era l’hort de la casa de Can Fontirroig.",
+      "donde": "Banys Àrabs, al barri antic de Palma.",
+      "antes": "Es paga entrada. Confirma l’horari."
+    },
+    "el-faro-que-cambio-de-sitio": {
+      "titulo": "El far que canvià de lloc",
+      "dato": "El far de Portopí ja surt en un paper de l’any 1300, el testament del rei Jaume II. És un dels més antics del món que encara estan encesos.",
+      "historia": "Abans era on ara hi ha el castell de Sant Carles. Les canonades del castell li rompien els vidres, i el passaren a la torre de senyals. Des d’allà, uns guaites avisaven amb bolles i banderes dels vaixells que arribaven. Ho feren fins al 1971.",
+      "donde": "Far de Portopí, al port de Palma.",
+      "antes": "És en zona portuària: confirma abans com es visita."
+    }
+  }
+}

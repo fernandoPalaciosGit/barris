@@ -1,0 +1,46 @@
+{
+  "huella": "130028f0d0b0",
+  "lema": "El sol entre dos lleons",
+  "parrafos": [
+    "A l’escut dos lleons sostenen un sol, i sol és també com comença el nom. L’habitual és explicar-lo per l’àrab Suliar. Hi ha qui pensa en un «solarium» llatí, un lloc assolellat, però és només una hipòtesi.",
+    "L’11 de maig de 1561 desembarcaren els corsaris algerins. Saquejaren el poble i acabaren perseguits fins als penya-segats. Es recorda cada any al Firó.",
+    "Durant el segle XIX la taronja uní la vall amb França, i molts de sollerics se n’anaren darrere d’ella."
+  ],
+  "figuras": "Dos lleons d’or que sostenen un sol, i un rombe amb les barres",
+  "visitas": {
+    "el-camino-de-piedra": {
+      "titulo": "El camí de pedra",
+      "dato": "Pel Barranc de Biniaraix puja un camí empedrat que es fica dins la serra.",
+      "historia": "A baix, la vall és plena de tarongers i llimoners. No cal fer-lo sencer: basta pujar una estona i tornar.",
+      "donde": "Barranc de Biniaraix, des del poble de Biniaraix.",
+      "antes": "Du bon calçat."
+    },
+    "hablar-frances-en-soller": {
+      "titulo": "Parlar francès a Sóller",
+      "dato": "Molta gent de Sóller se n’anà a fer feina a França i a Amèrica. En tornar, alguns es feren cases grans, i en moltes famílies encara es parla francès.",
+      "historia": "A la plaça hi ha l’església de Sant Bartomeu i el Banc de Sóller, tots dos amb obra de Joan Rubió, que treballà amb Gaudí.",
+      "donde": "Plaça de la Constitució i carrers dels voltants."
+    },
+    "un-tren-de-1912": {
+      "titulo": "Un tren de 1912",
+      "dato": "El tren de fusta que uneix Palma amb Sóller és de 1912. Un any després arribà el tramvia, que baixa fins al port.",
+      "historia": "El viatge dura prop d’una hora. El tramvia creua la plaça del poble.",
+      "donde": "Estació de Sóller.",
+      "antes": "S’omple en temporada alta. Confirma els horaris."
+    },
+    "la-batalla-de-mayo": {
+      "titulo": "La batalla de maig",
+      "dato": "El 1561, els pagesos de Sóller tragueren els corsaris. Cada segon dilluns de maig, el poble sencer ho torna a fer.",
+      "historia": "Es diu es Firó, i hi participen més de 1.500 persones. Hi ha desembarcaments a les platges, i al final guanyen els pagesos, armats amb forques i pals. Es representa des del 1855.",
+      "donde": "Platges del port i centre de Sóller.",
+      "antes": "Hi va moltíssima gent. Confirma el programa amb l’ajuntament."
+    },
+    "sabado-de-naranjas": {
+      "titulo": "Dissabte de taronges",
+      "dato": "El dissabte hi ha mercat a Sóller. Les taronges de la vall es venen en fruita, en suc i en dolços.",
+      "historia": "Els horts envolten el poble.",
+      "donde": "Centre de Sóller.",
+      "antes": "El mercat és de matí. Si cau en festiu, confirma-ho amb l’ajuntament."
+    }
+  }
+}

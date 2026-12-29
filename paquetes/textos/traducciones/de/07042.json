@@ -1,0 +1,44 @@
+{
+  "huella": "a71285e8db58",
+  "lema": "Die Erbin von Pollentia",
+  "parrafos": [
+    "Pollentia war die römische Stadt, und sie lag, wo heute Alcúdia ist. Der Name überlebte die Stadt: Er ging auf die ganze Gegend über und blieb nach der katalanischen Eroberung an diesem Ort.",
+    "Die Pfarrei ist von 1236, und kurz danach gehörte sie den Templern.",
+    "1550 landete hier der Korsar Dragut. Der Ort erinnert jeden 2. August daran, mit den Moros i Cristians, der nachgestellten Schlacht zwischen Mauren und Christen."
+  ],
+  "figuras": "Drei Bäume, ein Stern und ein Hahn, mit blauem Rand",
+  "visitas": {
+    "365-escalones": {
+      "titulo": "365 Stufen",
+      "dato": "Die Treppe zum Calvari hat 365 Stufen, eine für jeden Tag des Jahres.",
+      "historia": "Früher hieß der Berg Puig del Temple. Er gehörte den Templern, die in Pollença von 1240 bis Anfang des 14. Jahrhunderts herrschten.",
+      "donde": "El Calvari, vom Zentrum von Pollença aus."
+    },
+    "un-monasterio-en-la-cumbre": {
+      "titulo": "Ein Kloster auf dem Gipfel",
+      "dato": "Oben auf dem Puig de Maria, auf 333 Metern, gab es im 15. Jahrhundert ein Kloster. Man geht zu Fuß von Pollença hinauf.",
+      "historia": "Es ist einer der beiden Berge des Ortes; der andere ist der Calvari.",
+      "donde": "Puig de Maria, südlich von Pollença."
+    },
+    "donde-acaba-la-sierra": {
+      "titulo": "Wo das Gebirge endet",
+      "dato": "Bei Formentor ragt die Serra de Tramuntana mit riesigen Klippen ins Meer.",
+      "historia": "Das Hotel öffnete 1928. Churchill, Audrey Hepburn und Grace Kelly waren hier, und auch Schriftsteller trafen sich dort. Ganz in der Nähe, in Pollença, wurde der Dichter Miquel Costa i Llobera geboren.",
+      "donde": "Halbinsel Formentor. Die Straße endet am Leuchtturm.",
+      "antes": "Erkundige dich vorher, ob die Straße für Autos offen ist."
+    },
+    "un-puente-con-dudas": {
+      "titulo": "Eine rätselhafte Brücke",
+      "dato": "Man nennt sie Pont Romà, römische Brücke, aber niemand ist sich beim Alter sicher.",
+      "historia": "Die Römer waren tatsächlich in der Nähe: Im Tal von Bóquer gibt es Reste einer Stadt namens Bocchorum.",
+      "donde": "Pont Romà, nördlich des Zentrums von Pollença."
+    },
+    "domingo-de-mercado": {
+      "titulo": "Marktsonntag",
+      "dato": "Sonntags füllt sich die Plaça Major von Pollença mit Ständen.",
+      "historia": "Anfang des 20. Jahrhunderts begannen Künstler nach Pollença zu kommen, der Landschaft wegen.",
+      "donde": "Plaça Major in Pollença.",
+      "antes": "Der Markt ist vormittags. Fällt er auf einen Feiertag, frag im Rathaus nach."
+    }
+  }
+}

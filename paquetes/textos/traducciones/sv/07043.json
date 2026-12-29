@@ -1,0 +1,38 @@
+{
+  "huella": "4382f2a9167b",
+  "lema": "Guillem de Porreres namn",
+  "parrafos": [
+    "Efter erövringen gav Nunó Sanç de här markerna till Guillem de Porreres, och byn tog hans namn. Galmés de Fuentes föredrar en rot från tiden före Rom, samma som han ser i Esporles: betesmark.",
+    "Vapnet är ett grönt träd med två svarta fåglar på silver. Folk kallar dem ”fasser” och ”passers”, palmen och sparvarna, som låter nästan likadant.",
+    "Den äldsta bevarade reliefen finns i Casa de la Vila och är från 1672."
+  ],
+  "figuras": "En palm och två svarta fåglar på silver",
+  "visitas": {
+    "una-escuela-en-la-cima": {
+      "titulo": "En skola på toppen",
+      "dato": "På Monti-sion lärde man ut latin. Man läste grammatik för att sedan kunna komma in på universitetet.",
+      "historia": "Skolan fanns från början av 1500-talet till 1800-talet. Längs vägen står gamla kors: de markerar Jungfru Marias sju glädjeämnen och sju smärtor. Första söndagen efter påsk går byn upp dit för att äta.",
+      "donde": "Santuari de Monti-sion, på 245 meter, nära Porreres."
+    },
+    "una-catedral-para-un-pueblo": {
+      "titulo": "En katedral för en by",
+      "dato": "Kyrkan i Porreres kallas den mallorkinska landsbygdens katedral, för att den är så stor.",
+      "historia": "Den byggdes om på 1700-talet. Mitt emot ligger prästgården, med en fasad av rundbågar.",
+      "donde": "Kyrkan Mare de Déu de Consolació, i Porreres.",
+      "antes": "Kan vara stängd när det inte är mässa."
+    },
+    "el-oratorio-de-la-memoria": {
+      "titulo": "Minnets kapell",
+      "dato": "Kapellet Santa Creu bär på två minnen. På medeltiden sades det göra underverk. Under inbördeskriget arkebuserades människor här, och i dag finns en minnesplats.",
+      "historia": "Det är ett kort och allvarligt besök, strax utanför byn.",
+      "donde": "Oratori de la Santa Creu, strax utanför Porreres."
+    },
+    "albaricoques-al-sol": {
+      "titulo": "Aprikoser i solen",
+      "dato": "Porreres var aprikosernas land. De delades på mitten och torkades i solen.",
+      "historia": "I juni är det en aprikosmarknad. Marknaden är på tisdagar: vin, frukt och ost från byn.",
+      "donde": "Centrala Porreres.",
+      "antes": "Marknaden hålls på förmiddagen. Infaller den på en helgdag, kolla med kommunen."
+    }
+  }
+}

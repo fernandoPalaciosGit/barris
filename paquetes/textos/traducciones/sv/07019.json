@@ -1,0 +1,54 @@
+{
+  "huella": "80a083cd53d4",
+  "lema": "Llucs kommun",
+  "parrafos": [
+    "I flera hundra år hette den här platsen Lluc, som klostret. Så står det på kardinal Despuigs karta från 1785.",
+    "Vapnet sätter ett silverkors på kungens ränder. Det minner om riddarordnarna: de här bergen tillhörde tempelriddarna och gick, när orden upplöstes 1312, över till johanniterna.",
+    "Det fanns en tyst rivalitet mellan två vapen, församlingens och klostrets, som har en snickarvinkel."
+  ],
+  "figuras": "Ett silverkors på de fyra ränderna",
+  "visitas": {
+    "la-parroquia-mas-sola": {
+      "titulo": "Den ensammaste kyrkan",
+      "dato": "Sant Pere d’Escorca var en av de första kyrkorna som byggdes efter erövringen. Den är liten, av ohuggen sten, och har ingen by omkring sig.",
+      "historia": "Redan 1246 hade den en kyrkoherde, som också tog hand om Lluc och Almallutx. I mitten av 1400-talet flyttade församlingen till Lluc, och den här kyrkan blev som den är. Därför har den nästan hela sin ursprungliga form: en båge, två delar och ett sadeltak.",
+      "donde": "Oratori de Sant Pere, i Escorca, vid väg Ma-10.",
+      "antes": "Vill du se den inifrån, fråga först i Lluc."
+    },
+    "la-carretera-que-se-anuda": {
+      "titulo": "Vägen som knyter sig",
+      "dato": "För att klara höjdskillnaden lät ingenjören Antoni Parietti vägen gå under sig själv. Den kallas Nus de sa Corbata, slipsknuten.",
+      "historia": "Kurvan svänger 270 grader. Murarna byggdes för hand, och ungefär 31 000 kubikmeter berg flyttades. Arbetet började 1928; vissa källor säger att det var klart 1933 och andra talar om sex års arbete. Det ovanliga är skälet: vägen byggdes för att folk skulle kunna se platsen.",
+      "donde": "Väg Ma-2141 till sa Calobra, strax efter Coll de Cal Reis.",
+      "antes": "Där är många kurvor, cyklister och bussar. Bäst tidigt på morgonen."
+    },
+    "donde-el-canon-llega-al-mar": {
+      "titulo": "Där ravinen når havet",
+      "dato": "Torrent de Pareis går ner ungefär 3 300 meter mellan väggar på upp till 200. Från sa Calobra kan man se slutet utan att gå hela vägen.",
+      "historia": "Vatten och en stor spricka i berget har öppnat den. Här lever ferreret, en liten padda som bara finns på Mallorca. Ett biflöde, sa Fosca, är så trångt att det knappt når ner något ljus. Ett annat, Llucs bäck, använde piraterna för att ta sig upp och plundra gårdarna inåt landet.",
+      "donde": "Där ravinen mynnar, till fots från hamnen i sa Calobra.",
+      "antes": "Stanna vid mynningen: vandringen genom ravinen är svår och farlig. Gå inte nära bäckfåran om det har regnat eller ska regna."
+    },
+    "buitres-sobre-el-agua": {
+      "titulo": "Gamar över vattnet",
+      "dato": "Cúber-dammen ligger på ungefär 750 meter, omgiven av öns högsta toppar. Har du tur flyger en grågam förbi, Europas största rovfågel.",
+      "historia": "Den mäter ungefär 250 centimeter mellan vingspetsarna och kan leva i fyrtio år. Här häckar den inte, men den kommer på besök. Dammen byggdes mellan 1970 och 1971 och ger vatten till Palma. Förut fanns här vete och får. Namnet Cúber är äldre än araberna.",
+      "donde": "Det offentligägda godset Cúber, vid ungefär kilometer 34 på väg Ma-10.",
+      "antes": "Där uppe är det kallare och blåsigare än på slätten. Ta med kikare."
+    },
+    "la-virgen-que-volvia-a-las-rocas": {
+      "titulo": "Madonnan som återvände till klipporna",
+      "dato": "En herde och en munk hittade en mörk Mariabild bland stenarna. De bar den till kyrkan, men den återvände till sin plats, så de byggde dess hus där.",
+      "historia": "Det säger Llucs legend. Bilden är 61 centimeter hög, från 1300- eller 1400-talet, och har alltid varit svart. Sedan 1531 sjunger gosskören Blauets för den. Bakom finns en stenlagd väg med rosenkransens mysterier och en botanisk trädgård med ungefär 200 arter från ön.",
+      "donde": "Santuari de Lluc. Mysteriernas väg går upp till Pujol på ungefär en halvtimme.",
+      "antes": "Vill du höra Blauets, kolla först dag och tid med klostret."
+    },
+    "columnas-bajo-el-pantano": {
+      "titulo": "Pelare under dammen",
+      "dato": "När vattnet i Gorg Blau sjunker sticker resterna av några helgedomar från 600-talet före Kristus upp. En av dem hade en mittpelare på 3,7 meter.",
+      "historia": "Det är Almallutx. Man grävde i all hast 1969 och 1970, innan dammen lade platsen under vatten. På Mallorca känner man inte till någon annan anläggning med så stora mittpelare, och ingen vet om de bara bar taket. Dammen ger vatten till ön.",
+      "donde": "Man tittar från vägen, på andra sidan dammen Gorg Blau.",
+      "antes": "Ta med kikare. Lämningarna ligger på privat mark, och när dammen är full syns de inte."
+    }
+  }
+}

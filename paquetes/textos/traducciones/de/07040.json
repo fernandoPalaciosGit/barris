@@ -1,0 +1,40 @@
+{
+  "huella": "a61ae81fbc8d",
+  "lema": "Die Stadt, die ihren römischen Namen zurückbekam",
+  "parrafos": [
+    "Die Römer gründeten die Stadt 123 v. Chr. und nannten sie Palma. 902 wurde sie zu Madina Mayurqa und ab 1229, mit Jaume I., zu Ciutat de Mallorca. Viele Mallorquiner nennen sie noch heute Ciutat, die Stadt.",
+    "Der alte Name kam nach 1715 zurück, als die Truppen Philipps V. die Stadt einnahmen.",
+    "Das Wappen teilen sich die Balken des Königs und eine Burg im Meer, hinter der eine Palme hervorschaut."
+  ],
+  "figuras": "Eine Burg im Meer mit ihrer Palme und die vier Balken",
+  "visitas": {
+    "el-dragon-era-un-cocodrilo": {
+      "titulo": "Der Drache war ein Krokodil",
+      "dato": "Man erzählt, im 17. Jahrhundert sei nachts ein Drache aus der Kanalisation von Palma gekommen und habe Kinder geraubt. Hauptmann Bartomeu Coch tötete ihn.",
+      "historia": "Das Tier gibt es: Es ist ein ausgestopftes Krokodil und steht im Diözesanmuseum neben der Kathedrale. Vielleicht kam es mit einem Schiff aus Afrika. Es heißt, Coch sei ihm auf dem Weg zu seiner Liebsten begegnet und habe ihr den Körper als Geschenk gebracht.",
+      "donde": "Museu Diocesà, hinter der Kathedrale.",
+      "antes": "Erfrage die Öffnungszeiten des Museums und ob der Drac de na Coca ausgestellt ist."
+    },
+    "el-castillo-redondo": {
+      "titulo": "Die runde Burg",
+      "dato": "Das Gefängnis von Bellver hieß l’Olla, der Topf. Es lag im Keller des großen Turms, den eine Brücke von der Burg trennt.",
+      "historia": "Die Burg wurde um 1300 als Haus für König Jaume II. begonnen. Sie ist rund, und ein Führer sagt, in Spanien gebe es keine zweite wie sie. Später war sie Gefängnis: Jovellanos verbrachte hier sechs Jahre, bis 1808. Auf der oberen Terrasse sind noch Zeichnungen und Schriftzüge der Gefangenen. Ringsum liegt ein Kiefernwald.",
+      "donde": "Castell de Bellver, mitten im Bosc de Bellver.",
+      "antes": "Der Wald ist frei zugänglich. Für die Burg braucht man eine Eintrittskarte."
+    },
+    "doce-columnas-de-segunda-mano": {
+      "titulo": "Zwölf Säulen aus zweiter Hand",
+      "dato": "Die Banys Àrabs sind Bäder aus dem muslimischen Palma, etwa tausend Jahre alt. Die Kuppel ruht auf zwölf Säulen, und keine zwei sind gleich.",
+      "historia": "Man glaubt, dass sie aus älteren Gebäuden stammen, vielleicht aus römischen. Das Licht fällt durch die runden Löcher der Kuppel. Draußen ist ein Garten, einst der Gemüsegarten des Hauses Can Fontirroig.",
+      "donde": "Banys Àrabs, in der Altstadt von Palma.",
+      "antes": "Der Eintritt ist kostenpflichtig. Prüfe die Öffnungszeiten."
+    },
+    "el-faro-que-cambio-de-sitio": {
+      "titulo": "Der Leuchtturm, der umzog",
+      "dato": "Der Leuchtturm von Portopí erscheint schon in einem Dokument von 1300, dem Testament von König Jaume II. Er ist einer der ältesten der Welt, die noch leuchten.",
+      "historia": "Früher stand er dort, wo heute die Burg Sant Carles ist. Die Kanonenschüsse der Burg zerbrachen sein Glas, und man verlegte ihn auf den Signalturm. Von dort meldeten Wächter mit Kugeln und Fahnen die ankommenden Schiffe. Das taten sie bis 1971.",
+      "donde": "Far de Portopí, im Hafen von Palma.",
+      "antes": "Er liegt im Hafengebiet: Erkundige dich vorher, wie man ihn besichtigt."
+    }
+  }
+}

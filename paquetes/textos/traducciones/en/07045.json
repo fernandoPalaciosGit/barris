@@ -1,0 +1,39 @@
+{
+  "huella": "ec69b3440da5",
+  "lema": "The pointed mountain",
+  "parrafos": [
+    "In 1248 the place appears in Latin, Podio Pungenti: pointed hill. Puigpunyent still says the same today. The mountain is the Galatzó.",
+    "Not everyone finds it so clear. Coromines noticed that for centuries it was written Purpunyent or Perpunxent, which no longer sounds like “puig”, hill.",
+    "The tree at the top came late to the coat of arms: in 1785 there was only a mountain. It may be a holm oak, for the charcoal burners, or an olive."
+  ],
+  "figuras": "A pointed hill with a tree at the top, on silver",
+  "visitas": {
+    "agua-para-harina-y-papel": {
+      "titulo": "Water for flour and paper",
+      "dato": "At Son Nét, water from the springs drove several flour mills and one paper mill.",
+      "historia": "There were more trades on the mountain. What remains are mule tracks, charcoal burners’ huts, lime kilns and snow houses.",
+      "donde": "Around Son Nét, beside Puigpunyent.",
+      "antes": "Son Nét is private: look at it from the road."
+    },
+    "el-altar-de-la-catedral": {
+      "titulo": "The cathedral’s altar",
+      "dato": "The high altar of Puigpunyent church was once in Palma cathedral.",
+      "historia": "The church was built between 1730 and 1757, in place of another from the 14th century. The village is younger than the church: the houses did not come together until the 19th century.",
+      "donde": "Church of Puigpunyent.",
+      "antes": "It may be closed outside Mass times."
+    },
+    "el-balcon-de-galilea": {
+      "titulo": "The balcony of Galilea",
+      "dato": "Galilea is a handful of houses high up, with the church looking out over an enormous landscape.",
+      "historia": "It is about three kilometres from Puigpunyent. Behind it is the Galatzó, 1,026 metres high.",
+      "donde": "Church of Galilea."
+    },
+    "sabado-o-domingo": {
+      "titulo": "Saturday or Sunday?",
+      "dato": "The market in Puigpunyent is small, and the guides do not agree on the day.",
+      "historia": "The Government’s list and the Serra’s website say Saturday. Another guide says Sunday.",
+      "donde": "Centre of Puigpunyent.",
+      "antes": "The market is in the morning. If it falls on a public holiday, check with the town hall."
+    }
+  }
+}

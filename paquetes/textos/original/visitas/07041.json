@@ -1,0 +1,144 @@
+[
+  {
+    "id": "el-monte-del-buen-ano",
+    "titulo": "El monte del buen año",
+    "dato": "Bonany significa «buen año». En 1609, la gente de Petra subió a pedir lluvia a la Virgen, llovió, y se quedó el nombre.",
+    "historia": "Otra leyenda dice que un pastor encontró la imagen en una cueva, donde la habían escondido los cristianos en época musulmana. La iglesia de ahora es de 1925, porque la barroca se derribó en 1919. Aquí dio Juníper Serra su último sermón en la isla antes de irse a América. Desde la terraza se ve casi todo el llano.",
+    "temas": [
+      "Leyendas y lugares con nombre",
+      "Naturaleza escondida"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Ermita de Bonany, a 313 metros, cerca de Petra.",
+    "lugar": [
+      39.5945,
+      3.0873
+    ],
+    "fuentes": [
+      [
+        "Santuari de Bonany, Illes Balears",
+        "https://www.illesbalears.travel/en/mallorca/sanctuary-la-mare-de-deu-de-bonany"
+      ],
+      [
+        "Ermita de Bonany, See Mallorca",
+        "https://seemallorca.com/sights/religious/ermita-de-bonany-petra"
+      ],
+      [
+        "Petra, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/petra"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "el-fraile-de-california",
+    "titulo": "El fraile de California",
+    "dato": "Juníper Serra, el fraile que fundó las misiones de California, nació en Petra. En el pueblo hay un museo sobre él.",
+    "historia": "No todas las guías coinciden en el año: una dice 1713 y otra 1714. El convento de Sant Bernadí es de 1607.",
+    "temas": [
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Convent de Sant Bernadí y calles de alrededor, en Petra.",
+    "lugar": [
+      39.6116,
+      3.1117
+    ],
+    "antes": "Confirma si el museo está abierto.",
+    "fuentes": [
+      [
+        "Petra, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/petra"
+      ],
+      [
+        "Petra, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/petra"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "cascaras-y-agua",
+    "titulo": "Cáscaras y agua",
+    "dato": "En julio, Petra celebra ses Clovelles, una fiesta con cáscaras de almendra y mucha agua.",
+    "historia": "Es por Santa Pràxedis, la patrona, que cae el 21 de julio.",
+    "temas": [
+      "Fiesta y tradición"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "meses": [
+      7
+    ],
+    "donde": "Centro de Petra.",
+    "lugar": [
+      39.6151,
+      3.1109
+    ],
+    "antes": "Ve con ropa vieja. Confirma el día con el ayuntamiento.",
+    "fuentes": [
+      [
+        "Petra, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/petra"
+      ],
+      [
+        "Petra, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/petra"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "miercoles-por-la-manana",
+    "titulo": "Miércoles por la mañana",
+    "dato": "Los miércoles hay mercado en Petra.",
+    "historia": "A pocos pasos está la iglesia gótica de Sant Pere, del siglo XVI.",
+    "temas": [
+      "Mercado y mesa",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "dias": [
+      3
+    ],
+    "donde": "Centro de Petra, cerca de la iglesia de Sant Pere.",
+    "lugar": [
+      39.6151,
+      3.1109
+    ],
+    "antes": "El mercado es de mañana. Si cae en festivo, confírmalo con el ayuntamiento.",
+    "fuentes": [
+      [
+        "Mercados de Mallorca 2027, Govern de les Illes Balears",
+        "https://www.caib.es/webgoib/documents/81190/4488494/1.+Mercats+Mallorca+2027_v1.pdf/b44812b3-b98d-6455-bf1c-6b7c066bd991?t=1797497143343"
+      ],
+      [
+        "Petra, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/petra"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  }
+]

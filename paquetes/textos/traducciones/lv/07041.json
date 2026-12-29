@@ -1,0 +1,39 @@
+{
+  "huella": "48488bcadd55",
+  "lema": "Akmens, kā svētais Pēteris",
+  "parrafos": [
+    "Petra ģerbonī uz sarkana fona ir svētā Pētera tiāra un sakrustotās atslēgas.",
+    "Ciema vārds nozīmē akmens, un no tā paša vārda nāk Pēteris. Ar divām atslēgām ģerbonis pasaka abas lietas.",
+    "Baznīcā ir 1588. gada kristāmtrauks ar svētā zīmēm uz visām astoņām malām."
+  ],
+  "figuras": "Svētā Pētera tiāra un atslēgas, uz sarkana",
+  "visitas": {
+    "el-monte-del-buen-ano": {
+      "titulo": "Labā gada kalns",
+      "dato": "Bonany nozīmē „labs gads”. 1609. gadā Petra ļaudis uzkāpa lūgt Dievmātei lietu, nolija, un vārds palika.",
+      "historia": "Cita leģenda vēsta, ka tēlu alā atrada gans; kristieši to tur bija paslēpuši musulmaņu laikā. Tagadējā baznīca ir no 1925. gada, jo baroka baznīcu nojauca 1919. gadā. Te Juníper Serra teica pēdējo sprediķi salā, pirms devās uz Ameriku. No terases redzams gandrīz viss līdzenums.",
+      "donde": "Ermita de Bonany, 313 metru augstumā, netālu no Petra."
+    },
+    "el-fraile-de-california": {
+      "titulo": "Kalifornijas mūks",
+      "dato": "Juníper Serra, mūks, kas nodibināja Kalifornijas misijas, dzimis ciemā Petra. Ciemā ir viņam veltīts muzejs.",
+      "historia": "Ne visi ceļveži ir vienisprātis par gadu: viens min 1713., cits 1714. gadu. Sant Bernadí klosteris ir no 1607. gada.",
+      "donde": "Convent de Sant Bernadí un apkārtējās ielas, Petra.",
+      "antes": "Noskaidro, vai muzejs ir atvērts."
+    },
+    "cascaras-y-agua": {
+      "titulo": "Čaumalas un ūdens",
+      "dato": "Jūlijā ciems Petra svin ses Clovelles, svētkus ar mandeļu čaumalām un daudz ūdens.",
+      "historia": "Tie ir Santa Pràxedis, aizbildnes, svētki, un viņas diena ir 21. jūlijs.",
+      "donde": "Petra centrs.",
+      "antes": "Velc vecas drēbes. Dienu noskaidro pašvaldībā."
+    },
+    "miercoles-por-la-manana": {
+      "titulo": "Trešdienas rīts",
+      "dato": "Trešdienās ciemā Petra ir tirgus.",
+      "historia": "Dažu soļu attālumā ir gotiskā Sant Pere baznīca, no 16. gadsimta.",
+      "donde": "Petra centrs, netālu no Sant Pere baznīcas.",
+      "antes": "Tirgus ir no rīta. Ja diena iekrīt svētkos, noskaidro pašvaldībā."
+    }
+  }
+}

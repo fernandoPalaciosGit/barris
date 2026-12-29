@@ -1,0 +1,53 @@
+import { CSPProvider } from '@base-ui/react/csp-provider'
+import { useState, useSyncExternalStore } from 'react'
+import { Buscador } from './buscador/Buscador.tsx'
+import { Cortafuegos } from './fallos/Cortafuegos.tsx'
+import { Selector } from './idiomas/Selector.tsx'
+import { Mapa } from './mapa/Mapa.tsx'
+import { MEDIO, Panel } from './panel/Panel.tsx'
+import { SinConexion } from './sin-conexion/SinConexion.tsx'
+
+const suscribir = (avisar: () => void) => {
+  window.addEventListener('resize', avisar)
+  return () => window.removeEventListener('resize', avisar)
+}
+
+/** Debe coincidir con .lateral en index.css. */
+const LATERAL = 420
+
+export function App() {
+  const ancho = useSyncExternalStore(suscribir, () => window.innerWidth)
+  const alto = useSyncExternalStore(suscribir, () => window.innerHeight)
+  const lateral = ancho >= 860
+  const [elegido, setElegido] = useState<string | null>(null)
+  const [latido, setLatido] = useState(0)
+  const zona = {
+    x0: elegido && lateral ? LATERAL : 0,
+    y0: 84,
+    x1: ancho,
+    y1: elegido && !lateral ? alto * (1 - MEDIO) : alto - 24,
+  }
+  return (
+    // La política de seguridad de la página no admite estilos incrustados.
+    <CSPProvider disableStyleElements>
+      <main>
+        <Mapa lienzo={{ ancho, alto }} zona={zona} elegido={elegido} latido={latido} onElegir={setElegido} />
+        <h1 className="solo-lectores">barris</h1>
+        {/* El mapa se vale sin ellos. */}
+        <Cortafuegos sitio="pantalla">
+          <Buscador oculto={elegido !== null} onElegir={setElegido} />
+        </Cortafuegos>
+        {/* El idioma va en la esquina: de cerca el avión se esconde y no debe dejar un hueco. */}
+        <div className="esquina">
+          <Cortafuegos sitio="sin-conexion">
+            <SinConexion oculto={elegido !== null} />
+          </Cortafuegos>
+          <Cortafuegos sitio="pantalla">
+            <Selector oculto={elegido !== null} />
+          </Cortafuegos>
+        </div>
+      </main>
+      <Panel id={elegido} lateral={lateral} onCerrar={() => setElegido(null)} onPueblo={setElegido} onLanzar={() => setLatido((n) => n + 1)} />
+    </CSPProvider>
+  )
+}

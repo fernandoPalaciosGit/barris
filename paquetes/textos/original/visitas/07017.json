@@ -1,0 +1,146 @@
+[
+  {
+    "id": "los-toros-que-se-fueron-a-madrid",
+    "titulo": "Los toros que se fueron a Madrid",
+    "dato": "En 1895, al rehacer una pared para ganar campo, aparecieron tres cabezas de toro de bronce. Pedían 3.500 pesetas y el Louvre las quería, pero las compró el Estado.",
+    "historia": "Estaban junto a un santuario de la cultura talayótica. Nadie sabe seguro si eran dioses, ni si se hicieron aquí o llegaron de fuera. Costitx lleva décadas pidiendo que vuelvan. En el sitio quedan seis columnas de piedra; la restauración de 1995 se discutió mucho, así que no te fíes del todo de lo que ves.",
+    "temas": [
+      "Raíces y linajes",
+      "Leyendas y lugares con nombre"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Santuari de Son Corró, kilómetro 2,8 de la carretera de Sencelles a Costitx. A unos 100 metros del asfalto.",
+    "lugar": [
+      39.6531,
+      2.9334
+    ],
+    "fuentes": [
+      [
+        "Son Corró, Wikiwand",
+        "https://wikiwand.com/ca/articles/Son_Corr%C3%B3"
+      ],
+      [
+        "Son Corró, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares-de-interes/temple-talaiotic-de-son-corro"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "la-virgen-de-los-ninos-del-coro",
+    "titulo": "La Virgen de los niños del coro",
+    "dato": "La leyenda dice que a la Mare de Déu de Costitx la encontraron unos niños del coro a finales del siglo XIV.",
+    "historia": "La imagen es antigua de verdad: los historiadores la sitúan en los primeros tiempos después de la conquista. La iglesia es sobre todo del siglo XVIII. Costitx dependió de Sencelles hasta 1858.",
+    "temas": [
+      "Leyendas y lugares con nombre",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Iglesia de la Mare de Déu de Costitx, en el centro.",
+    "lugar": [
+      39.6574,
+      2.9501
+    ],
+    "antes": "Fuera de misa puede estar cerrada.",
+    "fuentes": [
+      [
+        "Costitx, Accés Mallorca",
+        "https://accesmallorca.com/?p=6925"
+      ],
+      [
+        "Costitx, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/costitx"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "el-pueblo-en-flor",
+    "titulo": "El pueblo en flor",
+    "dato": "En primavera, los vecinos adornan con flores las calles, los portales y las plazas de Costitx.",
+    "historia": "Es la feria Costitx en Flor. La hacen entre vecinos, floristas y artistas, y también se habla de huerto y jardín. Suele caer entre finales de abril y mayo.",
+    "temas": [
+      "Fiesta y tradición",
+      "Naturaleza escondida"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "meses": [
+      5
+    ],
+    "donde": "Calles y plazas del centro de Costitx.",
+    "lugar": [
+      39.6574,
+      2.9501
+    ],
+    "antes": "La fecha cambia cada año. Confírmala con el Ajuntament de Costitx.",
+    "fuentes": [
+      [
+        "Costitx, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/costitx"
+      ],
+      [
+        "Costitx, Accés Mallorca",
+        "https://accesmallorca.com/?p=6925"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "sabado-junto-a-la-iglesia",
+    "titulo": "Sábado junto a la iglesia",
+    "dato": "Un mercado de pueblo pequeño: verdura, frutos secos, queso, flores y algo de artesanía.",
+    "historia": "Se monta los sábados por la mañana en la plaza de la iglesia. Alrededor, el paisaje es de almendros, y la almendra sigue siendo el cultivo principal.",
+    "temas": [
+      "Mercado y mesa"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "dias": [
+      6
+    ],
+    "donde": "Plaça del Jardí, junto a la iglesia.",
+    "lugar": [
+      39.6574,
+      2.9501
+    ],
+    "antes": "El mercado es de mañana. Si cae en festivo, confírmalo con el ayuntamiento.",
+    "fuentes": [
+      [
+        "Mercados de Mallorca 2027, Govern de les Illes Balears",
+        "https://www.caib.es/webgoib/documents/81190/4488494/1.+Mercats+Mallorca+2027_v1.pdf/b44812b3-b98d-6455-bf1c-6b7c066bd991?t=1797497143343"
+      ],
+      [
+        "Costitx, Accés Mallorca",
+        "https://accesmallorca.com/?p=6925"
+      ],
+      [
+        "Costitx, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/costitx"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  }
+]

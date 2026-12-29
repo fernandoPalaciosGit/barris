@@ -1,0 +1,40 @@
+{
+  "huella": "59df629e42b8",
+  "lema": "Un nom amb tres orígens",
+  "parrafos": [
+    "L’escut és una mà que sosté un cor: «mà» i «cor». El diccionari d’Alcover i Moll en diu, d’aquesta explicació, «fantàstica i absurda».",
+    "Els qui l’han cercada de bon de veres tampoc no es posen d’acord. Coromines pensa en una comunitat de monjos; Galmés de Fuentes, en una construcció damunt un turó, en àrab; Miquel Barceló, en un clan berber, els Mankur.",
+    "La vila la creà Jaume II el 1300, i és ciutat des del 1912."
+  ],
+  "figuras": "Una mà que sosté un cor",
+  "visitas": {
+    "la-torre-del-rey-y-las-perlas": {
+      "titulo": "La torre del rei i les perles",
+      "dato": "Del palau que tenien els reis de Mallorca a Manacor només en queda una torre. Acabà dins una fàbrica de perles.",
+      "historia": "El palau era de principis del segle XIV i servia per descansar de camí. El 1480 passà a mans privades. Les perles d’imitació arribaren cap al 1900, i el 1931 la fàbrica donava feina a un miler de persones, gairebé totes dones.",
+      "donde": "Torre del Palau, a la Plaça del Rector Rubí.",
+      "antes": "Es veu des de fora."
+    },
+    "una-basilica-en-medio-del-campo": {
+      "titulo": "Una basílica enmig del camp",
+      "dato": "Son Peretó fou una basílica cristiana abans que arribassin els musulmans. És d’entre els segles V i VII.",
+      "historia": "Tenia mosaics en terra. Són al museu d’història de Manacor, dins la Torre dels Enagistes, una casa fortificada del segle XIV.",
+      "donde": "Basílica de Son Peretó, quilòmetre 7,5 de la carretera de Manacor a Sant Llorenç.",
+      "antes": "Confirma amb el museu si el recinte està obert."
+    },
+    "cuatro-mil-anos-en-la-misma-finca": {
+      "titulo": "Quatre mil anys a la mateixa finca",
+      "dato": "A s’Hospitalet Vell hi ha cases amb forma de vaixell, una torre quadrada i un mur de pedres enormes. Cada una és d’una època.",
+      "historia": "Les cases, de fins a 16 metres, són de l’edat del bronze. El talaiot vingué després i encara conserva part de les lloses del sostre. El recinte té un mur d’uns 22 metres. Se seguí emprant fins a l’arribada dels romans.",
+      "donde": "S’Hospitalet Vell, devora la carretera de Cales de Mallorca.",
+      "antes": "Tanca la barrera en sortir, perquè hi ha animals. El terra és irregular."
+    },
+    "los-demonios-salen-a-la-calle": {
+      "titulo": "Els dimonis surten al carrer",
+      "dato": "El 16 de gener, a primera hora de l’horabaixa, els dimonis de Sant Antoni surten a ballar per Manacor mentre toquen les campanes.",
+      "historia": "Al vespre s’encenen els foguerons i es canten les completes a l’església. El 17 es beneeixen els animals a les Beneïdes i es balla el darrer ball. També hi ha festa a Porto Cristo i Son Macià.",
+      "donde": "Centre de Manacor, davant l’ajuntament i l’església.",
+      "antes": "Hi ha foc i molta gent. Confirma el programa amb l’Ajuntament de Manacor."
+    }
+  }
+}

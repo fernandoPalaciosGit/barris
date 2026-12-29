@@ -1,0 +1,39 @@
+{
+  "huella": "ef0edbade141",
+  "lema": "The first town",
+  "parrafos": [
+    "An old saying plays with the coat of arms: “Sineu, vila la primera, té la prima per bandera” (Sineu, the first town, has the “prima” for its flag). The “prima” is said to be a flat loaf, the round black piece that fills half the shield on gold. The other half is the four bars.",
+    "In 1789 Berard did not believe it and called the saying a vulgarity. To him it was only a black disc.",
+    "Nor does the idea hold that the name comes from a Roman Sinium. What is certain is that Sineu measured grain with a measure of its own, the barcella, which already bore this coat of arms."
+  ],
+  "figuras": "A black loaf on gold, and the four bars",
+  "visitas": {
+    "un-palacio-para-monjas": {
+      "titulo": "A palace for nuns",
+      "dato": "King Jaume II had a palace built in Sineu in 1309. By the 16th century it was almost in ruins, and in 1583 it was given to some nuns.",
+      "historia": "The Conceptionist nuns repaired it and made it bigger, and it still stands. Sineu mattered before that: in Islamic times it was the capital of one of the island’s twelve districts.",
+      "donde": "Convent of the Conceptionist nuns, in the centre of Sineu.",
+      "antes": "It is a convent: look at it from outside."
+    },
+    "el-mercado-con-animales": {
+      "titulo": "The market with animals",
+      "dato": "On Wednesdays, animals are still sold in Sineu. It is one of the markets with the longest history on the island.",
+      "historia": "A grain measure, a barcella, survives from 1334. For centuries only the markets of Palma and Inca were bigger. Today huge numbers of people come.",
+      "donde": "Squares and streets in the centre of Sineu.",
+      "antes": "Get there early. The market is in the morning. If it falls on a public holiday, check with the town hall."
+    },
+    "una-feria-con-mas-de-siete-siglos": {
+      "titulo": "A fair more than seven centuries old",
+      "dato": "King Sanç granted the fair of the first Sunday of May in 1318. They say it is the oldest in Mallorca.",
+      "historia": "The market grows, and there are dances, games, sport and farming shows.",
+      "donde": "Centre of Sineu.",
+      "antes": "Check the programme with the town hall."
+    },
+    "el-leon-de-la-plaza": {
+      "titulo": "The lion in the square",
+      "dato": "In front of the church of Sineu is the monument to Saint Mark, the patron. In this square, the peasants prayed for rain and good harvests.",
+      "historia": "The church was begun in 1505, because the one before had burned down. The tower is from 1565.",
+      "donde": "Square of the church of Santa Maria de Sineu."
+    }
+  }
+}

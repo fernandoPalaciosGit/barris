@@ -1,0 +1,39 @@
+{
+  "huella": "19b0abec737c",
+  "lema": "El promontori",
+  "parrafos": [
+    "Coromines explicava el nom pel llatí «montorium», una forma curta de «promontorium». Descriu bé el lloc: el poble està enfilat dalt d’un turó.",
+    "Abans que arribàs Jaume I, Mallorca estava dividida en districtes, i Montuïri era el cap d’un d’ells.",
+    "La primera església, de 1248, s’aixecà al Molinar, el barri més antic i el més alt. Al segle XIV se’n feu una de nova al centre."
+  ],
+  "figuras": "Una flor de lis vermella sobre un puig",
+  "visitas": {
+    "la-dama-gana-al-demonio": {
+      "titulo": "La dama guanya el dimoni",
+      "dato": "A l’agost, els cossiers ballen per Montuïri. Al ball hi ha una dama i un dimoni, i guanya ella.",
+      "historia": "És per Sant Bartomeu. En tenim notícia des del 1821, i són l’únic grup de l’illa que mai no ha deixat de ballar.",
+      "donde": "Carrers del centre de Montuïri.",
+      "antes": "Confirma els dies i les hores al programa de l’ajuntament."
+    },
+    "dos-mil-toneladas-en-una-torre": {
+      "titulo": "Dues mil tones en una torre",
+      "dato": "El talaiot major de Son Fornés fa 17 metres de banda a banda. És el més gros que es coneix a Mallorca.",
+      "historia": "Feren falta unes 2.000 tones de pedra. A dins hi ha encara els quatre blocs de la columna central. En una altra de les torres s’entrava per dalt, i es baixava per una escala de caragol. La Universitat Autònoma de Barcelona fa cinquanta anys que hi excava.",
+      "donde": "Son Fornés, a la carretera de Pina, als afores de Montuïri. El darrer tram és de terra."
+    },
+    "el-barrio-de-los-molinos": {
+      "titulo": "El barri dels molins",
+      "dato": "Es Molinar és la part més alta i més vella de Montuïri. Les torres dels molins de vent encara són dretes, i des d’allà es veu el pla.",
+      "historia": "La primera església del poble ja era en aquest barri el 1248.",
+      "donde": "Barri des Molinar, a Montuïri.",
+      "antes": "Els molins es miren des de fora."
+    },
+    "lunes-en-la-plaza": {
+      "titulo": "Dilluns a la plaça",
+      "dato": "Montuïri és dels pocs pobles amb mercat en dilluns. Es posa a la Plaça Major.",
+      "historia": "Al costat hi ha l’església de Sant Bartomeu. A dins hi ha un retaule de Mateu Llopis, del segle XVI.",
+      "donde": "Plaça Major de Montuïri.",
+      "antes": "El mercat és de matí. Si cau en festiu, confirma-ho amb l’ajuntament."
+    }
+  }
+}

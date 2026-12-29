@@ -1,0 +1,148 @@
+[
+  {
+    "id": "el-valle-que-se-quedo-vacio",
+    "titulo": "El valle que se quedó vacío",
+    "dato": "A principios del siglo XIV vivía gente en la vall de Coanegra. La peste de 1348 casi acabó con ella.",
+    "historia": "Quedan olivos, almendros y algarrobos junto al torrente, bosque de pinos y encinas, y saltos de agua cuando llueve. Un camino sigue hacia el valle de Orient.",
+    "temas": [
+      "Naturaleza escondida",
+      "Raíces y linajes"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Vall de Coanegra, al norte de Santa Maria.",
+    "lugar": [
+      39.6921,
+      2.7575
+    ],
+    "antes": "Prepara la ruta antes: la caminata completa es larga.",
+    "fuentes": [
+      [
+        "Santa Maria del Camí, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/santa-maria-del-cami"
+      ],
+      [
+        "Santa Maria del Camí, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/santa-maria-del-cami"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "el-vino-recien-hecho",
+    "titulo": "El vino recién hecho",
+    "dato": "El último sábado de noviembre, Santa Maria celebra la Festa del Vi Novell, la fiesta del vino nuevo.",
+    "historia": "Aquí se hace vino desde hace más de trescientos años. En 1891, la filoxera, una plaga, acabó con las viñas, y hubo que empezar otra vez. Hay más de diez bodegas.",
+    "temas": [
+      "Fiesta y tradición",
+      "Mercado y mesa"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "En pareja",
+      "A mi aire"
+    ],
+    "meses": [
+      11
+    ],
+    "dias": [
+      6
+    ],
+    "donde": "Centro de Santa Maria del Camí.",
+    "lugar": [
+      39.6511,
+      2.7735
+    ],
+    "antes": "Hay mucho que ver aunque no bebas. Confirma el programa con el ayuntamiento.",
+    "fuentes": [
+      [
+        "Santa Maria del Camí, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/santa-maria-del-cami"
+      ],
+      [
+        "Santa Maria del Camí, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/santa-maria-del-cami"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "el-convento-de-la-soledat",
+    "titulo": "El convento de la Soledat",
+    "dato": "Los frailes mínimos fundaron su convento en 1682. Lo diseñó Lluc Mesquida, que también hizo el ayuntamiento.",
+    "historia": "Aún se ven los escudos en los muros. Los dos edificios están en el centro, así que se pueden comparar en un paseo.",
+    "temas": [
+      "Raíces y linajes",
+      "Oficios y piedra"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Antic Convent dels Mínims, junto a la plaza dels Hostals.",
+    "lugar": [
+      39.6472,
+      2.7788
+    ],
+    "antes": "Por dentro puede estar cerrado.",
+    "fuentes": [
+      [
+        "Santa Maria del Camí, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/santa-maria-del-cami"
+      ],
+      [
+        "Santa Maria del Camí, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/santa-maria-del-cami"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "domingo-en-la-placa-nova",
+    "titulo": "Domingo en la Plaça Nova",
+    "dato": "El domingo hay mercado en Santa Maria, con una parte ecológica y otra de cosas de segunda mano.",
+    "historia": "Una guía dice que es en sábado, pero la lista del Govern dice domingo.",
+    "temas": [
+      "Mercado y mesa"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "dias": [
+      0
+    ],
+    "donde": "Plaça Nova de Santa Maria del Camí.",
+    "lugar": [
+      39.6472,
+      2.7788
+    ],
+    "antes": "El mercado es de mañana. Si cae en festivo, confírmalo con el ayuntamiento.",
+    "fuentes": [
+      [
+        "Mercados de Mallorca 2027, Govern de les Illes Balears",
+        "https://www.caib.es/webgoib/documents/81190/4488494/1.+Mercats+Mallorca+2027_v1.pdf/b44812b3-b98d-6455-bf1c-6b7c066bd991?t=1797497143343"
+      ],
+      [
+        "Santa Maria del Camí, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/santa-maria-del-cami"
+      ],
+      [
+        "Santa Maria del Camí, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/santa-maria-del-cami"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  }
+]

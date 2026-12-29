@@ -1,0 +1,30 @@
+{
+  "huella": "4b308eea722d",
+  "lema": "El poble de Bernat de Santa Eugènia",
+  "parrafos": [
+    "No és el poble d’una santa, sinó el d’un senyor. Bernat de Santa Eugènia fou el primer lloctinent del rei a l’illa després de la conquesta, i el 1232 rebé aquesta alqueria, que es deia Benibazari.",
+    "La torre de l’escut també és seva. En Bernat venia dels Torrella, de Torroella de Montgrí, i l’escut d’aquell poble és gairebé igual."
+  ],
+  "figuras": "Una torre de plata sobre les quatre barres",
+  "visitas": {
+    "mil-anos-de-agua": {
+      "titulo": "Mil anys d’aigua",
+      "dato": "S’Aljub és una cisterna d’època islàmica. Donà aigua al poble fins als anys cinquanta.",
+      "historia": "És d’entre els segles X i XIII. Al barri des Puget, molt a prop, queden tres molins dels segles XVIII i XIX, amb un mirador.",
+      "donde": "S’Aljub, a Santa Eugènia."
+    },
+    "la-ermita-del-buen-viaje": {
+      "titulo": "L’ermita del bon viatge",
+      "dato": "Al puig de Son Seguí, que és zona protegida, hi ha una ermita amb un nom de viatgers: la Mare de Déu de la Pau i del Bon Viatge.",
+      "historia": "Al costat hi ha un monument al Sagrat Cor des d’on es veu el pla.",
+      "donde": "Puig de Son Seguí, als afores de Santa Eugènia."
+    },
+    "sabado-tranquilo": {
+      "titulo": "Dissabte tranquil",
+      "dato": "El dissabte hi ha un mercat petit, de fruita, verdura i plantes.",
+      "historia": "Una guia dubta entre divendres i dissabte; la llista oficial del Govern diu dissabte. Devora l’església, mira quant es tardà a fer-la: del segle XVII al XX.",
+      "donde": "Centre de Santa Eugènia.",
+      "antes": "El mercat és de matí. Si cau en festiu, confirma-ho amb l’ajuntament."
+    }
+  }
+}

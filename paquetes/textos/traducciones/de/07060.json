@@ -1,0 +1,39 @@
+{
+  "huella": "ef0edbade141",
+  "lema": "Die erste Stadt",
+  "parrafos": [
+    "Ein alter Spruch spielt mit dem Wappen: „Sineu, vila la primera, té la prima per bandera“ (Sineu, die erste Stadt, hat die „prima“ als Fahne). Die „prima“ soll ein flaches Brot sein, das schwarze, runde Stück, das den halben Schild auf Gold füllt. Die andere Hälfte sind die vier Balken.",
+    "1789 glaubte Berard das nicht und nannte den Spruch vulgär. Für ihn war es nur eine schwarze Scheibe.",
+    "Auch dass der Name von einem römischen Sinium kommt, lässt sich nicht halten. Sicher ist, dass man in Sineu das Getreide mit einem eigenen Maß maß, der Barcella, die schon dieses Wappen trug."
+  ],
+  "figuras": "Ein schwarzes Brot auf Gold und die vier Balken",
+  "visitas": {
+    "un-palacio-para-monjas": {
+      "titulo": "Ein Palast für Nonnen",
+      "dato": "König Jaume II. ließ 1309 in Sineu einen Palast bauen. Im 16. Jahrhundert war er fast eine Ruine, und 1583 gab man ihn Nonnen.",
+      "historia": "Die Konzeptionistinnen richteten ihn her und erweiterten ihn, und er steht noch. Sineu war schon vorher wichtig: In islamischer Zeit war es Hauptort eines der zwölf Bezirke der Insel.",
+      "donde": "Kloster der Konzeptionistinnen, im Zentrum von Sineu.",
+      "antes": "Es ist ein Kloster: Man schaut es von außen an."
+    },
+    "el-mercado-con-animales": {
+      "titulo": "Der Markt mit Tieren",
+      "dato": "Mittwochs werden in Sineu noch Tiere verkauft. Es ist einer der Märkte mit der längsten Geschichte der Insel.",
+      "historia": "Ein Getreidemaß, eine Barcella, von 1334 ist erhalten. Jahrhundertelang waren nur die Märkte von Palma und Inca größer. Heute kommen sehr viele Menschen.",
+      "donde": "Plätze und Straßen im Zentrum von Sineu.",
+      "antes": "Komm früh. Der Markt ist vormittags. Fällt er auf einen Feiertag, frag im Rathaus nach."
+    },
+    "una-feria-con-mas-de-siete-siglos": {
+      "titulo": "Ein Jahrmarkt, über sieben Jahrhunderte alt",
+      "dato": "Den Jahrmarkt am ersten Sonntag im Mai bewilligte König Sanç 1318. Man sagt, er sei der älteste Mallorcas.",
+      "historia": "Der Markt wird größer, und es gibt Tänze, Spiele, Sport und landwirtschaftliche Schauen.",
+      "donde": "Zentrum von Sineu.",
+      "antes": "Erfrage das Programm im Rathaus."
+    },
+    "el-leon-de-la-plaza": {
+      "titulo": "Der Löwe auf dem Platz",
+      "dato": "Vor der Kirche von Sineu steht das Denkmal für den heiligen Markus, den Patron. Auf diesem Platz baten die Bauern um Regen und gute Ernten.",
+      "historia": "Die Kirche wurde 1505 begonnen, weil die vorige abgebrannt war. Der Turm ist von 1565.",
+      "donde": "Platz der Kirche Santa Maria de Sineu."
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "huella": "76cfc4693976",
+  "lema": "Der Wald, auf Arabisch",
+  "parrafos": [
+    "Algaida ist ein arabisches Wort und bedeutet Wald. Der Name beschreibt eine Landschaft: Wer einen Ort so nennt, hat Bäume vor sich.",
+    "Jaume II. gründete die Stadt 1300 auf einem alten islamischen Gehöft im Gebiet von Montuïri. Vor ihr gab es Castellitx, eine der ersten Pfarreien nach der Eroberung. Algaida löste sie erst im 15. Jahrhundert ab."
+  ],
+  "figuras": "Eine Burg mit drei Türmen und darüber die vier Balken zwischen zwei silbernen Löwen",
+  "visitas": {
+    "la-parroquia-que-se-quedo-en-el-campo": {
+      "titulo": "Die Pfarrkirche, die auf dem Feld blieb",
+      "dato": "Bevor Algaida eine Pfarrei hatte, gingen die Leute aus der ganzen Umgebung zur Messe in eine einsame Kirche zwischen Feldern: die Pau de Castellitx.",
+      "historia": "Schon eine Bulle von 1248 nennt sie. Anfang des 15. Jahrhunderts zog die Pfarrei ins Dorf, und die Kirche blieb, wo sie war. Ihre Madonna aus bemaltem Holz ist von 1430. Am Dienstag nach Ostern feiert man dort noch immer den Pancaritat, die Osterwallfahrt mit Picknick. Der Name Castellitx ist älter als die Katalanen: Joan Coromines leitet ihn vom lateinischen „castellis“ ab, kleine Burgen.",
+      "donde": "Vom Friedhof in Algaida auf dem Weg sa Drecera de la Pau. Hin und zurück etwa 8 km, fast eben.",
+      "antes": "Am Weg gibt es Ketten und Hinweise auf Privatbesitz: Verlass ihn nicht. Für die Kirche sind keine Öffnungszeiten bekannt, frag bei der Pfarrei nach."
+    },
+    "la-escuela-de-la-montana": {
+      "titulo": "Die Schule auf dem Berg",
+      "dato": "Oben auf dem Randa gab es jahrhundertelang eine Lateinschule mit mehr als hundert Schülern pro Jahr.",
+      "historia": "Ramon Llull zog sich um 1274 auf diesen Berg zurück. 1449 gründete einer seiner Anhänger hier die erste Schule, und ab 1501 gab es eine weitere, die bis ins 19. Jahrhundert bestand. Das Klassenzimmer ist erhalten, mit Büchern und Gegenständen des Klosters. Am Eingangsportal von 1682 steht ein Satz aus Llulls Blanquerna, und unter dem Platz liegen Zisternen aus dem 16. Jahrhundert.",
+      "donde": "Santuari de Cura, auf dem Gipfel des Puig de Randa. Mit dem Auto erreichbar; das letzte Stück sind etwa 5 km bergauf.",
+      "antes": "Klassenzimmer und Museum haben eigene Zeiten. Frag beim Kloster nach."
+    },
+    "vidrio-a-mas-de-mil-grados": {
+      "titulo": "Glas bei über tausend Grad",
+      "dato": "Bei Gordiola wird Glas noch immer mit dem Mund geblasen, vor den Augen der Besucher. Das Gebäude ahmt eine Burg nach.",
+      "historia": "Der Ursprung liegt im Jahr 1719, als Blas Rigal um Erlaubnis bat, in Palma einen Ofen aufzustellen. Bezahlt hat ihn der Kaufmann Gabriel Gordiola, der das Geschäft 1740 übernahm. Die Werkstatt war mehr als zwei Jahrhunderte in der Stadt und zog 1973 nach Algaida. Das Blau kommt vom Kobalt und das Grün vom Kupfer.",
+      "donde": "An der Straße von Palma nach Manacor, kurz vor Algaida. Am Eingang gibt es Parkplätze.",
+      "antes": "Frag bei der Werkstatt, um welche Zeit die Öfen in Betrieb sind."
+    },
+    "viernes-en-la-plaza": {
+      "titulo": "Freitag auf dem Platz",
+      "dato": "Ein Dorf, das auf Arabisch Wald heißt, hat freitags Markt, auf einem Platz, der den Rest der Woche ruhig ist.",
+      "historia": "Es gibt Obst und Gemüse, Käse, Wurst, Nüsse und Trockenfrüchte, in manchen Wochen auch Kleidung, Pflanzen und Kunsthandwerk. Gleich daneben steht die Kirche Sant Pere i Sant Pau, die die Pfarrei von Castellitx erbte.",
+      "donde": "Plaça Major und nahe Straßen.",
+      "antes": "Der Markt ist vormittags. Fällt er auf einen Feiertag, frag im Rathaus nach."
+    }
+  }
+}

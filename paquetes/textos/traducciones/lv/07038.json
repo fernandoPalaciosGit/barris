@@ -1,0 +1,39 @@
+{
+  "huella": "19b0abec737c",
+  "lema": "Paugurs",
+  "parrafos": [
+    "Coromines vārdu skaidroja ar latīņu „montorium”, īsāku „promontorium” formu. Tas labi apraksta vietu: ciems ir uzkāpis pakalnā.",
+    "Pirms Jaume I ierašanās Maljorka bija sadalīta apgabalos, un Montuïri bija viena apgabala centrs.",
+    "Pirmo baznīcu, 1248. gadā, uzcēla Molinar, senākajā un augstākajā daļā. 14. gadsimtā centrā uzcēla jaunu."
+  ],
+  "figuras": "Sarkana lilija uz kalna",
+  "visitas": {
+    "la-dama-gana-al-demonio": {
+      "titulo": "Dāma uzvar velnu",
+      "dato": "Augustā pa Montuïri dejo cossiers. Dejā ir dāma un velns, un uzvar viņa.",
+      "historia": "Tas ir Sant Bartomeu svētkos. Ziņas par viņiem ir kopš 1821. gada, un tā ir vienīgā grupa salā, kas nekad nav pārstājusi dejot.",
+      "donde": "Montuïri centra ielas.",
+      "antes": "Dienas un laikus skaties pašvaldības programmā."
+    },
+    "dos-mil-toneladas-en-una-torre": {
+      "titulo": "Divi tūkstoši tonnu vienā tornī",
+      "dato": "Lielākais Son Fornés talajots ir 17 metrus plats. Tas ir lielākais, kāds zināms Maljorkā.",
+      "historia": "Vajadzēja ap 2000 tonnu akmens. Iekšā vēl ir četri centrālās kolonnas bluķi. Citā no torņiem iegāja no augšas un lejā kāpa pa vītņu kāpnēm. Universitat Autònoma de Barcelona te rok jau piecdesmit gadu.",
+      "donde": "Son Fornés, pie ceļa uz Pina, Montuïri nomalē. Pēdējais posms ir zemes ceļš."
+    },
+    "el-barrio-de-los-molinos": {
+      "titulo": "Dzirnavu rajons",
+      "dato": "Es Molinar ir augstākā un vecākā Montuïri daļa. Vējdzirnavu torņi joprojām stāv, un no turienes redzams līdzenums.",
+      "historia": "Ciema pirmā baznīca šajā rajonā bija jau 1248. gadā.",
+      "donde": "Es Molinar rajons, Montuïri.",
+      "antes": "Dzirnavas aplūko no ārpuses."
+    },
+    "lunes-en-la-plaza": {
+      "titulo": "Pirmdiena laukumā",
+      "dato": "Montuïri ir viens no nedaudzajiem ciemiem ar tirgu pirmdienās. To iekārto Plaça Major.",
+      "historia": "Blakus ir Sant Bartomeu baznīca. Iekšā ir 16. gadsimta altārglezna, ko veidoja Mateu Llopis.",
+      "donde": "Plaça Major, Montuïri.",
+      "antes": "Tirgus ir no rīta. Ja diena iekrīt svētkos, noskaidro pašvaldībā."
+    }
+  }
+}

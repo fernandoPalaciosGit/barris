@@ -1,0 +1,44 @@
+{
+  "huella": "a71285e8db58",
+  "lema": "L’hereva de Pollentia",
+  "parrafos": [
+    "Pollentia era la ciutat romana, i era on avui hi ha Alcúdia. El nom sobrevisqué a la ciutat: passà a tota la comarca i, després de la conquesta catalana, quedà en aquest poble.",
+    "La parròquia és de 1236, i poc després la tingueren els templers.",
+    "El 1550 hi desembarcà el corsari Dragut. El poble ho recorda cada 2 d’agost amb els Moros i Cristians."
+  ],
+  "figuras": "Tres arbres, un estel i un gall, amb orla blava",
+  "visitas": {
+    "365-escalones": {
+      "titulo": "365 escalons",
+      "dato": "L’escala del Calvari té 365 escalons, un per cada dia de l’any.",
+      "historia": "Abans el puig es deia Puig del Temple. Era dels templers, que comandaren a Pollença des del 1240 fins a principis del segle XIV.",
+      "donde": "El Calvari, des del centre de Pollença."
+    },
+    "un-monasterio-en-la-cumbre": {
+      "titulo": "Un monestir al cim",
+      "dato": "Dalt del Puig de Maria, a 333 metres, hi hagué un monestir al segle XV. S’hi puja a peu des de Pollença.",
+      "historia": "És un dels dos puigs del poble; l’altre és el Calvari.",
+      "donde": "Puig de Maria, al sud de Pollença."
+    },
+    "donde-acaba-la-sierra": {
+      "titulo": "On acaba la serra",
+      "dato": "A Formentor, la Serra de Tramuntana es fica dins la mar amb penya-segats enormes.",
+      "historia": "L’hotel s’obrí el 1928. Hi passaren Churchill, Audrey Hepburn i Grace Kelly, i també s’hi reunien escriptors. Molt a prop, a Pollença, nasqué el poeta Miquel Costa i Llobera.",
+      "donde": "Península de Formentor. La carretera acaba al far.",
+      "antes": "Confirma abans si la carretera està oberta als cotxes."
+    },
+    "un-puente-con-dudas": {
+      "titulo": "Un pont amb dubtes",
+      "dato": "En diuen Pont Romà, però ningú no està segur de la seva data.",
+      "historia": "Els romans sí que foren a prop: a la vall de Bóquer hi ha restes d’una ciutat anomenada Bocchorum.",
+      "donde": "Pont Romà, al nord del centre de Pollença."
+    },
+    "domingo-de-mercado": {
+      "titulo": "Diumenge de mercat",
+      "dato": "El diumenge, la Plaça Major de Pollença s’omple de parades.",
+      "historia": "Els artistes començaren a venir a Pollença a principis del segle XX, pel paisatge.",
+      "donde": "Plaça Major de Pollença.",
+      "antes": "El mercat és de matí. Si cau en festiu, confirma-ho amb l’ajuntament."
+    }
+  }
+}

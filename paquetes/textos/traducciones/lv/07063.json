@@ -1,0 +1,45 @@
+{
+  "huella": "a50263341683",
+  "lema": "Ieleja ar neatminētu vārdu",
+  "parrafos": [
+    "Zaļajiem kalniem ģerbonī ir vārdi: na Fàtima un sa Bombarda. Starp tiem ir „vall”, ieleja, ar ko sākas Valldemossa.",
+    "Otrā puse ir grūtāka. Teika vēsta, ka tas ir Muça, musulmaņu kungs, kuram piederēja pils, kas vēlāk kļuva par Maljorkas karaļu pili. Guillem Rosselló Bordoy tam netic un saista to ar islāma laika apgabalu Bunyula-Musu."
+  ],
+  "figuras": "Ieleja starp diviem kalniem, uz četrām svītrām",
+  "visitas": {
+    "antes-de-chopin-hubo-un-rey": {
+      "titulo": "Pirms Šopēna bija karalis",
+      "dato": "La Cartoixa vispirms bija Maljorkas karaļu pils. 1399. gadā karalis Martí to atdeva mūkiem.",
+      "historia": "Kartūzieši te palika līdz 1835. gadam. Trīs gadus vēlāk Šopēns un Žorža Sanda vienā no cellēm pavadīja ziemu.",
+      "donde": "Cartoixa de Valldemossa.",
+      "antes": "Ieeja ir par maksu. Noskaidro darba laiku."
+    },
+    "una-escuela-de-lenguas": {
+      "titulo": "Valodu skola",
+      "dato": "Ramon Llull lūdza karali uzcelt Miramar, lai mācītu valodas. Tās vajadzēja, lai sludinātu tiem, kas nebija kristieši.",
+      "historia": "Gadsimtiem vēlāk, 1872. gadā, te apmetās erchercogs Lluís Salvador. Tagad tas ir muzejs ar dārzu, no kura paveras skats uz krastu.",
+      "donde": "Miramar, pie ceļa no Valldemossa uz Deià.",
+      "antes": "Ieeja ir par maksu. Noskaidro darba laiku."
+    },
+    "la-santa-del-pueblo": {
+      "titulo": "Ciema svētā",
+      "dato": "Santa Catalina Tomàs dzimusi Valldemossa 16. gadsimtā. Saka, ka viņa runājusi ar velnu.",
+      "historia": "Māja, kur viņa, domājams, dzimusi, kopš 1792. gada ir kapela. Jūlija beigās ciems rīko la Beata svētkus ar procesiju, mūziku un dejām.",
+      "donde": "Santa Catalina Tomàs dzimtā māja, netālu no baznīcas.",
+      "antes": "Tā ir maza kapela: ieej klusumā."
+    },
+    "bajar-al-mar": {
+      "titulo": "Lejā pie jūras",
+      "dato": "Port de Valldemossa ir dažas mājas un akmeņains līcis, gandrīz trīs kilometrus no ciema.",
+      "historia": "Te ir mierīgi, un Valldemossa redzama no otras puses: ciems ir kalnos, bet sniedzas līdz jūrai.",
+      "donde": "Port de Valldemossa."
+    },
+    "domingo-temprano": {
+      "titulo": "Agra svētdiena",
+      "dato": "Svētdien Valldemossa ir tirgus netālu no ceļa: augļi, dārzeņi, salas ēdieni un amatniecība.",
+      "historia": "Nāc agri un auto atstāj mazliet tālāk. Ielas ir stāvas, ar akmens mājām un ziediem balkonos.",
+      "donde": "Valldemossa centrs, netālu no ceļa.",
+      "antes": "Tirgus ir no rīta. Ja diena iekrīt svētkos, noskaidro pašvaldībā."
+    }
+  }
+}

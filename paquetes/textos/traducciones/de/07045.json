@@ -1,0 +1,39 @@
+{
+  "huella": "ec69b3440da5",
+  "lema": "Der spitze Berg",
+  "parrafos": [
+    "1248 steht der Ort auf Latein geschrieben, Podio Pungenti: spitzer Berg. Puigpunyent sagt heute noch dasselbe. Der Berg ist der Galatzó.",
+    "Nicht allen ist das so klar. Coromines fiel auf, dass man jahrhundertelang Purpunyent oder Perpunxent schrieb, was nicht mehr nach „puig“ klingt, Berg.",
+    "Der Baum auf dem Gipfel kam spät ins Wappen: 1785 gab es nur einen Berg. Er könnte eine Steineiche sein, wegen der Köhler, oder ein Ölbaum."
+  ],
+  "figuras": "Ein spitzer Berg mit einem Baum auf dem Gipfel, auf Silber",
+  "visitas": {
+    "agua-para-harina-y-papel": {
+      "titulo": "Wasser für Mehl und Papier",
+      "dato": "Bei Son Nét trieb das Wasser der Quellen mehrere Getreidemühlen und eine Papiermühle an.",
+      "historia": "Am Berg gab es noch mehr Handwerke. Geblieben sind Maultierwege, Köhlerhütten, Kalköfen und Schneehäuser.",
+      "donde": "Umgebung von Son Nét, bei Puigpunyent.",
+      "antes": "Son Nét ist privat: Man schaut vom Weg aus."
+    },
+    "el-altar-de-la-catedral": {
+      "titulo": "Der Altar der Kathedrale",
+      "dato": "Der Hochaltar der Kirche von Puigpunyent stand früher in der Kathedrale von Palma.",
+      "historia": "Die Kirche entstand zwischen 1730 und 1757 anstelle einer anderen aus dem 14. Jahrhundert. Das Dorf ist jünger als sie: Die Häuser rückten erst im 19. Jahrhundert zusammen.",
+      "donde": "Kirche von Puigpunyent.",
+      "antes": "Außerhalb der Messe kann sie geschlossen sein."
+    },
+    "el-balcon-de-galilea": {
+      "titulo": "Der Balkon von Galilea",
+      "dato": "Galilea ist eine Handvoll Häuser hoch oben, mit der Kirche über einer riesigen Landschaft.",
+      "historia": "Es liegt etwa drei Kilometer von Puigpunyent. Dahinter erhebt sich der Galatzó mit 1.026 Metern.",
+      "donde": "Kirche von Galilea."
+    },
+    "sabado-o-domingo": {
+      "titulo": "Samstag oder Sonntag?",
+      "dato": "Der Markt von Puigpunyent ist klein, und beim Tag sind sich die Führer nicht einig.",
+      "historia": "Die Liste der Balearenregierung und die Website der Serra sagen Samstag. Ein anderer Führer sagt Sonntag.",
+      "donde": "Zentrum von Puigpunyent.",
+      "antes": "Der Markt ist vormittags. Fällt er auf einen Feiertag, frag im Rathaus nach."
+    }
+  }
+}

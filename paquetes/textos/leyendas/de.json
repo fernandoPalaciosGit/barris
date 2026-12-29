@@ -1,0 +1,43 @@
+{
+  "leyendas": {
+    "vapor": {
+      "titulo": "Die anderen Passagiere",
+      "texto": "Im Februar 1839 verließen Chopin und George Sand die Insel auf dem Dampfer „El Mallorquín“, der mit Schweinen beladen war. Sie schrieb, man habe „jene Herren“ besser behandelt als die Passagiere."
+    },
+    "capa": {
+      "titulo": "Der Mantel, der noch immer segelt",
+      "texto": "Im Streit mit dem König und ohne Schiff, das ihn von Mallorca fortbrachte, warf der heilige Raimund von Penyafort seinen Mantel aufs Wasser, stellte seinen Stab als Mast auf und erreichte Barcelona in einem halben Tag. Der Mantel, so erzählt man, kehrte allein aufs Meer zurück und segelt noch heute."
+    },
+    "avion": {
+      "titulo": "Ein zu herzlicher Empfang",
+      "texto": "Am 2. Juli 1916 gelang Salvador Hedilla der erste Flug von Barcelona nach Palma. Auf dem Platz von Can Pere Antoni warteten so viele Menschen, dass er dort nicht zu landen wagte. Er flog weiter und setzte auf einem Feld in Son Sunyer auf."
+    },
+    "invisible": {
+      "titulo": "Die Insel, die nur ein Schatten ist",
+      "texto": "Auf halbem Weg nach Mallorca soll eine unsichtbare Insel liegen. Man sieht sie nur aus nächster Nähe, wenn die Sonne hoch steht, und findet sie an ihrem Schatten. Dort vergruben die Piraten ihre Schätze."
+    },
+    "hondero": {
+      "titulo": "Brot nur für Treffer",
+      "texto": "Strabon berichtet, dass die Kinder auf diesen Inseln ihr Brot erst bekamen, wenn sie es mit der Schleuder getroffen hatten. Als Rom kam, um die Inseln zu erobern, ließ Metellus zum Schutz vor den Steinen Häute über die Decks spannen."
+    },
+    "rosa": {
+      "titulo": "Die Rose des Cresques",
+      "texto": "Cresques Abraham baute in Palma Kompasse. Mit seinem Sohn Jafudà zeichnete er den Katalanischen Atlas von 1375, eine der großen Karten des Mittelalters. Dir hat die Rose {viento} gezeigt."
+    },
+    "dragon": {
+      "titulo": "Der Drache von sa Dragonera",
+      "texto": "Die einen sagen, die Insel heiße so wegen ihrer Umrisse, die an einen im Meer liegenden Drachen erinnern. Die anderen sagen, wegen der Eidechsen, die dort in großer Zahl leben."
+    }
+  },
+  "vientos": [
+    "die Tramuntana, den Nordwind,",
+    "den Gregal, den Nordostwind,",
+    "den Llevant, den Ostwind,",
+    "den Xaloc, den Südostwind,",
+    "den Migjorn, den Südwind,",
+    "den Llebeig, den Südwestwind,",
+    "den Ponent, den Westwind,",
+    "den Mestral, den Nordwestwind,"
+  ],
+  "roqueta": "Der kleine Fels: So nennen die Mallorquiner ihre Insel. „Es gibt nichts wie sie“, sagen sie, wenn sie heimkehren."
+}

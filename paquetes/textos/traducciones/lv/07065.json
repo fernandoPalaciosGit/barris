@@ -1,0 +1,39 @@
+{
+  "huella": "fbc14ae87ad8",
+  "lema": "Pilsētiņa bez nodokļiem",
+  "parrafos": [
+    "Pau Sureda ap 1620. gadu sadalīja savu muižu Son Pere Jaume un solīja, ka tiem, kas ieradīsies, nebūs jāmaksā nodokļi un nebūs jādien karadienestā. Tāda ir villa franca, brīvā pilsētiņa. 1685. gadā te jau bija ap astoņdesmit māju.",
+    "Bonany pielika 1916. gadā, un Gaspar Valero to uzskata par kļūdu, jo Bonany svētnīca ir Petra.",
+    "Tornis, kas redzams ģerboņa vārtos, ir aizbildnes svētās Barbaras tornis."
+  ],
+  "figuras": "Sudraba mūris ar atvērtiem vārtiem, uz zila",
+  "visitas": {
+    "un-pueblo-hecho-aposta": {
+      "titulo": "Ciems, kas tapa ar nolūku",
+      "dato": "Vilafranca neauga pamazām. 1620. gadā zemes īpašnieks Pau Sureda to nodibināja saviem strādniekiem un nodokļus no viņiem neņēma. Tāpēc arī vārds: brīvā pilsētiņa.",
+      "historia": "Bonany pievienoja 1916. gadā, lai to nejauktu ar citām Vilafranca. Pie baznīcas pievērs uzmanību Kristus figūrai virs kupola.",
+      "donde": "Santa Bàrbara baznīca, Vilafranca."
+    },
+    "la-feria-del-melon": {
+      "titulo": "Meloņu gadatirgus",
+      "dato": "Septembrī Vilafranca rīko meloņu gadatirgu. Tās te audzē visvairāk.",
+      "historia": "Ir meloņu konkursi un pat melno cūku izsole. Agrāk sēja galvenokārt labību; melones nāca vēlāk.",
+      "donde": "Vilafranca centrs.",
+      "antes": "Datumu noskaidro pašvaldībā."
+    },
+    "demonios-en-julio": {
+      "titulo": "Velni jūlijā",
+      "dato": "Jūlija pēdējā nedēļā ir la Beata, Santa Catalina Tomàs, svētki. Velni iziet dejot ielās.",
+      "historia": "Ir arī koncerti, teātris un kopīgas ciema vakariņas.",
+      "donde": "Vilafranca centrs.",
+      "antes": "Programmu noskaidro pašvaldībā."
+    },
+    "miercoles-de-melones": {
+      "titulo": "Meloņu trešdiena",
+      "dato": "Trešdien Vilafranca laukumā ir tirgus. Vasarā melones ir tepat augušas.",
+      "historia": "Ir arī apgleznota keramika, izšuvumi, augi un apģērbs.",
+      "donde": "Plaça Major, Vilafranca.",
+      "antes": "Tirgus ir no rīta. Ja diena iekrīt svētkos, noskaidro pašvaldībā."
+    }
+  }
+}

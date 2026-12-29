@@ -1,0 +1,33 @@
+{
+  "huella": "94fc305a6bbc",
+  "lema": "It was once called Huialfàs",
+  "parrafos": [
+    "Sa Pobla had another name, Huialfàs. What it meant, nobody has worked out.",
+    "The coat of arms bears a gold griffin on red. A study of 1953 read it like this: vigilance, because griffins guard gold mines; wealth and courage.",
+    "A curate wrote in 1918 that it was more than two thousand years old. The one you can touch is from 1596: it is on the doorway of the bell tower."
+  ],
+  "figuras": "A gold griffin on red",
+  "visitas": {
+    "de-la-rueda-al-viento": {
+      "titulo": "From the wheel to the wind",
+      "dato": "The fields of the Marjal in sa Pobla were watered by some two thousand waterwheels. By 1916 there were already 340 windmills in their place.",
+      "historia": "In 1722, part of the Marjal was divided into 442 plots. From 1927 on, its potatoes were sold in England. In early June there is a night fair devoted to the potato.",
+      "donde": "Lanes of the Marjal, between sa Pobla and s’Albufera.",
+      "antes": "The fields are private: keep to the lanes."
+    },
+    "el-pueblo-de-antes-del-pueblo": {
+      "titulo": "The village before the village",
+      "dato": "Sa Pobla began at Crestatx. What remains is an oratory said to be one of the oldest Christian places on the island.",
+      "historia": "The first was from the 13th century, and the sacristy keeps something of it. The present one was begun in 1820. On the Tuesday after Easter, people walk here from the town and eat in the open air.",
+      "donde": "Oratori de Crestatx, about four kilometres from sa Pobla.",
+      "antes": "The inside may be closed."
+    },
+    "una-torre-mas-vieja-que-su-iglesia": {
+      "titulo": "A tower older than its church",
+      "dato": "The church tower of sa Pobla is from 1595. The church beside it was begun a century later, in 1697.",
+      "historia": "There is a market on Sunday, according to the Government’s list. Another guide says Saturday.",
+      "donde": "Plaça Major in sa Pobla.",
+      "antes": "The market is in the morning. If it falls on a public holiday, check with the town hall."
+    }
+  }
+}

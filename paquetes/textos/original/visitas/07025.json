@@ -1,0 +1,108 @@
+[
+  {
+    "id": "tejas-contra-los-malos-espiritus",
+    "titulo": "Tejas contra los malos espíritus",
+    "dato": "Mira hacia arriba: bajo los aleros hay tejas pintadas. Se dice que servían para espantar a los malos espíritus.",
+    "historia": "La costumbre viene del siglo XVI. En Can Xoroi, que fue almazara, han reunido una colección de tejas de casas del pueblo, y allí sigue la prensa de aceite que se usó hasta mediados del siglo XX.",
+    "temas": [
+      "Leyendas y lugares con nombre",
+      "Oficios y piedra"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Can Xoroi y las calles de alrededor, en el centro.",
+    "lugar": [
+      39.7827,
+      2.742
+    ],
+    "antes": "Las calles tienen escalones y adoquines. Confirma si Can Xoroi está abierto.",
+    "fuentes": [
+      [
+        "Fornalutx, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/fornalutx/"
+      ],
+      [
+        "Rincones de Fornalutx, Los Pueblos más Bonitos de España",
+        "https://lospueblosmasbonitosdeespana.org/pueblos/fornalutx/experiencias/rincones-de-fornalutx-un-paseo-por-la-mallorca-mas-autentica?lang=en"
+      ],
+      [
+        "Fornalutx, MallorcaWeb",
+        "https://mallorcaweb.com/reports/villages/fornalutx"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "el-ayuntamiento-tiene-una-torre",
+    "titulo": "El ayuntamiento tiene una torre",
+    "dato": "La torre del ayuntamiento es del siglo XVII y no era un adorno: protegía al pueblo de los piratas.",
+    "historia": "A dos pasos está la iglesia, acabada en 1639. Tiene un reloj de sol en la fachada. Antes que pueblo, Fornalutx fue una alquería islámica. Desde las calles altas se ven los bancales de naranjos y olivos.",
+    "temas": [
+      "Raíces y linajes",
+      "Oficios y piedra"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Ajuntament e iglesia de Fornalutx.",
+    "lugar": [
+      39.7825,
+      2.7418
+    ],
+    "fuentes": [
+      [
+        "Rincones de Fornalutx, Los Pueblos más Bonitos de España",
+        "https://lospueblosmasbonitosdeespana.org/pueblos/fornalutx/experiencias/rincones-de-fornalutx-un-paseo-por-la-mallorca-mas-autentica?lang=en"
+      ],
+      [
+        "Fornalutx, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/fornalutx"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "la-bajada-del-buey",
+    "titulo": "La bajada del buey",
+    "dato": "A principios de septiembre, las fiestas de Fornalutx giran alrededor de un buey que baja al pueblo.",
+    "historia": "Es la Davallada del Bou. Antes el animal acababa sacrificado, y la tradición se fue perdiendo en el siglo XX. Una guía dice que se recuperó en 2017, sin hacerle daño, pero otra ya hablaba en 2004 de una costumbre recuperada. La fiesta de la patrona es el 8 de septiembre.",
+    "temas": [
+      "Fiesta y tradición"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "En pareja",
+      "A mi aire"
+    ],
+    "meses": [
+      9
+    ],
+    "donde": "Calles del centro de Fornalutx.",
+    "lugar": [
+      39.7826,
+      2.7408
+    ],
+    "antes": "El programa cambia cada año. Confírmalo con el ayuntamiento.",
+    "fuentes": [
+      [
+        "Fornalutx, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/fornalutx/"
+      ],
+      [
+        "Fornalutx, MallorcaWeb",
+        "https://mallorcaweb.com/reports/villages/fornalutx"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  }
+]

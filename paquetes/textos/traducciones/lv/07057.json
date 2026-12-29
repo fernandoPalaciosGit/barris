@@ -1,0 +1,45 @@
+{
+  "huella": "56097654031a",
+  "lema": "Varbūt svētā Agnese",
+  "parrafos": [
+    "Coromines vārdu atstāja neatrisinātu, ar pagaidu priekšlikumu: „Sancta Agnes”, svētā Agnese. Tā būtu atmiņa par kristiešiem, kas dzīvoja salā pirms iekarošanas.",
+    "Tā bija islāma laika sēta, un Jaume II to par pilsētiņu padarīja 1300. gadā. Gadsimtiem ilgi jūra atnesa korsārus, un ciems noslēdzās aiz mūra, ko pabeidza 1571. gadā. Vieni vārti vēl stāv, Porta Murada.",
+    "No šejienes daudzi aizbrauca uz Alžīriju, Argentīnu un Kubu."
+  ],
+  "figuras": "Jērs uz grāmatas ar septiņiem zīmogiem un četras svītras",
+  "visitas": {
+    "la-puerta-que-fue-carcel": {
+      "titulo": "Vārti, kas bija cietums",
+      "dato": "Porta Murada ir tas, kas palicis no Santanyí mūra, ko pret pirātiem pabeidza 1571. gadā. Te bija arī cietums, un kameru lietoja līdz 1980. gadam.",
+      "historia": "Bailes bija ilgas: pirāti draudēja līdz 19. gadsimtam. Netālu ir pirmā baznīca, Roser, gotiska, no 14. gadsimta.",
+      "donde": "Porta Murada, pāris soļu no Santanyí laukuma Plaça Major."
+    },
+    "la-piedra-dorada": {
+      "titulo": "Zeltainais akmens",
+      "dato": "Santanyí akmens ir Palmas katedrālē un Bellver pilī. To iekrāva kuģos Cala Figuera, un tas nonāca līdz pat Neapolei.",
+      "historia": "Tas ir zeltains smilšakmens, un visam ciemam tas dod tādu pašu krāsu. Apskati fasādes, durvis un stūrus.",
+      "donde": "Santanyí centra ielas, ap Sant Andreu baznīcu."
+    },
+    "estanques-para-pajaros-de-paso": {
+      "titulo": "Dīķi ceļotājiem putniem",
+      "dato": "Divos Mondragó dīķos atpūšas putni, kas ceļo starp Eiropu un Āfriku.",
+      "historia": "Parkā ir līči, kāpas, kadiķi un lauki ar mandeļkokiem un vīģes kokiem. Starp sausā mūra sienām ir ogļdeģu būdas, kaļķu cepļi un kontrabandistu slēptuves. Ir pieci īsi marķēti maršruti.",
+      "donde": "Parc Natural de Mondragó, no ses Fonts de n’Alis.",
+      "antes": "Atkritumu urnu nav: atkritumus ņem līdzi. Suņi jāved pavadā, un pludmalē tie nedrīkst būt."
+    },
+    "una-puerta-en-el-mar": {
+      "titulo": "Vārti jūrā",
+      "dato": "Es Pontàs ir klints arka, kas paceļas no ūdens starp Cala Santanyí un Cala Llombards.",
+      "historia": "To labi var redzēt no krasta pēc īsas pastaigas.",
+      "donde": "Mirador des Pontàs, netālu no Cala Santanyí.",
+      "antes": "Skaties no augšas un netuvojies malai."
+    },
+    "dos-mananas-de-mercado": {
+      "titulo": "Divi tirgus rīti",
+      "dato": "Trešdien un sestdien tirgus piepilda laukumu un apkārtējās ielas. Te ir olīvas, siers un sāls no salas dienvidiem.",
+      "historia": "Daudzi atbrauc no citurienes. Ja tev nepatīk drūzma, nāc agri.",
+      "donde": "Plaça Major, Santanyí.",
+      "antes": "Tirgus ir no rīta. Ja diena iekrīt svētkos, noskaidro pašvaldībā."
+    }
+  }
+}

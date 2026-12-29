@@ -1,0 +1,44 @@
+{
+  "huella": "ef1bff48ab29",
+  "lema": "El castell de la roca",
+  "parrafos": [
+    "Les cròniques àrabs anomenaren la fortalesa Hisn Alarum. Conten que els bizantins hi resistiren més de vuit anys quan la resta de l’illa ja havia caigut, i que només es reteren quan s’acabaren les provisions.",
+    "El nom és més vell que el castell i ningú no n’ha aclarit del tot l’origen. Álvaro Galmés de Fuentes l’emparenta amb Oloron, al peu dels Pirineus, i llegeix en tots dos una arrel ibèrica: ciutat i aigua.",
+    "El 1285 Guillem Cabrit i Guillem Bassa defensaren la roca davant Alfons d’Aragó. El poble els convertí en herois."
+  ],
+  "figuras": "Una ala d’or i una torre de plata sobre blau",
+  "visitas": {
+    "la-higuera-del-portal": {
+      "titulo": "La figuera del portal",
+      "dato": "Damunt el portal major de Sant Bartomeu creix una figuera que surt d’un forat de la pedra. Al poble diuen que sempre ha estat allà i que mai no canvia de mida.",
+      "historia": "L’església es començà el 1626 per a una població que ja no cabia a l’anterior, i el portal duu la data de 1785. La guia municipal calcula que els murs sumen més de 20.000 blocs de pedra. Això de la figuera és el que conten els veïns.",
+      "donde": "Plaça de la Vila. Mira per damunt del portal major."
+    },
+    "la-chimenea-que-encendio-la-isla": {
+      "titulo": "La xemeneia que encengué l’illa",
+      "dato": "Alaró tingué xarxa elèctrica abans que Palma. D’aquella fàbrica només en queda una torre de pedra: la xemeneia.",
+      "historia": "Els germans Gaspar i Josep Perelló tenien un negoci de sabó i oli. En Gaspar havia vist l’electricitat a Barcelona i la volgué dur al poble. La central s’inaugurà el 15 d’agost de 1901, en plenes festes, i cremava lignit de les mines properes. El 1916, malalt i gairebé arruïnat, la va vendre. La torre es restaurà el 2001, pel centenari.",
+      "donde": "Avinguda de la Constitució, a poca distància de la plaça. Es veu des del carrer."
+    },
+    "los-damunt-donde-empezo-el-pueblo": {
+      "titulo": "Los Damunt, on començà el poble",
+      "dato": "El primer Alaró és a dalt, al voltant d’una plaça amb una cisterna de vuit costats. La plaça duu el nom de dos homes que no es reteren.",
+      "historia": "Guillem Cabrit i Guillem Bassa defensaren el castell per a Jaume II de Mallorca. Segons la tradició, el rei d’Aragó els va fer cremar aquí. També es conta que en Cabrit se’n va riure: Anfós és Alfons, i és el nom d’un peix que es menja amb allioli. La mort la recull la llegenda i els detalls no estan documentats. A la plaça hi ha una capella dedicada a tots dos.",
+      "donde": "Plaça de Cabrit i Bassa, a la part alta del poble. Els carrers fan costa."
+    },
+    "el-castillo-que-compraron-los-vecinos": {
+      "titulo": "El castell que compraren els veïns",
+      "dato": "El 1811 l’Estat posà en venda el castell d’Alaró i la gent del poble el comprà amb els doblers de la collita.",
+      "historia": "La roca ja estava fortificada en època musulmana, i tingué guarnició fins al 1741. En queden la murada, cinc torres i cinc aljubs. El 1622 s’aixecà l’oratori de la Mare de Déu del Refugi, la primera pedra del qual es posà en una romeria per demanar pluja. Avui l’esplanada és a mitges de l’ajuntament i del bisbat.",
+      "donde": "S’hi puja a peu des d’Alaró pel camí senyalitzat: entre 4 i 5 km d’anada, amb el darrer tram empedrat.",
+      "antes": "És una pujada llarga i amb pedra solta. Mira el temps i du aigua: a dalt n’hi ha poca."
+    },
+    "el-sabado-en-la-placa-de-la-vila": {
+      "titulo": "El dissabte, a la Plaça de la Vila",
+      "dato": "El mercat es munta entre l’església i els arcs de l’ajuntament, i s’allarga pels carrers veïns.",
+      "historia": "Hi ha fruita i verdura de temporada, olives, formatge, embotit, oli i mel, i també roba i ceràmica. La plaça és més jove del que sembla: s’obrí a finals dels anys trenta, amb la reforma que aixecà l’ajuntament actual. Davall els arcs hi ha una font de 1742.",
+      "donde": "Plaça de la Vila i carrers dels voltants.",
+      "antes": "El mercat és de matí. Si cau en festiu, confirma-ho amb l’ajuntament."
+    }
+  }
+}

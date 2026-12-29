@@ -1,0 +1,39 @@
+{
+  "huella": "93bc42ec4191",
+  "lema": "The village on the slope",
+  "parrafos": [
+    "Costitx comes from the Latin “costa”, slope, with an ending that the Arabs pronounced in their own way. The hamlet was born against a hillside, and that is where the name comes from.",
+    "The coat of arms draws it: a green hill with a gold cross against a blue sky. The hill is not high, but the arms follow the name, not the landscape.",
+    "They are probably from when the village separated from Sencelles, in the mid-19th century."
+  ],
+  "figuras": "A green slope with a gold cross, on blue",
+  "visitas": {
+    "los-toros-que-se-fueron-a-madrid": {
+      "titulo": "The bulls that went to Madrid",
+      "dato": "In 1895, while a wall was being rebuilt to gain land, three bronze bulls’ heads appeared. The asking price was 3,500 pesetas and the Louvre wanted them, but the Spanish State bought them.",
+      "historia": "They were beside a sanctuary of the Talayotic culture. Nobody knows for sure whether they were gods, or whether they were made here or came from elsewhere. Costitx has been asking for them back for decades. Six stone columns remain on the site; the restoration of 1995 was much disputed, so do not entirely trust what you see.",
+      "donde": "Santuari de Son Corró, kilometre 2.8 of the road from Sencelles to Costitx. About 100 metres from the tarmac."
+    },
+    "la-virgen-de-los-ninos-del-coro": {
+      "titulo": "The Virgin of the choirboys",
+      "dato": "Legend says some choirboys found the Mare de Déu de Costitx at the end of the 14th century.",
+      "historia": "The figure really is old: historians place it in the early days after the conquest. The church is mostly from the 18th century. Costitx depended on Sencelles until 1858.",
+      "donde": "Church of the Mare de Déu de Costitx, in the centre.",
+      "antes": "It may be closed outside Mass times."
+    },
+    "el-pueblo-en-flor": {
+      "titulo": "The village in bloom",
+      "dato": "In spring, the people of Costitx decorate their streets, doorways and squares with flowers.",
+      "historia": "It is the fair Costitx en Flor. Villagers, florists and artists put it on together, and there is talk of vegetable plots and gardening too. It usually falls between late April and May.",
+      "donde": "Streets and squares in the centre of Costitx.",
+      "antes": "The date changes every year. Check it with the Ajuntament de Costitx."
+    },
+    "sabado-junto-a-la-iglesia": {
+      "titulo": "Saturday beside the church",
+      "dato": "A small village market: vegetables, nuts and dried fruit, cheese, flowers and a few crafts.",
+      "historia": "It is set up on Saturday mornings in the church square. Almond trees grow all around, and almonds are still the main crop.",
+      "donde": "Plaça del Jardí, beside the church.",
+      "antes": "The market is in the morning. If it falls on a public holiday, check with the town hall."
+    }
+  }
+}

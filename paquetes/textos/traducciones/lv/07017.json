@@ -1,0 +1,39 @@
+{
+  "huella": "93bc42ec4191",
+  "lema": "Ciems nogāzē",
+  "parrafos": [
+    "Costitx nāk no latīņu „costa”, nogāze, ar galotni, ko arābi izrunāja savā veidā. Mājas radās pie nogāzes, tāpēc arī vārds.",
+    "Ģerbonis to uzzīmē: zaļš kalns ar zelta krustu pret zilām debesīm. Kalns nav augsts, bet ģerbonis seko vārdam, nevis ainavai.",
+    "Droši vien tas ir no laika, kad ciems atdalījās no Sencelles, 19. gadsimta vidū."
+  ],
+  "figuras": "Zaļa nogāze ar zelta krustu, uz zila",
+  "visitas": {
+    "los-toros-que-se-fueron-a-madrid": {
+      "titulo": "Vērši, kas aizceļoja uz Madridi",
+      "dato": "1895. gadā, pārbūvējot mūri, lai iegūtu vairāk zemes, atrada trīs bronzas vēršu galvas. Par tām prasīja 3500 pesetu, un Luvra tās gribēja, bet nopirka valsts.",
+      "historia": "Tās bija pie kādas talajotu kultūras svētnīcas. Neviens droši nezina, vai tie bija dievi un vai tos darināja šeit vai atveda. Costitx jau gadu desmitiem lūdz, lai tie atgriežas. Vietā palikušas sešas akmens kolonnas; par 1995. gada atjaunošanu daudz strīdējās, tāpēc pārāk neuzticies tam, ko redzi.",
+      "donde": "Santuari de Son Corró, ceļa no Sencelles uz Costitx 2,8 km. Ap 100 metru no asfalta."
+    },
+    "la-virgen-de-los-ninos-del-coro": {
+      "titulo": "Kora zēnu Dievmāte",
+      "dato": "Leģenda vēsta, ka Mare de Déu de Costitx 14. gadsimta beigās atraduši kora zēni.",
+      "historia": "Tēls patiešām ir sens: vēsturnieki to saista ar pirmajiem laikiem pēc iekarošanas. Baznīca lielākoties ir no 18. gadsimta. Costitx bija pakļauts Sencelles līdz 1858. gadam.",
+      "donde": "Mare de Déu de Costitx baznīca, centrā.",
+      "antes": "Ārpus mises laika baznīca var būt slēgta."
+    },
+    "el-pueblo-en-flor": {
+      "titulo": "Ciems ziedos",
+      "dato": "Pavasarī ļaudis ar ziediem izrotā Costitx ielas, portālus un laukumus.",
+      "historia": "Tie ir svētki Costitx en Flor. Tos rīko ciema ļaudis, floristi un mākslinieki kopā, un tur runā arī par dārziem. Parasti tie ir starp aprīļa beigām un maiju.",
+      "donde": "Costitx centra ielas un laukumi.",
+      "antes": "Datums katru gadu mainās. Noskaidro to Ajuntament de Costitx."
+    },
+    "sabado-junto-a-la-iglesia": {
+      "titulo": "Sestdiena pie baznīcas",
+      "dato": "Maza ciema tirgus: dārzeņi, rieksti, siers, ziedi un nedaudz amatniecības.",
+      "historia": "To iekārto sestdienu rītos baznīcas laukumā. Apkārt ir mandeļkoku ainava, un mandeles joprojām ir galvenā kultūra.",
+      "donde": "Plaça del Jardí, pie baznīcas.",
+      "antes": "Tirgus ir no rīta. Ja diena iekrīt svētkos, noskaidro pašvaldībā."
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "huella": "4382f2a9167b",
+  "lema": "The name of Guillem de Porreres",
+  "parrafos": [
+    "After the conquest, Nunó Sanç granted these lands to Guillem de Porreres, and the town took his name. Galmés de Fuentes prefers a root from before Rome, the same one he sees in Esporles: pasture land.",
+    "The coat of arms is a green tree with two black birds on silver. People call them the “fasser” and the “passers”, the palm tree and the sparrows, which sound almost alike.",
+    "The oldest surviving relief is in the Casa de la Vila, the town hall, and is from 1672."
+  ],
+  "figuras": "A palm tree and two black birds on silver",
+  "visitas": {
+    "una-escuela-en-la-cima": {
+      "titulo": "A school at the top",
+      "dato": "Latin was taught at Monti-sion. Pupils learned grammar there so they could go on to university.",
+      "historia": "The school ran from the start of the 16th century until the 19th century. Along the way there are old crosses: they mark the seven joys and the seven sorrows of the Virgin. On the first Sunday after Easter, the village goes up there to eat.",
+      "donde": "Santuari de Monti-sion, at 245 metres, near Porreres."
+    },
+    "una-catedral-para-un-pueblo": {
+      "titulo": "A cathedral for a village",
+      "dato": "The church of Porreres is so big that it is called the cathedral of the Mallorcan countryside.",
+      "historia": "It was altered in the 18th century. Opposite is the rectory, with a front of round arches.",
+      "donde": "Church of the Mare de Déu de Consolació, in Porreres.",
+      "antes": "It may be closed outside Mass times."
+    },
+    "el-oratorio-de-la-memoria": {
+      "titulo": "The oratory of memory",
+      "dato": "The oratory of the Santa Creu holds two memories. In the Middle Ages, miracles were attributed to it. In the Spanish Civil War, people were shot there, and today there is a memorial.",
+      "historia": "It is a short, solemn visit, on the edge of the village.",
+      "donde": "Oratori de la Santa Creu, on the edge of Porreres."
+    },
+    "albaricoques-al-sol": {
+      "titulo": "Apricots in the sun",
+      "dato": "Porreres was apricot country. The fruit was split down the middle and dried in the sun.",
+      "historia": "There is a fair for them in June. The market is on Tuesday: wine, fruit and cheese from the village.",
+      "donde": "Centre of Porreres.",
+      "antes": "The market is in the morning. If it falls on a public holiday, check with the town hall."
+    }
+  }
+}

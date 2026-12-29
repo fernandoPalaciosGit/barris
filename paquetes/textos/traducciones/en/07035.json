@@ -1,0 +1,39 @@
+{
+  "huella": "1f08946494a2",
+  "lema": "The village of Our Lady of Health",
+  "parrafos": [
+    "First came the sanctuary and then the village. At the end of the 16th century a chapel to the Mare de Déu de la Salut, Our Lady of Health, was built on common land, the Comunes de Maria, and houses grew up around it.",
+    "It asked to separate from Santa Margalida several times during the 18th century. It succeeded in 1836."
+  ],
+  "figuras": "Mary’s monogram under a crown, on blue",
+  "visitas": {
+    "el-conde-malo": {
+      "titulo": "The Bad Count",
+      "dato": "In the 17th century, the Count of Formiguera loaded Maria with taxes. There was a revolt, and Joan Font Roig and Antoni Quetgles died at the hands of his men.",
+      "historia": "The village grew around the sanctuary of the Mare de Déu de la Salut, from the end of the 16th century. The present building was finished in 1786. Maria did not become a municipality until 1836, after several attempts.",
+      "donde": "Church of the Mare de Déu de la Salut, at the highest point of the village.",
+      "antes": "It may be closed outside Mass times."
+    },
+    "tomates-para-todo-el-invierno": {
+      "titulo": "Tomatoes for the whole winter",
+      "dato": "The ramellet tomato is hung in strings inside the house and keeps for months. In August, Maria holds a night fair for it.",
+      "historia": "There are stalls with crafts and local produce. In August there is also a festival of glosadors, who improvise verses in song and answer one another.",
+      "donde": "Centre of Maria de la Salut.",
+      "antes": "The date changes every year. Check it with the town hall."
+    },
+    "la-tierra-del-trigo": {
+      "titulo": "Wheat country",
+      "dato": "The fields around Maria are among the best grain land on the island. They change colour with each season.",
+      "historia": "Underneath there is marl from a sea of millions of years ago. Among the crops there are almond trees, carobs and vines. There are quiet lanes for cycling or walking.",
+      "donde": "Country lanes around Maria, for example towards Roqueta.",
+      "antes": "There is very little shade. In summer, best early in the day."
+    },
+    "viernes-delante-del-ayuntamiento": {
+      "titulo": "Friday in front of the town hall",
+      "dato": "On Fridays there is a market in the Plaça des Pou: fruit, vegetables, plants, clothes and shoes.",
+      "historia": "Look out for the melons, the garlic and the almonds, which are from here.",
+      "donde": "Plaça des Pou, in front of the town hall.",
+      "antes": "The market is in the morning. If it falls on a public holiday, check with the town hall."
+    }
+  }
+}

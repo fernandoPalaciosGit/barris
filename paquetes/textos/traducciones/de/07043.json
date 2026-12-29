@@ -1,0 +1,38 @@
+{
+  "huella": "4382f2a9167b",
+  "lema": "Der Name von Guillem de Porreres",
+  "parrafos": [
+    "Nach der Eroberung überließ Nunó Sanç dieses Land Guillem de Porreres, und der Ort nahm seinen Namen an. Galmés de Fuentes bevorzugt eine Wurzel aus der Zeit vor Rom, dieselbe, die er in Esporles sieht: Weideland.",
+    "Das Wappen ist ein grüner Baum mit zwei schwarzen Vögeln auf Silber. Die Leute nennen sie den „fasser“ und die „passers“, die Palme und die Spatzen, was fast gleich klingt.",
+    "Das älteste erhaltene Relief ist in der Casa de la Vila, dem Rathaus, und stammt von 1672."
+  ],
+  "figuras": "Eine Palme und zwei schwarze Vögel auf Silber",
+  "visitas": {
+    "una-escuela-en-la-cima": {
+      "titulo": "Eine Schule auf dem Gipfel",
+      "dato": "In Monti-sion lehrte man Latein. Hier lernte man Grammatik, um danach auf die Universität gehen zu können.",
+      "historia": "Die Schule bestand von Anfang des 16. Jahrhunderts bis ins 19. Jahrhundert. Am Weg stehen alte Kreuze: Sie stehen für die sieben Freuden und die sieben Schmerzen Mariens. Am ersten Sonntag nach Ostern geht das Dorf zum Essen hinauf.",
+      "donde": "Santuari de Monti-sion, auf 245 Metern, bei Porreres."
+    },
+    "una-catedral-para-un-pueblo": {
+      "titulo": "Eine Kathedrale für ein Dorf",
+      "dato": "Die Kirche von Porreres nennt man die Kathedrale des mallorquinischen Bauernlands, so groß ist sie.",
+      "historia": "Sie wurde im 18. Jahrhundert umgebaut. Gegenüber steht das Pfarrhaus mit einer Fassade aus Rundbögen.",
+      "donde": "Kirche der Mare de Déu de Consolació, in Porreres.",
+      "antes": "Außerhalb der Messe kann sie geschlossen sein."
+    },
+    "el-oratorio-de-la-memoria": {
+      "titulo": "Das Oratorium der Erinnerung",
+      "dato": "Das Oratorium der Santa Creu bewahrt zwei Erinnerungen. Im Mittelalter schrieb man ihm Wunder zu. Im Spanischen Bürgerkrieg wurden hier Menschen erschossen, und heute gibt es eine Gedenkstätte.",
+      "historia": "Es ist ein kurzer, ernster Besuch am Rand des Dorfes.",
+      "donde": "Oratori de la Santa Creu, am Rand von Porreres."
+    },
+    "albaricoques-al-sol": {
+      "titulo": "Aprikosen in der Sonne",
+      "dato": "Porreres war Aprikosenland. Man halbierte die Früchte und trocknete sie in der Sonne.",
+      "historia": "Im Juni gibt es einen Aprikosenmarkt. Der Wochenmarkt ist dienstags: Wein, Obst und Käse aus dem Dorf.",
+      "donde": "Zentrum von Porreres.",
+      "antes": "Der Markt ist vormittags. Fällt er auf einen Feiertag, frag im Rathaus nach."
+    }
+  }
+}

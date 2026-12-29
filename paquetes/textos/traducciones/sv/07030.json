@@ -1,0 +1,45 @@
+{
+  "huella": "dfa3040e200e",
+  "lema": "Kanske vargens son",
+  "parrafos": [
+    "När marken delades 1232 skrevs platsen Aben-Lubi, som ungefär betyder Vargens son. Det var en persons namn.",
+    "Vapnet förenar byns två tolkningar: en röd borg på guld och, vid dess fot, en varg. Det med borgen är osäkrare. Traditionen talar om en muslimsk fästning som ingen har hittat.",
+    "Llubí blev självständigt från Muro 1836."
+  ],
+  "figuras": "En röd borg med vimplar och en varg, på guld",
+  "visitas": {
+    "una-ermita-de-seis-lados": {
+      "titulo": "Ett sexkantigt kapell",
+      "dato": "Kapellet Sant Crist del Remei är sexkantigt. Det ligger högt, och därifrån ser man hela slätten.",
+      "historia": "Det är från 1800-talet. Runt om finns mandelträd, sädesfält och en rastplats där man kan sitta och äta.",
+      "donde": "Ermita del Sant Crist del Remei, strax utanför Llubí."
+    },
+    "el-pueblo-de-las-alcaparras": {
+      "titulo": "Kaprisens by",
+      "dato": "Llubí är Mallorcas största producent av kapris. Kaprisen är en knopp: man måste plocka den innan blomman slår ut.",
+      "historia": "Tillsammans med mandeln var den byns stora inkomst på 1800-talet. Den läggs in i vinäger. I juni gör barerna tapas med den.",
+      "donde": "Barer och butiker i centrala Llubí.",
+      "antes": "Tapasrundan ändras varje år. Kolla datumet med Ajuntament de Llubí."
+    },
+    "noviembre-es-dulce": {
+      "titulo": "November är söt",
+      "dato": "I november firar Llubí Fira de la Mel, honungsmässan. Det kommer biodlare från alla öarna.",
+      "historia": "I en gammal kvarn, d’en Suau, finns dessutom ett privat biodlingsmuseum med över 150 föremål.",
+      "donde": "Centrala Llubí.",
+      "antes": "Museet är privat: fråga innan du går dit. Kolla mässans datum."
+    },
+    "cuatro-cruces-en-los-limites": {
+      "titulo": "Fyra kors vid gränserna",
+      "dato": "På 1600-talet visade fyra stenkors hur långt Llubí sträckte sig. De heter Son Rafal, Son Ramis, Son Setrill och sa Creu.",
+      "historia": "Det var århundradet då byn växte. Från samma tid är kyrkan Sant Feliu, som heter så för att de här markerna tillhörde abboten i Sant Feliu de Guíxols efter erövringen. Llubí skildes från Muro först 1836.",
+      "donde": "Korsen är utspridda över området. Kyrkan Sant Feliu är en bra utgångspunkt."
+    },
+    "martes-en-la-plaza": {
+      "titulo": "Tisdag på torget",
+      "dato": "En kort marknad med frukt, ost, chark och nötter, för folket i byn.",
+      "historia": "En guide säger fredag, men regionens officiella lista säger tisdag.",
+      "donde": "Plaça de Llubí.",
+      "antes": "Marknaden hålls på förmiddagen. Infaller den på en helgdag, kolla med kommunen."
+    }
+  }
+}

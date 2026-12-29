@@ -1,0 +1,44 @@
+{
+  "huella": "ef1bff48ab29",
+  "lema": "Pils uz klints",
+  "parrafos": [
+    "Arābu hronikās cietoksnis saukts par Hisn Alarum. Stāsta, ka bizantieši tur augšā noturējušies vairāk nekā astoņus gadus, kad pārējā sala jau bija kritusi, un padevušies tikai tad, kad beigušies pārtikas krājumi.",
+    "Vārds ir vecāks par pili, un līdz galam to neviens nav izskaidrojis. Álvaro Galmés de Fuentes to saista ar Oloronu Pireneju pakājē un abos saskata ibēru sakni: pilsēta un ūdens.",
+    "1285. gadā Guillem Cabrit un Guillem Bassa aizstāvēja klinti pret Aragonas karali Alfonsu. Tauta viņus padarīja par varoņiem."
+  ],
+  "figuras": "Zelta spārns un sudraba tornis uz zila",
+  "visitas": {
+    "la-higuera-del-portal": {
+      "titulo": "Vīģes koks virs portāla",
+      "dato": "Virs Sant Bartomeu baznīcas galvenā portāla no spraugas akmenī aug vīģes koks. Ciemā saka, ka tas tur bijis vienmēr un nekad nemaina lielumu.",
+      "historia": "Baznīcu sāka celt 1626. gadā, jo iepriekšējā ļaudis vairs nesagāja, un uz portāla redzams gads 1785. Pašvaldības ceļvedī lēsts, ka mūros ir vairāk nekā 20 000 akmens bluķu. Par vīģes koku stāsta paši ciema ļaudis.",
+      "donde": "Plaça de la Vila. Paskaties virs galvenā portāla."
+    },
+    "la-chimenea-que-encendio-la-isla": {
+      "titulo": "Skurstenis, kas iededza salu",
+      "dato": "Alaró elektrība bija agrāk nekā Palmā. No tās fabrikas palicis tikai akmens tornis: tās skurstenis.",
+      "historia": "Brāļi Gaspar un Josep Perelló tirgojās ar ziepēm un eļļu. Gaspar bija redzējis elektrību Barselonā un gribēja to atvest uz ciemu. Spēkstaciju atklāja 1901. gada 15. augustā, pašos ciema svētkos, un tā dedzināja brūnogles no tuvējām raktuvēm. 1916. gadā, slims un gandrīz izputējis, viņš to pārdeva. Torni atjaunoja 2001. gadā, simtgadē.",
+      "donde": "Avinguda de la Constitució, netālu no laukuma. To var redzēt no ielas."
+    },
+    "los-damunt-donde-empezo-el-pueblo": {
+      "titulo": "Los Damunt, kur sākās ciems",
+      "dato": "Pirmais Alaró ir augšā, ap laukumu ar astoņstūrainu ūdenskrātuvi. Laukums nosaukts divu vīru vārdā, kuri nepadevās.",
+      "historia": "Guillem Cabrit un Guillem Bassa aizstāvēja pili Maljorkas karalim Jaume II. Teika vēsta, ka Aragonas karalis lika viņus šeit sadedzināt. Stāsta arī, ka Cabrit viņu izsmējis: Anfós ir Alfonss, un tā sauc arī zivi, ko ēd ar aioli mērci. Par viņu nāvi vēsta leģenda, un sīkumi dokumentos nav apstiprināti. Laukumā ir abiem veltīta kapela.",
+      "donde": "Plaça de Cabrit i Bassa, ciema augšdaļā. Ielas ir slīpas."
+    },
+    "el-castillo-que-compraron-los-vecinos": {
+      "titulo": "Pils, ko nopirka ciema ļaudis",
+      "dato": "1811. gadā valsts izlika pārdošanā Alaró pili, un ciema ļaudis to nopirka par ražas naudu.",
+      "historia": "Klints bija nocietināta jau musulmaņu laikā, un garnizons te stāvēja līdz 1741. gadam. Saglabājies mūris, pieci torņi un piecas ūdenskrātuves. 1622. gadā uzcēla Mare de Déu del Refugi kapelu, kuras pirmo akmeni lika svētceļojumā, lūdzot lietu. Tagad klints virsotne pieder uz pusēm pašvaldībai un bīskapijai.",
+      "donde": "Augšā iet kājām no Alaró pa marķēto ceļu: 4 līdz 5 km vienā virzienā, beigās pa bruģētu taku.",
+      "antes": "Kāpums ir garš, un akmeņi ir vaļīgi. Paskaties laika prognozi un ņem līdzi ūdeni: augšā tā trūkst."
+    },
+    "el-sabado-en-la-placa-de-la-vila": {
+      "titulo": "Sestdiena laukumā Plaça de la Vila",
+      "dato": "Tirgu iekārto starp baznīcu un rātsnama arkām, un tas turpinās blakus ielās.",
+      "historia": "Te ir sezonas augļi un dārzeņi, olīvas, siers, desas, eļļa un medus, arī apģērbs un keramika. Laukums ir jaunāks, nekā izskatās: tas tapa trīsdesmito gadu beigās, kad pārbūvē uzcēla tagadējo rātsnamu. Zem arkām ir 1742. gada strūklaka.",
+      "donde": "Plaça de la Vila un apkārtējās ielas.",
+      "antes": "Tirgus ir no rīta. Ja diena iekrīt svētkos, noskaidro pašvaldībā."
+    }
+  }
+}

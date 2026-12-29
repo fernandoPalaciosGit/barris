@@ -1,0 +1,46 @@
+{
+  "huella": "130028f0d0b0",
+  "lema": "Solen mellan två lejon",
+  "parrafos": [
+    "I vapnet håller två lejon en sol, och sol är också så namnet börjar. Vanligen förklaras det med arabiskans Suliar. Någon tänker på ett latinskt ”solarium”, en solig plats, men det är bara en hypotes.",
+    "Den 11 maj 1561 gick de algeriska korsarerna i land. De plundrade byn och blev till slut jagade ända till klipporna. Man minns det varje år vid Firó.",
+    "Under 1800-talet band apelsinen ihop dalen med Frankrike, och många sollerics följde efter den."
+  ],
+  "figuras": "Två guldlejon som håller en sol, och en romb med ränderna",
+  "visitas": {
+    "el-camino-de-piedra": {
+      "titulo": "Stenvägen",
+      "dato": "Genom Barranc de Biniaraix går en stenlagd väg upp i bergen.",
+      "historia": "Där nere är dalen full av apelsin- och citronträd. Man behöver inte gå hela vägen: det räcker att gå upp en stund och vända.",
+      "donde": "Barranc de Biniaraix, från byn Biniaraix.",
+      "antes": "Ta på dig bra skor."
+    },
+    "hablar-frances-en-soller": {
+      "titulo": "Franska i Sóller",
+      "dato": "Många från Sóller for till Frankrike och Amerika för att arbeta. När de kom tillbaka byggde några stora hus, och i många familjer talar man fortfarande franska.",
+      "historia": "Vid torget ligger kyrkan Sant Bartomeu och Banc de Sóller, båda med arbeten av Joan Rubió, som arbetade med Gaudí.",
+      "donde": "Plaça de la Constitució och gatorna runt om."
+    },
+    "un-tren-de-1912": {
+      "titulo": "Ett tåg från 1912",
+      "dato": "Trätåget mellan Palma och Sóller är från 1912. Ett år senare kom spårvagnen, som går ner till hamnen.",
+      "historia": "Resan tar ungefär en timme. Spårvagnen går tvärs över byns torg.",
+      "donde": "Estació de Sóller.",
+      "antes": "Det blir fullt under högsäsong. Kolla tiderna."
+    },
+    "la-batalla-de-mayo": {
+      "titulo": "Slaget i maj",
+      "dato": "År 1561 drev bönderna i Sóller bort korsarerna. Den andra måndagen i maj varje år gör hela byn om det.",
+      "historia": "Det heter es Firó, och över 1 500 personer är med. Det är landstigningar på stränderna, och till slut vinner bönderna, beväpnade med högafflar och påkar. Det har spelats upp sedan 1855.",
+      "donde": "Stränderna vid hamnen och centrala Sóller.",
+      "antes": "Det kommer väldigt mycket folk. Kolla programmet med kommunen."
+    },
+    "sabado-de-naranjas": {
+      "titulo": "Apelsinernas lördag",
+      "dato": "På lördagen är det marknad i Sóller. Dalens apelsiner säljs som frukt, juice och sötsaker.",
+      "historia": "Odlingarna ligger runt hela byn.",
+      "donde": "Centrala Sóller.",
+      "antes": "Marknaden hålls på förmiddagen. Infaller den på en helgdag, kolla med kommunen."
+    }
+  }
+}

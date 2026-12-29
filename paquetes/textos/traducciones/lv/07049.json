@@ -1,0 +1,39 @@
+{
+  "huella": "268ecedca7c9",
+  "lema": "Svētais Jānis no Sineu",
+  "parrafos": [
+    "Ciemu sauca par Sant Joan de Sineu. 1298. gadā Consolació kapela kļuva par draudzes baznīcu, un pēc diviem gadiem Jaume II radīja pilsētiņu.",
+    "Jērs ģerbonī ir Jāņa Kristītāja jērs. Tas stāv uz grāmatas, ar kroni un karogu, zilā laukā."
+  ],
+  "figuras": "Svētā Jāņa jērs uz grāmatas, ar kroni un karogu",
+  "visitas": {
+    "el-sol-que-baila": {
+      "titulo": "Saule, kas dejo",
+      "dato": "24. jūnijā Sant Joan ļaudis pirms rītausmas kāpj uz Consolació. Saka, ka tajā dienā saule lec dejodama.",
+      "historia": "Kamēr tā lec, skan zvani. Pēcpusdienā parādās Sant Joan Pelós, spalvains tēls, kas dejo kopā ar kraukli.",
+      "donde": "Santuari de Consolació, pakalnā pie ciema.",
+      "antes": "Jāceļas agri. Programmu noskaidro pašvaldībā."
+    },
+    "pan-y-pescado": {
+      "titulo": "Maize un zivis",
+      "dato": "Ceturtajā gavēņa svētdienā Sant Joan ļaudis kāpj uz Consolació ēst maizi un zivis, pieminot brīnumu ar maizēm un zivīm.",
+      "historia": "Pat uz cepumiem ir uzzīmētas piecas maizes un divas zivis. Kāda avīze raksta, ka svētki notiek kopš 1662. gada, un kāds ceļvedis tos saista ar 16. gadsimtu. Pirmā kapela svētnīcai bija 13. gadsimtā. Kad 1541. gadā uzcēla jauno draudzes baznīcu, tā palika gandrīz pamesta un līdz galam atjaunota tika tikai pagājušā gadsimta sešdesmitajos gados. Pievērs uzmanību diviem saules pulksteņiem, no 1986. gada.",
+      "donde": "Santuari de Consolació, pakalnā pie ciema.",
+      "antes": "Datums atkarīgs no Lieldienām. Noskaidro to pašvaldībā."
+    },
+    "la-casa-del-trigo": {
+      "titulo": "Kviešu māja",
+      "dato": "Els Calderers ir lauku kungu māja, kas rāda, kā te apstrādāja zemi: darbarīki, mašīnas un dzīvnieki.",
+      "historia": "Te ir ēzeļi un melnās cūkas. Apkaimei raksturīgi ir kvieši un ķiploki.",
+      "donde": "Els Calderers, starp Sant Joan un Vilafranca.",
+      "antes": "Ieeja ir par maksu. Noskaidro darba laiku."
+    },
+    "jueves-junto-a-la-iglesia": {
+      "titulo": "Ceturtdiena pie baznīcas",
+      "dato": "Ceturtdien tirgus galdus liek pie baznīcas: augļi, dārzeņi un vēl šis tas. Tas ir tirgus ciema ļaudīm.",
+      "historia": "Pirms Sant Joan šo vietu sauca par Alahamar. Pilsētiņa tā ir kopš 1300. gada.",
+      "donde": "Plaça de la Constitució, Sant Joan.",
+      "antes": "Tirgus ir no rīta. Ja diena iekrīt svētkos, noskaidro pašvaldībā."
+    }
+  }
+}

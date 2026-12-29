@@ -1,0 +1,44 @@
+{
+  "huella": "ef1bff48ab29",
+  "lema": "Die Burg auf dem Felsen",
+  "parrafos": [
+    "Die arabischen Chroniken nannten die Festung Hisn Alarum. Sie erzählen, dass die Byzantiner dort oben mehr als acht Jahre aushielten, als der Rest der Insel schon gefallen war, und sich erst ergaben, als die Vorräte zu Ende gingen.",
+    "Der Name ist älter als die Burg, und niemand hat ihn ganz geklärt. Álvaro Galmés de Fuentes bringt ihn mit Oloron am Fuß der Pyrenäen in Verbindung und liest in beiden dieselbe iberische Wurzel: Stadt und Wasser.",
+    "Im Jahr 1285 verteidigten Guillem Cabrit und Guillem Bassa den Felsen gegen Alfons von Aragón. Das Volk machte sie zu Helden."
+  ],
+  "figuras": "Ein goldener Flügel und ein silberner Turm auf Blau",
+  "visitas": {
+    "la-higuera-del-portal": {
+      "titulo": "Der Feigenbaum über dem Portal",
+      "dato": "Über dem Hauptportal von Sant Bartomeu wächst ein Feigenbaum aus einer Lücke im Stein. Im Dorf heißt es, er sei schon immer da gewesen und werde nie größer oder kleiner.",
+      "historia": "Die Kirche wurde 1626 für eine Gemeinde begonnen, die in die alte nicht mehr hineinpasste, und das Portal trägt die Jahreszahl 1785. Der Gemeindeführer schätzt, dass in ihren Mauern mehr als 20.000 Steinblöcke stecken. Die Geschichte vom Feigenbaum erzählt man sich im Dorf.",
+      "donde": "Plaça de la Vila. Schau über das Hauptportal."
+    },
+    "la-chimenea-que-encendio-la-isla": {
+      "titulo": "Der Schornstein, der die Insel erhellte",
+      "dato": "Alaró hatte vor Palma ein Stromnetz. Von jenem Kraftwerk ist nur ein steinerner Turm geblieben: sein Schornstein.",
+      "historia": "Die Brüder Gaspar und Josep Perelló hatten ein Geschäft mit Seife und Öl. Gaspar hatte die Elektrizität in Barcelona gesehen und wollte sie ins Dorf bringen. Das Kraftwerk wurde am 15. August 1901 eingeweiht, mitten im Dorffest, und verbrannte Braunkohle aus den nahen Gruben. 1916 verkaufte er es, krank und fast ruiniert. Der Turm wurde 2001 zum hundertjährigen Bestehen restauriert.",
+      "donde": "Avinguda de la Constitució, nicht weit vom Platz. Man sieht ihn von der Straße aus."
+    },
+    "los-damunt-donde-empezo-el-pueblo": {
+      "titulo": "Los Damunt, wo das Dorf begann",
+      "dato": "Das erste Alaró liegt oben, rund um einen Platz mit einer achteckigen Zisterne. Der Platz trägt den Namen zweier Männer, die sich nicht ergaben.",
+      "historia": "Guillem Cabrit und Guillem Bassa verteidigten die Burg für Jaume II. von Mallorca. Der Überlieferung nach ließ der König von Aragón sie hier verbrennen. Man erzählt auch, dass Cabrit ihn verspottete: Anfós ist Alfons, und so heißt auch ein Fisch, den man mit Alioli isst. Ihr Tod ist als Legende überliefert, die Einzelheiten sind nicht belegt. Auf dem Platz steht eine Kapelle, die den beiden gewidmet ist.",
+      "donde": "Plaça de Cabrit i Bassa, im oberen Teil des Dorfes. Die Straßen sind steil."
+    },
+    "el-castillo-que-compraron-los-vecinos": {
+      "titulo": "Die Burg, die das Dorf kaufte",
+      "dato": "1811 bot der Staat die Burg von Alaró zum Verkauf an, und die Leute aus dem Dorf kauften sie mit dem Geld der Ernte.",
+      "historia": "Der Felsen war schon in muslimischer Zeit befestigt, und bis 1741 gab es dort eine Garnison. Erhalten sind die Mauer, fünf Türme und fünf Zisternen. 1622 entstand das Oratorium der Mare de Déu del Refugi; der Grundstein wurde bei einer Bittprozession um Regen gelegt. Heute gehört die Hochfläche zur Hälfte der Gemeinde und zur Hälfte dem Bistum.",
+      "donde": "Man geht zu Fuß von Alaró auf dem markierten Weg hinauf: 4 bis 5 km für den Hinweg, das letzte Stück ist gepflastert.",
+      "antes": "Es ist ein langer Aufstieg mit losem Geröll. Achte auf das Wetter und nimm Wasser mit: Oben ist es knapp."
+    },
+    "el-sabado-en-la-placa-de-la-vila": {
+      "titulo": "Samstag auf der Plaça de la Vila",
+      "dato": "Der Markt steht zwischen der Kirche und den Bögen des Rathauses und zieht sich in die Nachbarstraßen.",
+      "historia": "Es gibt Obst und Gemüse der Saison, Oliven, Käse, Wurst, Öl und Honig, dazu Kleidung und Keramik. Der Platz ist jünger, als er aussieht: Er entstand Ende der dreißiger Jahre, beim Umbau, der das heutige Rathaus hervorbrachte. Unter seinen Bögen steht ein Brunnen von 1742.",
+      "donde": "Plaça de la Vila und die Straßen ringsum.",
+      "antes": "Der Markt ist vormittags. Fällt er auf einen Feiertag, frag im Rathaus nach."
+    }
+  }
+}

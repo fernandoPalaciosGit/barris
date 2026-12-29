@@ -1,0 +1,39 @@
+{
+  "huella": "fbc14ae87ad8",
+  "lema": "Den skattefria byn",
+  "parrafos": [
+    "Pau Sureda styckade sitt gods Son Pere Jaume omkring 1620 och lovade alla som kom att de skulle slippa skatt och krigstjänst. Det är vad en villa franca är, en fri by. År 1685 fanns redan ungefär åttio hus.",
+    "Tillägget Bonany är från 1916, och Gaspar Valero anser att det är ett misstag, för helgedomen Bonany ligger i Petra.",
+    "Tornet som syns i vapnets port är Sankta Barbaras, skyddshelgonets."
+  ],
+  "figuras": "En silvermur med öppen port, på blått",
+  "visitas": {
+    "un-pueblo-hecho-aposta": {
+      "titulo": "En planerad by",
+      "dato": "Vilafranca växte inte fram lite i taget. År 1620 grundade Pau Sureda, markens ägare, byn för sina arbetare och tog inga skatter av dem. Därav namnet: fri by.",
+      "historia": "Bonany lades till 1916, för att byn inte skulle förväxlas med andra orter som heter Vilafranca. Titta på Kristusfiguren ovanpå kyrkans kupol.",
+      "donde": "Kyrkan Santa Bàrbara, i Vilafranca."
+    },
+    "la-feria-del-melon": {
+      "titulo": "Melonmässan",
+      "dato": "I september håller Vilafranca en melonmässa. Det är det man odlar mest här.",
+      "historia": "Det är melontävlingar och till och med en auktion på svarta grisar. Förr sådde man mest säd; melonen kom senare.",
+      "donde": "Centrala Vilafranca.",
+      "antes": "Kolla datumet med kommunen."
+    },
+    "demonios-en-julio": {
+      "titulo": "Demoner i juli",
+      "dato": "Sista veckan i juli är det fest för la Beata, Santa Catalina Tomàs. Demonerna går ut och dansar på gatorna.",
+      "historia": "Det är också konserter, teater och middagar för hela byn.",
+      "donde": "Centrala Vilafranca.",
+      "antes": "Kolla programmet med kommunen."
+    },
+    "miercoles-de-melones": {
+      "titulo": "Melonernas onsdag",
+      "dato": "På onsdagen är det marknad på torget i Vilafranca. På sommaren är melonerna härifrån.",
+      "historia": "Där finns också målad keramik, broderier, växter och kläder.",
+      "donde": "Plaça Major i Vilafranca.",
+      "antes": "Marknaden hålls på förmiddagen. Infaller den på en helgdag, kolla med kommunen."
+    }
+  }
+}

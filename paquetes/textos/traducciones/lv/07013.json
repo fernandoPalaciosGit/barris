@@ -1,0 +1,47 @@
+{
+  "huella": "35a143365c1d",
+  "lema": "Ciems, kas dzimis krustcelēs",
+  "parrafos": [
+    "1300. gadā Jaume II nodibināja Campos vietā, kur krustojās ceļi no Palmas, Santanyí, Porreres, Felanitx un piekrastes.",
+    "16. gadsimtā aizsardzībai uzcēla piecus torņus. Tie stāsta par tuvu jūru, no kuras toreiz baidījās.",
+    "Ģerbonī ir stāvošs lācis, sarkanbrūns, uz sudraba un ar violetu apmali. Tādu to 2001. gadā apstiprināja Consell de Mallorca."
+  ],
+  "figuras": "Stāvošs lācis uz sudraba, ar violetu apmali",
+  "visitas": {
+    "el-jardin-que-fue-cementerio": {
+      "titulo": "Dārzs, kas bija kapsēta",
+      "dato": "Pie Sant Blai kapelas ir botāniskais dārzs ar salas augiem. Līdz 1845. gadam tā bija Campos galvenā kapsēta.",
+      "historia": "Kapela ir Campos pirmā baznīca un minēta jau 1248. gadā, tūlīt pēc iekarošanas. Tā bija draudzes baznīca, līdz draudze pārcēlās uz ciemu. Par pārcelšanās laiku vienprātības nav: viens avots min 1405. gadu, cits 14. gadsimtu.",
+      "donde": "Oratori de Sant Blai, laukos, ap trim kilometriem no centra.",
+      "antes": "Ēka var būt slēgta."
+    },
+    "el-aceite-para-la-garganta": {
+      "titulo": "Eļļa kaklam",
+      "dato": "3. februārī Sant Blai kapelā svētī eļļu. Ļaudis ar to ieziež kaklu, lai tas nesāpētu.",
+      "historia": "Turp dodas svētceļojumā no Plaça Major, kājām vai ar velosipēdu, ap trim kilometriem kopā ar xeremiers, dūdiniekiem. Dienu sauc par „Sant Blai sense fum”, bez dūmiem. Kapelā ir mise, un svētī arī ēdienu.",
+      "donde": "No Campos Plaça Major līdz Sant Blai kapelai.",
+      "antes": "Diena ir 3. februāris, bet pasākumus var pārcelt. Programmu noskaidro pašvaldībā."
+    },
+    "versos-en-los-bunkeres": {
+      "titulo": "Dzeja uz bunkuriem",
+      "dato": "Es Trenc smiltīs palikušas ložmetēju ligzdas, ko būvēja no 1939. gada. 2014. gadā tās nokrāsoja baltas un uzrakstīja uz tām Miquel Costa i Llobera vārsmas.",
+      "historia": "To paveica mākslinieku grupa Boa Mistura pasākumā ArtNit de Campos, un dzejolis ir „Cala Gentil”. Ligzdas ir arī mēraukla: erozijas dēļ pludmale atkāpjas jau vairāk nekā četrdesmit gadus.",
+      "donde": "Es Trenc pludmale. Ieeja ir no ses Covetes, tālāk jāiet gar jūru.",
+      "antes": "Nekāp uz ligzdām un nestaigā pa kāpām. Suņi te nedrīkst būt no marta līdz oktobrim."
+    },
+    "sal-desde-los-fenicios": {
+      "titulo": "Sāls kopš feniķiešu laikiem",
+      "dato": "Aiz kāpām ir seklas lagūnas, kur jūras ūdens pats iztvaiko un atstāj sāli. To izmanto kopš 4. gadsimta pirms mūsu ēras.",
+      "historia": "Uz Salobrar atlido flamingi, avozetas un tārtiņi, visvairāk putnu ceļošanas laikā, pavasarī un rudenī. Tas ir otrs lielākais mitrājs salā. Sāli joprojām iegūst, un šis darbs palīdz vietu saglabāt.",
+      "donde": "Salobrar de Campos, pie ceļa uz Colònia de Sant Jordi.",
+      "antes": "Sālslauki ir strādājošs īpašums: tur ieiet ar gidu. Ņem līdzi binokli."
+    },
+    "un-ayuntamiento-que-fue-escribania": {
+      "titulo": "Rātsnams, kas bija notāra kantoris",
+      "dato": "Campos rātsnamu uzcēla 1549. gadā kā escribania, notāra kantori.",
+      "historia": "Campos 1300. gadā krustcelēs nodibināja Jaume II. No 16. gadsimta saglabājušies pieci aizsardzības torņi. Arī Sant Julià baznīca ir no tā laika, bet to, ko redzi, pārbūvēja no 1858. līdz 1873. gadam. Ceturtdienās un sestdienās šajās ielās ir tirgus.",
+      "donde": "Plaça Major un Campos centra ielas.",
+      "antes": "Tirgus ir no rīta. Ja diena iekrīt svētkos, noskaidro pašvaldībā."
+    }
+  }
+}

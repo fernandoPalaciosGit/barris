@@ -1,0 +1,40 @@
+{
+  "huella": "adade408886d",
+  "lema": "Der Rat, auf Latein",
+  "parrafos": [
+    "Pancracio Celdrán leitet den Namen vom lateinischen „concilium“ ab, der Versammlung derer, die gemeinsam entscheiden.",
+    "Consell brauchte lange, bis es selbst entschied. Es gehörte bis weit ins 20. Jahrhundert zu Alaró und erscheint in der Volkszählung von 1930 zum ersten Mal als Gemeinde.",
+    "Das Gebäude des Rathauses entwarf Guillem Forteza 1932, aber nicht als Rathaus: Es sollte eine Schule werden."
+  ],
+  "figuras": "Ein Rutenbündel mit Beil auf Gold und ein silberner Turm auf Blau",
+  "visitas": {
+    "cuchillos-del-mismo-yunque": {
+      "titulo": "Messer vom selben Amboss",
+      "dato": "Die Schmiede Campins öffnete 1890 und macht noch immer Messer von Hand. Es ist die vierte Generation.",
+      "historia": "Joan Campins fing mit 17 bei seinem Vater an, der es von seinem gelernt hatte. Man sagt, der Amboss sei noch der vom ersten Tag. Consell ist die Heimat der Trinxets, der mallorquinischen Taschenmesser mit gebogener Klinge. Die Griffe sind aus Olivenholz.",
+      "donde": "Carrer d’Alcúdia, 75, die Hauptstraße von Consell.",
+      "antes": "Es ist eine Werkstatt in Betrieb und meist nur montags bis freitags am Vormittag geöffnet."
+    },
+    "domingo-de-trastos": {
+      "titulo": "Trödelsonntag",
+      "dato": "Der bekannteste Gebrauchtmarkt der Insel steht jeden Sonntagvormittag zwischen den Hallen eines Gewerbegebiets.",
+      "historia": "Es gibt Möbel, Bücher, Schallplatten, Werkzeug und Antiquitäten. Laut einer Lokalzeitschrift hat ihn ein Brite ins Leben gerufen, und seitdem haben die Bars im Dorf sonntags geöffnet.",
+      "donde": "Gewerbegebiet von Consell, am Ortseingang.",
+      "antes": "Er ist vormittags, und mittags wird schon abgebaut."
+    },
+    "el-puente-entre-dos-pueblos": {
+      "titulo": "Die Brücke zwischen zwei Dörfern",
+      "dato": "Es Pont Trencat, „die kaputte Brücke“, überquert den Sturzbach von Solleric zwischen Consell und Alaró. Sie ist mittelalterlich und aus Stein der Gegend.",
+      "historia": "Hier verläuft der Camí del Raiguer, der der Römerstraße zwischen Palma und Pollentia folgt. Ein Rundweg zu Fuß zwischen Consell, Alaró und Binissalem führt darüber. Daneben liegt ein Picknickplatz mit Tischen.",
+      "donde": "Picknickplatz es Pont Trencat, schon auf dem Gebiet von Alaró.",
+      "antes": "Es gibt sehr wenig Platz zum Parken."
+    },
+    "agosto-en-consell": {
+      "titulo": "August in Consell",
+      "dato": "Das Fest von Sant Bartomeu füllt das Dorf um den 24. August.",
+      "historia": "Tagelang gibt es Konzerte, Spiele, Tänze und Volksmusik. Der Platz, auf dem sich alle treffen, ist einer der höchsten Punkte des Dorfes, neben der Kirche. In der Kirche mischen sich sehr unterschiedliche Stile und Materialien: Man baute mit dem, was da war, denn Geld war knapp.",
+      "donde": "Plaça Major in Consell.",
+      "antes": "Das Programm ändert sich jedes Jahr. Schau auf die Website der Gemeinde."
+    }
+  }
+}

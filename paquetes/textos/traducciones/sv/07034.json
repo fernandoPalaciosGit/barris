@@ -1,0 +1,32 @@
+{
+  "huella": "d3745a0640a8",
+  "lema": "Kanske Mankurs folk",
+  "parrafos": [
+    "Att Mancor och Manacor liknar varandra har ett skäl. Historikern Miquel Barceló tror att båda namnen bevarar minnet av samma berberklan, Mankur, som slog sig ner på båda platserna.",
+    "Byn började som en islamisk gård och hörde till Selva i över sexhundra år. Den är kommun sedan 1925."
+  ],
+  "figuras": "Lagerkvistar och guldpalmblad, och en bro med valv mellan berg",
+  "visitas": {
+    "la-santa-escondida-en-la-cueva": {
+      "titulo": "Helgonet som gömdes i grottan",
+      "dato": "Traditionen säger att bilden av Santa Llúcia hittades i en grotta på berget, där de kristna hade gömt den under den muslimska tiden.",
+      "historia": "I flera hundra år var det här kapellet Mancors kyrka, tills den i byn byggdes i slutet av 1500-talet. År 1394 bodde två kvinnliga eremiter här, Pastora och Nadala, och biskopen bad om hjälp för att bygga en cistern åt dem.",
+      "donde": "Capella de Santa Llúcia. Man går upp längs en stenlagd väg från Carrer de sa Costa.",
+      "antes": "Backen är kort men brant."
+    },
+    "el-pueblo-que-se-movio": {
+      "titulo": "Byn som rörde sig",
+      "dato": "Den 24 mars 1721, efter mycket regn, gav sluttningen vid Biniarroi vika, och vatten började komma upp ur marken.",
+      "historia": "Det hände igen 1815 och 1857. Det hade varit en islamisk gård och hade som mest åtta hus och 43 invånare. De flyttade en efter en, och 1960 fanns bara en kvinna kvar. Nu rustas några av husen upp.",
+      "donde": "Biniarroi, längs vägen som fortsätter från Santa Llúcia.",
+      "antes": "Där finns privata hus och vägar: håll dig till den skyltade leden."
+    },
+    "la-primera-luz-del-gorg-blau": {
+      "titulo": "Gorg Blaus första ljus",
+      "dato": "En guide från 1970-talet berättar att Mancor var den första byn med ljus från vattenkraftverket i Gorg Blau.",
+      "historia": "Här levde man på olja och skog och senare på skor. Byn skildes från Selva först 1925. På hösten har den en marknad för esclata-sang, en orange svamp.",
+      "donde": "Centrala Mancor de la Vall, intill kyrkan.",
+      "antes": "Marknaden beror på svampsäsongen. Kolla datumet med kommunen."
+    }
+  }
+}

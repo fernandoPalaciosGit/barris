@@ -1,0 +1,40 @@
+{
+  "huella": "28564bae9298",
+  "lema": "La finca dels Servera",
+  "parrafos": [
+    "«Son» vol dir «això de». Son Servera era la possessió dels Servera, i la tradició fa venir la família d’un capità de Jaume I.",
+    "El 1988 s’intentà que el nom oficial fos Son Cervera, amb C. El poble s’hi oposà, i els papers antics li donaren la raó.",
+    "La pesta de 1820 deixà 768 veïns de 1.808. Tardà una generació a tornar a ser municipi."
+  ],
+  "figuras": "Un arbre verd sobre la terra, contra el cel",
+  "visitas": {
+    "una-iglesia-sin-techo": {
+      "titulo": "Una església sense sostre",
+      "dato": "L’Església Nova es començà el 1905 i no s’acabà mai. S’acabaren els doblers, i des dels anys trenta ha quedat oberta al cel.",
+      "historia": "La dibuixà Joan Rubió, que treballà amb Gaudí. Avui s’hi fan concerts i noces.",
+      "donde": "Església Nova de Son Servera.",
+      "antes": "Confirma si està oberta."
+    },
+    "por-donde-pasaba-el-tren": {
+      "titulo": "Per on passava el tren",
+      "dato": "La via del tren entre Manacor i Artà és ara un camí per caminar o anar amb bici. Passa per l’antiga estació de Son Servera.",
+      "historia": "Són 29 quilòmetres en total, prou fàcils, i se’n pot fer només un tros.",
+      "donde": "Via Verda, des de l’antiga estació de Son Servera.",
+      "antes": "Du aigua."
+    },
+    "una-semana-de-sant-joan": {
+      "titulo": "Una setmana de Sant Joan",
+      "dato": "Al juny, Son Servera celebra el seu patró, Sant Joan, durant una setmana.",
+      "historia": "La plaça del centre també es diu de Sant Joan.",
+      "donde": "Plaça de Sant Joan, a Son Servera.",
+      "antes": "Confirma el programa amb l’ajuntament."
+    },
+    "viernes-en-la-plaza": {
+      "titulo": "Divendres a la plaça",
+      "dato": "El divendres, el mercat surt de la Plaça de Sant Joan i s’estén pels carrers. Cerca les figues, les ametles i l’embotit.",
+      "historia": "Els ametlers i les oliveres donaren menjar a aquest poble molt abans que les platges.",
+      "donde": "Plaça de Sant Joan, a Son Servera.",
+      "antes": "El mercat és de matí. Si cau en festiu, confirma-ho amb l’ajuntament."
+    }
+  }
+}

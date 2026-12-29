@@ -1,0 +1,45 @@
+{
+  "huella": "84e20ffa79a1",
+  "lema": "The lamb of Saint John",
+  "parrafos": [
+    "A silver lamb holds a banner with a red cross, on blue. It is the lamb of Saint John the Baptist, to whom the parish was already dedicated in 1248, when the place was written Caviano.",
+    "Jaume II made it a town in 1285. No paper survives to say when the coat of arms was born, and the link with the saint is an assumption."
+  ],
+  "figuras": "The lamb of Saint John with its banner, on blue",
+  "visitas": {
+    "el-conde-que-no-descansa": {
+      "titulo": "The count who does not rest",
+      "dato": "At Galatzó they say the Comte Mal, the Bad Count, still rides at night. They cannot even agree on the horse: some say it is black, and others that it is green and breathes fire.",
+      "historia": "The count was real: he was Ramon Safortesa, owner of the estate in the 18th century. Today Galatzó is public. You can see the oil press, the chapel, watermills, washing places, lime kilns and traces of the charcoal burners’ work, with the Puig de Galatzó behind.",
+      "donde": "Galatzó public estate, near es Capdellà. There are walks from half an hour to a whole day.",
+      "antes": "Ask the Ajuntament de Calvià which walks and which parts of the houses are open."
+    },
+    "el-monte-desde-donde-se-hizo-la-senal": {
+      "titulo": "The hill where the signal was given",
+      "dato": "A soldier from Argentona, Bernat de Riudemeia, was the first to jump ashore in 1229. He climbed this hill with a flag to signal to the fleet.",
+      "historia": "The story is in Desclot’s chronicle. The Llibre dels Feits speaks of the landing but does not give his name. The hill already had a very long history by then: there are Talayotic and Islamic remains. Today it is a park of 45 hectares with about 8 km of paths and views over Santa Ponça.",
+      "donde": "Parc Arqueològic Puig de sa Morisca, in Santa Ponça.",
+      "antes": "Wear closed shoes and carry water."
+    },
+    "una-conquista-en-siete-relieves": {
+      "titulo": "A conquest in seven reliefs",
+      "dato": "The Santa Ponça cross reads like a comic strip: seven stone reliefs that go from the storm at sea to the battle of Portopí.",
+      "historia": "The sculptor Tomàs Vila made it, and it was unveiled in 1929, seven hundred years after Jaume I landed. Look for the man climbing a hill with a flag, and the first Mass, said by the Bishop of Barcelona.",
+      "donde": "Creu del Rei en Jaume, by the sea, in Santa Ponça."
+    },
+    "el-desembarco-otra-vez": {
+      "titulo": "The landing, all over again",
+      "dato": "Every September, Santa Ponça acts out the arrival of Jaume I: the troops land, the two kings negotiate and the battle is fought.",
+      "historia": "The landing was on 10 September 1229. The Festes del Rei en Jaume recall it with a parade, a medieval market on the promenade and mock battles. They usually begin at the end of August.",
+      "donde": "Santa Ponça beach and promenade.",
+      "antes": "The programme changes every year. Look at the Ajuntament de Calvià website."
+    },
+    "lunes-en-calvia-vila": {
+      "titulo": "Monday in Calvià vila",
+      "dato": "Calvià, the municipality of Magaluf and Santa Ponça, has its own village inland. It is small, and it has a market on Mondays.",
+      "historia": "The church of Sant Joan Baptista looks medieval, but it is from the end of the 19th century. It was built where there was already another in the 13th century. Nearby, a ceramic mural beside a fountain tells the story of the village.",
+      "donde": "Centre of Calvià vila, around the church.",
+      "antes": "The market is in the morning. If it falls on a public holiday, check with the town hall."
+    }
+  }
+}

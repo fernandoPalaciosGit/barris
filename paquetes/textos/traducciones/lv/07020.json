@@ -1,0 +1,39 @@
+{
+  "huella": "d5ae6cd99978",
+  "lema": "Mazi grozi vai ganību zeme",
+  "parrafos": [
+    "Esporles var lasīt divējādi. Alcover, Moll un Coromines to atvasina no latīņu „sportulas”, mazi grozi. Galmés de Fuentes tam nepiekrīt un piedāvā senāku sakni, vēl pirms Romas, kas nozīmēja ganības.",
+    "Ģerbonis strīdā neiejaucas. Tajā uz karaļa svītrām ir aizbildņa svētā Pētera atslēgas un tiāra.",
+    "1789. gadā Berard rakstīja, ka šis ģerbonis ir nesens izgudrojums, kāda kapucīnu mūka doma, kurš bija ieradies sprediķot gavēnī."
+  ],
+  "figuras": "Svētā Pētera tiāra un atslēgas uz četrām svītrām",
+  "visitas": {
+    "la-mula-sabia-el-camino": {
+      "titulo": "Mūlis zināja ceļu",
+      "dato": "Līdz 19. gadsimtam Camí des Correu bija vienīgā saikne starp Banyalbufar un Esporles. Tomātu veda tik daudz, ka mūlis gāja viens pats.",
+      "historia": "Tas bija karaļa ceļš: pa to veda pārtiku un brauca rati uz Palmu. Abi ciemi bija viena pašvaldība līdz 1836. gadam. Tie ir 7,7 viegli ejami kilometri, ap divarpus stundām. Tagad tas marķēts kā tālo pārgājienu taka.",
+      "donde": "Sākas Esporles, pie ceļa uz Banyalbufar.",
+      "antes": "Attālums ir vienā virzienā. Vispirms paskaties, kad no Banyalbufar iet autobuss atpakaļ."
+    },
+    "mira-bajo-los-aleros": {
+      "titulo": "Paskaties zem dzegām",
+      "dato": "Vila Vella dažām vienkāršām mājām dzegas dakstiņi ir apgleznoti. Tie ir no 19. gadsimta vidus.",
+      "historia": "Tās ir ielās Darrere sa Paret un des Gorg, pie strauta. Augstāk avots Son Tries pa pazemes galeriju joprojām apgādā ciemu ar ūdeni, un tur ir veļas mazgātava. Pirmās Esporles mājas ir no 13. gadsimta.",
+      "donde": "Vila Vella, strauta austrumu krastā, no Passeig del Rei."
+    },
+    "de-telares-a-libros": {
+      "titulo": "No stellēm līdz grāmatām",
+      "dato": "Ciemā Esporles līdz 1959. gadam bija papīra un audumu fabrikas. Tās te radās, jo ūdens bija daudz. Viena no lielākajām tagad ir bibliotēka.",
+      "historia": "To sauc Sa Fàbrica, un to atvēra 2010. gadā. Pārējās ir dzīvokļi vai stāv tukšas, bet, ejot gar ūdeni, tās var pazīt. Tajā pašā laikā, 20. gadsimta sākumā, pārbūvēja Sant Pere baznīcu.",
+      "donde": "Esporles centrs, gar strautu.",
+      "antes": "Ja gribi ieiet bibliotēkā, vispirms paskaties darba laiku."
+    },
+    "el-domingo-mas-dulce": {
+      "titulo": "Saldākā svētdiena",
+      "dato": "Oktobra pirmajā svētdienā Passeig del Rei pildās ar ensaimadas, crespells, cocas un šokolādi.",
+      "historia": "Tā ir Fira Dolça, ko rīko kopš 2005. gada. Crespells, zvaigznes vai zieda formas cepumi, ir ebreju izcelsmes. Ir darbnīcas bērniem un konditorejas konkurss.",
+      "donde": "Passeig del Rei, Esporles.",
+      "antes": "Atnāk daudz ļaužu. Datumu noskaidro Ajuntament d’Esporles."
+    }
+  }
+}

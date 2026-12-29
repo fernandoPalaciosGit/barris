@@ -1,0 +1,47 @@
+{
+  "huella": "35a143365c1d",
+  "lema": "Un poble nascut en un encreuament de camins",
+  "parrafos": [
+    "Jaume II fundà Campos el 1300, on es creuaven els camins de Palma, Santanyí, Porreres, Felanitx i la costa.",
+    "Al segle XVI s’aixecaren cinc torres per defensar-se. Parlen d’una mar propera que aleshores feia por.",
+    "L’escut és un os dret, bru i vermellós, sobre plata i amb una orla lila. Així l’aprovà el Consell de Mallorca el 2001."
+  ],
+  "figuras": "Un os dret sobre plata, amb orla lila",
+  "visitas": {
+    "el-jardin-que-fue-cementerio": {
+      "titulo": "El jardí que fou cementeri",
+      "dato": "Devora l’oratori de Sant Blai hi ha un jardí botànic amb plantes de l’illa. Fins al 1845 fou el cementeri principal de Campos.",
+      "historia": "L’oratori és el primer temple que tingué Campos i ja consta el 1248, acabada de fer la conquesta. Fou parròquia fins que aquesta es traslladà al poble. Sobre la data del trasllat no hi ha acord: una font diu 1405 i una altra, el segle XIV.",
+      "donde": "Oratori de Sant Blai, al camp, a uns tres quilòmetres del centre.",
+      "antes": "Per dins pot estar tancat."
+    },
+    "el-aceite-para-la-garganta": {
+      "titulo": "L’oli per a la gola",
+      "dato": "El 3 de febrer, a Sant Blai es beneeix oli. La gent se’n frega el coll per no tenir mal de coll.",
+      "historia": "S’hi va en romeria des de la Plaça Major, a peu o en bicicleta, uns tres quilòmetres amb xeremiers. L’anomenen «Sant Blai sense fum». Hi ha missa a l’oratori i també es beneeix menjar.",
+      "donde": "De la Plaça Major de Campos a l’oratori de Sant Blai.",
+      "antes": "És el dia 3, tot i que els actes es poden moure. Confirma el programa amb l’ajuntament."
+    },
+    "versos-en-los-bunkeres": {
+      "titulo": "Versos als búnquers",
+      "dato": "A l’arena des Trenc queden nius de metralladora construïts a partir de 1939. El 2014 els pintaren de blanc i hi escrigueren versos de Miquel Costa i Llobera.",
+      "historia": "Fou el col·lectiu Boa Mistura, durant l’ArtNit de Campos, i el poema és «Cala Gentil». Els nius també serveixen de regle: l’erosió fa més de quaranta anys que fa recular la platja.",
+      "donde": "Platja des Trenc. S’hi entra per ses Covetes i es camina devora la mar.",
+      "antes": "No pugis als nius ni trepitgis les dunes. Els cans no hi poden entrar de març a octubre."
+    },
+    "sal-desde-los-fenicios": {
+      "titulo": "Sal des dels fenicis",
+      "dato": "Darrere les dunes hi ha llacunes on l’aigua de la mar s’evapora tota sola i deixa la sal. S’aprofita des del segle IV abans de Crist.",
+      "historia": "Al Salobrar hi venen flamencs, becs d’alena i corriols, sobretot quan hi ha pas d’aus, a la primavera i a la tardor. És la segona zona humida de l’illa. La sal encara se’n treu, i aquesta feina ajuda a conservar el lloc.",
+      "donde": "Salobrar de Campos, devora la carretera de la Colònia de Sant Jordi.",
+      "antes": "Les salines són una propietat en actiu: s’hi entra amb visita guiada. Du prismàtics."
+    },
+    "un-ayuntamiento-que-fue-escribania": {
+      "titulo": "Un ajuntament que fou escrivania",
+      "dato": "La casa de la vila de Campos es construí el 1549 com a escrivania, el despatx del notari.",
+      "historia": "Campos el fundà Jaume II el 1300, en un encreuament de camins. Del segle XVI conserva cinc torres de defensa. L’església de Sant Julià també ve d’aleshores, però la que veus es reformà entre 1858 i 1873. Els dijous i els dissabtes hi ha mercat per aquests carrers.",
+      "donde": "Plaça Major i carrers del centre de Campos.",
+      "antes": "El mercat és de matí. Si cau en festiu, confirma-ho amb l’ajuntament."
+    }
+  }
+}

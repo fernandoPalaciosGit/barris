@@ -1,0 +1,39 @@
+{
+  "huella": "ec69b3440da5",
+  "lema": "Smailais kalns",
+  "parrafos": [
+    "1248. gadā vieta rakstīta latīniski, Podio Pungenti: smails kalns. Puigpunyent arī tagad nozīmē to pašu. Kalns ir Galatzó.",
+    "Ne visiem tas ir tik skaidrs. Coromines ievēroja, ka gadsimtiem ilgi rakstīja Purpunyent vai Perpunxent, kas vairs neskan pēc puig, kalna.",
+    "Koks virsotnē ģerbonī parādījās vēlu: 1785. gadā tur bija tikai kalns. Tas varētu būt akmeņozols, ogļdeģu dēļ, vai olīvkoks."
+  ],
+  "figuras": "Smails kalns ar koku virsotnē, uz sudraba",
+  "visitas": {
+    "agua-para-harina-y-papel": {
+      "titulo": "Ūdens miltiem un papīram",
+      "dato": "Son Nét avotu ūdens grieza vairākas miltu dzirnavas un vienas papīra dzirnavas.",
+      "historia": "Kalnā bija arī citi amati. Palikušas mūļu takas, ogļdeģu būdas, kaļķu cepļi un sniega krātuves.",
+      "donde": "Son Nét apkaime, pie Puigpunyent.",
+      "antes": "Son Nét ir privāts: skaties no ceļa."
+    },
+    "el-altar-de-la-catedral": {
+      "titulo": "Katedrāles altāris",
+      "dato": "Puigpunyent baznīcas galvenais altāris agrāk bija Palmas katedrālē.",
+      "historia": "Baznīcu uzcēla no 1730. līdz 1757. gadam 14. gadsimta baznīcas vietā. Ciems ir jaunāks par to: mājas saauga kopā tikai 19. gadsimtā.",
+      "donde": "Puigpunyent baznīca.",
+      "antes": "Ārpus mises laika baznīca var būt slēgta."
+    },
+    "el-balcon-de-galilea": {
+      "titulo": "Galilea balkons",
+      "dato": "Galilea ir saujiņa māju augstu kalnā, ar baznīcu pretī milzīgai ainavai.",
+      "historia": "Tā ir ap trim kilometriem no Puigpunyent. Aiz tās ir Galatzó, 1026 metri.",
+      "donde": "Galilea baznīca."
+    },
+    "sabado-o-domingo": {
+      "titulo": "Sestdiena vai svētdiena?",
+      "dato": "Puigpunyent tirgus ir mazs, un ceļveži nav vienisprātis par dienu.",
+      "historia": "Reģiona valdības sarakstā un Serra de Tramuntana vietnē ir sestdiena. Cits ceļvedis min svētdienu.",
+      "donde": "Puigpunyent centrs.",
+      "antes": "Tirgus ir no rīta. Ja diena iekrīt svētkos, noskaidro pašvaldībā."
+    }
+  }
+}

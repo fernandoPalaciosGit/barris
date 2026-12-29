@@ -1,0 +1,38 @@
+{
+  "huella": "c8aa6c8b8bc1",
+  "lema": "Loreto Dievmātes ciems",
+  "parrafos": [
+    "Pirms to nosauca par Lloret, tā bija sēta Benigalip un pēc tam Manresa. Tagadējais vārds nāk no 1545. gadā dibinātā Loreto Dievmātes klostera, ko ļaudis sauca par Llorito.",
+    "Ģerbonī starp mākoņiem ir Svētais nams. Leģenda stāsta, ka eņģeļi pa gaisu aiznesa Nācaretes māju uz Loreto Itālijā.",
+    "No Sineu tas atdalījās 1925. gadā."
+  ],
+  "figuras": "Loreto Svētais nams starp mākoņiem un četras svītras",
+  "visitas": {
+    "el-bosque-del-centro-de-mallorca": {
+      "titulo": "Mežs Maljorkas vidū",
+      "dato": "Starp sa Comuna priedēm ir akmens, kas, kā saka, iezīmē salas viduspunktu.",
+      "historia": "Tas ir 133 hektāru publisks mežs, kas ir retums apvidū, kur visur ir tīrumi. Tajā ir alas, kurās dzīvoja ap 1700. gadu pirms mūsu ēras, un vecas mednieku slēptuves. Te mīt zaķi, truši un eži.",
+      "donde": "Sa Comuna, Lloret nomalē. Ir atpūtas vieta."
+    },
+    "el-convento-que-cambio-el-nombre": {
+      "titulo": "Klosteris, kas mainīja vārdu",
+      "dato": "Ciemu sauca par Manresa. 1551. gadā mūki atnesa Loreto Dievmātes godināšanu, un no tā radās Llorito un pēc tam Lloret.",
+      "historia": "Vispirms bija franciskāņi. Dominikāņi ieradās 1579. gadā, palika līdz 1835. gadam un 18. gadsimtā uzcēla baznīcu un krusteju. Tagad klosteris ir rātsnams. Manresa vārds nāca no bruņiniekiem, kas pēc iekarošanas saņēma šīs zemes.",
+      "donde": "Klosteris un Mare de Déu de Loreto baznīca, centrā."
+    },
+    "la-fiesta-de-los-higos-secos": {
+      "titulo": "Žāvēto vīģu svētki",
+      "dato": "Sequer ir vieta, kur žāvē vīģes. Lloret tai veltī svētkus, ar šķirņu izstādi krustejā un vīģu ēdieniem.",
+      "historia": "Katru gadu ieceļ figueralers, tos, kas kopj vīģes kokus. Ir darbnīcas, kur mācās žāvēt vīģes, tirgus un dejas laukumā. 2026. gada programma bija no 24. augusta līdz 5. septembrim; citos ceļvežos ir citi datumi.",
+      "donde": "Klostera krusteja un Plaça Jaume I.",
+      "antes": "Datumu noskaidro Ajuntament de Lloret."
+    },
+    "lunes-de-mercado": {
+      "titulo": "Pirmdien ir tirgus",
+      "dato": "Neliels tirgus ciemā, kas par pašvaldību kļuva tikai divdesmitajos gados.",
+      "historia": "Te ir augļi, dārzeņi, augi un apģērbs. Lloret bija pakļauts Sineu un divreiz mēģināja atdalīties, 1812. un 1821. gadā, pirms tas izdevās. Avoti atšķiras: 1922. vai 1924. gadā.",
+      "donde": "Lloret de Vistalegre centrs.",
+      "antes": "Tirgus ir no rīta. Ja diena iekrīt svētkos, noskaidro pašvaldībā."
+    }
+  }
+}

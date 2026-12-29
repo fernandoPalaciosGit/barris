@@ -1,0 +1,30 @@
+{
+  "huella": "4b308eea722d",
+  "lema": "Das Dorf des Bernat de Santa Eugènia",
+  "parrafos": [
+    "Es ist nicht das Dorf einer Heiligen, sondern das eines Herrn. Bernat de Santa Eugènia war nach der Eroberung der erste Statthalter des Königs auf der Insel und erhielt 1232 dieses Gehöft, das Benibazari hieß.",
+    "Auch der Turm im Wappen geht auf ihn zurück. Bernat stammte von den Torrella ab, aus Torroella de Montgrí, und das Wappen jenes Ortes ist fast gleich."
+  ],
+  "figuras": "Ein silberner Turm auf den vier Balken",
+  "visitas": {
+    "mil-anos-de-agua": {
+      "titulo": "Tausend Jahre Wasser",
+      "dato": "S’Aljub ist eine Zisterne aus islamischer Zeit. Sie gab dem Dorf bis in die fünfziger Jahre Wasser.",
+      "historia": "Sie ist aus der Zeit zwischen dem 10. und dem 13. Jahrhundert. Im Viertel es Puget, ganz in der Nähe, stehen drei Mühlen aus dem 18. und 19. Jahrhundert, mit einem Aussichtspunkt.",
+      "donde": "S’Aljub, in Santa Eugènia."
+    },
+    "la-ermita-del-buen-viaje": {
+      "titulo": "Die Kapelle der guten Reise",
+      "dato": "Auf dem Puig de Son Seguí, einem Schutzgebiet, steht eine Kapelle mit einem Namen für Reisende: Mare de Déu de la Pau i del Bon Viatge, Madonna des Friedens und der guten Reise.",
+      "historia": "Daneben steht ein Denkmal für das Heiligste Herz Jesu, von dem aus man die Ebene sieht.",
+      "donde": "Puig de Son Seguí, am Rand von Santa Eugènia."
+    },
+    "sabado-tranquilo": {
+      "titulo": "Ruhiger Samstag",
+      "dato": "Samstags gibt es einen kleinen Markt mit Obst, Gemüse und Pflanzen.",
+      "historia": "Ein Führer schwankt zwischen Freitag und Samstag; die amtliche Liste der Balearenregierung sagt Samstag. Bedenke bei der Kirche, wie lange man an ihr baute: vom 17. bis ins 20. Jahrhundert.",
+      "donde": "Zentrum von Santa Eugènia.",
+      "antes": "Der Markt ist vormittags. Fällt er auf einen Feiertag, frag im Rathaus nach."
+    }
+  }
+}

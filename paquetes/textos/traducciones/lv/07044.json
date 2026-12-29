@@ -1,0 +1,33 @@
+{
+  "huella": "94fc305a6bbc",
+  "lema": "Agrāk to sauca Huialfàs",
+  "parrafos": [
+    "Ciemam sa Pobla agrāk bija cits vārds, Huialfàs. Ko tas nozīmēja, neviens nav atminējis.",
+    "Ģerbonī uz sarkana fona ir zelta grifs. 1953. gada pētījumā to skaidroja tā: modrība, jo grifi sargā zelta raktuves; bagātība un drosme.",
+    "Kāds vikārs 1918. gadā rakstīja, ka tas ir vairāk nekā divtūkstoš gadu vecs. Tas, kam var pieskarties, ir no 1596. gada: tas ir uz zvanu torņa portāla."
+  ],
+  "figuras": "Zelta grifs uz sarkana",
+  "visitas": {
+    "de-la-rueda-al-viento": {
+      "titulo": "No rata līdz vējam",
+      "dato": "Sa Pobla Marjal laukus laistīja ap diviem tūkstošiem ūdensratu. 1916. gadā to vietā jau bija 340 vējdzirnavas.",
+      "historia": "1722. gadā daļu Marjal sadalīja 442 zemesgabalos. No 1927. gada tā kartupeļus pārdeva Anglijā. Jūnija sākumā ir kartupelim veltīts nakts gadatirgus.",
+      "donde": "Marjal ceļi, starp sa Pobla un s’Albufera.",
+      "antes": "Lauki ir privāti: nenogriezies no ceļiem."
+    },
+    "el-pueblo-de-antes-del-pueblo": {
+      "titulo": "Ciems pirms ciema",
+      "dato": "Sa Pobla sākās Crestatx. Palikusi kapela, ko uzskata par vienu no senākajām kristiešu vietām salā.",
+      "historia": "Pirmā bija no 13. gadsimta, un sakristejā no tās kaut kas ir saglabājies. Tagadējo sāka celt 1820. gadā. Otrdienā pēc Lieldienām ļaudis no ciema nāk kājām un ēd brīvā dabā.",
+      "donde": "Oratori de Crestatx, ap četriem kilometriem no sa Pobla.",
+      "antes": "Ēka var būt slēgta."
+    },
+    "una-torre-mas-vieja-que-su-iglesia": {
+      "titulo": "Tornis, vecāks par savu baznīcu",
+      "dato": "Sa Pobla baznīcas tornis ir no 1595. gada. Baznīcu tam blakus sāka celt gadsimtu vēlāk, 1697. gadā.",
+      "historia": "Svētdien ir tirgus, kā norādīts reģiona valdības sarakstā. Cits ceļvedis min sestdienu.",
+      "donde": "Plaça Major, sa Pobla.",
+      "antes": "Tirgus ir no rīta. Ja diena iekrīt svētkos, noskaidro pašvaldībā."
+    }
+  }
+}

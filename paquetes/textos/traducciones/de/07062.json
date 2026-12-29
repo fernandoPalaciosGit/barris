@@ -1,0 +1,40 @@
+{
+  "huella": "28564bae9298",
+  "lema": "Das Landgut der Servera",
+  "parrafos": [
+    "„Son“ heißt „das von“. Son Servera war das Landgut der Servera, und die Überlieferung führt die Familie auf einen Hauptmann von Jaume I. zurück.",
+    "1988 versuchte man, den amtlichen Namen in Son Cervera mit C zu ändern. Der Ort wehrte sich, und die alten Papiere gaben ihm recht.",
+    "Die Pest von 1820 ließ von 1.808 Einwohnern 768 am Leben. Es dauerte eine Generation, bis es wieder Gemeinde wurde."
+  ],
+  "figuras": "Ein grüner Baum auf der Erde, vor dem Himmel",
+  "visitas": {
+    "una-iglesia-sin-techo": {
+      "titulo": "Eine Kirche ohne Dach",
+      "dato": "Die Església Nova, die neue Kirche, wurde 1905 begonnen und nie fertig. Das Geld ging aus, und seit den dreißiger Jahren ist sie zum Himmel offen.",
+      "historia": "Joan Rubió, der mit Gaudí arbeitete, zeichnete sie. Heute gibt es hier Konzerte und Hochzeiten.",
+      "donde": "Església Nova de Son Servera.",
+      "antes": "Frag, ob geöffnet ist."
+    },
+    "por-donde-pasaba-el-tren": {
+      "titulo": "Wo der Zug fuhr",
+      "dato": "Die Bahnstrecke zwischen Manacor und Artà ist heute ein Weg zum Gehen oder Radfahren. Er führt am alten Bahnhof von Son Servera vorbei.",
+      "historia": "Es sind insgesamt 29 Kilometer, recht leicht, und man kann auch nur ein Stück machen.",
+      "donde": "Via Verda, ab dem alten Bahnhof von Son Servera.",
+      "antes": "Nimm Wasser mit."
+    },
+    "una-semana-de-sant-joan": {
+      "titulo": "Eine Woche Sant Joan",
+      "dato": "Im Juni feiert Son Servera eine Woche lang seinen Patron Sant Joan.",
+      "historia": "Auch der Platz im Zentrum heißt Sant Joan.",
+      "donde": "Plaça de Sant Joan, in Son Servera.",
+      "antes": "Erfrage das Programm im Rathaus."
+    },
+    "viernes-en-la-plaza": {
+      "titulo": "Freitag auf dem Platz",
+      "dato": "Freitags beginnt der Markt auf der Plaça de Sant Joan und zieht sich durch die Straßen. Such die Feigen, die Mandeln und die Wurst.",
+      "historia": "Mandel- und Ölbäume ernährten diesen Ort lange vor den Stränden.",
+      "donde": "Plaça de Sant Joan, in Son Servera.",
+      "antes": "Der Markt ist vormittags. Fällt er auf einen Feiertag, frag im Rathaus nach."
+    }
+  }
+}

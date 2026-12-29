@@ -1,0 +1,33 @@
+{
+  "huella": "83fc275c6501",
+  "lema": "The salt pans of the south",
+  "parrafos": [
+    "The name hides nothing: “salines” are salt pans, and salt is gathered here.",
+    "The village is young. In 1840 about 290 people lived here, almost all of them “roters”, peasants who cleared and ploughed other people’s land in return for a share. Around 1900 a large estate was divided into plots, and more came.",
+    "It separated from Santanyí in 1925."
+  ],
+  "figuras": "A heap of salt among the salt pans, under a blue sky",
+  "visitas": {
+    "sal-desde-los-punicos": {
+      "titulo": "Salt since Punic times",
+      "dato": "It is believed that salt was already being gathered at the salt pans of the Colònia de Sant Jordi in the 4th century BC. They still work.",
+      "historia": "They are shallow pools, separated by banks. The village’s name comes from here. At the end of April there is a salt fair.",
+      "donde": "Salines de sa Vall, near the Colònia de Sant Jordi.",
+      "antes": "The salt pans are a working estate: look at them from the road."
+    },
+    "la-torre-joana": {
+      "titulo": "The tower called Joana",
+      "dato": "The largest talaiot, or prehistoric tower, at els Antigors has a person’s name: sa Talaia Joana. You can still see the entrance, the passage and part of the column inside.",
+      "historia": "The settlement has a wall, three towers and a sanctuary. Colominas excavated it in the twenties.",
+      "donde": "Els Antigors, a kilometre from ses Salines.",
+      "antes": "It is open country, with no shade."
+    },
+    "jueves-en-ses-salines": {
+      "titulo": "Thursday in ses Salines",
+      "dato": "On Thursday there is a small market in front of the town hall, with vegetables, preserves, flowers and clothes.",
+      "historia": "The church, dedicated to Sant Bartomeu, has a front of pale Santanyí stone.",
+      "donde": "Plaça Major in ses Salines.",
+      "antes": "The market is in the morning. If it falls on a public holiday, check with the town hall."
+    }
+  }
+}

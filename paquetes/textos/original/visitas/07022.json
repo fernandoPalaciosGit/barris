@@ -1,0 +1,115 @@
+[
+  {
+    "id": "la-montana-que-se-subio-por-la-peste",
+    "titulo": "La montaña que se subió por la peste",
+    "dato": "En 1348, el año de la peste, el rey dio permiso a Felanitx para levantar una capilla en lo alto de este monte. Seguramente fue para pedir protección.",
+    "historia": "Los últimos monjes se fueron en 1992. Dentro hay un retablo de piedra del siglo XV con la Pasión de Cristo. Desde arriba se ve casi todo: la Tramuntana, la bahía de Alcúdia, Cabrera y, en días claros, Menorca. Hasta la altura se discute: unas fuentes dicen 509 metros y otras 495.",
+    "temas": [
+      "Raíces y linajes",
+      "Naturaleza escondida"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Santuari de Sant Salvador, al sureste de Felanitx.",
+    "lugar": [
+      39.4554,
+      3.1858
+    ],
+    "antes": "La carretera tiene muchas curvas y arriba suele hacer viento.",
+    "fuentes": [
+      [
+        "Sant Salvador de Felanitx, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/sant-salvador-de-felanitx"
+      ],
+      [
+        "Mirador de Sant Salvador, Govern de les Illes Balears",
+        "https://intranet.caib.es/geoturfront/en/miradores/104/descripcion.html"
+      ],
+      [
+        "Sant Salvador, See Mallorca",
+        "https://www.seemallorca.com/sights/religious/sanctuary-de-sant-salvador-felanitx"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "el-ultimo-castillo-en-caer",
+    "titulo": "El último castillo en caer",
+    "dato": "Santueri fue la última fortaleza musulmana de Mallorca que se rindió a Jaume I.",
+    "historia": "El castillo ocupa una cima de 402 metros y todavía conserva almenas y una torre redonda. Aguantó meses de asedio durante las Germanies, y se cree que en 1459 tuvo preso al príncipe Carles. El Estado lo vendió en 1811. También el monte es una rareza: roca vieja y dura montada encima de otra más joven y blanda.",
+    "temas": [
+      "Raíces y linajes",
+      "Naturaleza escondida"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Castell de Santueri, al sur de Sant Salvador.",
+    "lugar": [
+      39.4315,
+      3.1871
+    ],
+    "antes": "Confirma antes si está abierto.",
+    "fuentes": [
+      [
+        "Castell de Santueri, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/castell-de-santueri"
+      ],
+      [
+        "Mirador de Sant Salvador, Govern de les Illes Balears",
+        "https://intranet.caib.es/geoturfront/en/miradores/104/descripcion.html"
+      ],
+      [
+        "Felanitx, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/felanitx"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "seis-caballos-y-una-dama",
+    "titulo": "Seis caballos y una dama",
+    "dato": "Siete niños bailan por Felanitx al son de los xeremiers: seis llevan un caballo de cartón a la cintura y la séptima hace de dama.",
+    "historia": "Los Cavallets los empezaron los frailes agustinos en el siglo XVII y el ayuntamiento los mantiene desde 1881. Tienen nueve bailes distintos y también bailan dentro de la iglesia. Salen por Santa Margalida, el 19 y el 20 de julio, y por Sant Agustí, el 27 y el 28 de agosto.",
+    "temas": [
+      "Fiesta y tradición",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "meses": [
+      7,
+      8
+    ],
+    "donde": "Calles del centro e iglesias de Felanitx.",
+    "lugar": [
+      39.4685,
+      3.1485
+    ],
+    "antes": "Confirma las horas en el programa de fiestas del ayuntamiento.",
+    "fuentes": [
+      [
+        "Els Cavallets, Reskyt",
+        "https://reskyt.com/en/administration/felanitx/traditions-and-tales/the-cavallets/160486.html"
+      ],
+      [
+        "Felanitx, +Mallorca",
+        "https://www.masmallorca.es/en?p=21423"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  }
+]

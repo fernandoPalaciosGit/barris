@@ -1,0 +1,151 @@
+[
+  {
+    "id": "una-torre-de-1908-en-una-iglesia-del-xviii",
+    "titulo": "Una torre de 1908 en una iglesia del XVIII",
+    "dato": "El campanario de Santa Maria de Robines parece de siempre, pero se acabó en 1908, con la misma piedra dorada del pueblo.",
+    "historia": "Robines es el nombre antiguo de Binissalem. La primera iglesia estaba en otro lugar y se cita en 1248. En 1370 ya la llamaban «la iglesia vieja», porque la parroquia se había mudado aquí. El edificio actual es sobre todo del siglo XVIII, levantado sobre uno gótico.",
+    "temas": [
+      "Oficios y piedra",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Plaça de l’Església.",
+    "lugar": [
+      39.689,
+      2.8419
+    ],
+    "antes": "Si quieres ver el interior, confirma con la parroquia cuándo abre.",
+    "fuentes": [
+      [
+        "Santa Maria de Robines, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares-de-interes/esglesia-de-santa-maria-de-robines"
+      ],
+      [
+        "Santa Maria de Robines, Majorcan Villas",
+        "https://www.majorcanvillas.com/esglesiadesantamariade.asp"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "la-casa-del-autor-de-bearn",
+    "titulo": "La casa del autor de Bearn",
+    "dato": "Llorenç Villalonga, psiquiatra y novelista, pasaba los veranos en Can Sabater. También vivió aquí durante la Guerra Civil.",
+    "historia": "La casa es del siglo XVII y se visitan sus habitaciones, el estudio y el jardín. El Consell la compró en 1996 y la abrió tres años después. Si no has leído nada suyo, «Bearn o la sala de les nines» es la novela de un mundo de señores que se acaba.",
+    "temas": [
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "En pareja",
+      "A mi aire"
+    ],
+    "dias": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "donde": "Carrer de Bonaire, 25.",
+    "lugar": [
+      39.6865,
+      2.8453
+    ],
+    "antes": "Confirma el horario y las visitas guiadas en mallorcaliteraria.cat.",
+    "fuentes": [
+      [
+        "Casa Museu Llorenç Villalonga, Arts Mallorca",
+        "https://artsmallorca.com/en/center-/casa-museu-llorenc-villalonga-can-sabater"
+      ],
+      [
+        "Museu Llorenç Villalonga, Mallorca.com",
+        "https://www.mallorca.com/ca/directori/empresa/museo-llorenc-villalonga-binissalem-wztwmyne"
+      ],
+      [
+        "Llorenç Villalonga, Mallorca.com",
+        "https://www.mallorca.com/es/guia/lugares-de-interes/llorenc-villalonga"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "un-centro-protegido-entero",
+    "titulo": "Un centro protegido entero",
+    "dato": "En 1983 no se protegió una iglesia ni un palacio, sino el centro de Binissalem entero. Uno de los límites que fija el decreto es la vía del tren.",
+    "historia": "Los siglos XVIII y XIX fueron los de las casas grandes, en un pueblo que vivía del vino. La filoxera dañó mucho las viñas en el XIX. Las fachadas quedaron, y al andar se ve bien la piedra del lugar en portales y esquinas.",
+    "temas": [
+      "Oficios y piedra",
+      "Raíces y linajes"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Desde la Plaça de l’Església, sin ruta fija, por las calles de alrededor.",
+    "lugar": [
+      39.689,
+      2.8419
+    ],
+    "fuentes": [
+      [
+        "Real Decreto 827/1983, BOE",
+        "https://www.boe.es/boe/dias/1983/04/18/pdfs/A10671-10671.pdf"
+      ],
+      [
+        "Binissalem, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/binissalem"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "viernes-en-la-plaza-del-vino",
+    "titulo": "Viernes en la plaza del vino",
+    "dato": "El mercado de los viernes ocupa la misma plaza donde en septiembre empieza la fiesta de la vendimia.",
+    "historia": "Hay queso, embutido, fruta y vino de la zona. Binissalem fue la primera denominación de origen de las Baleares, así que la botella no viene de lejos.",
+    "temas": [
+      "Mercado y mesa"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "dias": [
+      5
+    ],
+    "donde": "Plaça de l’Església y calles cercanas.",
+    "lugar": [
+      39.689,
+      2.8419
+    ],
+    "antes": "El mercado es de mañana. Si cae en festivo, confírmalo con el ayuntamiento.",
+    "fuentes": [
+      [
+        "Mercados de Mallorca 2027, Govern de les Illes Balears",
+        "https://www.caib.es/webgoib/documents/81190/4488494/1.+Mercats+Mallorca+2027_v1.pdf/b44812b3-b98d-6455-bf1c-6b7c066bd991?t=1797497143343"
+      ],
+      [
+        "Binissalem, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/binissalem"
+      ],
+      [
+        "Binissalem, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/binissalem/"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  }
+]

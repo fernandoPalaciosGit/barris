@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="4 2 232 284">
+ <defs>
+  <linearGradient id="marco" x1="0" x2="1" y1="0" y2="1">
+   <stop stop-color="#ffe9a3"/>
+   <stop offset=".35" stop-color="#dca02c"/>
+   <stop offset=".6" stop-color="#f6cf62"/>
+   <stop offset="1" stop-color="#a86a12"/>
+  </linearGradient>
+  <linearGradient id="brillo" x1="0" x2="0" y1="0" y2="1">
+   <stop stop-color="#fff" stop-opacity=".34"/>
+   <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient>
+ </defs>
+ <defs>
+  <linearGradient id="oro" x1="0" x2=".35" y1="0" y2="1">
+   <stop stop-color="#fbdc6c"/>
+   <stop offset="1" stop-color="#d8961a"/>
+  </linearGradient>
+  <linearGradient id="azurF" x1="60" x2="180" y1="10" y2="280" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#3a86cf"/>
+   <stop offset="1" stop-color="#174b8c"/>
+  </linearGradient>
+  <linearGradient id="sinople" x1="0" x2=".35" y1="0" y2="1">
+   <stop stop-color="#62a650"/>
+   <stop offset="1" stop-color="#28652f"/>
+  </linearGradient>
+  <linearGradient id="tierra" x1="0" x2=".35" y1="0" y2="1">
+   <stop stop-color="#b67a48"/>
+   <stop offset="1" stop-color="#77481f"/>
+  </linearGradient>
+  <clipPath id="c">
+   <path d="M16 20q52 10 104-6 52 16 104 6v130c0 64-46 96-104 124-58-28-104-60-104-124Z"/>
+  </clipPath>
+  <pattern id="damasco" width="30" height="30" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+   <path fill="none" stroke="#fff" d="M15 6q3 6 9 9-6 3-9 9-3-6-9-9 6-3 9-9Z" opacity=".16"/>
+  </pattern>
+ </defs>
+ <g clip-path="url(#c)">
+  <path fill="url(#azurF)" d="M0 0h240v280H0z"/>
+  <path fill="url(#damasco)" d="M0 0h240v280H0z"/>
+  <path fill="url(#sinople)" stroke="#0f3316" stroke-linejoin="round" stroke-width="2.5" d="M0 280v-66c54-14 66-74 120-86 54 12 66 72 120 86v66Z"/>
+  <path fill="#8cc06f" d="M120 128c-50 14-62 72-120 88v24c80-14 96-70 120-112" opacity=".55"/>
+  <path fill="none" stroke="#e6d5a2" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" d="M88 250c32-20 2-38 34-54 24-12-10-24 0-56"/>
+  <path fill="url(#oro)" stroke="#6b4308" stroke-linejoin="round" stroke-width="3" d="M112 34h16v28h26v16h-26v58h-16V78H86V62h26Z"/>
+  <path fill="url(#tierra)" stroke="#3b210b" stroke-linejoin="round" stroke-width="2.5" d="m-6-10-12-16 6-2L0-14l12-16 6 3L7-8l3 52q6 8 14 10h-48q10-2 15-10Z" transform="matrix(.3 0 0 .3 52 206)"/>
+  <g transform="matrix(.3 0 0 .3 52 198.8)">
+   <g fill="url(#sinople)" stroke="#0f3316" stroke-width="5">
+    <circle cy="-34" r="26"/>
+    <circle cx="-26" cy="-18" r="22"/>
+    <circle cx="26" cy="-18" r="22"/>
+    <circle cx="-34" cy="4" r="18"/>
+    <circle cx="34" cy="4" r="18"/>
+    <circle cy="-4" r="28"/>
+    <circle cx="-14" cy="14" r="18"/>
+    <circle cx="16" cy="14" r="18"/>
+   </g>
+   <circle cy="-34" r="26" fill="url(#sinople)"/>
+   <circle cx="-26" cy="-18" r="22" fill="url(#sinople)"/>
+   <circle cx="26" cy="-18" r="22" fill="url(#sinople)"/>
+   <circle cx="-34" cy="4" r="18" fill="url(#sinople)"/>
+   <circle cx="34" cy="4" r="18" fill="url(#sinople)"/>
+   <circle cy="-4" r="28" fill="url(#sinople)"/>
+   <circle cx="-14" cy="14" r="18" fill="url(#sinople)"/>
+   <circle cx="16" cy="14" r="18" fill="url(#sinople)"/>
+   <path fill="none" stroke="#a6d584" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M-23 2.5q4-6 9-1m-7.7 8.3q4-6 9-1M-33.6-9q4-6 9-1m9.4.1q4-6 9-1m30.8 22.6q4-6 9-1m-4-33.5q4-6 9-1M11.3 9.5q4-6 9-1M-11-2.1q4-6 9-1M18.4 9.2q4-6 9-1M-1-19q4-6 9-1M-9.7 21.1q4-6 9-1m34.8-33.5q4-6 9-1m-63.1-24q4-6 9-1m50.6 27.1q4-6 9-1M31.2 5.8q4-6 9-1M-22-2.9q4-6 9-1m45.1-.9q4-6 9-1M-13 5.1q4-6 9-1m-.5 11.4q4-6 9-1M-.4-34.6q4-6 9-1m14.8 14.3q4-6 9-1M2.6-35.4q4-6 9-1m20.3 15.6q4-6 9-1M10.1 16.5q4-6 9-1M7.3-19.3q4-6 9-1M38.6-.5q4-6 9-1m-69.9-17.1q4-6 9-1m25.8 13q4-6 9-1m16.7-7.5q4-6 9-1M27.2-.2q4-6 9-1M22.7-8q4-6 9-1M12.6 1q4-6 9-1m-63.4-11.1q4-6 9-1m10 0q4-6 9-1" opacity=".75"/>
+  </g>
+  <path fill="url(#tierra)" stroke="#3b210b" stroke-linejoin="round" stroke-width="2.5" d="m-6-10-12-16 6-2L0-14l12-16 6 3L7-8l3 52q6 8 14 10h-48q10-2 15-10Z" transform="matrix(.34 0 0 .34 186 204)"/>
+  <g transform="matrix(.34 0 0 .34 186 195.84)">
+   <g fill="url(#sinople)" stroke="#0f3316" stroke-width="5">
+    <circle cy="-34" r="26"/>
+    <circle cx="-26" cy="-18" r="22"/>
+    <circle cx="26" cy="-18" r="22"/>
+    <circle cx="-34" cy="4" r="18"/>
+    <circle cx="34" cy="4" r="18"/>
+    <circle cy="-4" r="28"/>
+    <circle cx="-14" cy="14" r="18"/>
+    <circle cx="16" cy="14" r="18"/>
+   </g>
+   <circle cy="-34" r="26" fill="url(#sinople)"/>
+   <circle cx="-26" cy="-18" r="22" fill="url(#sinople)"/>
+   <circle cx="26" cy="-18" r="22" fill="url(#sinople)"/>
+   <circle cx="-34" cy="4" r="18" fill="url(#sinople)"/>
+   <circle cx="34" cy="4" r="18" fill="url(#sinople)"/>
+   <circle cy="-4" r="28" fill="url(#sinople)"/>
+   <circle cx="-14" cy="14" r="18" fill="url(#sinople)"/>
+   <circle cx="16" cy="14" r="18" fill="url(#sinople)"/>
+   <path fill="none" stroke="#a6d584" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M-32.2-23.5q4-6 9-1m36.6-1.1q4-6 9-1M-33-1.6q4-6 9-1m59.7 1.2q4-6 9-1m-4.3-11.4q4-6 9-1m-22.6-16q4-6 9-1M-10 11.6q4-6 9-1m-26-4.9q4-6 9-1m18.6-23q4-6 9-1M-7.5-10q4-6 9-1m-31.4-5.9q4-6 9-1m30.5 29q4-6 9-1M-22.2 1q4-6 9-1m-12.9-20.4q4-6 9-1m-2.3-5.9q4-6 9-1M10.2-.1q4-6 9-1M-7.3-40.6q4-6 9-1M-9-21.2q4-6 9-1M-18.6 6q4-6 9-1M12.2-.9q4-6 9-1m-57.1-4.6q4-6 9-1M19.2.6q4-6 9-1M25-35.5q4-6 9-1m-49.5 2.9q4-6 9-1m48.1 23.8q4-6 9-1M9.8-14.9q4-6 9-1M-.5-31.5q4-6 9-1M-2.3-3.9q4-6 9-1m-26.8-15.8q4-6 9-1m8.2 30.1q4-6 9-1m-41-24.5q4-6 9-1m-8.9-6.8q4-6 9-1m-8.5 27.2q4-6 9-1m-4.4-31.4q4-6 9-1" opacity=".75"/>
+  </g>
+  <path fill="url(#tierra)" stroke="#3b210b" stroke-linejoin="round" stroke-width="2.5" d="m-6-10-12-16 6-2L0-14l12-16 6 3L7-8l3 52q6 8 14 10h-48q10-2 15-10Z" transform="matrix(.25 0 0 .25 164 176)"/>
+  <g transform="matrix(.25 0 0 .25 164 170)">
+   <g fill="url(#sinople)" stroke="#0f3316" stroke-width="5">
+    <circle cy="-34" r="26"/>
+    <circle cx="-26" cy="-18" r="22"/>
+    <circle cx="26" cy="-18" r="22"/>
+    <circle cx="-34" cy="4" r="18"/>
+    <circle cx="34" cy="4" r="18"/>
+    <circle cy="-4" r="28"/>
+    <circle cx="-14" cy="14" r="18"/>
+    <circle cx="16" cy="14" r="18"/>
+   </g>
+   <circle cy="-34" r="26" fill="url(#sinople)"/>
+   <circle cx="-26" cy="-18" r="22" fill="url(#sinople)"/>
+   <circle cx="26" cy="-18" r="22" fill="url(#sinople)"/>
+   <circle cx="-34" cy="4" r="18" fill="url(#sinople)"/>
+   <circle cx="34" cy="4" r="18" fill="url(#sinople)"/>
+   <circle cy="-4" r="28" fill="url(#sinople)"/>
+   <circle cx="-14" cy="14" r="18" fill="url(#sinople)"/>
+   <circle cx="16" cy="14" r="18" fill="url(#sinople)"/>
+   <path fill="none" stroke="#a6d584" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M.2-20.9q4-6 9-1M-5.5 1.3q4-6 9-1m-33.3 5.2q4-6 9-1m-3.5-22.9q4-6 9-1M8-21.5q4-6 9-1m3.4-15.7q4-6 9-1M-27.4-.4q4-6 9-1m7.1-2.3q4-6 9-1m-22.2 14.9q4-6 9-1m-.5 12.4q4-6 9-1M8.2-25.3q4-6 9-1M-13.5-2q4-6 9-1m22.9 19q4-6 9-1M6.1.6q4-6 9-1M8 7.4q4-6 9-1M16.6-39q4-6 9-1M-17.6-.9q4-6 9-1M12-10.4q4-6 9-1m-41.5 4.9q4-6 9-1M-34.6-4q4-6 9-1M6.9-6.6q4-6 9-1M-35.5 7.8q4-6 9-1M3.2-25.6q4-6 9-1m8.5 40.5q4-6 9-1m-7.3 3.3q4-6 9-1M.4-26.2q4-6 9-1m16.9 5.8q4-6 9-1M-36.6-24q4-6 9-1m32 46.6q4-6 9-1M-10.1-8.1q4-6 9-1m17.7 7.5q4-6 9-1m6.8.4q4-6 9-1M-21.7 8.3q4-6 9-1m5.1-40.7q4-6 9-1" opacity=".75"/>
+  </g>
+  <path fill="url(#tierra)" stroke="#3b210b" stroke-linejoin="round" stroke-width="2.5" d="m-6-10-12-16 6-2L0-14l12-16 6 3L7-8l3 52q6 8 14 10h-48q10-2 15-10Z" transform="matrix(.24 0 0 .24 74 176)"/>
+  <g transform="matrix(.24 0 0 .24 74 170.24)">
+   <g fill="url(#sinople)" stroke="#0f3316" stroke-width="5">
+    <circle cy="-34" r="26"/>
+    <circle cx="-26" cy="-18" r="22"/>
+    <circle cx="26" cy="-18" r="22"/>
+    <circle cx="-34" cy="4" r="18"/>
+    <circle cx="34" cy="4" r="18"/>
+    <circle cy="-4" r="28"/>
+    <circle cx="-14" cy="14" r="18"/>
+    <circle cx="16" cy="14" r="18"/>
+   </g>
+   <circle cy="-34" r="26" fill="url(#sinople)"/>
+   <circle cx="-26" cy="-18" r="22" fill="url(#sinople)"/>
+   <circle cx="26" cy="-18" r="22" fill="url(#sinople)"/>
+   <circle cx="-34" cy="4" r="18" fill="url(#sinople)"/>
+   <circle cx="34" cy="4" r="18" fill="url(#sinople)"/>
+   <circle cy="-4" r="28" fill="url(#sinople)"/>
+   <circle cx="-14" cy="14" r="18" fill="url(#sinople)"/>
+   <circle cx="16" cy="14" r="18" fill="url(#sinople)"/>
+   <path fill="none" stroke="#a6d584" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M25.7-19.9q4-6 9-1M9-39.7q4-6 9-1m-42.2 52.5q4-6 9-1M7.9-4.3q4-6 9-1m-29.2-22.5q4-6 9-1m7.2 7.2q4-6 9-1M-28-20q4-6 9-1m-9.9 23.4q4-6 9-1M21.2-9.7q4-6 9-1m2.2 20.8q4-6 9-1m-4-3.5q4-6 9-1m-74.1-36.1q4-6 9-1m31.2 17.4q4-6 9-1M4.6-37q4-6 9-1M-.3-15.7q4-6 9-1M-37-9.2q4-6 9-1M23.6 7.2q4-6 9-1m-43.3 17.1q4-6 9-1m-9.7-36q4-6 9-1m13.1-9.1q4-6 9-1m-34.5.7q4-6 9-1m3.9-10.6q4-6 9-1M-10-31.9q4-6 9-1m-24.6 3.4q4-6 9-1m3.4 47.7q4-6 9-1M-21.6-23q4-6 9-1m41 28.3q4-6 9-1M22.3-35.2q4-6 9-1M15.8-23.7q4-6 9-1m-38.7-13.1q4-6 9-1m-20.4 11.5q4-6 9-1m-9.1 19.5q4-6 9-1m8.2 17.9q4-6 9-1M6-22.7q4-6 9-1" opacity=".75"/>
+  </g>
+ </g>
+ <path fill="none" stroke="#000" stroke-width="8" d="M22 28q48 8 98-6 50 14 98 6v124c0 56-42 86-98 113-56-27-98-57-98-113Z" opacity=".14"/>
+ <path fill="url(#brillo)" d="M16 20q52 10 104-6 52 16 104 6v76c-64 20-144 20-208 0Z"/>
+ <path fill="none" stroke="#2a1a05" stroke-linejoin="round" stroke-width="17" d="M16 20q52 10 104-6 52 16 104 6v130c0 64-46 96-104 124-58-28-104-60-104-124Z"/>
+ <path fill="none" stroke="url(#marco)" stroke-linejoin="round" stroke-width="12.5" d="M16 20q52 10 104-6 52 16 104 6v130c0 64-46 96-104 124-58-28-104-60-104-124Z"/>
+ <path fill="none" stroke="#fff3c4" stroke-linejoin="round" stroke-width="2" d="M16 20q52 10 104-6 52 16 104 6v130c0 64-46 96-104 124-58-28-104-60-104-124Z" opacity=".85"/>
+</svg>

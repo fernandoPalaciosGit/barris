@@ -1,0 +1,45 @@
+{
+  "huella": "04a168a17c45",
+  "lema": "Perhaps the holm oak wood",
+  "parrafos": [
+    "Nobody knows for certain what Artà means. Some read it in Greek, some see a Berber clan that called itself “chosen by God”, and some find an Iberian root related to the Basque “arte”, holm oak.",
+    "The castle with three towers on the coat of arms recalls the Almudaina, the fortified enclosure that crowns the town. Above it there is a gold orb with a cross.",
+    "Jeroni de Berard, who came through in 1789, already admitted that nobody knew where those arms came from."
+  ],
+  "figuras": "A castle with three towers, an orb and a cross, on red",
+  "visitas": {
+    "el-poblado-y-sus-piedras-de-ocho-toneladas": {
+      "titulo": "The settlement and its eight-tonne stones",
+      "dato": "The wall of ses Païsses has blocks of up to about eight tonnes, and the main entrance is two upright rocks with another laid across the top.",
+      "historia": "The tower in the middle was built around the year 850 BC. The wall came centuries later and circles the settlement with some 350 metres of stone. The Italian Giovanni Lilliu was the first to excavate it, and compared it to the buildings of Sardinia. This place inspired Costa i Llobera’s “La deixa del geni grec”, of 1900.",
+      "donde": "Camí de sa Corballa, on the edge of Artà, among holm oaks. The ground is uneven.",
+      "antes": "Check the opening hours with the Artà tourist office. You cannot go into the central tower."
+    },
+    "la-fortaleza-que-quemaron-para-curarla": {
+      "titulo": "The fortress they burned to cure it",
+      "dato": "In 1820, during the plague, the enclosure of Sant Salvador served as a hospital. Afterwards everything was burned, except the figure of the Virgin.",
+      "historia": "The figure was saved because it had been taken to the parish church. The present sanctuary was begun in 1825 and blessed in 1832. The walls are much older: this was the Muslim almudaina, with a mosque that Jaume I turned into a church. They were rebuilt in the 16th century against pirates.",
+      "donde": "From the parish church you climb a flight of 180 steps."
+    },
+    "una-puerta-que-nadie-termino": {
+      "titulo": "A door nobody finished",
+      "dato": "The parish church of Artà was begun in 1573 and took centuries. One of its two doors, the Portal dels Homes, the men’s door, is still unfinished.",
+      "historia": "The other, the Portal de ses Dones, the women’s door, was completed in the 19th century to a drawing by Bartomeu Ferrà. The vaults were not closed until 1816. Look for the sundial too, from 1813.",
+      "donde": "At the foot of the Sant Salvador steps.",
+      "antes": "If you want to see inside, ask the parish when it opens."
+    },
+    "el-tren-que-duro-56-anos": {
+      "titulo": "The railway that lasted 56 years",
+      "dato": "The train reached Artà in 1921 and stopped coming in 1977. The station still stands, and people now walk where the tracks ran.",
+      "historia": "The businessman Rafel Blanes was the driving force behind the line. The building is symmetrical, with red and white ceramics above the windows; the old coal store is beside it. The greenway that starts here reaches Manacor: it is 29 km of gravel, but you can just walk for a while and turn back.",
+      "donde": "Avinguda de Costa i Llobera, 6. There is parking and a playground."
+    },
+    "martes-de-mercado": {
+      "titulo": "Market Tuesday",
+      "dato": "On Tuesdays the market runs from the Plaça del Conqueridor to the Carrer de Ciutat, through the old centre of Artà.",
+      "historia": "It is set up early and packed away by midday. It runs all year, with more or fewer stalls depending on the season. The area has a tradition of pottery and basketry. There are usually craft stalls in Na Batlessa that day too.",
+      "donde": "Plaça del Conqueridor and Carrer de Ciutat, beside Na Batlessa.",
+      "antes": "The market is in the morning. If it falls on a public holiday, check with the town hall."
+    }
+  }
+}

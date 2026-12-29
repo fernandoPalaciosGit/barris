@@ -1,0 +1,39 @@
+{
+  "huella": "76cfc4693976",
+  "lema": "The wood, in Arabic",
+  "parrafos": [
+    "Algaida is an Arabic word meaning wood or forest. The name describes a landscape: whoever calls a place that has trees in front of them.",
+    "Jaume II founded the town in 1300, on an old Islamic farmstead in the district of Montuïri. Before it there was Castellitx, one of the first parishes after the conquest. Algaida did not take over from it until the 15th century."
+  ],
+  "figuras": "A castle with three towers and, above it, the four bars between two silver lions",
+  "visitas": {
+    "la-parroquia-que-se-quedo-en-el-campo": {
+      "titulo": "The parish left out in the fields",
+      "dato": "Before Algaida had a parish, people from the whole district went to Mass in a church alone among the fields: the Pau de Castellitx.",
+      "historia": "It is already named in a papal bull of 1248. At the start of the 15th century the parish moved to the village, and the church stayed where it was. Its Virgin, in painted wood, dates from 1430. On Easter Tuesday the pancaritat, the Easter picnic pilgrimage, is still held there. The name Castellitx is older than the Catalans: Joan Coromines traces it to the Latin “castellis”, small castles.",
+      "donde": "From Algaida cemetery, along the camí de sa Drecera de la Pau. About 8 km there and back, almost flat.",
+      "antes": "There are chains and private property signs near the path: do not leave it. No opening hours are published for the church, so check with the parish."
+    },
+    "la-escuela-de-la-montana": {
+      "titulo": "The school on the mountain",
+      "dato": "For centuries there was a grammar school at the top of Randa, with more than a hundred pupils a year.",
+      "historia": "Ramon Llull withdrew to this mountain around 1274. In 1449 one of his followers founded the first school here, and from 1501 there was another that lasted until the 19th century. The classroom is preserved, with books and objects from the sanctuary. The entrance doorway, from 1682, carries a line from Llull’s Blanquerna, and beneath the square there are cisterns from the 16th century.",
+      "donde": "Santuari de Cura, at the top of the Puig de Randa. You can drive there; the last stretch is about 5 km uphill.",
+      "antes": "The classroom and the museum have their own hours. Check with the sanctuary."
+    },
+    "vidrio-a-mas-de-mil-grados": {
+      "titulo": "Glass at over a thousand degrees",
+      "dato": "At Gordiola, glass is still blown by mouth in front of whoever walks in. The building imitates a castle.",
+      "historia": "It goes back to 1719, when Blas Rigal asked permission to set up a furnace in Palma. The merchant Gabriel Gordiola paid for it, and took over the business in 1740. The workshop spent more than two centuries in the city and moved to Algaida in 1973. The blue comes from cobalt and the green from copper.",
+      "donde": "On the road from Palma to Manacor, before you reach Algaida. There is parking at the entrance.",
+      "antes": "Check with the workshop what time the furnaces are working."
+    },
+    "viernes-en-la-plaza": {
+      "titulo": "Friday in the square",
+      "dato": "A village whose Arabic name means wood has its market on Fridays, in a square that is quiet the rest of the week.",
+      "historia": "There is fruit and veg, cheese, cured meats, nuts and dried fruit, and some weeks clothes, plants and crafts too. A step away is the church of Sant Pere i Sant Pau, the one that inherited the parish from Castellitx.",
+      "donde": "Plaça Major and nearby streets.",
+      "antes": "The market is in the morning. If it falls on a public holiday, check with the town hall."
+    }
+  }
+}

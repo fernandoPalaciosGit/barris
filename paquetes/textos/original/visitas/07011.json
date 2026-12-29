@@ -1,0 +1,185 @@
+[
+  {
+    "id": "el-conde-que-no-descansa",
+    "titulo": "El conde que no descansa",
+    "dato": "En Galatzó cuentan que el Comte Mal sigue cabalgando de noche. Ni siquiera hay acuerdo en el caballo: unos dicen que es negro y otros que es verde y echa fuego.",
+    "historia": "El conde existió: era Ramon Safortesa, dueño de la finca en el siglo XVIII. Hoy Galatzó es pública. Se ven la almazara, la capilla, molinos de agua, lavaderos, hornos de cal y restos del trabajo de los carboneros, con el Puig de Galatzó detrás.",
+    "temas": [
+      "Leyendas y lugares con nombre",
+      "Naturaleza escondida"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Finca pública Galatzó, cerca de es Capdellà. Hay itinerarios desde media hora hasta un día entero.",
+    "lugar": [
+      39.6025,
+      2.4647
+    ],
+    "antes": "Consulta con el Ajuntament de Calvià qué itinerarios y qué partes de las casas están abiertos.",
+    "fuentes": [
+      [
+        "Es Capdellà y Galatzó, Serra de Tramuntana",
+        "https://www.serradetramuntana.net/-/escapdella"
+      ],
+      [
+        "Finca Pública Galatzó, Illes Balears",
+        "https://illesbalears.travel/en/mallorca/visit-the-finca-publica-galatzo"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "el-monte-desde-donde-se-hizo-la-senal",
+    "titulo": "El monte desde donde se hizo la señal",
+    "dato": "Un soldado de Argentona, Bernat de Riudemeia, fue el primero en saltar a tierra en 1229. Subió a este puig con una bandera para avisar a la flota.",
+    "historia": "Lo cuenta la crónica de Desclot. El Llibre dels Feits habla del desembarco, pero no da su nombre. El monte ya tenía entonces una historia muy larga: hay restos talayóticos y de época islámica. Hoy es un parque de 45 hectáreas con unos 8 km de senderos y vistas sobre Santa Ponça.",
+    "temas": [
+      "Raíces y linajes",
+      "Naturaleza escondida"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Parc Arqueològic Puig de sa Morisca, en Santa Ponça.",
+    "lugar": [
+      39.5072,
+      2.4837
+    ],
+    "antes": "Lleva calzado cerrado y agua.",
+    "fuentes": [
+      [
+        "Parque arqueológico, Ajuntament de Calvià",
+        "https://www.calvia.com/en/municipal-areas/heritage/puig-de-sa-morisca-archaeological-park"
+      ],
+      [
+        "Bernat de Riudemeia, Última Hora",
+        "https://www.ultimahora.es/xaloc/historia/2023/09/04/2012355/bernat-riudemeia-heroi-del-desembarc-santa-ponca-1229.html"
+      ],
+      [
+        "Puig de sa Morisca, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares-de-interes/puig-de-sa-morisca-archaeological-park"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "una-conquista-en-siete-relieves",
+    "titulo": "Una conquista en siete relieves",
+    "dato": "La cruz de Santa Ponça se lee como una historieta: siete relieves de piedra que van de la tormenta en alta mar a la batalla de Portopí.",
+    "historia": "La hizo el escultor Tomàs Vila y se inauguró en 1929, a los setecientos años del desembarco de Jaume I. Busca al hombre que sube un monte con una bandera y la primera misa, que dio el obispo de Barcelona.",
+    "temas": [
+      "Raíces y linajes",
+      "Oficios y piedra"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Creu del Rei en Jaume, junto al mar, en Santa Ponça.",
+    "lugar": [
+      39.5129,
+      2.4663
+    ],
+    "fuentes": [
+      [
+        "Bernat de Riudemeia, Última Hora",
+        "https://www.ultimahora.es/xaloc/historia/2023/09/04/2012355/bernat-riudemeia-heroi-del-desembarc-santa-ponca-1229.html"
+      ],
+      [
+        "Festes del Rei en Jaume, VilaWeb",
+        "https://www.vilaweb.cat/noticies/festes-rei-en-jaume-santa-ponca-mallorca-2019/"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "el-desembarco-otra-vez",
+    "titulo": "El desembarco, otra vez",
+    "dato": "Cada septiembre, Santa Ponça vuelve a representar la llegada de Jaume I: desembarcan las tropas, negocian los dos reyes y se libra la batalla.",
+    "historia": "El desembarco fue el 10 de septiembre de 1229. Las Festes del Rei en Jaume lo recuerdan con un desfile, un mercado medieval en el paseo y las batallas representadas. Suelen empezar a finales de agosto.",
+    "temas": [
+      "Fiesta y tradición",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "meses": [
+      9
+    ],
+    "donde": "Playa y paseo de Santa Ponça.",
+    "lugar": [
+      39.5129,
+      2.4663
+    ],
+    "antes": "El programa cambia cada año. Míralo en la web del Ajuntament de Calvià.",
+    "fuentes": [
+      [
+        "Festes del Rei en Jaume, VilaWeb",
+        "https://www.vilaweb.cat/noticies/festes-rei-en-jaume-santa-ponca-mallorca-2019/"
+      ],
+      [
+        "Bernat de Riudemeia, Última Hora",
+        "https://www.ultimahora.es/xaloc/historia/2023/09/04/2012355/bernat-riudemeia-heroi-del-desembarc-santa-ponca-1229.html"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "lunes-en-calvia-vila",
+    "titulo": "Lunes en Calvià vila",
+    "dato": "El pueblo que da nombre a Magaluf y Santa Ponça está tierra adentro, es pequeño y los lunes tiene mercado.",
+    "historia": "La iglesia de Sant Joan Baptista parece medieval, pero es de finales del siglo XIX. Se levantó donde ya había otra en el siglo XIII. Cerca, un mural de cerámica junto a una fuente cuenta la historia del pueblo.",
+    "temas": [
+      "Mercado y mesa",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "dias": [
+      1
+    ],
+    "donde": "Centro de Calvià vila, alrededor de la iglesia.",
+    "lugar": [
+      39.5656,
+      2.5077
+    ],
+    "antes": "El mercado es de mañana. Si cae en festivo, confírmalo con el ayuntamiento.",
+    "fuentes": [
+      [
+        "Mercados de Mallorca 2027, Govern de les Illes Balears",
+        "https://www.caib.es/webgoib/documents/81190/4488494/1.+Mercats+Mallorca+2027_v1.pdf/b44812b3-b98d-6455-bf1c-6b7c066bd991?t=1797497143343"
+      ],
+      [
+        "Calvià, See Mallorca",
+        "https://www.seemallorca.com/calvia"
+      ],
+      [
+        "Sant Joan Baptista, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares-de-interes/sant-joan-baptista-3"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  }
+]

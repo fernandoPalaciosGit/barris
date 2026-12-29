@@ -1,0 +1,45 @@
+{
+  "huella": "56097654031a",
+  "lema": "Vielleicht die heilige Agnes",
+  "parrafos": [
+    "Coromines ließ den Namen offen, mit einem vorläufigen Vorschlag: „Sancta Agnes“, die heilige Agnes. Es wäre eine Erinnerung an die Christen, die vor der Eroberung auf der Insel lebten.",
+    "Es war ein islamisches Gehöft, und Jaume II. machte es 1300 zur Stadt. Jahrhundertelang brachte das Meer Korsaren, und der Ort schloss sich hinter einer Mauer ein, die 1571 fertig wurde. Ein Tor steht noch, die Porta Murada.",
+    "Viele Menschen gingen von hier nach Algerien, Argentinien und Kuba."
+  ],
+  "figuras": "Das Lamm auf dem Buch mit den sieben Siegeln und die vier Balken",
+  "visitas": {
+    "la-puerta-que-fue-carcel": {
+      "titulo": "Das Tor, das Gefängnis war",
+      "dato": "Die Porta Murada ist der Rest der Mauer von Santanyí, die 1571 gegen die Piraten fertig wurde. Sie war auch Gefängnis, und die Zelle wurde bis 1980 benutzt.",
+      "historia": "Die Angst dauerte lange: Bis ins 19. Jahrhundert drohten Piraten. In der Nähe steht die erste Kirche, der Roser, gotisch, aus dem 14. Jahrhundert.",
+      "donde": "Porta Murada, gleich bei der Plaça Major in Santanyí."
+    },
+    "la-piedra-dorada": {
+      "titulo": "Der goldene Stein",
+      "dato": "Der Stein von Santanyí steckt in der Kathedrale von Palma und in der Burg Bellver. In Cala Figuera wurde er verschifft und kam bis Neapel.",
+      "historia": "Es ist ein goldener Sandstein, und er gibt dem ganzen Ort dieselbe Farbe. Schau auf die Fassaden, die Türen und die Ecken.",
+      "donde": "Straßen im Zentrum von Santanyí, rund um die Kirche Sant Andreu."
+    },
+    "estanques-para-pajaros-de-paso": {
+      "titulo": "Teiche für Zugvögel",
+      "dato": "An den beiden Teichen von Mondragó rasten Vögel, die zwischen Europa und Afrika unterwegs sind.",
+      "historia": "Der Park hat Buchten, Dünen, Wacholder und Felder mit Mandel- und Feigenbäumen. Zwischen den Trockenmauern gibt es Köhlerhütten, Kalköfen und Verstecke von Schmugglern. Es gibt fünf kurze markierte Wege.",
+      "donde": "Parc Natural de Mondragó, ab ses Fonts de n’Alis.",
+      "antes": "Es gibt keine Mülleimer: Nimm deinen Abfall mit. Hunde müssen an die Leine und dürfen nicht an den Strand."
+    },
+    "una-puerta-en-el-mar": {
+      "titulo": "Eine Tür im Meer",
+      "dato": "Es Pontàs ist ein Felsbogen, der aus dem Wasser ragt, zwischen Cala Santanyí und Cala Llombards.",
+      "historia": "Man sieht ihn gut von der Küste aus, nach einem kurzen Spaziergang.",
+      "donde": "Mirador des Pontàs, bei Cala Santanyí.",
+      "antes": "Schau ihn von oben an und geh nicht an den Rand."
+    },
+    "dos-mananas-de-mercado": {
+      "titulo": "Zwei Marktvormittage",
+      "dato": "Mittwochs und samstags füllt der Markt den Platz und die Straßen ringsum. Es gibt Oliven, Käse und Salz aus dem Süden der Insel.",
+      "historia": "Es kommen viele Leute von außerhalb. Wenn du kein Gedränge magst, komm früh.",
+      "donde": "Plaça Major in Santanyí.",
+      "antes": "Der Markt ist vormittags. Fällt er auf einen Feiertag, frag im Rathaus nach."
+    }
+  }
+}

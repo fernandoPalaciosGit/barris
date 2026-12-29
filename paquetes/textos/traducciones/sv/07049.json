@@ -1,0 +1,39 @@
+{
+  "huella": "268ecedca7c9",
+  "lema": "Johannes, den i Sineu",
+  "parrafos": [
+    "Byn hette Sant Joan de Sineu. År 1298 blev kapellet Consolació församlingskyrka, och två år senare grundade Jaume II byn.",
+    "Lammet i vapnet är Johannes Döparens. Det står på en bok, med krona och standar, på blått fält."
+  ],
+  "figuras": "Johannes Döparens lamm på boken, med krona och standar",
+  "visitas": {
+    "el-sol-que-baila": {
+      "titulo": "Solen som dansar",
+      "dato": "Den 24 juni går folket i Sant Joan upp till Consolació före gryningen. Det sägs att solen dansar när den går upp den dagen.",
+      "historia": "Medan den går upp ringer klockorna. På eftermiddagen kommer Sant Joan Pelós, en hårig figur som dansar i sällskap med en korp.",
+      "donde": "Santuari de Consolació, på en höjd intill byn.",
+      "antes": "Man måste upp tidigt. Kolla programmet med kommunen."
+    },
+    "pan-y-pescado": {
+      "titulo": "Bröd och fisk",
+      "dato": "Den fjärde söndagen i fastan går Sant Joan upp till Consolació och äter bröd och fisk, till minne av undret med bröden och fiskarna.",
+      "historia": "Till och med kakorna är dekorerade med fem bröd och två fiskar. En tidning berättar om festen sedan 1662, och en guide för den tillbaka till 1500-talet. Helgedomen fick sitt första kapell på 1200-talet. När den nya församlingskyrkan byggdes, 1541, blev den nästan övergiven, och den restaurerades inte helt förrän på 1960-talet. Lägg märke till de två soluren, från 1986.",
+      "donde": "Santuari de Consolació, på en höjd intill byn.",
+      "antes": "Datumet beror på påsken. Kolla med kommunen."
+    },
+    "la-casa-del-trigo": {
+      "titulo": "Vetets hus",
+      "dato": "Els Calderers är ett herrskapshus på landet som visar hur man brukade jorden här: redskap, maskiner och djur.",
+      "historia": "Där finns åsnor och svarta grisar. Vetet och vitlöken är typiska för trakten.",
+      "donde": "Els Calderers, mellan Sant Joan och Vilafranca.",
+      "antes": "Det kostar inträde. Kolla öppettiderna."
+    },
+    "jueves-junto-a-la-iglesia": {
+      "titulo": "Torsdag vid kyrkan",
+      "dato": "På torsdagen ställs stånden upp vid kyrkan: frukt, grönsaker och inte mycket mer. Det är en marknad för byborna.",
+      "historia": "Innan platsen blev Sant Joan hette den Alahamar. Den är köping sedan 1300.",
+      "donde": "Plaça de la Constitució i Sant Joan.",
+      "antes": "Marknaden hålls på förmiddagen. Infaller den på en helgdag, kolla med kommunen."
+    }
+  }
+}

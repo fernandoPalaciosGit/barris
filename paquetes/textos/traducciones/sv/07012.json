@@ -1,0 +1,39 @@
+{
+  "huella": "907dcb13f9a0",
+  "lema": "Slätten, inte klockan",
+  "parrafos": [
+    "Guldklockan i vapnet är det första man hör i namnet. Galmés de Fuentes tror att det inte döljer sig någon klocka där, utan ”campaña” i den gamla betydelsen slätt.",
+    "Den första byn låg på slätten, runt kyrkan Sant Miquel. I slutet av 1300-talet förstörde en översvämning den, och byborna flyttade upp på kullen. Kyrkan står kvar där nere."
+  ],
+  "figuras": "En guldklocka på rött",
+  "visitas": {
+    "el-bosque-que-se-pone-a-manar": {
+      "titulo": "Skogen som börjar rinna",
+      "dato": "Nästan hela året är det en stilla skog av stenek. När det regnar mycket och länge väller vattnet upp ur marken, och på några minuter rinner en å mellan träden.",
+      "historia": "Regnet som faller mot Puig Tomir fyller ett grundvattenmagasin som inte har något annat utlopp, och här svämmar det över. Det brukar hända två eller tre gånger om året. Normalt är det upp till 3 kubikmeter i sekunden, men vid sällsynta tillfällen har det kommit upp i ungefär 100. Vattnet hamnar till slut i s’Albufera. Det är värt ett besök även när det är torrt: där finns en talaiot, kolarringar och smultronträd.",
+      "donde": "Det offentligägda godset Gabellí Petit, intill kapellet Sant Miquel. Rundan är lätt och tar ungefär en timme.",
+      "antes": "Vill du se källorna rinna måste du gå dit precis efter kraftigt regn. Ta vattentäta skor, håll hunden kopplad och lyssna på personalen."
+    },
+    "la-iglesia-que-se-quedo-sin-pueblo": {
+      "titulo": "Kyrkan som blev utan by",
+      "dato": "Sant Miquel var församlingskyrka i Campanet till 1425, då församlingen flyttade till den nya byn uppe på kullen. Kyrkan blev ensam kvar i dalen.",
+      "historia": "Församlingen nämns redan i bullan från 1248. Byggnaden är enkel lantlig gotik, och en inskrift på korbågen säger att arbetet var klart den 23 juli 1480. Intill ligger den gamla kyrkogården kvar. Inne finns en altartavla med Sankt Mikael.",
+      "donde": "Oratori de Sant Miquel, i dalen, nära grottorna.",
+      "antes": "Utifrån kan man alltid se den. Fråga i byn om du vill komma in."
+    },
+    "buscaban-agua-y-encontraron-una-cueva": {
+      "titulo": "De letade vatten och hittade en grotta",
+      "dato": "I juni 1945 letade man efter vatten på godset So na Pacs. Bartomeu Palou, ”Xineta”, vidgade ett hål, och bakom det låg grottorna.",
+      "historia": "De öppnades för allmänheten den 10 november 1948. Arkitekten Josep Ferragut ritade husen, terrasserna, trädgårdarna och gången genom grottan. De ligger i en kulle på ungefär 190 meter, nära kapellet.",
+      "donde": "Coves de Campanet, vid dalen Sant Miquel.",
+      "antes": "Det kostar inträde, och det finns trappor. Kolla att grottorna är öppna."
+    },
+    "martes-en-la-placa-major": {
+      "titulo": "Tisdag på Plaça Major",
+      "dato": "En liten marknad av det slag som ställs upp för folket i byn, framför kyrkan.",
+      "historia": "Stånden kommer upp tidigt och plockas ner mitt på dagen. Kyrkan som dominerar torget är den nya församlingskyrkan, ombyggd på 1700-talet. Den gamla finns kvar i dalen.",
+      "donde": "Plaça Major i Campanet.",
+      "antes": "Marknaden hålls på förmiddagen. Infaller den på en helgdag, kolla med kommunen."
+    }
+  }
+}

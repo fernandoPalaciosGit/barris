@@ -1,0 +1,162 @@
+[
+  {
+    "id": "cuchillos-del-mismo-yunque",
+    "titulo": "Cuchillos del mismo yunque",
+    "dato": "La herrería Campins abrió en 1890 y sigue haciendo cuchillos a mano. Va por la cuarta generación.",
+    "historia": "Joan Campins empezó a los 17 años con su padre, que había aprendido del suyo. Dicen que el yunque es el del primer día. Consell es tierra de trinxets, las navajas mallorquinas de hoja curva. Los mangos son de olivo.",
+    "temas": [
+      "Oficios y piedra",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "En pareja",
+      "A mi aire"
+    ],
+    "dias": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "donde": "Carrer d’Alcúdia, 75, la calle principal de Consell.",
+    "lugar": [
+      39.6704,
+      2.8167
+    ],
+    "antes": "Es un taller en marcha y suele abrir solo de lunes a viernes por la mañana.",
+    "fuentes": [
+      [
+        "Cuchillos hechos a mano, Mallorca Magazin",
+        "https://www.mallorcamagazin.com/nachrichten/lokales/2019/09/22/72309/handgeschmiedet-messer-aus-mallorca.html"
+      ],
+      [
+        "Consell, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/consell"
+      ],
+      [
+        "Ganivets Campins, Mallorca.com",
+        "https://www.mallorca.com/ca/directori/empresa/ganivets-campins-consell"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "domingo-de-trastos",
+    "titulo": "Domingo de trastos",
+    "dato": "El mercado de segunda mano más conocido de la isla se monta cada domingo por la mañana entre las naves de un polígono.",
+    "historia": "Hay muebles, libros, discos, herramientas y antigüedades. Según una revista local lo puso en marcha un británico, y desde entonces los bares del pueblo abren los domingos.",
+    "temas": [
+      "Mercado y mesa",
+      "Oficios y piedra"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "dias": [
+      0
+    ],
+    "donde": "Polígono industrial de Consell, a la entrada del pueblo.",
+    "lugar": [
+      39.6637,
+      2.8049
+    ],
+    "antes": "Es de mañana y al mediodía ya se recoge.",
+    "fuentes": [
+      [
+        "Mercados de Mallorca 2027, Govern de les Illes Balears",
+        "https://www.caib.es/webgoib/documents/81190/4488494/1.+Mercats+Mallorca+2027_v1.pdf/b44812b3-b98d-6455-bf1c-6b7c066bd991?t=1797497143343"
+      ],
+      [
+        "Consell, Mallorca Magazin",
+        "https://www.mallorcamagazin.com/service/urlaub-und-freizeit-auf-mallorca/ortsportrats-dorf-fur-dorf/consell.html"
+      ],
+      [
+        "Consell, Fundació Mallorca Turisme",
+        "https://fundaciomallorcaturisme.net/en/destinations/es-raiguer/consell/"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "el-puente-entre-dos-pueblos",
+    "titulo": "El puente entre dos pueblos",
+    "dato": "Es Pont Trencat, «el puente roto», cruza el torrente de Solleric entre Consell y Alaró. Es medieval y de piedra de la zona.",
+    "historia": "Por aquí pasa el Camí del Raiguer, que sigue la dirección de la vía romana entre Palma y Pollentia. Hay una ruta circular a pie entre Consell, Alaró y Binissalem que lo cruza. Al lado hay un área recreativa con mesas.",
+    "temas": [
+      "Oficios y piedra",
+      "Naturaleza escondida"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Área recreativa es Pont Trencat, ya en término de Alaró.",
+    "lugar": [
+      39.6847,
+      2.8112
+    ],
+    "antes": "Hay muy poco sitio para aparcar.",
+    "fuentes": [
+      [
+        "Rutas por el Raiguer, Majorca Daily Bulletin",
+        "https://majorcadailybulletin.com/news/local/2021/02/27/80039/mallorca-environment-raiguer.html"
+      ],
+      [
+        "Consell, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/consell"
+      ],
+      [
+        "Es Pont Trencat, Mallorca.com",
+        "https://www.mallorca.com/ca/directori/empresa/area-recreativa-es-pont-trencat-alaro"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "agosto-en-consell",
+    "titulo": "Agosto en Consell",
+    "dato": "Las fiestas de Sant Bartomeu llenan el pueblo hacia el 24 de agosto.",
+    "historia": "Hay conciertos, juegos, bailes y música popular durante días. La plaza donde se juntan todos está en uno de los puntos más altos del pueblo, al lado de la iglesia. En la iglesia se mezclan estilos y materiales muy distintos: se hizo con lo que había, porque no sobraba el dinero.",
+    "temas": [
+      "Fiesta y tradición",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "meses": [
+      8
+    ],
+    "donde": "Plaça Major de Consell.",
+    "lugar": [
+      39.6688,
+      2.8136
+    ],
+    "antes": "El programa cambia cada año. Míralo en la web del ayuntamiento.",
+    "fuentes": [
+      [
+        "Consell, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/consell"
+      ],
+      [
+        "Consell, Fundació Mallorca Turisme",
+        "https://fundaciomallorcaturisme.net/en/destinations/es-raiguer/consell/"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  }
+]

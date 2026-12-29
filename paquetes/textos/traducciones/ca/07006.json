@@ -1,0 +1,45 @@
+{
+  "huella": "04a168a17c45",
+  "lema": "Potser, l’alzinar",
+  "parrafos": [
+    "Ningú no sap amb seguretat què significa Artà. Hi ha qui hi llegeix grec, qui hi veu un clan berber que es deia «elegit per Déu» i qui hi troba una arrel ibèrica emparentada amb el basc «arte», alzina.",
+    "El castell de tres torres de l’escut recorda l’Almudaina, el recinte fortificat que corona el poble. A sobre hi duu un globus d’or amb una creu.",
+    "Jeroni de Berard, que hi passà el 1789, ja reconeixia que no se sabia d’on venien aquestes armes."
+  ],
+  "figuras": "Un castell de tres torres amb un globus i una creu, sobre vermell",
+  "visitas": {
+    "el-poblado-y-sus-piedras-de-ocho-toneladas": {
+      "titulo": "El poblat i les seves pedres de vuit tones",
+      "dato": "La murada de ses Païsses té blocs de fins a unes vuit tones, i l’entrada principal són dues roques dretes amb una altra al damunt.",
+      "historia": "La torre del centre s’aixecà cap a l’any 850 abans de Crist. La murada vingué segles després i envolta el poblat amb uns 350 metres de pedra. L’excavà per primera vegada l’italià Giovanni Lilliu, que el comparà amb les construccions de Sardenya. En aquest lloc s’inspirà Costa i Llobera per a «La deixa del geni grec», de 1900.",
+      "donde": "Camí de sa Corballa, als afores d’Artà, entre alzines. El terra és irregular.",
+      "antes": "Confirma l’horari amb l’oficina de turisme d’Artà. No es pot entrar a la torre central."
+    },
+    "la-fortaleza-que-quemaron-para-curarla": {
+      "titulo": "La fortalesa que cremaren per curar-la",
+      "dato": "El 1820, durant la pesta, el recinte de Sant Salvador serví d’hospital. Després ho cremaren tot, menys la imatge de la Mare de Déu.",
+      "historia": "La imatge se salvà perquè l’havien duita a la parròquia. El santuari d’ara es començà el 1825 i es beneí el 1832. Les murades són molt més antigues: això fou l’almudaina musulmana, amb una mesquita que Jaume I convertí en església. Es referen al segle XVI contra els pirates.",
+      "donde": "Des de la parròquia s’hi puja per una escala de 180 graons."
+    },
+    "una-puerta-que-nadie-termino": {
+      "titulo": "Una porta que ningú no acabà",
+      "dato": "La parròquia d’Artà es començà el 1573 i tardà segles. Una de les seves dues portes, el Portal dels Homes, encara està sense acabar.",
+      "historia": "L’altra, el Portal de ses Dones, s’acabà al segle XIX amb dibuix de Bartomeu Ferrà. Les voltes no es tancaren fins al 1816. Cerca també el rellotge de sol, de 1813.",
+      "donde": "Al peu de l’escala de Sant Salvador.",
+      "antes": "Si vols veure l’interior, confirma amb la parròquia quan obre."
+    },
+    "el-tren-que-duro-56-anos": {
+      "titulo": "El tren que durà 56 anys",
+      "dato": "El tren arribà a Artà el 1921 i deixà de passar el 1977. L’estació continua dreta i per on anaven les vies avui s’hi passeja.",
+      "historia": "La línia la impulsà l’empresari Rafel Blanes. L’edifici és simètric i té ceràmica vermella i blanca damunt les finestres; al costat hi ha l’antiga carbonera. La via verda que surt d’aquí arriba a Manacor: són 29 km de grava, però basta caminar una estona i tornar.",
+      "donde": "Avinguda de Costa i Llobera, 6. Hi ha aparcament i un parc infantil."
+    },
+    "martes-de-mercado": {
+      "titulo": "Dimarts de mercat",
+      "dato": "Els dimarts el mercat va de la Plaça del Conqueridor al Carrer de Ciutat, pel centre antic d’Artà.",
+      "historia": "Es munta prest i a migdia es recull. Funciona tot l’any, amb més o menys parades segons l’època. A la zona hi ha tradició de ceràmica i de cistelleria. Aquell dia també sol haver-hi parades d’artesania a Na Batlessa.",
+      "donde": "Plaça del Conqueridor i Carrer de Ciutat, devora Na Batlessa.",
+      "antes": "El mercat és de matí. Si cau en festiu, confirma-ho amb l’ajuntament."
+    }
+  }
+}

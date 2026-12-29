@@ -1,0 +1,33 @@
+{
+  "huella": "ffd4379bfdf8",
+  "lema": "Byggnaden vid havet",
+  "parrafos": [
+    "Gaspar Valero menar att Banyalbufar mycket väl kan komma från arabiskan: ”banyal”, byggnad, och ”bahar”, hav.",
+    "Vapnet tar de kungliga ränderna och omger dem med en blå bård där fem silverstjärnor lyser, med sex uddar var. En ordbok från 1858 säger att kung Sanç gav dem till byn den 19 januari 1312.",
+    "För stjärnorna finns ingen förklaring. Valero föreslår en och påpekar att den är hans egen: natthimlen över havet."
+  ],
+  "figuras": "De fyra ränderna, med blå bård och fem silverstjärnor",
+  "visitas": {
+    "la-torre-mas-pequena": {
+      "titulo": "Det minsta tornet",
+      "dato": "Tornet Torre des Verger är så litet att vakterna inte kunde bo där: de sov i en koja ungefär hundra meter bort.",
+      "historia": "Det beställdes 1579, efter två piratanfall, och 1597 stod det på plats. År 1715 var det först med att se Filip V:s flotta komma. På 1800-talet köpte ärkehertig Lluís Salvador det för utsiktens skull. Det andra namnet, Torre de ses Ànimes, ”själarnas torn”, kommer från en legend: när vinden ligger på åt ett visst håll ska man höra klagan från en man som föll utför stupet.",
+      "donde": "Utsiktsplats vid vägen mellan Banyalbufar och Estellencs.",
+      "antes": "Det ligger precis vid stupet. Sent på eftermiddagen är det mycket trafik."
+    },
+    "doscientos-kilometros-de-pared": {
+      "titulo": "Tvåhundra kilometer mur",
+      "dato": "Kallmurarna som håller uppe odlingarna i Banyalbufar är sammanlagt ungefär 200 km långa. De ryms i en by med drygt femhundra invånare.",
+      "historia": "Vattnet kommer mest från Font de la Vila, rinner ner av sig själv i två kanaler och sparas i ungefär 190 bassänger, safareigs. Det delas ut i turordning: 168 turer mellan 125 ägare, enligt studien som räknade dem. Systemet är från den islamiska tiden, även om dagens nät tog form mellan 1915 och 1930. Här växer malvasiadruvan och hängtomaten ramellet.",
+      "donde": "Från Plaça de la Vila, nerför gatan mot viken. Det är lätt att gå ner; hela vägen tillbaka är uppför.",
+      "antes": "Terrasserna är privata: titta från gatan."
+    },
+    "el-patio-de-los-barones": {
+      "titulo": "Baronernas gård",
+      "dato": "Intill torget ligger en innergård med släkten Cotoners vapen. I dag hålls det utställningar och konserter där.",
+      "historia": "La Baronia var godset som styrde Banyalbufar, skapat efter erövringen 1229. Huset har försvarstorn och är från 1500- eller 1600-talet, beroende på källa. En del är hotell, och gården är kulturlokal.",
+      "donde": "Carrer Baronia, 16, ett par steg från kyrkan.",
+      "antes": "Kolla med kommunen om innergården är öppen."
+    }
+  }
+}

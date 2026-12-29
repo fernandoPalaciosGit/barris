@@ -1,0 +1,38 @@
+{
+  "huella": "c8aa6c8b8bc1",
+  "lema": "Madonnan av Loretos by",
+  "parrafos": [
+    "Innan byn hette Lloret var den gården Benigalip och sedan Manresa. Dagens namn kommer från klostret Vår Fru av Loreto, grundat 1545, som folk kallade Llorito.",
+    "Vapnet visar det heliga huset bland moln. Legenden berättar att änglarna bar huset i Nasaret genom luften till Loreto i Italien.",
+    "Byn skildes från Sineu 1925."
+  ],
+  "figuras": "Det heliga huset i Loreto bland moln, och de fyra ränderna",
+  "visitas": {
+    "el-bosque-del-centro-de-mallorca": {
+      "titulo": "Skogen mitt på Mallorca",
+      "dato": "Bland tallarna i sa Comuna finns en sten som, sägs det, markerar öns mittpunkt.",
+      "historia": "Det är en allmän skog på 133 hektar, något ovanligt i en trakt av åkrar. Den har grottor där det bodde folk omkring 1700 före Kristus och gamla jaktgömslen. Här finns harar, kaniner och igelkottar.",
+      "donde": "Sa Comuna, strax utanför Lloret. Det finns en rastplats."
+    },
+    "el-convento-que-cambio-el-nombre": {
+      "titulo": "Klostret som bytte namn på byn",
+      "dato": "Byn hette Manresa. År 1551 kom några munkar med vördnaden för Madonnan av Loreto, och därifrån kom Llorito och sedan Lloret.",
+      "historia": "Först var det franciskaner. Dominikanerna kom 1579, stannade till 1835 och byggde kyrkan och korsgången på 1700-talet. I dag är klostret rådhus. Namnet Manresa kom från riddarna som fick de här markerna efter erövringen.",
+      "donde": "Klostret och kyrkan Mare de Déu de Loreto, i centrum."
+    },
+    "la-fiesta-de-los-higos-secos": {
+      "titulo": "De torkade fikonens fest",
+      "dato": "En sequer är platsen där man torkar fikon. Lloret har en fest för den, med utställning av fikonsorter i korsgången och rätter med fikon.",
+      "historia": "Varje år utses figueralers, de som sköter fikonträd. Det finns verkstäder där man lär sig torka fikon, marknad och dans på torget. Programmet för 2026 gick från 24 augusti till 5 september; andra guider ger andra datum.",
+      "donde": "Klostrets korsgång och Plaça Jaume I.",
+      "antes": "Kolla datumet med Ajuntament de Lloret."
+    },
+    "lunes-de-mercado": {
+      "titulo": "Måndag är marknadsdag",
+      "dato": "En liten marknad i en by som blev egen kommun först på 1920-talet.",
+      "historia": "Där finns frukt, grönsaker, växter och kläder. Lloret hörde till Sineu och försökte skiljas två gånger, 1812 och 1821, innan det lyckades. Beroende på källa var det 1922 eller 1924.",
+      "donde": "Centrala Lloret de Vistalegre.",
+      "antes": "Marknaden hålls på förmiddagen. Infaller den på en helgdag, kolla med kommunen."
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "huella": "f41c867f238e",
+  "lema": "The sons of Salam",
+  "parrafos": [
+    "The name is explained by the Arabic “Banu Salam”, the sons of Salam. That is how Coromines and Alcover read it, and it tells you about the island of the time: a farmstead bore the name of the family that worked it.",
+    "The shell on the coat of arms is a pilgrim’s shell and has nothing to do with the name. It belongs to Saint James, patron of Robines, the village that was here before. When Binissalem took its place, it kept the saint and the shell."
+  ],
+  "figuras": "The shell of Saint James on blue",
+  "visitas": {
+    "una-torre-de-1908-en-una-iglesia-del-xviii": {
+      "titulo": "A tower from 1908 on an 18th-century church",
+      "dato": "The bell tower of Santa Maria de Robines looks as if it had always been there, but it was finished in 1908, in the same golden stone as the village.",
+      "historia": "Robines is the old name of Binissalem. The first church stood somewhere else and is mentioned in 1248. By 1370 it was already called “the old church”, because the parish had moved here. The present building is mostly from the 18th century, raised over a Gothic one.",
+      "donde": "Plaça de l’Església.",
+      "antes": "If you want to see inside, ask the parish when it opens."
+    },
+    "la-casa-del-autor-de-bearn": {
+      "titulo": "The house of the author of Bearn",
+      "dato": "Llorenç Villalonga, psychiatrist and novelist, spent his summers at Can Sabater. He also lived here during the Spanish Civil War.",
+      "historia": "The house is from the 17th century, and you can visit its rooms, the study and the garden. The Consell bought it in 1996 and opened it three years later. If you have not read him, “Bearn o la sala de les nines” (The Dolls’ Room) is the novel of a world of gentry coming to an end.",
+      "donde": "Carrer de Bonaire, 25.",
+      "antes": "Check opening hours and guided tours at mallorcaliteraria.cat."
+    },
+    "un-centro-protegido-entero": {
+      "titulo": "A whole centre under protection",
+      "dato": "In 1983 it was not a church or a palace that was protected, but the whole centre of Binissalem. One of the boundaries set by the decree is the railway line.",
+      "historia": "The 18th and 19th centuries were the time of the big houses, in a village that lived on wine. Phylloxera did great damage to the vines in the 19th century. The façades remained, and as you walk you can see the local stone clearly in doorways and corners.",
+      "donde": "From the Plaça de l’Església, with no fixed route, through the streets around it."
+    },
+    "viernes-en-la-plaza-del-vino": {
+      "titulo": "Friday in the wine square",
+      "dato": "The Friday market takes over the same square where the grape harvest festival begins in September.",
+      "historia": "There is cheese, cured meats, fruit and local wine. Binissalem was the first designation of origin in the Balearics, so the bottle has not come far.",
+      "donde": "Plaça de l’Església and nearby streets.",
+      "antes": "The market is in the morning. If it falls on a public holiday, check with the town hall."
+    }
+  }
+}

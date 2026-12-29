@@ -1,0 +1,33 @@
+{
+  "huella": "257590265c8f",
+  "lema": "Das Dorf der Kerze",
+  "parrafos": [
+    "Das Wappen von Búger ist ein Wortspiel: eine Kerze, auf Mallorquinisch „bugia“, für ein Dorf, das fast genauso klingt. Es ist nicht der Ursprung des Namens, sondern sein Echo.",
+    "Wappen, die man laut liest, heißen redende Wappen, und auf Mallorca gibt es viele.",
+    "Vor der Kerze stand dort eine Tiara des heiligen Petrus, des Patrons. Der Wechsel kam wohl mit der Unabhängigkeit von Campanet, die 1821 endgültig wurde."
+  ],
+  "figuras": "Eine brennende Kerze auf Schwarz",
+  "visitas": {
+    "la-iglesia-que-ahorro-cinco-kilometros": {
+      "titulo": "Die Kirche, die fünf Kilometer sparte",
+      "dato": "Bevor es hier eine Kirche gab, gingen die Leute von Búger etwa 5 km bis Campanet zur Messe. Auch, um ihre Toten zu begraben.",
+      "historia": "Die erste Baugenehmigung ist von 1563. Die heutige Kirche wurde 1718 fertig. Zum Teil bauten sie die Einwohner selbst, und der Bischof ließ sie auch an Sonn- und Feiertagen arbeiten. Búger gehörte bis 1822 zu Campanet.",
+      "donde": "Carrer Major, 45, im Zentrum des Dorfes.",
+      "antes": "Wenn du hineinmöchtest, frag bei der Pfarrei, wann geöffnet ist."
+    },
+    "ocho-molinos-para-un-pueblo-pequeno": {
+      "titulo": "Acht Mühlen für ein kleines Dorf",
+      "dato": "Búger hat rund tausend Einwohner und noch acht Windmühlen. Man sieht sie von den Wegen aus, die aus dem Dorf führen.",
+      "historia": "Das Dorf liegt auf einem Hügel, und im Westen begrenzt die Serra de Tramuntana den Horizont. Ein guter Ort für den Wind und auch zum Schauen. Eine der Mühlen, die von Cas Pubil, steht südlich des Ortskerns.",
+      "donde": "Von der Kirche nach Süden. Das beste Licht ist früh und spät am Tag.",
+      "antes": "Die Mühlen sind privat, und nicht alle Wege sind öffentlich. Schau sie von der öffentlichen Straße aus an."
+    },
+    "un-mercado-en-menos-de-una-hora": {
+      "titulo": "Ein Markt in weniger als einer Stunde",
+      "dato": "Der Samstagsmarkt ist für die Einheimischen: Gemüse, Nüsse und Trockenfrüchte, Käse, Öl und der eine oder andere Keramikstand.",
+      "historia": "Man hat ihn in weniger als einer Stunde gesehen. Auf der Plaça de la Constitució steht ein Brunnen, der der Kerze gewidmet ist, der Figur im Wappen des Dorfes.",
+      "donde": "Carrer Mascaró und Plaça de la Constitució, beim Rathaus.",
+      "antes": "Der Markt ist vormittags. Fällt er auf einen Feiertag, frag im Rathaus nach."
+    }
+  }
+}

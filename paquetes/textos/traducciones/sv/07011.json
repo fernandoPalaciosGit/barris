@@ -1,0 +1,45 @@
+{
+  "huella": "84e20ffa79a1",
+  "lema": "Johannes Döparens lamm",
+  "parrafos": [
+    "Ett silverlamm håller ett standar med ett rött kors på blå botten. Det är Johannes Döparens lamm. Församlingen var helgad åt honom redan 1248, när platsen skrevs Caviano.",
+    "Jaume II gjorde byn till köping 1285. Inget papper berättar när vapnet kom till, och kopplingen till helgonet är ett antagande."
+  ],
+  "figuras": "Johannes Döparens lamm med sitt standar, på blått",
+  "visitas": {
+    "el-conde-que-no-descansa": {
+      "titulo": "Greven som inte får ro",
+      "dato": "På Galatzó berättar de att Comte Mal, den onde greven, fortfarande rider om natten. Inte ens om hästen är man överens: några säger att den är svart, andra att den är grön och sprutar eld.",
+      "historia": "Greven har funnits: han hette Ramon Safortesa och ägde godset på 1700-talet. I dag är Galatzó i offentlig ägo och öppet för alla. Man kan se oljepressen, kapellet, vattenkvarnar, tvättplatser, kalkugnar och spår efter kolarnas arbete, med Puig de Galatzó i bakgrunden.",
+      "donde": "Det offentligägda godset Galatzó, nära es Capdellà. Det finns leder från en halvtimme till en hel dag.",
+      "antes": "Fråga Ajuntament de Calvià vilka leder och vilka delar av husen som är öppna."
+    },
+    "el-monte-desde-donde-se-hizo-la-senal": {
+      "titulo": "Berget där signalen gavs",
+      "dato": "En soldat från Argentona, Bernat de Riudemeia, var den förste som hoppade i land 1229. Han gick upp på den här höjden med en flagga för att ge flottan tecken.",
+      "historia": "Det berättar Desclots krönika. Llibre dels Feits skildrar landstigningen men nämner inte hans namn. Redan då hade höjden en mycket lång historia: här finns lämningar från talaiotkulturen och från den islamiska tiden. I dag är det en park på 45 hektar med ungefär 8 km stigar och utsikt över Santa Ponça.",
+      "donde": "Parc Arqueològic Puig de sa Morisca, i Santa Ponça.",
+      "antes": "Ta på dig täckta skor och ta med vatten."
+    },
+    "una-conquista-en-siete-relieves": {
+      "titulo": "En erövring i sju reliefer",
+      "dato": "Korset i Santa Ponça läses som en serie: sju stenreliefer som går från stormen ute till havs till slaget vid Portopí.",
+      "historia": "Skulptören Tomàs Vila gjorde det, och det invigdes 1929, sjuhundra år efter Jaume I:s landstigning. Leta efter mannen som går uppför ett berg med en flagga och efter den första mässan, som biskopen av Barcelona höll.",
+      "donde": "Creu del Rei en Jaume, vid havet i Santa Ponça."
+    },
+    "el-desembarco-otra-vez": {
+      "titulo": "Landstigningen en gång till",
+      "dato": "Varje september spelar Santa Ponça upp Jaume I:s ankomst: trupperna går i land, de två kungarna förhandlar och slaget utkämpas.",
+      "historia": "Landstigningen skedde den 10 september 1229. Festes del Rei en Jaume minns den med en parad, en medeltidsmarknad på strandpromenaden och uppspelade strider. De brukar börja i slutet av augusti.",
+      "donde": "Stranden och strandpromenaden i Santa Ponça.",
+      "antes": "Programmet ändras varje år. Se webbplatsen för Ajuntament de Calvià."
+    },
+    "lunes-en-calvia-vila": {
+      "titulo": "Måndag i Calvià vila",
+      "dato": "Byn som har gett kommunen med Magaluf och Santa Ponça dess namn ligger inåt landet, är liten och har marknad på måndagar.",
+      "historia": "Kyrkan Sant Joan Baptista ser medeltida ut men är från slutet av 1800-talet. Den byggdes där det redan låg en på 1200-talet. I närheten berättar en keramikvägg vid en brunn byns historia.",
+      "donde": "Centrala Calvià vila, runt kyrkan.",
+      "antes": "Marknaden hålls på förmiddagen. Infaller den på en helgdag, kolla med kommunen."
+    }
+  }
+}

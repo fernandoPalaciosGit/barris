@@ -1,0 +1,40 @@
+{
+  "huella": "adade408886d",
+  "lema": "Rådet, på latin",
+  "parrafos": [
+    "Pancracio Celdrán härleder namnet från latinets ”concilium”, ett möte mellan dem som bestämmer tillsammans.",
+    "Det dröjde innan Consell fick bestämma själv. Byn hörde till Alaró långt in på 1900-talet, och i folkräkningen 1930 dyker den för första gången upp som egen kommun.",
+    "Rådhuset ritades av Guillem Forteza 1932, men inte som rådhus: det skulle bli en skola."
+  ],
+  "figuras": "Ett spöknippe med yxa på guld, och ett silvertorn på blått",
+  "visitas": {
+    "cuchillos-del-mismo-yunque": {
+      "titulo": "Knivar från samma städ",
+      "dato": "Smedjan Campins öppnade 1890 och gör fortfarande knivar för hand. Den är inne på fjärde generationen.",
+      "historia": "Joan Campins började som 17-åring hos sin far, som hade lärt sig av sin. Det sägs att städet är detsamma som första dagen. Consell är känt för trinxets, mallorkinska fickknivar med böjt blad. Skaften är av olivträ.",
+      "donde": "Carrer d’Alcúdia, 75, huvudgatan i Consell.",
+      "antes": "Det är en verkstad i drift och brukar bara ha öppet måndag till fredag på förmiddagen."
+    },
+    "domingo-de-trastos": {
+      "titulo": "Söndag bland loppisfynd",
+      "dato": "Öns mest kända loppmarknad hålls varje söndagsmorgon mellan lokalerna i ett industriområde.",
+      "historia": "Där finns möbler, böcker, skivor, verktyg och antikviteter. Enligt en lokal tidskrift drogs den i gång av en britt, och sedan dess har barerna i byn öppet på söndagar.",
+      "donde": "Industriområdet i Consell, vid infarten till byn.",
+      "antes": "Den hålls på morgonen och plockas ihop redan mitt på dagen."
+    },
+    "el-puente-entre-dos-pueblos": {
+      "titulo": "Bron mellan två byar",
+      "dato": "Es Pont Trencat, ”den trasiga bron”, går över bäcken Solleric mellan Consell och Alaró. Den är medeltida och av traktens sten.",
+      "historia": "Här går Camí del Raiguer, som följer samma sträckning som den romerska vägen mellan Palma och Pollentia. En rundled till fots mellan Consell, Alaró och Binissalem korsar bron. Intill finns en rastplats med bord.",
+      "donde": "Rastplatsen es Pont Trencat, som ligger på Alarós område.",
+      "antes": "Det finns mycket få parkeringsplatser."
+    },
+    "agosto-en-consell": {
+      "titulo": "Augusti i Consell",
+      "dato": "Sant Bartomeu-festen fyller byn runt den 24 augusti.",
+      "historia": "Det är konserter, lekar, dans och folkmusik i flera dagar. Torget där alla samlas ligger på en av byns högsta punkter, intill kyrkan. I kyrkan blandas helt olika stilar och material: den byggdes av det som fanns, för pengar var det ont om.",
+      "donde": "Plaça Major i Consell.",
+      "antes": "Programmet ändras varje år. Se kommunens webbplats."
+    }
+  }
+}

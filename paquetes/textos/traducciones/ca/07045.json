@@ -1,0 +1,39 @@
+{
+  "huella": "ec69b3440da5",
+  "lema": "La muntanya punxeguda",
+  "parrafos": [
+    "El 1248 el lloc surt escrit en llatí, Podio Pungenti: puig punxegut. Puigpunyent diu avui el mateix. El puig és el Galatzó.",
+    "No tothom ho veu tan clar. Coromines es fixà que durant segles s’escrigué Purpunyent o Perpunxent, que ja no sona a puig.",
+    "L’arbre del cim arribà tard a l’escut: el 1785 només hi havia una muntanya. Pot ser una alzina, pels carboners, o una olivera."
+  ],
+  "figuras": "Un puig punxegut amb un arbre al cim, sobre plata",
+  "visitas": {
+    "agua-para-harina-y-papel": {
+      "titulo": "Aigua per a farina i paper",
+      "dato": "A Son Nét, l’aigua de les fonts movia uns quants molins de farina i un de paper.",
+      "historia": "A la muntanya hi havia més oficis. En queden camins de mules, barraques de carboners, forns de calç i cases de neu.",
+      "donde": "Voltants de Son Nét, devora Puigpunyent.",
+      "antes": "Son Nét és privat: es mira des del camí."
+    },
+    "el-altar-de-la-catedral": {
+      "titulo": "L’altar de la catedral",
+      "dato": "L’altar major de l’església de Puigpunyent fou abans a la catedral de Palma.",
+      "historia": "L’església es feu entre 1730 i 1757, en lloc d’una altra del segle XIV. El poble és més jove que ella: les cases no s’ajuntaren fins al segle XIX.",
+      "donde": "Església de Puigpunyent.",
+      "antes": "Fora de missa pot estar tancada."
+    },
+    "el-balcon-de-galilea": {
+      "titulo": "El balcó de Galilea",
+      "dato": "Galilea és un grapat de cases dalt de tot, amb l’església abocada a un paisatge enorme.",
+      "historia": "És a uns tres quilòmetres de Puigpunyent. Al darrere queda el Galatzó, de 1.026 metres.",
+      "donde": "Església de Galilea."
+    },
+    "sabado-o-domingo": {
+      "titulo": "Dissabte o diumenge?",
+      "dato": "El mercat de Puigpunyent és petit, i les guies no es posen d’acord en el dia.",
+      "historia": "La llista del Govern i el web de la Serra diuen dissabte. Una altra guia diu diumenge.",
+      "donde": "Centre de Puigpunyent.",
+      "antes": "El mercat és de matí. Si cau en festiu, confirma-ho amb l’ajuntament."
+    }
+  }
+}

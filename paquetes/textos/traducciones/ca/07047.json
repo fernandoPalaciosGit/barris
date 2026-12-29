@@ -1,0 +1,32 @@
+{
+  "huella": "95fe46d2cce4",
+  "lema": "Una campana i una sella de muntar",
+  "parrafos": [
+    "L’escut de Sencelles es llegeix en dos cops: una campana de plata, «seny», i una sella de muntar, «sella». Diu com sona el nom, no d’on ve.",
+    "D’on ve es discuteix. Potser el dugueren repobladors de Centcelles, a Tarragona, o un Pere de Centelles que rebé terres després de la conquesta. D’altres pensen en un origen mossàrab, anterior a tot això.",
+    "Això de les cent selles o les cent cel·les és un conte."
+  ],
+  "figuras": "Una campana de plata i una sella de muntar",
+  "visitas": {
+    "la-beata-del-pueblo": {
+      "titulo": "La beata del poble",
+      "dato": "Francinaina Cirer convertí la casa de son pare en un lloc per resar, i el 1851 fundà un convent a Sencelles.",
+      "historia": "Joan Pau II la feu beata el 1989. El convent té un petit museu sobre ella, i devora l’església hi ha un monument de pedra.",
+      "donde": "Convent de la Caritat i església de Sant Pere, a Sencelles.",
+      "antes": "Confirma si el museu està obert."
+    },
+    "aldeas-de-cincuenta-vecinos": {
+      "titulo": "Llogarets de cinquanta veïns",
+      "dato": "Jornets arribà a tenir més de tres-cents habitants, quan s’hi plantà vinya. Avui amb prou feines en queden cinquanta.",
+      "historia": "Ruberts, un altre llogaret del municipi, són una vintena de cases i una església de 1770. Es diu que duu el nom d’un cavaller de Tarragona que vingué a la conquesta.",
+      "donde": "Ruberts i Jornets, dos llogarets de Sencelles."
+    },
+    "miercoles-y-sabado": {
+      "titulo": "Dimecres i dissabte",
+      "dato": "Sencelles té mercat dos dies. Cerca les figues seques, l’ametla i el vi, que són d’aquí.",
+      "historia": "L’església de la plaça tardà gairebé dos segles a acabar-se: de 1691 a 1864.",
+      "donde": "Plaça de la Vila de Sencelles.",
+      "antes": "El mercat és de matí. Si cau en festiu, confirma-ho amb l’ajuntament."
+    }
+  }
+}

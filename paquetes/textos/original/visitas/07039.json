@@ -1,0 +1,147 @@
+[
+  {
+    "id": "la-maquina-que-no-pudo-con-el-agua",
+    "titulo": "La máquina que no pudo con el agua",
+    "dato": "Entre 1863 y 1871, una compañía inglesa puso a más de 1.500 personas a secar s’Albufera. No lo consiguió: el agua salada volvía a entrar.",
+    "historia": "La compañía cerró en 1896. Después hubo una fábrica que hacía papel con cañas. Desde 1988 es un parque natural, y la vieja casa de bombas es ahora el centro de interpretación. Se han visto más de trescientas especies de aves, y en invierno llegan a juntarse más de diez mil.",
+    "temas": [
+      "Naturaleza escondida",
+      "Raíces y linajes"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Parc Natural de s’Albufera. Se entra a pie o en bici por el Pont dels Anglesos.",
+    "lugar": [
+      39.7966,
+      3.1048
+    ],
+    "antes": "Hay que pedir un permiso gratuito. No se puede ir con perros ni hacer pícnic. Lleva prismáticos.",
+    "fuentes": [
+      [
+        "Parque Natural de s’Albufera, Govern de les Illes Balears",
+        "https://caib.es/sites/espaisnaturalsprotegits/es/parque_natural_de_se_albufera_de_mallorca/"
+      ],
+      [
+        "S’Albufera d’Alcúdia, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/salbufera-dalcudia"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "un-pueblo-que-se-llama-muro",
+    "titulo": "Un pueblo que se llama muro",
+    "dato": "Muro tiene canteras de piedra desde hace siglos. Una explicación del nombre es justo esa: del latín murus, pared.",
+    "historia": "La plaza de toros, la Monumental, es de 1910, con una entrada blanca de aire andaluz. Ya no hay corridas; se usa a veces para actos culturales.",
+    "temas": [
+      "Oficios y piedra",
+      "Leyendas y lugares con nombre"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Plaza de toros La Monumental, en Muro.",
+    "lugar": [
+      39.7367,
+      3.0577
+    ],
+    "antes": "Suele estar cerrada: se mira desde la calle.",
+    "fuentes": [
+      [
+        "Muro, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/muro"
+      ],
+      [
+        "La Monumental, Majorcan Villas",
+        "https://www.majorcanvillas.com/plazadetoros.asp"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "la-torre-que-va-por-su-cuenta",
+    "titulo": "La torre que va por su cuenta",
+    "dato": "El campanario de Muro es cuadrado y está separado de la iglesia. Se añadió más tarde.",
+    "historia": "La iglesia de Sant Joan Baptista es gótica. El domingo hay mercado en el pueblo.",
+    "temas": [
+      "Raíces y linajes",
+      "Mercado y mesa"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "dias": [
+      0
+    ],
+    "donde": "Iglesia de Sant Joan Baptista, en Muro.",
+    "lugar": [
+      39.7372,
+      3.0574
+    ],
+    "antes": "El mercado es de mañana. Si cae en festivo, confírmalo con el ayuntamiento.",
+    "fuentes": [
+      [
+        "Muro, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/muro"
+      ],
+      [
+        "Muro, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/muro"
+      ],
+      [
+        "Mercados de Mallorca 2027, Govern de les Illes Balears",
+        "https://www.caib.es/webgoib/documents/81190/4488494/1.+Mercats+Mallorca+2027_v1.pdf/b44812b3-b98d-6455-bf1c-6b7c066bd991?t=1797497143343"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "dos-semanas-de-sant-joan",
+    "titulo": "Dos semanas de Sant Joan",
+    "dato": "A finales de junio, Muro celebra a su patrón, Sant Joan, durante dos semanas.",
+    "historia": "En la primera quincena de agosto hay otra fiesta, la de ses Casetes des Capellans, con música y cenas en común.",
+    "temas": [
+      "Fiesta y tradición"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "meses": [
+      6
+    ],
+    "donde": "Centro de Muro.",
+    "lugar": [
+      39.7372,
+      3.0574
+    ],
+    "antes": "Confirma el programa con el ayuntamiento.",
+    "fuentes": [
+      [
+        "Muro, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/muro"
+      ],
+      [
+        "Muro, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/muro"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  }
+]

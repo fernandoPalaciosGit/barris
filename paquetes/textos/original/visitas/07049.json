@@ -1,0 +1,159 @@
+[
+  {
+    "id": "el-sol-que-baila",
+    "titulo": "El sol que baila",
+    "dato": "El 24 de junio, la gente de Sant Joan sube a Consolació antes del amanecer. Dicen que ese día el sol sale bailando.",
+    "historia": "Mientras sale, tocan las campanas. Por la tarde aparece Sant Joan Pelós, un personaje peludo que baila acompañado de un cuervo.",
+    "temas": [
+      "Fiesta y tradición",
+      "Naturaleza escondida"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "meses": [
+      6
+    ],
+    "donde": "Santuari de Consolació, en un alto junto al pueblo.",
+    "lugar": [
+      39.5906,
+      3.0348
+    ],
+    "antes": "Hay que madrugar. Confirma el programa con el ayuntamiento.",
+    "fuentes": [
+      [
+        "Sant Joan, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/sant-joan"
+      ],
+      [
+        "Sant Joan Baptista en Mallorca, Majorca Daily Bulletin",
+        "https://majorcadailybulletin.com/holiday/life-style/2023/06/23/114287/enjoying-mallorca-the-mallorcan-weirdness-john-the-baptist.html"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "pan-y-pescado",
+    "titulo": "Pan y pescado",
+    "dato": "El cuarto domingo de Cuaresma, Sant Joan sube a Consolació a comer pan y pescado, en recuerdo del milagro de los panes y los peces.",
+    "historia": "Hasta las galletas llevan dibujados cinco panes y dos peces. Un periódico cuenta la fiesta desde 1662, y una guía la lleva al siglo XVI. El santuario tuvo su primera capilla en el siglo XIII. Cuando se hizo la parroquia nueva, en 1541, quedó casi abandonado, y no se restauró del todo hasta los años sesenta del siglo XX. Fíjate en los dos relojes de sol, de 1986.",
+    "temas": [
+      "Fiesta y tradición",
+      "Raíces y linajes"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "meses": [
+      3,
+      4
+    ],
+    "dias": [
+      0
+    ],
+    "donde": "Santuari de Consolació, en un alto junto al pueblo.",
+    "lugar": [
+      39.5906,
+      3.0348
+    ],
+    "antes": "La fecha depende de la Pascua. Confírmala con el ayuntamiento.",
+    "fuentes": [
+      [
+        "Homenaje a la romería de Sant Joan, Última Hora",
+        "https://www.ultimahora.es/noticias/part-forana/2010/03/14/5290/348-anos-de-tradicion-en-sant-joan.html"
+      ],
+      [
+        "Sant Joan, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/sant-joan"
+      ],
+      [
+        "Santuari de Consolació, Accés Mallorca",
+        "https://accesmallorca.com/attractions/santuari-consolacio/"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "la-casa-del-trigo",
+    "titulo": "La casa del trigo",
+    "dato": "Els Calderers es una casa señorial de campo que enseña cómo se trabajaba aquí la tierra: herramientas, máquinas y animales.",
+    "historia": "Hay burros y cerdos negros. El trigo y los ajos son lo típico de la zona.",
+    "temas": [
+      "Oficios y piedra",
+      "Raíces y linajes"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Els Calderers, entre Sant Joan y Vilafranca.",
+    "lugar": [
+      39.5869,
+      3.0639
+    ],
+    "antes": "Se paga entrada. Confirma el horario.",
+    "fuentes": [
+      [
+        "Sant Joan, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/sant-joan"
+      ],
+      [
+        "Sant Joan, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/sant-joan"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "jueves-junto-a-la-iglesia",
+    "titulo": "Jueves junto a la iglesia",
+    "dato": "El jueves, los puestos se colocan junto a la iglesia: fruta, verdura y poco más. Es un mercado para los del pueblo.",
+    "historia": "Antes que Sant Joan, este lugar se llamaba Alahamar. Es villa desde 1300.",
+    "temas": [
+      "Mercado y mesa",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "dias": [
+      4
+    ],
+    "donde": "Plaça de la Constitució de Sant Joan.",
+    "lugar": [
+      39.5972,
+      3.0384
+    ],
+    "antes": "El mercado es de mañana. Si cae en festivo, confírmalo con el ayuntamiento.",
+    "fuentes": [
+      [
+        "Mercados de Mallorca 2027, Govern de les Illes Balears",
+        "https://www.caib.es/webgoib/documents/81190/4488494/1.+Mercats+Mallorca+2027_v1.pdf/b44812b3-b98d-6455-bf1c-6b7c066bd991?t=1797497143343"
+      ],
+      [
+        "Sant Joan, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/sant-joan"
+      ],
+      [
+        "Sant Joan, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/sant-joan"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  }
+]

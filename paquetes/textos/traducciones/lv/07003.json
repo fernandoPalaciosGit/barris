@@ -1,0 +1,46 @@
+{
+  "huella": "dde0a767d0e7",
+  "lema": "Pakalns, arābu valodā",
+  "parrafos": [
+    "Alcúdia arābu valodā nozīmē apmēram „pakalnā”. Tā bija lauku sēta blakus romiešu pilsētas Pollentia drupām.",
+    "Jaume II sētu nopirka 1298. gadā un nodibināja tur pilsētu. Mūrus pabeidza 1362. gadā.",
+    "Germanías sacelšanās laikā pilsēta izturēja aplenkumu, un Kārlis V to nosauca par „visuzticīgāko pilsētu”. Tāpēc tās ģerbonī imperatora ģerbonis ir virs mūra vārtiem."
+  ],
+  "figuras": "Mūra vārti pie jūras, ar diviem grifiem un Kārļa V ērgli",
+  "visitas": {
+    "un-teatro-que-acabo-en-cementerio": {
+      "titulo": "Teātris, kas kļuva par kapsētu",
+      "dato": "Romiešu teātris Pol·lèntia izcirsts klintī. Kad to vairs nelietoja, kapus izcirta tieši skatītāju pakāpienos.",
+      "historia": "Tas ir no 1. gadsimta un atradās romiešu pilsētas nomalē. Lēš, ka tajā bija vieta 1500 līdz 2000 cilvēkiem. Vēlīnajā antīkajā laikmetā, jau pamests, tas kļuva par kapulauku: trapeces formas kapi redzami gan pakāpienos, gan uz skatuves. 19. gadsimta beigās par to rakstīja Costa i Llobera.",
+      "donde": "Camí des Teatre Romà, uz dienvidiem no centra, arheoloģiskajā zonā. Pamats ir klintis, un tas ir nelīdzens.",
+      "antes": "Ieeja ir par maksu. Darba laiku noskaidro Pol·lèntia muzejā."
+    },
+    "una-plaza-de-toros-dentro-de-la-muralla": {
+      "titulo": "Vēršu cīņu arēna mūra iekšpusē",
+      "dato": "Pilsētai Alcúdia bija divi mūri. No otrā vesels palicis tikai viens bastions, un tajā iebūvēja vēršu cīņu arēnu.",
+      "historia": "Pirmo lika celt Jaume II: pusotru kilometru garu, sešus metrus augstu un ar 26 torņiem. 16. gadsimta beigās, Filipa II laikā, uzcēla otru, renesanses stilā, un to nojauca 19. gadsimtā. Bastions, kas palicis, ir Sant Ferran. No viduslaiku mūra saglabājušies divēji vārti, Porta del Moll un Porta de Sant Sebastià.",
+      "donde": "Sāc pie Porta del Moll un ej gar mūri. Viss aplis ir ap pusotru kilometru, pa līdzenumu."
+    },
+    "surcos-romanos-bajo-una-iglesia": {
+      "titulo": "Romiešu vagas zem baznīcas",
+      "dato": "Zem mazās Santa Anna baznīcas atklāja piecus romiešu lauku grāvjus. Pētnieki, kas tos atraka, citus tādus Maljorkā nezināja.",
+      "historia": "Baznīca ir no 13. gadsimta, viena no pirmajām, ko uzcēla pēc iekarošanas, un, iespējams, būvi vadīja Diego Español. Vecākajos dokumentos tā saukta par Santa Maria de la Torre. 2014. gada izrakumos atklājās trīs laikmeti, cits virs cita: romiešu lauki, islāma laika slānis un pirmā baznīca.",
+      "donde": "Pretī kapsētai, pusceļā starp Alcúdia un ostu. Grāvji nav redzami.",
+      "antes": "Ja gribi redzēt iekšpusi, noskaidro draudzē, kad ir atvērts."
+    },
+    "la-iglesia-que-era-muralla": {
+      "titulo": "Baznīca, kas bija mūris",
+      "dato": "Pirmā Sant Jaume baznīca bija daļa no pilsētas mūra, un no tās jumta turēja sardzi.",
+      "historia": "1870. gadā daļa jumta iebruka, un baznīcu nācās pārbūvēt neogotikas stilā. Darbus pabeidza 1893. gadā. Iekšā saglabājusies senāka baroka kapela, kas veltīta Sant Crist, 15. gadsimta koka skulptūrai. Teika vēsta, ka 1507. gadā, lielā sausumā, tēls svīdis ūdeni un asinis.",
+      "donde": "Pie mūra, vecpilsētā.",
+      "antes": "Ja gribi redzēt iekšpusi, noskaidro draudzē, kad ir atvērts."
+    },
+    "dos-mercados-junto-a-la-muralla": {
+      "titulo": "Divi tirgi pie mūra",
+      "dato": "Alcúdia tirgus ir divreiz nedēļā, otrdienās un svētdienās, viduslaiku mūra pakājē.",
+      "historia": "Mūri, kas tagad ir fons tirgus galdiem, uzcēla, lai aizstāvētu pilsētu. Ja ir laiks, ieej pa Porta del Moll: tie bija vārti uz ostas pusi.",
+      "donde": "Pie viduslaiku mūra. Punkts kartē ir Porta del Moll.",
+      "antes": "Tirgus ir no rīta. Ja diena iekrīt svētkos, noskaidro pašvaldībā."
+    }
+  }
+}

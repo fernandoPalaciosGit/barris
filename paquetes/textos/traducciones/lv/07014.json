@@ -1,0 +1,46 @@
+{
+  "huella": "9fec6d07739b",
+  "lema": "Akmens rags",
+  "parrafos": [
+    "Capdepera nāk no latīņu „caput petrae”. Senajā katalāņu valodā akmens bija „pera”, tāpēc vārds ir precīzs: akmens rags. Te sala beidzas, un tā beidzas ar klinti.",
+    "Ciema ļaudis sauc par gabellins, un neviens īsti nezina, kāpēc. Kāds vietējs skaidrojums norāda uz „garballons”, pundurpalmām, no kurām pin llata."
+  ],
+  "figuras": "Zelta pils klints galā, pie jūras",
+  "visitas": {
+    "la-niebla-que-salvo-el-pueblo": {
+      "titulo": "Migla, kas izglāba ciemu",
+      "dato": "Saka, ka pirāti jau bijuši klāt, kad ļaudis lūdza Mare de Déu de l’Esperança. Nolaidās tik bieza migla, ka uzbrucēji griezās atpakaļ.",
+      "historia": "Leģendu parasti saista ar laiku ap 1562. gadu, bet gads nav drošs. Pils ir no 14. gadsimta, un tajā sargāja ļaudis un vēroja jūru starp Maljorku un Menorku. Dievmātes kapela ir mūru iekšpusē.",
+      "donde": "Castell de Capdepera, ciema augšā. Ielas ir ļoti stāvas.",
+      "antes": "Ieeja ir par maksu, un darba laiks mainās pēc gadalaika."
+    },
+    "la-noche-en-que-los-ninos-juegan-con-fuego": {
+      "titulo": "Nakts, kad bērni spēlējas ar uguni",
+      "dato": "18. decembrī, saulei rietot, ciems iededz lāpas no carritx, garas zāles, ziedkopām un ielās dzied Alei-alei.",
+      "historia": "Agrāk tā bija vienīgā diena, kad bērniem ļāva spēlēties ar uguni. Neviens nezina, no kurienes tas nāk. To darīja Ziemassvētku vakarā, un paraža bija zudusi: to atcerējās tikai paši vecākie. Trīs biedrības to atjaunoja 2018. gadā.",
+      "donde": "No pils līdz Plaça de l’Orient.",
+      "antes": "Dažus gadus pasākumi bijuši arī iepriekšējā vakarā. Dienu un laiku noskaidro Ajuntament de Capdepera."
+    },
+    "las-mujeres-de-la-llata": {
+      "titulo": "Llata pinējas",
+      "dato": "Līdz sešdesmitajos gados ienāca tūrisms, palmu lapu pīšana bija viens no galvenajiem Capdepera darbiem. Joprojām sanāk kopā septiņdesmit un astoņdesmit gadus vecas sievietes, lai tas neizzustu.",
+      "historia": "Pin no garballó, salas pundurpalmas. To ievāc, izžāvē, balina un pin, līdz top grozi, virves un slotas. Viss darbs izskaidrots gubernatora mājā, pilī.",
+      "donde": "Museu de la Llata, Capdepera pilī.",
+      "antes": "Ietilpst pils biļetē. Noskaidro darba laiku."
+    },
+    "donde-se-acaba-mallorca": {
+      "titulo": "Kur Maljorka beidzas",
+      "dato": "Punta de Capdepera ir salas pats austrumu gals. Skaidrās dienās kanāla otrā pusē redzama Menorka.",
+      "historia": "Bāka ir no 1861. gada un ir viena no piecām Maljorkā, kas joprojām darbojas. Stāsta, ka 1231. gadā Jaume I te gaidījis vēstnešus, ko bija sūtījis uz Menorku. Vislabāk ir rītausmā: saule lec no jūras.",
+      "donde": "Far de Capdepera. Kājām ap 40 minūtēm kalnup no Cala Rajada ostas.",
+      "antes": "Tornī iekšā netiek. Ceļš ir šaurs, un augšā ir maz vietas, kur novietot auto."
+    },
+    "dunas-con-pinos-detras": {
+      "titulo": "Kāpas ar priedēm aiz tām",
+      "dato": "Cala Agulla saglabājis to, ko daudzas salas pludmales ir zaudējušas: smiltis, kāpas un priežu mežu, citu aiz cita.",
+      "historia": "Līcis ir aizsargāts kopš 1991. gada, kopā ar Cala Moltó un Cala Mesquida. Smiltīs aug kāpuniedre un jūras pankrācija; aiz tām kadiķi, mastikas krūmi, virši, zemeņkoki un garballó. Taka pa priežu mežu ved līdz Cala Mesquida.",
+      "donde": "Cala Agulla, uz ziemeļiem no Cala Rajada.",
+      "antes": "Nestaigā pa kāpām. Vasarā te ir pilns; ārpus sezonas tā ir pavisam cita vieta."
+    }
+  }
+}

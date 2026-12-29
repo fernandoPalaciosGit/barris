@@ -1,0 +1,45 @@
+{
+  "huella": "84e20ffa79a1",
+  "lema": "Das Lamm des heiligen Johannes",
+  "parrafos": [
+    "Ein silbernes Lamm hält eine Fahne mit rotem Kreuz, auf blauem Grund. Es ist das Lamm Johannes des Täufers, dem die Pfarrei schon 1248 geweiht war, als man den Ort Caviano schrieb.",
+    "Jaume II. machte Calvià 1285 zur Stadt. Kein Dokument sagt, wann das Wappen entstand, und die Verbindung mit dem Heiligen ist eine Annahme."
+  ],
+  "figuras": "Das Lamm des heiligen Johannes mit seiner Fahne, auf Blau",
+  "visitas": {
+    "el-conde-que-no-descansa": {
+      "titulo": "Der Graf, der keine Ruhe findet",
+      "dato": "In Galatzó erzählt man, dass der Comte Mal, der böse Graf, noch immer nachts reitet. Nicht einmal beim Pferd ist man sich einig: Die einen sagen, es sei schwarz, die anderen, es sei grün und speie Feuer.",
+      "historia": "Den Grafen gab es wirklich: Es war Ramon Safortesa, im 18. Jahrhundert Besitzer des Landguts. Heute ist Galatzó öffentlich. Man sieht die Ölmühle, die Kapelle, Wassermühlen, Waschplätze, Kalköfen und Spuren der Köhler, dahinter der Puig de Galatzó.",
+      "donde": "Öffentliches Landgut Galatzó, bei es Capdellà. Es gibt Wege von einer halben Stunde bis zu einem ganzen Tag.",
+      "antes": "Frag beim Ajuntament de Calvià, welche Wege und welche Teile der Häuser geöffnet sind."
+    },
+    "el-monte-desde-donde-se-hizo-la-senal": {
+      "titulo": "Der Hügel, von dem das Zeichen kam",
+      "dato": "Ein Soldat aus Argentona, Bernat de Riudemeia, sprang 1229 als Erster an Land. Er stieg mit einer Fahne auf diesen Hügel, um der Flotte ein Zeichen zu geben.",
+      "historia": "So erzählt es die Chronik von Desclot. Das Llibre dels Feits spricht von der Landung, nennt aber seinen Namen nicht. Der Hügel hatte damals schon eine sehr lange Geschichte: Es gibt Reste aus der Talayot-Kultur und aus islamischer Zeit. Heute ist er ein Park von 45 Hektar mit rund 8 km Wegen und Blick über Santa Ponça.",
+      "donde": "Parc Arqueològic Puig de sa Morisca, in Santa Ponça.",
+      "antes": "Trag geschlossene Schuhe und nimm Wasser mit."
+    },
+    "una-conquista-en-siete-relieves": {
+      "titulo": "Eine Eroberung in sieben Reliefs",
+      "dato": "Das Kreuz von Santa Ponça liest sich wie ein Comic: sieben Steinreliefs, vom Sturm auf hoher See bis zur Schlacht von Portopí.",
+      "historia": "Der Bildhauer Tomàs Vila schuf es, und 1929 wurde es eingeweiht, siebenhundert Jahre nach der Landung von Jaume I. Such den Mann, der mit einer Fahne einen Hügel hinaufsteigt, und die erste Messe, die der Bischof von Barcelona hielt.",
+      "donde": "Creu del Rei en Jaume, am Meer, in Santa Ponça."
+    },
+    "el-desembarco-otra-vez": {
+      "titulo": "Die Landung, noch einmal",
+      "dato": "Jeden September spielt Santa Ponça die Ankunft von Jaume I. nach: Die Truppen landen, die beiden Könige verhandeln, und die Schlacht wird geschlagen.",
+      "historia": "Die Landung war am 10. September 1229. Die Festes del Rei en Jaume erinnern daran mit einem Umzug, einem mittelalterlichen Markt an der Promenade und nachgestellten Schlachten. Sie beginnen meist Ende August.",
+      "donde": "Strand und Promenade von Santa Ponça.",
+      "antes": "Das Programm ändert sich jedes Jahr. Schau auf die Website des Ajuntament de Calvià."
+    },
+    "lunes-en-calvia-vila": {
+      "titulo": "Montag in Calvià vila",
+      "dato": "Der Ort, der der Gemeinde mit Magaluf und Santa Ponça den Namen gibt, liegt im Landesinneren, ist klein und hat montags Markt.",
+      "historia": "Die Kirche Sant Joan Baptista sieht mittelalterlich aus, ist aber vom Ende des 19. Jahrhunderts. Sie steht dort, wo es schon im 13. Jahrhundert eine gab. In der Nähe erzählt ein Keramikbild neben einem Brunnen die Geschichte des Dorfes.",
+      "donde": "Zentrum von Calvià vila, rund um die Kirche.",
+      "antes": "Der Markt ist vormittags. Fällt er auf einen Feiertag, frag im Rathaus nach."
+    }
+  }
+}

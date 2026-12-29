@@ -1,0 +1,40 @@
+{
+  "huella": "a61ae81fbc8d",
+  "lema": "Staden som fick tillbaka sitt romerska namn",
+  "parrafos": [
+    "Romarna grundade staden 123 f.Kr. och kallade den Palma. År 902 blev den Madina Mayurqa och från 1229, med Jaume I, Ciutat de Mallorca. Många mallorkiner kallar den fortfarande Ciutat, staden.",
+    "Det gamla namnet kom tillbaka efter 1715, när Filip V:s trupper intog staden.",
+    "Vapnet delas mellan kungens ränder och en borg på havet, med en palm som tittar fram bakom."
+  ],
+  "figuras": "En borg på havet med sin palm, och de fyra ränderna",
+  "visitas": {
+    "el-dragon-era-un-cocodrilo": {
+      "titulo": "Draken var en krokodil",
+      "dato": "Det sägs att en drake på 1600-talet kom upp ur Palmas kloaker om natten och tog barnen. Kapten Bartomeu Coch dödade den.",
+      "historia": "Djuret finns: det är en uppstoppad krokodil, och den står på stiftsmuseet intill katedralen. Den kan ha kommit med en båt från Afrika. Historien berättar att Coch stötte på den på väg till sin älskade och tog med kroppen till henne som present.",
+      "donde": "Museu Diocesà, bakom katedralen.",
+      "antes": "Kolla museets öppettider och fråga om Drac de na Coca är utställd."
+    },
+    "el-castillo-redondo": {
+      "titulo": "Den runda borgen",
+      "dato": "Bellvers fängelse kallades l’Olla, grytan. Det låg i källaren i det stora tornet, skilt från borgen av en bro.",
+      "historia": "Borgen påbörjades omkring 1300 som hus åt kung Jaume II. Den är rund, och en guide säger att det inte finns någon liknande i Spanien. Sedan blev den fängelse: Jovellanos satt här i sex år, till 1808. På den övre terrassen finns fångarnas teckningar och bokstäver kvar. Runt om är det tallskog.",
+      "donde": "Castell de Bellver, mitt i Bosc de Bellver.",
+      "antes": "Skogen är fri att gå i. För att komma in i borgen behövs biljett."
+    },
+    "doce-columnas-de-segunda-mano": {
+      "titulo": "Tolv begagnade pelare",
+      "dato": "Banys Àrabs är ett badhus från det muslimska Palma, ungefär tusen år gammalt. Kupolen vilar på tolv pelare, och inga två är likadana.",
+      "historia": "Man tror att de togs från äldre byggnader, kanske romerska. Ljuset kommer in genom kupolens runda hål. Utanför finns en trädgård som var köksträdgård till huset Can Fontirroig.",
+      "donde": "Banys Àrabs, i gamla stan i Palma.",
+      "antes": "Det kostar inträde. Kolla öppettiderna."
+    },
+    "el-faro-que-cambio-de-sitio": {
+      "titulo": "Fyren som bytte plats",
+      "dato": "Fyren i Portopí nämns redan i ett papper från år 1300, kung Jaume II:s testamente. Den är en av världens äldsta fyrar som fortfarande lyser.",
+      "historia": "Tidigare stod den där fästningen Sant Carles nu ligger. Kanonskotten från fästningen krossade rutorna, så den flyttades till signaltornet. Därifrån signalerade utkikar med klot och flaggor vilka båtar som kom. Det gjorde de fram till 1971.",
+      "donde": "Fyren i Portopí, i Palmas hamn.",
+      "antes": "Den ligger på hamnområde: kolla först hur man besöker den."
+    }
+  }
+}

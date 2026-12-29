@@ -1,0 +1,12 @@
+/*
+  Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; manifest-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+
+# Volver a un sitio del mapa no vuelve a preguntar por cada tesela.
+/mapa/teselas/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+# Su nombre cambia con su contenido, así que no caducan.
+/assets/*
+  Cache-Control: public, max-age=31556952, immutable

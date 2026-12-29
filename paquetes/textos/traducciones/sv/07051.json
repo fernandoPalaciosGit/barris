@@ -1,0 +1,40 @@
+{
+  "huella": "f20aea58477e",
+  "lema": "Sankt Lars på tistelfältet",
+  "parrafos": [
+    "En ”cardassar” är en plats full av tistlar. Legenden säger att en herde hittade en Mariabild på en sådan, där kyrkan nu står: Mare de Déu Trobada, den funna Madonnan. Antoni Maria Alcover tog med den i sina rondalles.",
+    "Församlingen hette först Santa Maria de Bellver, 1248. Sankt Lars kom hundra år senare, och tistlarna dyker upp i skrift 1519.",
+    "Vapnet samlar allt: martyrens halster, palmbladet och en tistel i blom. Det är ingen fjäder, även om det ser så ut."
+  ],
+  "figuras": "Sankt Lars halster, palmbladet och en tistel, på de fyra ränderna",
+  "visitas": {
+    "un-castillo-con-foso-entre-dunas": {
+      "titulo": "En borg med vallgrav bland dynerna",
+      "dato": "Borgen på Punta de n’Amer är ett fyrkantigt torn med en vallgrav huggen i klippan och en vindbrygga. Tre vakter spanade därifrån efter korsarer.",
+      "historia": "Den byggdes mellan 1693 och 1696, sedan ett anfall hade fört bort flera fiskare. Stenen kom från ett brott på samma udde. Stigen går mellan dyner, tallar, rosmarin och enar. Området är skyddat sedan 1991.",
+      "donde": "Punta de n’Amer, till fots från sa Coma.",
+      "antes": "Det är ungefär sex kilometer fram och tillbaka, nästan utan backar. Ta med vatten."
+    },
+    "un-poblado-junto-a-la-playa": {
+      "titulo": "En boplats vid stranden",
+      "dato": "I s’Illot, nära havet, finns en nästan tretusen år gammal boplats med en mur av enorma stenar.",
+      "historia": "En präst gjorde den känd 1955, och tio år senare kom man från det tyska universitetet i Marburg för att gräva. Någon menar att det kan ha varit Mallorcas första fiskeby.",
+      "donde": "Poblat talaiòtic de s’Illot.",
+      "antes": "Det kostar ett litet inträde. Kolla öppettiderna."
+    },
+    "el-pueblo-de-los-cardos": {
+      "titulo": "Tistlarnas by",
+      "dato": "Cardassar kommer av tistlar. Förut hette byn Sant Llorenç de Bellver.",
+      "historia": "Kyrkan var helgad åt Santa Maria de Bellver och fanns redan 1236. Dagens namn är belagt 1519. Byn hörde till Manacor, försökte skiljas två gånger och lyckades 1892.",
+      "donde": "Kyrkan Sant Llorenç.",
+      "antes": "Kan vara stängd när det inte är mässa."
+    },
+    "jueves-en-la-calle-mayor": {
+      "titulo": "Torsdag på Carrer Major",
+      "dato": "På torsdagen tar marknaden upp Carrer Major och torget vid kyrkan: ost, sobrassada, honung, växter och kläder.",
+      "historia": "Leta på vägen efter Pou Vell, brunnen som gav byn vatten.",
+      "donde": "Carrer Major och torget vid kyrkan.",
+      "antes": "Marknaden hålls på förmiddagen. Infaller den på en helgdag, kolla med kommunen."
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "huella": "5deabbdebb28",
+  "lema": "The dog and the four bars",
+  "parrafos": [
+    "A silver dog crosses the coat of arms of Inca on a dark band. It is another figure that can be read: dog is “ca”, and the name ends with that syllable.",
+    "Legend says that Benahabet, the Muslim lord who made a pact with Jaume I, received a banner from the king and added the dog to it. The historians Llabrés and Rosselló Vaquer take it for a fable.",
+    "The drawing, though, really is old. It is already on a panel that Joan Daurer painted in 1373 for Santa Maria."
+  ],
+  "figuras": "A silver dog on a dark band, with the four bars",
+  "visitas": {
+    "una-ermita-con-muchos-inquilinos": {
+      "titulo": "A hermitage with many tenants",
+      "dato": "Hermits, Poor Clares, Hieronymite nuns and Franciscans have all lived on the Puig de Santa Magdalena. There was a grammar school too.",
+      "historia": "The hermitage is on record in 1240, soon after the conquest. The last hermits stayed until 1985. It is Gothic and plain, with three arches and a wooden roof. From the top you can see the bays of Alcúdia and Pollença, and a stone-paved path leads to the cross on the Puig de la Minyó. On the Sunday after Easter it fills with people.",
+      "donde": "Puig de Santa Magdalena, about 6 km from Inca. There are springs and a picnic area at the top."
+    },
+    "de-bodegas-a-comedores": {
+      "titulo": "From wine cellars to dining rooms",
+      "dato": "Inca lived on wine until phylloxera finished off the vines. The cellers were left, big wine cellars that are now places to eat.",
+      "historia": "After wine came leather and shoes. In the cellers you eat traditional Mallorcan cooking, under the vaults where the harvest used to be stored.",
+      "donde": "Cellers in the old centre of Inca.",
+      "antes": "Check the opening hours before you go."
+    },
+    "zapatos-en-un-cuartel": {
+      "titulo": "Shoes in a barracks",
+      "dato": "Inca’s footwear museum is in a block of the former General Luque barracks, from the start of the 20th century.",
+      "historia": "Companies and local people gave the machines, the shoes and the photos: it is the memory of the people who worked in the factories. It opened in 2010 and was refurbished in 2018, after asking the public what museum they wanted.",
+      "donde": "Avinguda General Luque, 223, in Inca.",
+      "antes": "Check the opening hours with the museum."
+    },
+    "los-oficios-sobre-el-altar": {
+      "titulo": "The trades above the altar",
+      "dato": "In Santa Maria la Major, above the altar of Sant Pere, are the emblems of Inca’s guilds: blacksmiths, shoemakers, weavers, carpenters and potters.",
+      "historia": "The church is mostly baroque, from the 18th century, but it keeps a Gothic Virgin painted by Joan Daurer in 1373. On Thursdays, the market fills the streets around.",
+      "donde": "Plaça de Santa Maria la Major, in the centre.",
+      "antes": "It may be closed outside Mass times."
+    },
+    "el-jueves-bueno": {
+      "titulo": "The good Thursday",
+      "dato": "Dijous Bo, Good Thursday, is Mallorca’s great autumn fair. It was born as a farming fair and still has its livestock contests.",
+      "historia": "It falls in mid-November: it is the fourth Thursday after Saint Luke’s day. Before it there are several weekends of smaller fairs. There are exhibitions, stalls, concerts and sport.",
+      "donde": "The whole centre of Inca.",
+      "antes": "It draws huge crowds. Check the date with the Ajuntament d’Inca."
+    }
+  }
+}

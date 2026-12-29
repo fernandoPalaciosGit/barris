@@ -1,0 +1,12 @@
+{
+  "name": "@pobles/textos",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Lo que se cuenta de los 53 pueblos de Mallorca, en varios idiomas",
+  "type": "module",
+  "exports": {
+    ".": "./index.ts",
+    "./leyendas": "./leyendas.ts",
+    "./original/pueblos.json": "./original/pueblos.json"
+  }
+}

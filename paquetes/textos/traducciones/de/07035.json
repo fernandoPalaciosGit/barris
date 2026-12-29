@@ -1,0 +1,39 @@
+{
+  "huella": "1f08946494a2",
+  "lema": "Das Dorf der Madonna der Gesundheit",
+  "parrafos": [
+    "Zuerst kam das Heiligtum und dann das Dorf. Ende des 16. Jahrhunderts baute man der Mare de Déu de la Salut, der Madonna der Gesundheit, eine Kapelle auf Gemeindeland, den Comunes de Maria, und ringsum wuchsen die Häuser.",
+    "Im 18. Jahrhundert wollte es sich mehrmals von Santa Margalida trennen. 1836 gelang es."
+  ],
+  "figuras": "Das Monogramm Mariens unter einer Krone, auf Blau",
+  "visitas": {
+    "el-conde-malo": {
+      "titulo": "Der böse Graf",
+      "dato": "Im 17. Jahrhundert belegte der Graf von Formiguera Maria mit hohen Steuern. Es gab einen Aufstand, und Joan Font Roig und Antoni Quetgles starben durch die Hand seiner Männer.",
+      "historia": "Das Dorf wuchs um das Heiligtum der Mare de Déu de la Salut vom Ende des 16. Jahrhunderts. Der heutige Bau wurde 1786 fertig. Maria wurde erst 1836 Gemeinde, nach mehreren Versuchen.",
+      "donde": "Kirche der Mare de Déu de la Salut, am höchsten Punkt des Dorfes.",
+      "antes": "Außerhalb der Messe kann sie geschlossen sein."
+    },
+    "tomates-para-todo-el-invierno": {
+      "titulo": "Tomaten für den ganzen Winter",
+      "dato": "Die Ramellet-Tomate hängt man aufgefädelt im Haus auf, und sie hält monatelang. Im August widmet ihr Maria einen Nachtmarkt.",
+      "historia": "Es gibt Stände mit Handwerk und Produkten der Gegend. Im August ist auch ein Fest der Glosadors, die singend Verse aus dem Stegreif machen und einander antworten.",
+      "donde": "Zentrum von Maria de la Salut.",
+      "antes": "Das Datum ändert sich jedes Jahr. Erfrage es im Rathaus."
+    },
+    "la-tierra-del-trigo": {
+      "titulo": "Das Land des Weizens",
+      "dato": "Die Felder um Maria gehören zum besten Getreideland der Insel. Mit jeder Jahreszeit wechseln sie die Farbe.",
+      "historia": "Darunter liegt Mergel aus einem Meer, das es vor Millionen Jahren gab. Zwischen den Feldern stehen Mandelbäume, Johannisbrotbäume und Reben. Es gibt ruhige Wege zum Radfahren oder Gehen.",
+      "donde": "Feldwege rund um Maria, zum Beispiel Richtung Roqueta.",
+      "antes": "Es gibt sehr wenig Schatten. Im Sommer am besten früh am Tag."
+    },
+    "viernes-delante-del-ayuntamiento": {
+      "titulo": "Freitag vor dem Rathaus",
+      "dato": "Freitags ist Markt auf der Plaça des Pou: Obst, Gemüse, Pflanzen, Kleidung und Schuhe.",
+      "historia": "Achte auf die Melonen, den Knoblauch und die Mandeln, die von hier sind.",
+      "donde": "Plaça des Pou, vor dem Rathaus.",
+      "antes": "Der Markt ist vormittags. Fällt er auf einen Feiertag, frag im Rathaus nach."
+    }
+  }
+}

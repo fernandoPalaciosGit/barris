@@ -1,0 +1,46 @@
+{
+  "huella": "9fec6d07739b",
+  "lema": "Das Kap des Steins",
+  "parrafos": [
+    "Capdepera kommt vom lateinischen „caput petrae“. Im alten Katalanisch hieß Stein „pera“, der Name ist also genau: das Kap des Steins. Hier endet die Insel, und sie endet in Fels.",
+    "Die Leute aus dem Ort heißen Gabellins, und niemand weiß genau, warum. Eine Erklärung von hier verweist auf die „garballons“, die Zwergpalmen, aus denen man die Llata macht, geflochtene Palmbänder."
+  ],
+  "figuras": "Eine goldene Burg oben auf einem Felsen, am Meer",
+  "visitas": {
+    "la-niebla-que-salvo-el-pueblo": {
+      "titulo": "Der Nebel, der den Ort rettete",
+      "dato": "Es heißt, die Piraten waren schon da, als die Leute zur Mare de Déu de l’Esperança beteten. Ein so dichter Nebel senkte sich herab, dass die Angreifer umkehrten.",
+      "historia": "Die Legende wird meist um 1562 angesetzt, doch das Datum ist nicht sicher. Die Burg ist aus dem 14. Jahrhundert und diente dazu, die Leute zu schützen und das Meer zwischen Mallorca und Menorca zu überwachen. Die Marienkapelle steht innerhalb der Mauern.",
+      "donde": "Castell de Capdepera, oben im Ort. Die Straßen sind sehr steil.",
+      "antes": "Der Eintritt ist kostenpflichtig, und die Öffnungszeiten wechseln mit der Jahreszeit."
+    },
+    "la-noche-en-que-los-ninos-juegan-con-fuego": {
+      "titulo": "Die Nacht, in der Kinder mit Feuer spielen",
+      "dato": "Am 18. Dezember, bei Sonnenuntergang, zündet der Ort Fackeln aus Blütenständen des Càrritx-Grases an und singt auf den Straßen das Alei-alei.",
+      "historia": "Früher war es der einzige Tag, an dem Kinder mit Feuer spielen durften. Niemand weiß, woher es kommt. Man feierte es an Heiligabend, und es war verloren gegangen: Nur die Ältesten erinnerten sich noch. Drei Vereine belebten es 2018 wieder.",
+      "donde": "Von der Burg zur Plaça de l’Orient.",
+      "antes": "In manchen Jahren gab es schon am Vorabend Veranstaltungen. Erfrage Tag und Uhrzeit beim Ajuntament de Capdepera."
+    },
+    "las-mujeres-de-la-llata": {
+      "titulo": "Die Frauen der Llata",
+      "dato": "Bis in den sechziger Jahren der Tourismus kam, war das Palmflechten eine der wichtigsten Arbeiten in Capdepera. Noch immer treffen sich Frauen von siebzig und achtzig Jahren, damit es nicht verloren geht.",
+      "historia": "Der Rohstoff ist der Garballó, die Zwergpalme der Insel. Man sammelt, trocknet, bleicht und flicht sie zu Körben, Seilen und Besen. Der ganze Ablauf wird im Haus des Gouverneurs erklärt, in der Burg.",
+      "donde": "Museu de la Llata, in der Burg von Capdepera.",
+      "antes": "Der Besuch ist im Eintritt der Burg enthalten. Prüfe die Öffnungszeiten."
+    },
+    "donde-se-acaba-mallorca": {
+      "titulo": "Wo Mallorca endet",
+      "dato": "Die Punta de Capdepera ist der östlichste Punkt der Insel. An klaren Tagen sieht man auf der anderen Seite des Kanals Menorca.",
+      "historia": "Der Leuchtturm ist von 1861 und einer von fünf auf Mallorca, die noch in Betrieb sind. Es heißt, Jaume I. habe hier 1231 auf die Boten gewartet, die er nach Menorca geschickt hatte. Am besten bei Sonnenaufgang: Die Sonne steigt aus dem Meer.",
+      "donde": "Far de Capdepera. Zu Fuß etwa 40 Minuten bergauf vom Hafen von Cala Rajada.",
+      "antes": "Der Turm ist nicht zu besichtigen. Die Straße ist schmal, und oben gibt es wenig Parkplätze."
+    },
+    "dunas-con-pinos-detras": {
+      "titulo": "Dünen mit Kiefern dahinter",
+      "dato": "Cala Agulla bewahrt, was viele Strände der Insel verloren haben: Sand, Dünen und Kiefernwald, eins hinter dem anderen.",
+      "historia": "Sie steht seit 1991 unter Schutz, zusammen mit Cala Moltó und Cala Mesquida. Im Sand wachsen Strandhafer und Dünen-Trichternarzisse; dahinter Wacholder, Mastix, Heide, Erdbeerbaum und Zwergpalme. Ein Weg durch den Kiefernwald führt bis Cala Mesquida.",
+      "donde": "Cala Agulla, nördlich von Cala Rajada.",
+      "antes": "Tritt nicht auf die Dünen. Im Sommer ist es voll; außerhalb der Saison ist es ein anderer Ort."
+    }
+  }
+}

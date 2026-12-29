@@ -1,0 +1,38 @@
+{
+  "huella": "c8aa6c8b8bc1",
+  "lema": "El poble de la Mare de Déu de Loreto",
+  "parrafos": [
+    "Abans de dir-se Lloret fou l’alqueria de Benigalip, i després Manresa. El nom d’avui ve del convent de la Mare de Déu de Loreto, fundat el 1545, que la gent anomenava Llorito.",
+    "L’escut mostra la Santa Casa entre núvols. Conta la llegenda que els àngels dugueren pels aires la casa de Natzaret fins a Loreto, a Itàlia.",
+    "Se separà de Sineu el 1925."
+  ],
+  "figuras": "La Santa Casa de Loreto entre núvols, i les quatre barres",
+  "visitas": {
+    "el-bosque-del-centro-de-mallorca": {
+      "titulo": "El bosc del centre de Mallorca",
+      "dato": "Entre els pins de sa Comuna hi ha una pedra que, segons diuen, marca el centre de l’illa.",
+      "historia": "És un bosc públic de 133 hectàrees, una cosa rara en una comarca de camps conrats. Té coves habitades cap al 1700 abans de Crist i vells refugis de caçadors. És terra de llebres, conills i eriçons.",
+      "donde": "Sa Comuna, als afores de Lloret. Hi ha una àrea recreativa."
+    },
+    "el-convento-que-cambio-el-nombre": {
+      "titulo": "El convent que canvià el nom",
+      "dato": "El poble es deia Manresa. El 1551 uns frares hi dugueren la devoció a la Mare de Déu de Loreto i d’aquí sortí Llorito, i després Lloret.",
+      "historia": "Primer foren franciscans. Els dominics arribaren el 1579, s’hi quedaren fins al 1835 i construïren al segle XVIII l’església i el claustre. Avui el convent és l’ajuntament. El nom de Manresa venia dels cavallers que reberen aquestes terres després de la conquesta.",
+      "donde": "Convent i església de la Mare de Déu de Loreto, al centre."
+    },
+    "la-fiesta-de-los-higos-secos": {
+      "titulo": "La festa de les figues seques",
+      "dato": "Un sequer és el lloc on s’assequen les figues. Lloret li dedica una festa, amb exposició de varietats al claustre i plats fets amb figa.",
+      "historia": "Cada any es nomenen els figueralers, els qui tenen cura de les figueres. Hi ha tallers per aprendre a assecar figues, mercat i ball a la plaça. El programa de 2026 anava del 24 d’agost al 5 de setembre; altres guies donen altres dates.",
+      "donde": "Claustre del convent i Plaça Jaume I.",
+      "antes": "Confirma la data amb l’Ajuntament de Lloret."
+    },
+    "lunes-de-mercado": {
+      "titulo": "Dilluns de mercat",
+      "dato": "Un mercat petit en un poble que no fou municipi fins als anys vint.",
+      "historia": "Hi ha fruita, verdura, plantes i roba. Lloret depenia de Sineu i intentà separar-se’n dos pics, el 1812 i el 1821, abans d’aconseguir-ho. Segons la font, fou el 1922 o el 1924.",
+      "donde": "Centre de Lloret de Vistalegre.",
+      "antes": "El mercat és de matí. Si cau en festiu, confirma-ho amb l’ajuntament."
+    }
+  }
+}

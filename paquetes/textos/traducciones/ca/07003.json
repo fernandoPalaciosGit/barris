@@ -1,0 +1,46 @@
+{
+  "huella": "dde0a767d0e7",
+  "lema": "El turó, en àrab",
+  "parrafos": [
+    "Alcúdia vol dir, en àrab, una cosa així com «al turó». Era una alqueria aixecada devora les ruïnes de Pollentia, la ciutat romana.",
+    "Jaume II comprà l’alqueria el 1298 i hi fundà la vila. Les murades s’acabaren el 1362.",
+    "Durant les Germanies la ciutat resistí el setge, i Carles I l’anomenà «ciutat fidelíssima». Per això l’escut posa les armes de l’emperador damunt la porta de la murada."
+  ],
+  "figuras": "La porta de la murada devora la mar, amb dos grius i l’àguila de Carles I",
+  "visitas": {
+    "un-teatro-que-acabo-en-cementerio": {
+      "titulo": "Un teatre que acabà en cementeri",
+      "dato": "El teatre romà de Pol·lèntia està tallat a la roca. Quan deixà d’emprar-se, hi obriren tombes a les mateixes grades.",
+      "historia": "És del segle I i quedava als afores de la ciutat romana. Es calcula que hi cabien entre 1.500 i 2.000 persones. A l’antiguitat tardana, ja abandonat, serví de necròpolis: les tombes, en forma de trapezi, es veuen a les grades i a l’escena. A finals del segle XIX, Costa i Llobera hi va escriure.",
+      "donde": "Camí des Teatre Romà, al sud del centre, dins la zona arqueològica. El terra és de roca i desigual.",
+      "antes": "És un recinte de pagament. Confirma l’horari amb el museu de Pol·lèntia."
+    },
+    "una-plaza-de-toros-dentro-de-la-muralla": {
+      "titulo": "Una plaça de toros dins la murada",
+      "dato": "Alcúdia tingué dues murades. De la segona només en queda sencer un baluard, i a dins hi construïren una plaça de toros.",
+      "historia": "La primera la va fer fer Jaume II: quilòmetre i mig de recorregut, sis metres d’alçada i 26 torres. A finals del segle XVI, amb Felip II, se n’aixecà una altra d’estil renaixentista, que es tomà al XIX. El baluard que sobrevisqué és el de Sant Ferran. De la medieval en queden dues portes, la del Moll i la de Sant Sebastià.",
+      "donde": "Comença a la Porta del Moll i segueix la murada. El recorregut complet fa devers un quilòmetre i mig, pla."
+    },
+    "surcos-romanos-bajo-una-iglesia": {
+      "titulo": "Solcs romans davall una església",
+      "dato": "Davall la petita església de Santa Anna aparegueren cinc rases de conreu romanes. Els qui les excavaren no en coneixien d’altres iguals a Mallorca.",
+      "historia": "L’església és del segle XIII, de les primeres que es feren després de la conquesta, i potser la dirigí Diego Español. Els documents més antics l’anomenen Santa Maria de la Torre. A l’excavació de 2014 sortiren tres èpoques, una damunt l’altra: els camps romans, un nivell islàmic i el primer temple.",
+      "donde": "Davant el cementeri, a mig camí entre Alcúdia i el port. Les rases no són a la vista.",
+      "antes": "Si vols veure l’interior, confirma amb la parròquia quan obre."
+    },
+    "la-iglesia-que-era-muralla": {
+      "titulo": "L’església que era murada",
+      "dato": "La primera església de Sant Jaume formava part de la murada, i des de la teulada es vigilava.",
+      "historia": "El 1870 s’esfondrà part del sostre i s’hagué de refer en estil neogòtic. Les obres acabaren el 1893. A dins es conserva una capella barroca anterior, feta per al Sant Crist, una talla del segle XV. La tradició conta que el 1507, en plena secada, la imatge suà aigua i sang.",
+      "donde": "Devora la murada, al centre històric.",
+      "antes": "Si vols veure l’interior, confirma amb la parròquia quan obre."
+    },
+    "dos-mercados-junto-a-la-muralla": {
+      "titulo": "Dos mercats devora la murada",
+      "dato": "Alcúdia té mercat dos pics per setmana, dimarts i diumenge, al peu de la murada medieval.",
+      "historia": "La murada que avui fa de fons a les parades s’aixecà per defensar la vila. Si hi vas amb temps, entra per la Porta del Moll, que era la sortida cap al port.",
+      "donde": "Devora la murada medieval. El punt del mapa és la Porta del Moll.",
+      "antes": "El mercat és de matí. Si cau en festiu, confirma-ho amb l’ajuntament."
+    }
+  }
+}

@@ -1,0 +1,180 @@
+[
+  {
+    "id": "el-poblado-y-sus-piedras-de-ocho-toneladas",
+    "titulo": "El poblado y sus piedras de ocho toneladas",
+    "dato": "La muralla de ses Païsses tiene bloques de hasta unas ocho toneladas, y la entrada principal son dos rocas de pie con otra encima.",
+    "historia": "La torre del centro se levantó hacia el año 850 antes de Cristo. La muralla vino siglos después y rodea el poblado con unos 350 metros de piedra. Lo excavó por primera vez el italiano Giovanni Lilliu, que lo comparó con las construcciones de Cerdeña. En este lugar se inspiró Costa i Llobera para «La deixa del geni grec», de 1900.",
+    "temas": [
+      "Raíces y linajes",
+      "Oficios y piedra"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Camí de sa Corballa, a las afueras de Artà, entre encinas. El suelo es irregular.",
+    "lugar": [
+      39.6874,
+      3.3536
+    ],
+    "antes": "Confirma el horario con la oficina de turismo de Artà. No se puede entrar en la torre central.",
+    "fuentes": [
+      [
+        "Ses Païsses, Ajuntament d’Artà",
+        "https://artamallorca.travel/en/sesPaisses/"
+      ],
+      [
+        "Ses Païsses, Wikipedia",
+        "https://en.wikipedia.org/wiki/Ses_Pa%C3%AFsses"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "la-fortaleza-que-quemaron-para-curarla",
+    "titulo": "La fortaleza que quemaron para curarla",
+    "dato": "En 1820, durante la peste, el recinto de Sant Salvador sirvió de hospital. Después lo quemaron todo, menos la imagen de la Virgen.",
+    "historia": "La imagen se salvó porque la habían llevado a la parroquia. El santuario de ahora se empezó en 1825 y se bendijo en 1832. Las murallas son mucho más antiguas: esto fue la almudaina musulmana, con una mezquita que Jaume I convirtió en iglesia. Se rehicieron en el siglo XVI contra los piratas.",
+    "temas": [
+      "Raíces y linajes",
+      "Leyendas y lugares con nombre"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Desde la parroquia se sube por una escalera de 180 peldaños.",
+    "lugar": [
+      39.6964,
+      3.3537
+    ],
+    "fuentes": [
+      [
+        "Sant Salvador, Ajuntament d’Artà",
+        "https://www.artamallorca.travel/en/santSalvador"
+      ],
+      [
+        "Sant Salvador d’Artà, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/sant-salvador-darta"
+      ],
+      [
+        "Artà, Illes Balears",
+        "https://www.illesbalears.travel/en/mallorca/municipis/arta"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "una-puerta-que-nadie-termino",
+    "titulo": "Una puerta que nadie terminó",
+    "dato": "La parroquia de Artà se empezó en 1573 y tardó siglos. Una de sus dos puertas, el Portal dels Homes, sigue sin acabar.",
+    "historia": "La otra, el Portal de ses Dones, se terminó en el siglo XIX con dibujo de Bartomeu Ferrà. Las bóvedas no se cerraron hasta 1816. Busca también el reloj de sol, de 1813.",
+    "temas": [
+      "Oficios y piedra",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Al pie de la escalera de Sant Salvador.",
+    "lugar": [
+      39.6956,
+      3.3525
+    ],
+    "antes": "Si quieres ver el interior, confirma con la parroquia cuándo abre.",
+    "fuentes": [
+      [
+        "Transfiguració del Senyor, Accés Mallorca",
+        "https://accesmallorca.com/attractions/transfiguracio-senyor/"
+      ],
+      [
+        "Iglesia de la Transfiguración del Señor, Kiddle",
+        "https://ninos.kiddle.co/Iglesia_de_la_Transfiguración_del_Señor_(Artá)"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "el-tren-que-duro-56-anos",
+    "titulo": "El tren que duró 56 años",
+    "dato": "El tren llegó a Artà en 1921 y dejó de pasar en 1977. La estación sigue en pie y por donde iban las vías hoy se pasea.",
+    "historia": "La línea la impulsó el empresario Rafel Blanes. El edificio es simétrico y tiene cerámica roja y blanca sobre las ventanas; al lado queda la antigua carbonera. La vía verde que sale de aquí llega a Manacor: son 29 km de grava, pero basta con andar un rato y volver.",
+    "temas": [
+      "Oficios y piedra",
+      "Raíces y linajes"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Avinguda de Costa i Llobera, 6. Hay aparcamiento y un parque infantil.",
+    "lugar": [
+      39.6908,
+      3.35
+    ],
+    "fuentes": [
+      [
+        "Antigua estación, Ajuntament d’Artà",
+        "https://artamallorca.travel/en/fitxa-edifici/9"
+      ],
+      [
+        "Historia del ferrocarril, Vías Verdes",
+        "https://viasverdes.com/en/itineraries/manacor-arta/historia-del-ferrocarril.asp"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "martes-de-mercado",
+    "titulo": "Martes de mercado",
+    "dato": "Los martes el mercado va de la Plaça del Conqueridor al Carrer de Ciutat, por el centro antiguo de Artà.",
+    "historia": "Se monta temprano y al mediodía se recoge. Funciona todo el año, con más o menos puestos según la época. En la zona hay tradición de cerámica y de cestería. Ese día suele haber también puestos de artesanía en Na Batlessa.",
+    "temas": [
+      "Mercado y mesa",
+      "Oficios y piedra"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "dias": [
+      2
+    ],
+    "donde": "Plaça del Conqueridor y Carrer de Ciutat, junto a Na Batlessa.",
+    "lugar": [
+      39.6931,
+      3.3503
+    ],
+    "antes": "El mercado es de mañana. Si cae en festivo, confírmalo con el ayuntamiento.",
+    "fuentes": [
+      [
+        "Mercados de Mallorca 2027, Govern de les Illes Balears",
+        "https://www.caib.es/webgoib/documents/81190/4488494/1.+Mercats+Mallorca+2027_v1.pdf/b44812b3-b98d-6455-bf1c-6b7c066bd991?t=1797497143343"
+      ],
+      [
+        "Artà, Mallorca.com",
+        "https://www.mallorca.com/en/guide/places/arta"
+      ],
+      [
+        "Artà, Illes Balears",
+        "https://www.illesbalears.travel/en/mallorca/municipis/arta"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  }
+]

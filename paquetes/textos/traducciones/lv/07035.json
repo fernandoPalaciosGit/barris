@@ -1,0 +1,39 @@
+{
+  "huella": "1f08946494a2",
+  "lema": "Veselības Dievmātes ciems",
+  "parrafos": [
+    "Vispirms bija svētnīca un tad ciems. 16. gadsimta beigās kopienas zemē, Comunes de Maria, uzcēla kapelu Mare de Déu de la Salut, un ap to auga mājas.",
+    "18. gadsimtā tas vairākkārt lūdza atdalīties no Santa Margalida. Izdevās 1836. gadā."
+  ],
+  "figuras": "Marijas monogramma zem kroņa, uz zila",
+  "visitas": {
+    "el-conde-malo": {
+      "titulo": "Ļaunais grāfs",
+      "dato": "17. gadsimtā Formiguera grāfs uzlika Maria ciemam smagus nodokļus. Sākās dumpis, un viņa vīri nogalināja Joan Font Roig un Antoni Quetgles.",
+      "historia": "Ciems auga ap Mare de Déu de la Salut svētnīcu, kas ir no 16. gadsimta beigām. Tagadējo ēku pabeidza 1786. gadā. Par pašvaldību ciems Maria kļuva tikai 1836. gadā, pēc vairākiem mēģinājumiem.",
+      "donde": "Mare de Déu de la Salut baznīca, ciema pašā augšā.",
+      "antes": "Ārpus mises laika baznīca var būt slēgta."
+    },
+    "tomates-para-todo-el-invierno": {
+      "titulo": "Tomāti visai ziemai",
+      "dato": "Ramellet tomātus virtenēs karina mājā, un tie glabājas mēnešiem. Augustā ciems Maria tiem veltī vakara gadatirgu.",
+      "historia": "Ir amatnieku un vietējo ražojumu galdi. Augustā ir arī glosadors svētki: viņi dziedot improvizē pantus un cits citam atbild.",
+      "donde": "Maria de la Salut centrs.",
+      "antes": "Datums katru gadu mainās. Noskaidro to pašvaldībā."
+    },
+    "la-tierra-del-trigo": {
+      "titulo": "Kviešu zeme",
+      "dato": "Lauki ap Maria ir vieni no labākajiem labības laukiem salā. Katrā gadalaikā tie maina krāsu.",
+      "historia": "Zem tiem ir merģelis no jūras, kas te bija pirms miljoniem gadu. Starp sējumiem aug mandeļkoki, ceratonijas un vīnogas. Ir klusi ceļi, pa kuriem braukt ar velosipēdu vai iet.",
+      "donde": "Lauku ceļi ap Maria, piemēram, uz Roqueta pusi.",
+      "antes": "Ēnas ir ļoti maz. Vasarā labāk agri no rīta."
+    },
+    "viernes-delante-del-ayuntamiento": {
+      "titulo": "Piektdiena rātsnama priekšā",
+      "dato": "Piektdienās laukumā Plaça des Pou ir tirgus: augļi, dārzeņi, augi, apģērbs un apavi.",
+      "historia": "Pievērs uzmanību melonēm, ķiplokiem un mandelēm: tie ir vietējie.",
+      "donde": "Plaça des Pou, rātsnama priekšā.",
+      "antes": "Tirgus ir no rīta. Ja diena iekrīt svētkos, noskaidro pašvaldībā."
+    }
+  }
+}

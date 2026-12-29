@@ -1,0 +1,32 @@
+{
+  "huella": "b823321395ef",
+  "lema": "Faith in the first syllable",
+  "parrafos": [
+    "The coat of arms of Felanitx shows a chalice and a host. You have to read it aloud: the figure is faith, “fe”, and the town’s name begins with “fe”. It is a game, not an etymology.",
+    "First it was the emblem of the parish; the bars were added for the town hall. On the church front there is one carved in 1604."
+  ],
+  "figuras": "The chalice and the host, on the four bars",
+  "visitas": {
+    "la-montana-que-se-subio-por-la-peste": {
+      "titulo": "The mountain climbed because of the plague",
+      "dato": "In 1348, the year of the plague, the king gave Felanitx permission to build a chapel at the top of this hill. It was probably to ask for protection.",
+      "historia": "The last monks left in 1992. Inside there is a stone altarpiece from the 15th century with the Passion of Christ. From the top you can see almost everything: the Tramuntana, the bay of Alcúdia, Cabrera and, on clear days, Menorca. Even the height is disputed: some sources say 509 metres and others 495.",
+      "donde": "Santuari de Sant Salvador, southeast of Felanitx.",
+      "antes": "The road has many bends, and it is usually windy at the top."
+    },
+    "el-ultimo-castillo-en-caer": {
+      "titulo": "The last castle to fall",
+      "dato": "Santueri was the last Muslim fortress in Mallorca to surrender to Jaume I.",
+      "historia": "The castle covers a summit of 402 metres and still has battlements and a round tower. It withstood months of siege during the Germanies uprising, and it is believed that Prince Carles was held there in 1459. The State sold it in 1811. The hill is an oddity too: old, hard rock sitting on top of younger, softer rock.",
+      "donde": "Castell de Santueri, south of Sant Salvador.",
+      "antes": "Check first whether it is open."
+    },
+    "seis-caballos-y-una-dama": {
+      "titulo": "Six horses and a lady",
+      "dato": "Seven children dance through Felanitx to the sound of the xeremiers, the bagpipers: six wear a cardboard horse at the waist and the seventh plays the lady.",
+      "historia": "The Augustinian friars began the Cavallets in the 17th century, and the town hall has kept them going since 1881. They have nine different dances, and they dance inside the church too. They come out for Santa Margalida, on 19 and 20 July, and for Sant Agustí, on 27 and 28 August.",
+      "donde": "Streets in the centre and churches of Felanitx.",
+      "antes": "Check the times in the town hall’s fiesta programme."
+    }
+  }
+}

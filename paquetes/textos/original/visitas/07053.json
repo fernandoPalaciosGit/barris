@@ -1,0 +1,108 @@
+[
+  {
+    "id": "mil-anos-de-agua",
+    "titulo": "Mil años de agua",
+    "dato": "S’Aljub es una cisterna de época islámica. Dio agua al pueblo hasta los años cincuenta.",
+    "historia": "Es de entre los siglos X y XIII. En el barrio de es Puget, muy cerca, quedan tres molinos de los siglos XVIII y XIX, con un mirador.",
+    "temas": [
+      "Raíces y linajes",
+      "Oficios y piedra"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "S’Aljub, en Santa Eugènia.",
+    "lugar": [
+      39.6239,
+      2.8394
+    ],
+    "fuentes": [
+      [
+        "Santa Eugènia, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/santa-eugenia"
+      ],
+      [
+        "Santa Eugènia, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/santa-eugenia"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "la-ermita-del-buen-viaje",
+    "titulo": "La ermita del buen viaje",
+    "dato": "En el monte de Son Seguí, que es zona protegida, hay una ermita con un nombre de viajeros: la Mare de Déu de la Pau i del Bon Viatge, de la paz y el buen viaje.",
+    "historia": "Al lado hay un monumento al Sagrat Cor desde donde se ve el llano.",
+    "temas": [
+      "Naturaleza escondida",
+      "Leyendas y lugares con nombre"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Puig de Son Seguí, a las afueras de Santa Eugènia.",
+    "lugar": [
+      39.6225,
+      2.8297
+    ],
+    "fuentes": [
+      [
+        "Santa Eugènia, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/santa-eugenia"
+      ],
+      [
+        "Santa Eugènia, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/santa-eugenia"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "sabado-tranquilo",
+    "titulo": "Sábado tranquilo",
+    "dato": "El sábado hay un mercado pequeño, de fruta, verdura y plantas.",
+    "historia": "Una guía duda entre viernes y sábado; la lista oficial del Govern dice sábado. Junto a la iglesia, mira cuánto se tardó en hacerla: del siglo XVII al XX.",
+    "temas": [
+      "Mercado y mesa"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "dias": [
+      6
+    ],
+    "donde": "Centro de Santa Eugènia.",
+    "lugar": [
+      39.6221,
+      2.8372
+    ],
+    "antes": "El mercado es de mañana. Si cae en festivo, confírmalo con el ayuntamiento.",
+    "fuentes": [
+      [
+        "Mercados de Mallorca 2027, Govern de les Illes Balears",
+        "https://www.caib.es/webgoib/documents/81190/4488494/1.+Mercats+Mallorca+2027_v1.pdf/b44812b3-b98d-6455-bf1c-6b7c066bd991?t=1797497143343"
+      ],
+      [
+        "Santa Eugènia, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/santa-eugenia"
+      ],
+      [
+        "Santa Eugènia, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/santa-eugenia"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  }
+]

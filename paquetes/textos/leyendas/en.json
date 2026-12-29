@@ -1,0 +1,43 @@
+{
+  "leyendas": {
+    "vapor": {
+      "titulo": "The other passengers",
+      "texto": "In February 1839, Chopin and George Sand left the island on the steamer “El Mallorquín”, which was loaded with pigs. She wrote that “those gentlemen” were treated better than the passengers."
+    },
+    "capa": {
+      "titulo": "The cloak that still sails",
+      "texto": "Angry with the king and with no ship to take him away from Mallorca, Saint Raymond of Penyafort threw his cloak on the water, set up his staff as a mast and reached Barcelona in half a day. They say the cloak went back to sea by itself and is still sailing."
+    },
+    "avion": {
+      "titulo": "Too warm a welcome",
+      "texto": "On 2 July 1916, Salvador Hedilla made the first flight from Barcelona to Palma. So many people were waiting on the esplanade at Can Pere Antoni that he did not dare to come down. He flew on and landed in the fields, at Son Sunyer."
+    },
+    "invisible": {
+      "titulo": "The island that is only a shadow",
+      "texto": "Halfway to Mallorca, they say, there is an invisible island. You can see it only from very close, with the sun high, and you find it by its shadow. Pirates buried their treasure there."
+    },
+    "hondero": {
+      "titulo": "Bread by the stone’s throw",
+      "texto": "Strabo says that on these islands children were given no bread until they had hit it with their sling. When Rome came to conquer them, Metellus had hides stretched above the decks as protection against the stones."
+    },
+    "rosa": {
+      "titulo": "The rose of Cresques",
+      "texto": "Cresques Abraham made compasses in Palma. With his son Jafudà he drew the Catalan Atlas of 1375, one of the great maps of the Middle Ages. For you, the rose has pointed to {viento}."
+    },
+    "dragon": {
+      "titulo": "The dragon of sa Dragonera",
+      "texto": "Some say the island got its name from its outline, which looks like a dragon lying in the sea. Others say it comes from the lizards that live there in great numbers."
+    }
+  },
+  "vientos": [
+    "the tramuntana, the north wind",
+    "the gregal, the north-east wind",
+    "the llevant, the east wind",
+    "the xaloc, the south-east wind",
+    "the migjorn, the south wind",
+    "the llebeig, the south-west wind",
+    "the ponent, the west wind",
+    "the mestral, the north-west wind"
+  ],
+  "roqueta": "The little rock: that is what Mallorcans call their island. “There is nothing like it”, they say when they come home."
+}

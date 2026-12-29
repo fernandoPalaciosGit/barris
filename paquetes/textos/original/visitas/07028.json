@@ -1,0 +1,151 @@
+[
+  {
+    "id": "el-bosque-del-centro-de-mallorca",
+    "titulo": "El bosque del centro de Mallorca",
+    "dato": "Entre los pinos de sa Comuna hay una piedra que, según dicen, marca el centro de la isla.",
+    "historia": "Es un bosque público de 133 hectáreas, algo raro en una comarca de campos cultivados. Tiene cuevas habitadas hacia el 1700 antes de Cristo y viejos refugios de cazadores. Es tierra de liebres, conejos y erizos.",
+    "temas": [
+      "Naturaleza escondida",
+      "Raíces y linajes"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Sa Comuna, a las afueras de Lloret. Hay un área recreativa.",
+    "lugar": [
+      39.6125,
+      2.9674
+    ],
+    "fuentes": [
+      [
+        "Lloret de Vistalegre, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/lloret-vistalegre"
+      ],
+      [
+        "Lloret de Vistalegre, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/lloret-de-vistalegre"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "el-convento-que-cambio-el-nombre",
+    "titulo": "El convento que cambió el nombre",
+    "dato": "El pueblo se llamaba Manresa. En 1551 unos frailes trajeron la devoción a la Virgen de Loreto y de ahí salió Llorito, y luego Lloret.",
+    "historia": "Primero fueron franciscanos. Los dominicos llegaron en 1579, se quedaron hasta 1835 y construyeron en el siglo XVIII la iglesia y el claustro. Hoy el convento es el ayuntamiento. El nombre de Manresa venía de los caballeros que recibieron estas tierras tras la conquista.",
+    "temas": [
+      "Raíces y linajes",
+      "Leyendas y lugares con nombre"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Convento e iglesia de la Mare de Déu de Loreto, en el centro.",
+    "lugar": [
+      39.6182,
+      2.9755
+    ],
+    "fuentes": [
+      [
+        "Lloret de Vistalegre, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/lloret-de-vistalegre"
+      ],
+      [
+        "Lloret de Vistalegre, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/lloret-vistalegre"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "la-fiesta-de-los-higos-secos",
+    "titulo": "La fiesta de los higos secos",
+    "dato": "Un sequer es el sitio donde se secan los higos. Lloret le dedica una fiesta, con exposición de variedades en el claustro y platos hechos con higo.",
+    "historia": "Cada año se nombra a los figueralers, los que cuidan higueras. Hay talleres para aprender a secar higos, mercado y baile en la plaza. El programa de 2026 iba del 24 de agosto al 5 de septiembre; otras guías dan otras fechas.",
+    "temas": [
+      "Fiesta y tradición",
+      "Mercado y mesa"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "meses": [
+      8,
+      9
+    ],
+    "donde": "Claustro del convento y Plaça Jaume I.",
+    "lugar": [
+      39.6182,
+      2.9755
+    ],
+    "antes": "Confirma la fecha con el Ajuntament de Lloret.",
+    "fuentes": [
+      [
+        "Programa de la Festa des Sequer 2026, Ajuntament de Lloret",
+        "https://ajlloretdevistalegre.net/sites/cilma_lloret/files/2026-08/Programa%20Festa%20des%20Sequer%202026.pdf"
+      ],
+      [
+        "Lloret de Vistalegre, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/lloret-vistalegre"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "lunes-de-mercado",
+    "titulo": "Lunes de mercado",
+    "dato": "Un mercado pequeño en un pueblo que no fue municipio hasta los años veinte.",
+    "historia": "Hay fruta, verdura, plantas y ropa. Lloret dependía de Sineu e intentó separarse dos veces, en 1812 y en 1821, antes de conseguirlo. Según la fuente, fue en 1922 o en 1924.",
+    "temas": [
+      "Mercado y mesa",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "dias": [
+      1
+    ],
+    "donde": "Centro de Lloret de Vistalegre.",
+    "lugar": [
+      39.6182,
+      2.9755
+    ],
+    "antes": "El mercado es de mañana. Si cae en festivo, confírmalo con el ayuntamiento.",
+    "fuentes": [
+      [
+        "Mercados de Mallorca 2027, Govern de les Illes Balears",
+        "https://www.caib.es/webgoib/documents/81190/4488494/1.+Mercats+Mallorca+2027_v1.pdf/b44812b3-b98d-6455-bf1c-6b7c066bd991?t=1797497143343"
+      ],
+      [
+        "Lloret de Vistalegre, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/lloret-de-vistalegre"
+      ],
+      [
+        "Lloret de Vistalegre, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/lloret-de-vistalegre"
+      ],
+      [
+        "Lloret de Vistalegre, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/lloret-vistalegre"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  }
+]

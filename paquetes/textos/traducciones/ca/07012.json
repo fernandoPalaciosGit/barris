@@ -1,0 +1,39 @@
+{
+  "huella": "907dcb13f9a0",
+  "lema": "La plana, no la campana",
+  "parrafos": [
+    "La campana d’or de l’escut és la primera cosa que se sent en el nom. Galmés de Fuentes creu que aquí davall no hi ha una campana, sinó «campanya», en el sentit antic de plana.",
+    "El primer poble era al pla, al voltant de l’església de Sant Miquel. A finals del segle XIV una torrentada el destruí i els veïns es mudaren al turó. L’església continua a baix."
+  ],
+  "figuras": "Una campana d’or sobre vermell",
+  "visitas": {
+    "el-bosque-que-se-pone-a-manar": {
+      "titulo": "El bosc que es posa a rajar",
+      "dato": "Gairebé tot l’any és un alzinar tranquil. Quan plou molt i seguit, l’aigua brolla de la terra i en minuts corre un riu entre els arbres.",
+      "historia": "La pluja que cau cap al Puig Tomir omple un aqüífer que no té cap altra sortida, i vessa per aquí. Sol passar dos o tres pics l’any. El normal són fins a 3 metres cúbics per segon, però en episodis excepcionals s’ha arribat a uns 100. L’aigua acaba a s’Albufera. En sec també val la pena: hi ha un talaiot, rotlos de sitja i arboceres.",
+      "donde": "Finca pública Gabellí Petit, devora l’oratori de Sant Miquel. El circuit és fàcil i dura prop d’una hora.",
+      "antes": "Per veure-les rajar s’hi ha d’anar just després de pluges fortes. Du calçat impermeable, els cans fermats i fes cas del personal."
+    },
+    "la-iglesia-que-se-quedo-sin-pueblo": {
+      "titulo": "L’església que quedà sense poble",
+      "dato": "Sant Miquel fou la parròquia de Campanet fins que, el 1425, la parròquia es traslladà al poble nou, dalt del turó. L’església quedà tota sola a la vall.",
+      "historia": "La parròquia ja surt a la butlla de 1248. L’edifici és gòtic rural, molt senzill, i una inscripció a l’arc del presbiteri dona per acabada l’obra el 23 de juliol de 1480. Al costat hi ha encara el cementeri vell. A dins hi ha un retaule de Sant Miquel.",
+      "donde": "Oratori de Sant Miquel, a la vall, prop de les coves.",
+      "antes": "Per fora es veu sempre. Per entrar-hi, demana al poble."
+    },
+    "buscaban-agua-y-encontraron-una-cueva": {
+      "titulo": "Cercaven aigua i trobaren una cova",
+      "dato": "El juny de 1945 cercaven aigua a la finca de So na Pacs. Bartomeu Palou, «Xineta», eixamplà un forat i al darrere hi havia les coves.",
+      "historia": "S’obriren al públic el 10 de novembre de 1948. L’arquitecte Josep Ferragut dissenyà els edificis, les terrasses, els jardins i el recorregut. Són en un turó d’uns 190 metres, prop de l’oratori.",
+      "donde": "Coves de Campanet, devora la vall de Sant Miquel.",
+      "antes": "La visita és de pagament i té escales. Confirma amb les coves que estan obertes."
+    },
+    "martes-en-la-placa-major": {
+      "titulo": "Dimarts a la Plaça Major",
+      "dato": "Un mercat petit, dels que es munten per a la gent del poble, davant l’església.",
+      "historia": "Es munta prest i a migdia es recull. L’església que domina la plaça és la parròquia nova, refeta al segle XVIII. La vella continua a la vall.",
+      "donde": "Plaça Major de Campanet.",
+      "antes": "El mercat és de matí. Si cau en festiu, confirma-ho amb l’ajuntament."
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "huella": "2a42c427850b",
+  "lema": "Pieci virtuļi un arābu vārds",
+  "parrafos": [
+    "Bunyola ģerbonī ir pieci virtuļi krusta formā, jo vārds skan kā „bunyol”, virtulis.",
+    "Pats vārds stāsta ko citu. Visticamāk, tas nāk no arābu „bunia”, celtne no kaļķa un akmens.",
+    "Ilgu laiku virtuļus zīmēja kaudzē uz šķīvja. 1972. gadā pašvaldība tos atlika krustā, kā tie ir senākajos kokgriezumos."
+  ],
+  "figuras": "Pieci virtuļi krustā uz sarkana",
+  "visitas": {
+    "mira-arriba-al-entrar": {
+      "titulo": "Ieejot paskaties uz augšu",
+      "dato": "Viena no senākajām lietām Alfàbia ir griestos pie ieejas: kokgriezumu griesti islāma tradīcijā.",
+      "historia": "Muiža bija musulmaņu sēta. Par griestu vecumu avoti nav vienisprātis: vieni min 12. gadsimtu, citi 14. gadsimtu. Dārzā pergola slēpj ūdens rotaļas, modi, kas nāca no renesanses Itālijas. Mājā glabājas kokgriezumu krēsls, droši vien no 14. gadsimta.",
+      "donde": "Ceļš uz Sóller, 17. km, kalnu pakājē.",
+      "antes": "Ieeja ir par maksu. Vietnē jardinesdealfabia.com pārbaudi, vai tajā laikā ir atvērts."
+    },
+    "el-jardin-de-un-cardenal": {
+      "titulo": "Kardināla dārzs",
+      "dato": "Raixa dārzus sāka veidot kardināls Antoni Despuig, un tie redzami arī kino: te filmēja „Bearn”.",
+      "historia": "Tos veidoja 18. un 19. gadsimtā ap Montenegro grāfu māju. Te filmēta arī „Evil Under the Sun”, 1982. gadā. Tagad muiža ir publiska, ar audiogidu pa zālēm un dārzu.",
+      "donde": "Ceļš no Palmas uz Sóller, 12,2 km. Pēdējais posms ir zemes ceļš. Ir stāvvieta.",
+      "antes": "Atvērts tikai nedēļas nogalē. Pārbaudi raixa.conselldemallorca.cat."
+    },
+    "donde-se-cruzan-los-trenes": {
+      "titulo": "Kur satiekas vilcieni",
+      "dato": "Bunyola stacijā satiekas vilciens, kas brauc augšup uz Sóller, un tas, kas brauc lejup. Tas ir apmēram pusceļš.",
+      "historia": "Līnijas būve sākās 1907. gadā, un stacija ir gandrīz tāda pati kā toreiz, ar apstādījumiem un citronkokiem. Blakus ēka ir 1929. gada apakšstacija, no gada, kad vilciens kļuva elektrisks. Drīz aiz stacijas sākas garākais tunelis, 2856 metri.",
+      "donde": "Ciema malā, dažas minūtes no laukuma.",
+      "antes": "Lai redzētu, kā vilcieni satiekas, skaties sarakstu trendesoller.com. Satiksme mainās pēc sezonas."
+    },
+    "orient-una-colina-con-iglesia": {
+      "titulo": "Orient, pakalns ar baznīcu",
+      "dato": "Orient ir dažas stāvas ielas virs ielejas. Augšā, 450 metru augstumā, ir Sant Jordi baznīca, lejā – veļas mazgātava.",
+      "historia": "Vieta minēta 13. un 14. gadsimta dokumentos, un agrāk to sauca par Aurient. Baznīca ir no 18. gadsimta un stāv viduslaiku kapelas vietā. Ciems savulaik daļēji iztukšojās, bet pēc tam te atkal ienāca ļaudis. Pie iebrauktuves no Alaró puses ir māja Cals Reis.",
+      "donde": "Ceļš MA-2100, starp Bunyola un Alaró. Iela līdz baznīcai ir kalnup."
+    },
+    "sabado-en-sa-placa": {
+      "titulo": "Sestdiena laukumā sa Plaça",
+      "dato": "Sestdienas tirgu iekārto Sant Mateu baznīcas priekšā, starp ielām, ko savieno kāpnes.",
+      "historia": "Te ir sezonas augļi un dārzeņi, augi un gatavi ēdieni. Baznīcu sāka celt 1740. gadā, un tajā glabājas 14. gadsimta alabastra Dievmāte. Reģiona valdība norāda tirgu arī trešdienās.",
+      "donde": "Sa Plaça, centrā.",
+      "antes": "Tirgus ir no rīta. Ja diena iekrīt svētkos, noskaidro pašvaldībā."
+    }
+  }
+}

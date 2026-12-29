@@ -1,0 +1,32 @@
+{
+  "huella": "d3745a0640a8",
+  "lema": "Perhaps the people of Mankur",
+  "parrafos": [
+    "Mancor and Manacor sound alike for a reason. The historian Miquel Barceló believes both names preserve that of a single Berber clan, the Mankur, thought to have settled in both places.",
+    "It began as an Islamic farmstead and depended on Selva for more than six hundred years. It has been a municipality since 1925."
+  ],
+  "figuras": "Laurel branches and gold palms, and an arched bridge between mountains",
+  "visitas": {
+    "la-santa-escondida-en-la-cueva": {
+      "titulo": "The saint hidden in the cave",
+      "dato": "Tradition says the figure of Santa Llúcia appeared in a cave on the hill, where Christians had hidden it in Muslim times.",
+      "historia": "For centuries this chapel was the church of Mancor, until the one in the village was built at the end of the 16th century. In 1394 two women hermits lived there, Pastora and Nadala, and the bishop asked for help to build them a cistern.",
+      "donde": "Chapel of Santa Llúcia. You climb up by a stone-paved path from the Carrer de sa Costa.",
+      "antes": "It is a short climb, but steep."
+    },
+    "el-pueblo-que-se-movio": {
+      "titulo": "The village that moved",
+      "dato": "On 24 March 1721, after a lot of rain, the slope of Biniarroi gave way and water began to come out of the ground.",
+      "historia": "It happened again in 1815 and in 1857. It had been an Islamic farmstead, and grew to eight houses and 43 people. They gradually left, and by 1960 only one woman remained. Now some of the houses are being repaired.",
+      "donde": "Biniarroi, along the path that continues from Santa Llúcia.",
+      "antes": "There are private houses and paths: do not leave the signposted route."
+    },
+    "la-primera-luz-del-gorg-blau": {
+      "titulo": "The first light from the Gorg Blau",
+      "dato": "A guide from the seventies says Mancor was the first village with light from the Gorg Blau hydroelectric station.",
+      "historia": "People lived on oil and the woods, and later on shoes. It did not separate from Selva until 1925. In autumn it holds a fair for the esclata-sang, an orange-coloured mushroom.",
+      "donde": "Centre of Mancor de la Vall, beside the church.",
+      "antes": "The fair depends on the mushroom season. Check the date with the town hall."
+    }
+  }
+}

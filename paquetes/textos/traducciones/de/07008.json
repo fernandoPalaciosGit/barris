@@ -1,0 +1,38 @@
+{
+  "huella": "f41c867f238e",
+  "lema": "Die Söhne Salams",
+  "parrafos": [
+    "Den Namen erklärt man mit dem arabischen „Banu Salam“, die Söhne Salams. So lesen ihn Coromines und Alcover, und er erzählt von der Insel jener Zeit: Ein Gehöft trug den Namen der Familie, die es bewirtschaftete.",
+    "Die Muschel im Wappen ist eine Pilgermuschel und hat mit dem Namen nichts zu tun. Sie gehört dem heiligen Jakobus, dem Patron von Robines, dem Dorf, das vorher hier war. Als Binissalem seinen Platz einnahm, behielt es den Heiligen und die Muschel."
+  ],
+  "figuras": "Die Jakobsmuschel auf Blau",
+  "visitas": {
+    "una-torre-de-1908-en-una-iglesia-del-xviii": {
+      "titulo": "Ein Turm von 1908 an einer Kirche aus dem 18. Jahrhundert",
+      "dato": "Der Glockenturm von Santa Maria de Robines sieht aus, als wäre er schon immer da, doch er wurde 1908 fertig, aus demselben goldenen Stein wie das Dorf.",
+      "historia": "Robines ist der alte Name von Binissalem. Die erste Kirche stand an einem anderen Ort und wird 1248 erwähnt. 1370 nannte man sie schon „die alte Kirche“, weil die Pfarrei hierher gezogen war. Der heutige Bau stammt vor allem aus dem 18. Jahrhundert und steht auf einem gotischen.",
+      "donde": "Plaça de l’Església.",
+      "antes": "Wenn du hineinmöchtest, frag bei der Pfarrei, wann geöffnet ist."
+    },
+    "la-casa-del-autor-de-bearn": {
+      "titulo": "Das Haus des Autors von Bearn",
+      "dato": "Llorenç Villalonga, Psychiater und Romanautor, verbrachte die Sommer in Can Sabater. Auch während des Spanischen Bürgerkriegs lebte er hier.",
+      "historia": "Das Haus ist aus dem 17. Jahrhundert, und man kann seine Zimmer, das Arbeitszimmer und den Garten besichtigen. Der Consell kaufte es 1996 und eröffnete es drei Jahre später. Falls du noch nichts von ihm gelesen hast: „Bearn o la sala de les nines“ (Das Puppenkabinett des Senyor Bearn) ist der Roman einer Herrenwelt, die zu Ende geht.",
+      "donde": "Carrer de Bonaire, 25.",
+      "antes": "Prüfe Öffnungszeiten und Führungen auf mallorcaliteraria.cat."
+    },
+    "un-centro-protegido-entero": {
+      "titulo": "Ein ganzer Ortskern unter Schutz",
+      "dato": "1983 wurde nicht eine Kirche oder ein Palast unter Schutz gestellt, sondern der ganze Ortskern von Binissalem. Eine der Grenzen, die der Erlass festlegt, ist die Bahnlinie.",
+      "historia": "Das 18. und das 19. Jahrhundert waren die Zeit der großen Häuser, in einem Dorf, das vom Wein lebte. Die Reblaus richtete im 19. Jahrhundert großen Schaden an den Reben an. Die Fassaden blieben, und beim Gehen sieht man den Stein der Gegend gut an Portalen und Ecken.",
+      "donde": "Von der Plaça de l’Església aus, ohne feste Route, durch die Straßen ringsum."
+    },
+    "viernes-en-la-plaza-del-vino": {
+      "titulo": "Freitag auf dem Weinplatz",
+      "dato": "Der Freitagsmarkt füllt denselben Platz, auf dem im September das Weinlesefest beginnt.",
+      "historia": "Es gibt Käse, Wurst, Obst und Wein aus der Gegend. Binissalem war die erste geschützte Herkunftsbezeichnung der Balearen, die Flasche kommt also nicht von weit her.",
+      "donde": "Plaça de l’Església und nahe Straßen.",
+      "antes": "Der Markt ist vormittags. Fällt er auf einen Feiertag, frag im Rathaus nach."
+    }
+  }
+}

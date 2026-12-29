@@ -1,0 +1,40 @@
+{
+  "huella": "a61ae81fbc8d",
+  "lema": "Pilsēta, kas atguva romiešu vārdu",
+  "parrafos": [
+    "Romieši pilsētu nodibināja 123. gadā pirms mūsu ēras un nosauca par Palma. 902. gadā tā kļuva par Madina Mayurqa un kopš 1229. gada, Jaume I laikā, par Ciutat de Mallorca. Daudzi maljorkieši to joprojām sauc par Ciutat, pilsētu.",
+    "Senais vārds atgriezās pēc 1715. gada, kad pilsētu ieņēma Filipa V karaspēks.",
+    "Ģerboni dala karaļa svītras un pils virs jūras, aiz kuras paceļas palma."
+  ],
+  "figuras": "Pils virs jūras ar palmu un četras svītras",
+  "visitas": {
+    "el-dragon-era-un-cocodrilo": {
+      "titulo": "Pūķis bija krokodils",
+      "dato": "Saka, ka 17. gadsimtā no Palmas kanalizācijas naktīs līda ārā pūķis un aiznesa bērnus. To nogalināja kapteinis Bartomeu Coch.",
+      "historia": "Zvērs ir īsts: tas ir krokodila izbāzenis, un tas ir diecēzes muzejā pie katedrāles. Iespējams, tas atceļoja ar kuģi no Āfrikas. Stāsts vēsta, ka Coch to satika, kad gāja pie iemīļotās, un aiznesa viņai to kā dāvanu.",
+      "donde": "Museu Diocesà, aiz katedrāles.",
+      "antes": "Noskaidro muzeja darba laiku un pajautā, vai Drac de na Coca ir izstādīts."
+    },
+    "el-castillo-redondo": {
+      "titulo": "Apaļā pils",
+      "dato": "Bellver cietumu sauca par l’Olla, katlu. Tas bija lielā torņa pagrabā, ko no pils šķir tilts.",
+      "historia": "Pili sāka celt ap 1300. gadu kā karaļa Jaume II māju. Tā ir apaļa, un kāds ceļvedis saka, ka Spānijā citas tādas nav. Vēlāk tā bija cietums: Jovellanos te pavadīja sešus gadus, līdz 1808. gadam. Augšējā terasē palikuši ieslodzīto zīmējumi un burti. Visapkārt ir priežu mežs.",
+      "donde": "Castell de Bellver, Bosc de Bellver meža vidū.",
+      "antes": "Mežā var ieiet brīvi. Lai tiktu pilī, vajadzīga biļete."
+    },
+    "doce-columnas-de-segunda-mano": {
+      "titulo": "Divpadsmit lietotas kolonnas",
+      "dato": "Banys Àrabs ir musulmaņu Palmas pirts, ap tūkstoš gadu veca. Kupols balstās uz divpadsmit kolonnām, un divu vienādu nav.",
+      "historia": "Domā, ka tās ņemtas no senākām ēkām, varbūt romiešu. Gaisma ieplūst pa apaļajiem caurumiem kupolā. Ārā ir dārzs, kas bija Can Fontirroig mājas sakņu dārzs.",
+      "donde": "Banys Àrabs, Palmas vecpilsētā.",
+      "antes": "Ieeja ir par maksu. Noskaidro darba laiku."
+    },
+    "el-faro-que-cambio-de-sitio": {
+      "titulo": "Bāka, kas mainīja vietu",
+      "dato": "Portopí bāka minēta jau 1300. gada papīrā, karaļa Jaume II testamentā. Tā ir viena no vecākajām bākām pasaulē, kas vēl deg.",
+      "historia": "Agrāk tā stāvēja tur, kur tagad ir Sant Carles pils. Pils lielgabalu šāvieni sita tai laukā stiklus, un to pārcēla uz signālu torni. No turienes sargi ar signāllodēm un karogiem ziņoja par kuģiem, kas tuvojas. Tā viņi darīja līdz 1971. gadam.",
+      "donde": "Portopí bāka, Palmas ostā.",
+      "antes": "Tā ir ostas teritorijā: vispirms noskaidro, kā to apmeklēt."
+    }
+  }
+}

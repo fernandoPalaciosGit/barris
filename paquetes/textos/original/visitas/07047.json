@@ -1,0 +1,118 @@
+[
+  {
+    "id": "la-beata-del-pueblo",
+    "titulo": "La beata del pueblo",
+    "dato": "Francinaina Cirer convirtió la casa de su padre en un sitio para rezar, y en 1851 fundó un convento en Sencelles.",
+    "historia": "Juan Pablo II la hizo beata en 1989. El convento tiene un pequeño museo sobre ella, y junto a la iglesia hay un monumento de piedra.",
+    "temas": [
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Convento de la Caritat e iglesia de Sant Pere, en Sencelles.",
+    "lugar": [
+      39.6465,
+      2.8955
+    ],
+    "antes": "Confirma si el museo está abierto.",
+    "fuentes": [
+      [
+        "Sencelles, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/sencelles"
+      ],
+      [
+        "Sencelles, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/sencelles"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "aldeas-de-cincuenta-vecinos",
+    "titulo": "Aldeas de cincuenta vecinos",
+    "dato": "Jornets llegó a tener más de trescientos habitantes, cuando se plantó viña. Hoy apenas quedan cincuenta.",
+    "historia": "Ruberts, otra aldea del municipio, son unas veinte casas y una iglesia de 1770. Se dice que lleva el nombre de un caballero de Tarragona que vino a la conquista.",
+    "temas": [
+      "Raíces y linajes",
+      "Leyendas y lugares con nombre"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Ruberts y Jornets, dos aldeas de Sencelles.",
+    "lugar": [
+      39.6228,
+      2.9372
+    ],
+    "fuentes": [
+      [
+        "Sencelles, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/sencelles"
+      ],
+      [
+        "Sencelles, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/sencelles"
+      ],
+      [
+        "Sencelles, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/sencelles"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "miercoles-y-sabado",
+    "titulo": "Miércoles y sábado",
+    "dato": "Sencelles tiene mercado dos días. Busca los higos secos, la almendra y el vino, que son de aquí.",
+    "historia": "La iglesia de la plaza tardó casi dos siglos en acabarse: de 1691 a 1864.",
+    "temas": [
+      "Mercado y mesa",
+      "Oficios y piedra"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "dias": [
+      3,
+      6
+    ],
+    "donde": "Plaça de la Vila de Sencelles.",
+    "lugar": [
+      39.6479,
+      2.8975
+    ],
+    "antes": "El mercado es de mañana. Si cae en festivo, confírmalo con el ayuntamiento.",
+    "fuentes": [
+      [
+        "Mercados de Mallorca 2027, Govern de les Illes Balears",
+        "https://www.caib.es/webgoib/documents/81190/4488494/1.+Mercats+Mallorca+2027_v1.pdf/b44812b3-b98d-6455-bf1c-6b7c066bd991?t=1797497143343"
+      ],
+      [
+        "Sencelles, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/sencelles"
+      ],
+      [
+        "Sencelles, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/sencelles"
+      ],
+      [
+        "Sencelles, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/sencelles"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  }
+]

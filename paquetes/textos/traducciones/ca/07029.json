@@ -1,0 +1,45 @@
+{
+  "huella": "b0073a3cb8b4",
+  "lema": "El griu dels comtes",
+  "parrafos": [
+    "El griu té cap i potes d’àguila i cos de lleó. El de Lloseta és de plata sobre vermell i duu corona de comte.",
+    "És el dels Togores, comtes d’Aiamans. L’adoptà l’ajuntament nou el 1848, i hi afegí dues cintes amb les paraules AVE i MARIA, que amb el temps es perderen."
+  ],
+  "figuras": "Un griu de plata amb corona, sobre vermell",
+  "visitas": {
+    "el-dedo-en-la-roca": {
+      "titulo": "El dit a la roca",
+      "dato": "Devora l’oratori del Cocó hi ha un forat a la pedra que anomenen es Didalet. Diuen que ficar-hi els dits cura.",
+      "historia": "La llegenda conta que un pastor musulmà trobà aquí la imatge de la Mare de Déu, en una obertura de la roca. Un cocó és justament això: un clot on queda l’aigua. L’oratori és de 1878, i la imatge original és a la parròquia des del 1974.",
+      "donde": "Oratori del Cocó, devora el torrent d’Almadrà, a un quilòmetre de Lloseta.",
+      "antes": "Per dins pot estar tancat."
+    },
+    "un-jardin-visto-desde-la-calle": {
+      "titulo": "Un jardí vist des del carrer",
+      "dato": "El Palau d’Aiamans fou la casa dels senyors de Lloseta. El 1927 el comprà la família March i el reformà tant que queda poc de l’original.",
+      "historia": "Els descendents d’Arnau de Togores, que rebé aquestes terres el 1232, eren comtes d’Aiamans i barons de Lloseta des del 1634. Els jardins es veuen des del carrer. Al costat, l’església neoclàssica es feu ajuntant-ne dues d’anteriors.",
+      "donde": "Palau d’Aiamans, devora la Plaça d’Espanya.",
+      "antes": "L’interior només obre per a actes. Es mira des de fora."
+    },
+    "carbon-debajo-del-pueblo": {
+      "titulo": "Carbó davall el poble",
+      "dato": "Lloseta fou poble miner. Devora l’estació queda el carregador d’on sortien amb tren el carbó i el ciment cap a Palma.",
+      "historia": "Era lignit, i se n’arribaren a treure unes 25.000 tones l’any. També hi havia pedreres de calcària i argila, una fàbrica de ciment i, sobretot, sabates. La fira de la sabata i l’artesania és a principis de juny.",
+      "donde": "Voltants de l’estació de Lloseta."
+    },
+    "sabado-con-cardenal": {
+      "titulo": "Dissabte, amb cardenal",
+      "dato": "El dissabte hi ha mercat davant l’església. Demana pel cardenal, el pastís del poble: pa de pessic, merenga i crema.",
+      "historia": "És un mercat petit, amb fruita, verdura, formatge, flors i roba.",
+      "donde": "Plaça d’Espanya de Lloseta.",
+      "antes": "El mercat és de matí. Si cau en festiu, confirma-ho amb l’ajuntament."
+    },
+    "el-miercoles-de-pascua": {
+      "titulo": "El dimecres de Pasqua",
+      "dato": "El primer dimecres després de Pasqua, el poble puja a peu al Cocó a dinar plegats.",
+      "historia": "És el Pancaritat, la romeria del Cocó, i també hi ve gent de Binissalem i d’Inca. Hi ha missa i dinar al camp. Sol tocar al març o a l’abril.",
+      "donde": "De Lloseta a l’oratori del Cocó, un quilòmetre a peu.",
+      "antes": "Depèn de la data de la Pasqua. Confirma-ho amb l’ajuntament."
+    }
+  }
+}

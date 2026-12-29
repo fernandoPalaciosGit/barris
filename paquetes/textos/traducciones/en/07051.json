@@ -1,0 +1,40 @@
+{
+  "huella": "f20aea58477e",
+  "lema": "Saint Lawrence in the thistle field",
+  "parrafos": [
+    "A “cardassar” is a place full of thistles. Legend says that in one of them, where the church is today, a shepherd found the Mare de Déu Trobada, the Virgin who was found. Antoni Maria Alcover collected it in his folk tales.",
+    "The parish was first called Santa Maria de Bellver, in 1248. Sant Llorenç came a century later, and the thistles appear in writing in 1519.",
+    "The coat of arms brings it all together: the gridiron of the martyrdom, the palm and a thistle in flower. It is not a feather, although it looks like one."
+  ],
+  "figuras": "Saint Lawrence’s gridiron, the palm and a thistle, on the four bars",
+  "visitas": {
+    "un-castillo-con-foso-entre-dunas": {
+      "titulo": "A moated castle among dunes",
+      "dato": "The castle on the Punta de n’Amer is a square tower with a moat cut into the rock and a drawbridge. Three guards watched for corsairs there.",
+      "historia": "It was built between 1693 and 1696, after a raid carried off some fishermen. The stone came from a quarry on the same headland. The path runs among dunes, pines, rosemary and junipers. It has been a protected area since 1991.",
+      "donde": "Punta de n’Amer, walking from sa Coma.",
+      "antes": "It is about six kilometres there and back, with hardly any slope. Carry water."
+    },
+    "un-poblado-junto-a-la-playa": {
+      "titulo": "A settlement beside the beach",
+      "dato": "In s’Illot, near the sea, there is a settlement almost three thousand years old, with its wall of enormous stones.",
+      "historia": "A priest made it known in 1955, and ten years later a team from the German university of Marburg came to excavate it. Some think it may have been the first fishing village in Mallorca.",
+      "donde": "Talayotic settlement of s’Illot.",
+      "antes": "There is a small entrance fee. Check the opening hours."
+    },
+    "el-pueblo-de-los-cardos": {
+      "titulo": "The village of thistles",
+      "dato": "Cardassar comes from “card”, thistle. Before that, the village was called Sant Llorenç de Bellver.",
+      "historia": "The church was dedicated to Santa Maria de Bellver, and already existed in 1236. The present name is on record in 1519. The village depended on Manacor, tried to separate twice and succeeded in 1892.",
+      "donde": "Church of Sant Llorenç.",
+      "antes": "It may be closed outside Mass times."
+    },
+    "jueves-en-la-calle-mayor": {
+      "titulo": "Thursday in the Carrer Major",
+      "dato": "On Thursday, the market takes over the Carrer Major and the church square: cheese, sobrassada, honey, plants and clothes.",
+      "historia": "On the way, look for the Pou Vell, the old well that gave the village its water.",
+      "donde": "Carrer Major and church square.",
+      "antes": "The market is in the morning. If it falls on a public holiday, check with the town hall."
+    }
+  }
+}

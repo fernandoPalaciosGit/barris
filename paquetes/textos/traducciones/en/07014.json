@@ -1,0 +1,46 @@
+{
+  "huella": "9fec6d07739b",
+  "lema": "The cape of stone",
+  "parrafos": [
+    "Capdepera comes from the Latin “caput petrae”. In old Catalan stone was “pera”, so the name is exact: the cape of stone. The island ends here, and it ends in rock.",
+    "The people of the town are called gabellins, and nobody quite knows why. One local explanation points to the “garballons”, the dwarf palms used to make llata, plaited palm."
+  ],
+  "figuras": "A gold castle on top of a crag, beside the sea",
+  "visitas": {
+    "la-niebla-que-salvo-el-pueblo": {
+      "titulo": "The fog that saved the town",
+      "dato": "They say the pirates were already here when the people prayed to the Mare de Déu de l’Esperança. A fog came down so thick that the attackers turned back.",
+      "historia": "The legend is usually set around 1562, but the date is not certain. The castle is from the 14th century, and it was there to protect the people and watch the sea between Mallorca and Menorca. The Virgin’s chapel is inside the walls.",
+      "donde": "Castell de Capdepera, at the top of the town. The streets are very steep.",
+      "antes": "There is an entrance fee, and the hours change with the season."
+    },
+    "la-noche-en-que-los-ninos-juegan-con-fuego": {
+      "titulo": "The night children play with fire",
+      "dato": "On 18 December, at sunset, the town lights torches made from the flower stalks of carritx grass and sings the Alei-alei through the streets.",
+      "historia": "It used to be the only day when children were allowed to play with fire. Nobody knows where it comes from. It was done on Christmas Eve and had been lost: it lived on only in the memory of the oldest. Three associations revived it in 2018.",
+      "donde": "From the castle to the Plaça de l’Orient.",
+      "antes": "Some years there have been events the day before. Check the day and time with the Ajuntament de Capdepera."
+    },
+    "las-mujeres-de-la-llata": {
+      "titulo": "The women of the llata",
+      "dato": "Until tourism came, in the sixties, plaiting palm was one of the main jobs in Capdepera. Women in their seventies and eighties still meet so that it is not lost.",
+      "historia": "The raw material is garballó, the island’s dwarf palm. It is gathered, dried, bleached and plaited into baskets, ropes and brooms. The whole process is explained in the governor’s house, inside the castle.",
+      "donde": "Museu de la Llata, inside Capdepera castle.",
+      "antes": "Entry is included in the castle ticket. Check the opening hours."
+    },
+    "donde-se-acaba-mallorca": {
+      "titulo": "Where Mallorca ends",
+      "dato": "The Punta de Capdepera is the easternmost point of the island. On clear days you can see Menorca across the channel.",
+      "historia": "The lighthouse is from 1861 and is one of five in Mallorca still working. It is said that in 1231 Jaume I waited here for the messengers he had sent to Menorca. Best at dawn: the sun comes up out of the sea.",
+      "donde": "Far de Capdepera. On foot, about 40 minutes uphill from the harbour of Cala Rajada.",
+      "antes": "The tower is not open to visitors. The road is narrow, and there is little room to park at the top."
+    },
+    "dunas-con-pinos-detras": {
+      "titulo": "Dunes with pines behind",
+      "dato": "Cala Agulla keeps what many of the island’s beaches have lost: sand, dunes and pine wood, one behind the other.",
+      "historia": "It has been protected since 1991, together with Cala Moltó and Cala Mesquida. Marram grass and sea daffodils grow in the sand; behind, juniper, mastic, heather, strawberry trees and dwarf palm. A path through the pines leads to Cala Mesquida.",
+      "donde": "Cala Agulla, north of Cala Rajada.",
+      "antes": "Do not walk on the dunes. It fills up in summer; out of season it is another place."
+    }
+  }
+}

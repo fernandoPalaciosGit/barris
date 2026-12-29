@@ -1,0 +1,40 @@
+{
+  "huella": "a61ae81fbc8d",
+  "lema": "The city that got its Roman name back",
+  "parrafos": [
+    "The Romans founded the city in 123 BC and called it Palma. In 902 it became Madina Mayurqa, and from 1229, with Jaume I, Ciutat de Mallorca. Many Mallorcans still call it Ciutat, the City.",
+    "The old name returned after 1715, when the troops of Philip V took the city.",
+    "The coat of arms is shared between the king’s bars and a castle on the sea, with a palm tree showing behind it."
+  ],
+  "figuras": "A castle on the sea with its palm tree, and the four bars",
+  "visitas": {
+    "el-dragon-era-un-cocodrilo": {
+      "titulo": "The dragon was a crocodile",
+      "dato": "They say that in the 17th century a dragon came out of the sewers of Palma at night and carried off children. Captain Bartomeu Coch killed it.",
+      "historia": "The beast exists: it is a stuffed crocodile, and it is in the diocesan museum, beside the cathedral. It may have come on a ship from Africa. The story goes that Coch met it on his way to see his sweetheart, and took her the body as a present.",
+      "donde": "Museu Diocesà, behind the cathedral.",
+      "antes": "Check the museum’s hours and ask whether the Drac de na Coca is on display."
+    },
+    "el-castillo-redondo": {
+      "titulo": "The round castle",
+      "dato": "The prison of Bellver was called l’Olla, the Pot. It was in the basement of the great tower, separated from the castle by a bridge.",
+      "historia": "The castle was begun around 1300 as a house for King Jaume II. It is round, and one guide says there is no other like it in Spain. Later it was a prison: Jovellanos spent six years there, until 1808. On the upper terrace there are still drawings and lettering left by prisoners. All around is a pine wood.",
+      "donde": "Castell de Bellver, in the middle of the Bosc de Bellver.",
+      "antes": "The wood is open to all. You need a ticket for the castle."
+    },
+    "doce-columnas-de-segunda-mano": {
+      "titulo": "Twelve second-hand columns",
+      "dato": "The Banys Àrabs are baths from Muslim Palma, about a thousand years old. The dome rests on twelve columns, and no two are alike.",
+      "historia": "It is thought they were taken from older buildings, perhaps Roman. Light comes in through the round holes in the dome. Outside there is a garden, once the vegetable garden of the house of Can Fontirroig.",
+      "donde": "Banys Àrabs, in the old quarter of Palma.",
+      "antes": "There is an entrance fee. Check the opening hours."
+    },
+    "el-faro-que-cambio-de-sitio": {
+      "titulo": "The lighthouse that moved",
+      "dato": "The Portopí lighthouse already appears in a paper of 1300, the will of King Jaume II. It is one of the oldest in the world that are still lit.",
+      "historia": "It used to stand where the castle of Sant Carles is now. The castle’s cannon fire broke its glass, and it was moved to the signal tower. From there, lookouts used balls and flags to announce the ships coming in. They did so until 1971.",
+      "donde": "Far de Portopí, in the port of Palma.",
+      "antes": "It is in the port area: check first how it can be visited."
+    }
+  }
+}

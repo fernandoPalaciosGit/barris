@@ -1,0 +1,46 @@
+{
+  "huella": "5deabbdebb28",
+  "lema": "El ca i les quatre barres",
+  "parrafos": [
+    "Un ca de plata creua l’escut d’Inca damunt una banda fosca. És una altra figura que es llegeix: amb la síl·laba «ca» acaba el nom.",
+    "La llegenda diu que Benahabet, el senyor musulmà que pactà amb Jaume I, rebé del rei un estendard i hi afegí el ca. Els historiadors Llabrés i Rosselló Vaquer la tenen per faula.",
+    "El que sí que és antic és el dibuix. Ja és en una taula que Joan Daurer pintà el 1373 per a Santa Maria."
+  ],
+  "figuras": "Un ca de plata sobre una banda fosca, amb les quatre barres",
+  "visitas": {
+    "una-ermita-con-muchos-inquilinos": {
+      "titulo": "Una ermita amb molts de llogaters",
+      "dato": "Al Puig de Santa Magdalena hi han viscut ermitans, clarisses, jerònimes i franciscans. També hi hagué una escola de gramàtica.",
+      "historia": "L’ermita ja consta el 1240, acabada de fer la conquesta. Els darrers ermitans hi estigueren fins al 1985. És gòtica i senzilla, amb tres arcs i sostre de fusta. Des de dalt es veuen les badies d’Alcúdia i Pollença, i en surt un camí empedrat fins a la creu del Puig de la Minyó. El diumenge després de Pasqua s’omple de gent.",
+      "donde": "Puig de Santa Magdalena, a uns 6 km d’Inca. A dalt hi ha fonts i zona d’esbarjo."
+    },
+    "de-bodegas-a-comedores": {
+      "titulo": "De cellers a menjadors",
+      "dato": "Inca visqué del vi fins que la fil·loxera acabà amb les vinyes. Quedaren els cellers, que avui són cases de menjar.",
+      "historia": "Després del vi vingueren la pell i les sabates. Als cellers s’hi menja cuina mallorquina de sempre, davall les voltes on abans es guardava la collita.",
+      "donde": "Cellers del centre històric d’Inca.",
+      "antes": "Confirma l’horari abans d’anar-hi."
+    },
+    "zapatos-en-un-cuartel": {
+      "titulo": "Sabates en un quarter",
+      "dato": "El museu del calçat d’Inca és en un pavelló de l’antic quarter General Luque, de principis del segle XX.",
+      "historia": "Les màquines, les sabates i les fotos les donaren empreses i veïns: és la memòria de la gent que treballà a les fàbriques. Obrí el 2010 i es renovà el 2018, després de demanar al públic quin museu volia.",
+      "donde": "Avinguda General Luque, 223, a Inca.",
+      "antes": "Confirma l’horari amb el museu."
+    },
+    "los-oficios-sobre-el-altar": {
+      "titulo": "Els oficis damunt l’altar",
+      "dato": "A Santa Maria la Major, damunt l’altar de Sant Pere, hi ha els emblemes dels gremis d’Inca: ferrers, sabaters, teixidors, fusters i gerrers.",
+      "historia": "L’església és sobretot barroca, del segle XVIII, però guarda una Mare de Déu gòtica pintada per Joan Daurer el 1373. Els dijous, el mercat omple els carrers dels voltants.",
+      "donde": "Plaça de Santa Maria la Major, al centre.",
+      "antes": "Fora de missa pot estar tancada."
+    },
+    "el-jueves-bueno": {
+      "titulo": "El dijous bo",
+      "dato": "El Dijous Bo és la gran fira de tardor de Mallorca. Nasqué com a fira del camp i encara conserva els concursos de bestiar.",
+      "historia": "Cau a mitjan novembre: es compta el quart dijous després de Sant Lluc. Abans hi ha uns quants caps de setmana de fires més petites. Hi ha exposicions, parades, concerts i esport.",
+      "donde": "Tot el centre d’Inca.",
+      "antes": "Hi va moltíssima gent. Confirma la data amb l’Ajuntament d’Inca."
+    }
+  }
+}

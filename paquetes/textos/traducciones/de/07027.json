@@ -1,0 +1,46 @@
+{
+  "huella": "5deabbdebb28",
+  "lema": "Der Hund und die vier Balken",
+  "parrafos": [
+    "Ein silberner Hund läuft im Wappen von Inca über ein dunkles Band. Auch dieses Bild lässt sich lesen: Hund heißt „ca“, und mit dieser Silbe endet der Name.",
+    "Die Legende sagt, dass Benahabet, der muslimische Herr, der mit Jaume I. einen Pakt schloss, vom König eine Fahne erhielt und den Hund hinzufügte. Die Historiker Llabrés und Rosselló Vaquer halten das für eine Fabel.",
+    "Alt ist dagegen die Zeichnung. Sie ist schon auf einer Tafel, die Joan Daurer 1373 für Santa Maria malte."
+  ],
+  "figuras": "Ein silberner Hund auf einem dunklen Band, mit den vier Balken",
+  "visitas": {
+    "una-ermita-con-muchos-inquilinos": {
+      "titulo": "Eine Einsiedelei mit vielen Mietern",
+      "dato": "Auf dem Puig de Santa Magdalena lebten Einsiedler, Klarissen, Hieronymitinnen und Franziskaner. Es gab auch eine Lateinschule.",
+      "historia": "Die Einsiedelei ist schon 1240 belegt, kurz nach der Eroberung. Die letzten Einsiedler blieben bis 1985. Sie ist gotisch und schlicht, mit drei Bögen und Holzdecke. Von oben sieht man die Buchten von Alcúdia und Pollença, und ein gepflasterter Weg führt zum Kreuz auf dem Puig de la Minyó. Am Sonntag nach Ostern ist hier alles voller Menschen.",
+      "donde": "Puig de Santa Magdalena, etwa 6 km von Inca. Oben gibt es Quellen und einen Picknickplatz."
+    },
+    "de-bodegas-a-comedores": {
+      "titulo": "Von Weinkellern zu Speisesälen",
+      "dato": "Inca lebte vom Wein, bis die Reblaus die Reben vernichtete. Geblieben sind die Cellers, große Weinkeller, die heute Gasthäuser sind.",
+      "historia": "Nach dem Wein kamen Leder und Schuhe. In den Cellers isst man traditionelle mallorquinische Küche, unter den Gewölben, in denen früher die Ernte lagerte.",
+      "donde": "Cellers in der Altstadt von Inca.",
+      "antes": "Prüfe die Öffnungszeiten, bevor du hingehst."
+    },
+    "zapatos-en-un-cuartel": {
+      "titulo": "Schuhe in einer Kaserne",
+      "dato": "Das Schuhmuseum von Inca ist in einem Bau der früheren Kaserne General Luque vom Anfang des 20. Jahrhunderts.",
+      "historia": "Maschinen, Schuhe und Fotos schenkten Firmen und Einwohner: Es ist die Erinnerung der Menschen, die in den Fabriken arbeiteten. Es öffnete 2010 und wurde 2018 erneuert, nachdem man das Publikum gefragt hatte, welches Museum es wollte.",
+      "donde": "Avinguda General Luque, 223, in Inca.",
+      "antes": "Erfrage die Öffnungszeiten beim Museum."
+    },
+    "los-oficios-sobre-el-altar": {
+      "titulo": "Die Handwerke über dem Altar",
+      "dato": "In Santa Maria la Major sind über dem Altar von Sant Pere die Zeichen der Zünfte von Inca: Schmiede, Schuster, Weber, Zimmerleute und Töpfer.",
+      "historia": "Die Kirche ist vor allem barock, aus dem 18. Jahrhundert, bewahrt aber eine gotische Madonna, die Joan Daurer 1373 malte. Donnerstags füllt der Markt die Straßen ringsum.",
+      "donde": "Plaça de Santa Maria la Major, im Zentrum.",
+      "antes": "Außerhalb der Messe kann sie geschlossen sein."
+    },
+    "el-jueves-bueno": {
+      "titulo": "Der gute Donnerstag",
+      "dato": "Der Dijous Bo, der gute Donnerstag, ist Mallorcas großer Herbstmarkt. Er entstand als Bauernmarkt und hat noch immer seine Viehwettbewerbe.",
+      "historia": "Er fällt auf Mitte November: Man zählt den vierten Donnerstag nach Sant Lluc. Davor gibt es mehrere Wochenenden mit kleineren Märkten. Es gibt Ausstellungen, Stände, Konzerte und Sport.",
+      "donde": "Das ganze Zentrum von Inca.",
+      "antes": "Es kommen sehr viele Menschen. Erfrage das Datum beim Ajuntament d’Inca."
+    }
+  }
+}

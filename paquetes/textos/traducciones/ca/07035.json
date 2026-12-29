@@ -1,0 +1,39 @@
+{
+  "huella": "1f08946494a2",
+  "lema": "El poble de la Mare de Déu de la Salut",
+  "parrafos": [
+    "Primer fou el santuari i després el poble. A finals del segle XVI s’aixecà una capella a la Mare de Déu de la Salut en terres comunals, les Comunes de Maria, i les cases anaren creixent al voltant.",
+    "Demanà separar-se de Santa Margalida diverses vegades durant el segle XVIII. Ho aconseguí el 1836."
+  ],
+  "figuras": "L’anagrama de Maria davall una corona, sobre blau",
+  "visitas": {
+    "el-conde-malo": {
+      "titulo": "El comte mal",
+      "dato": "Al segle XVII, el comte de Formiguera carregà Maria d’imposts. Hi hagué una revolta, i Joan Font Roig i Antoni Quetgles moriren a mans dels seus homes.",
+      "historia": "El poble cresqué al voltant del santuari de la Mare de Déu de la Salut, de finals del segle XVI. L’edifici d’ara s’acabà el 1786. Maria no fou municipi fins al 1836, després d’uns quants intents.",
+      "donde": "Església de la Mare de Déu de la Salut, al punt més alt del poble.",
+      "antes": "Fora de missa pot estar tancada."
+    },
+    "tomates-para-todo-el-invierno": {
+      "titulo": "Tomàtigues per a tot l’hivern",
+      "dato": "La tomàtiga de ramellet es penja en enfilalls dins casa i aguanta mesos. A l’agost, Maria li dedica una fira de nit.",
+      "historia": "Hi ha parades d’artesans i de producte de la zona. A l’agost també hi ha una festa de glosadors, els qui improvisen versos cantant i es contesten uns als altres.",
+      "donde": "Centre de Maria de la Salut.",
+      "antes": "La data canvia cada any. Confirma-la amb l’ajuntament."
+    },
+    "la-tierra-del-trigo": {
+      "titulo": "La terra del blat",
+      "dato": "Els camps dels voltants de Maria són entre les millors terres de cereal de l’illa. Canvien de color amb cada estació.",
+      "historia": "A sota hi ha margues d’una mar de fa milions d’anys. Entre els sembrats hi ha ametlers, garrovers i vinya. Hi ha camins tranquils per anar amb bicicleta o caminar.",
+      "donde": "Camins rurals al voltant de Maria, per exemple cap a Roqueta.",
+      "antes": "Hi ha molt poca ombra. A l’estiu, millor a primera hora."
+    },
+    "viernes-delante-del-ayuntamiento": {
+      "titulo": "Divendres davant l’ajuntament",
+      "dato": "Els divendres hi ha mercat a la Plaça des Pou: fruita, verdura, plantes, roba i sabates.",
+      "historia": "Fixa’t en els melons, els alls i les ametles, que són d’aquí.",
+      "donde": "Plaça des Pou, davant l’ajuntament.",
+      "antes": "El mercat és de matí. Si cau en festiu, confirma-ho amb l’ajuntament."
+    }
+  }
+}

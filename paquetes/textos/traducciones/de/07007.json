@@ -1,0 +1,33 @@
+{
+  "huella": "ffd4379bfdf8",
+  "lema": "Der Bau am Meer",
+  "parrafos": [
+    "Gaspar Valero hält es für sehr wahrscheinlich, dass Banyalbufar aus dem Arabischen kommt: „banyal“, Bau, und „bahar“, Meer.",
+    "Das Wappen nimmt die königlichen Balken und umgibt sie mit einem blauen Rand, in dem fünf silberne Sterne mit je sechs Zacken leuchten. Ein Wörterbuch von 1858 sagt, König Sanç habe sie am 19. Januar 1312 verliehen.",
+    "Für die Sterne gibt es keine Erklärung. Valero schlägt eine vor und weist darauf hin, dass sie von ihm selbst ist: der Nachthimmel über dem Meer."
+  ],
+  "figuras": "Die vier Balken, mit blauem Rand und fünf silbernen Sternen",
+  "visitas": {
+    "la-torre-mas-pequena": {
+      "titulo": "Der kleinste Turm",
+      "dato": "Der Torre des Verger ist so klein, dass die Wächter nicht darin wohnen konnten: Sie schliefen in einer Hütte etwa hundert Meter entfernt.",
+      "historia": "Er wurde 1579 nach zwei Piratenangriffen in Auftrag gegeben, und 1597 stand er bereits. 1715 sah man von hier aus als Erstes die Flotte Philipps V. kommen. Im 19. Jahrhundert kaufte ihn Erzherzog Ludwig Salvator wegen der Aussicht. Sein anderer Name, Torre de ses Ànimes, Turm der Seelen, kommt von einer Legende: Bei einem bestimmten Wind soll man die Klagen eines Mannes hören, der von der Klippe stürzte.",
+      "donde": "Aussichtspunkt an der Straße zwischen Banyalbufar und Estellencs.",
+      "antes": "Er liegt direkt an der Klippe. Am späten Nachmittag ist viel Verkehr."
+    },
+    "doscientos-kilometros-de-pared": {
+      "titulo": "Zweihundert Kilometer Mauer",
+      "dato": "Die Trockenmauern, die die Gärten von Banyalbufar tragen, sind zusammen etwa 200 km lang. Sie passen in ein Dorf mit wenig mehr als fünfhundert Einwohnern.",
+      "historia": "Das Wasser kommt vor allem aus der Font de la Vila, läuft von selbst durch zwei Kanäle hinab und wird in rund 190 Safareigs, offenen Becken, gespeichert. Es wird reihum verteilt: 168 Wasserzeiten unter 125 Eigentümern, laut der Studie, die sie gezählt hat. Das System stammt aus islamischer Zeit, auch wenn das heutige Netz zwischen 1915 und 1930 entstand. Hier wachsen Malvasier-Trauben und Ramellet-Tomaten.",
+      "donde": "Von der Plaça de la Vila die Straße hinunter zur Bucht. Hinab geht es leicht; der Rückweg führt nur bergauf.",
+      "antes": "Die Terrassen sind privat: Schau sie von der Straße aus an."
+    },
+    "el-patio-de-los-barones": {
+      "titulo": "Der Hof der Barone",
+      "dato": "Neben dem Platz liegt ein Innenhof mit dem Wappen der Cotoner. Heute gibt es dort Ausstellungen und Konzerte.",
+      "historia": "Die Baronia war die Herrschaft über Banyalbufar, eingerichtet nach der Eroberung von 1229. Das Haus hat einen Wehrturm und wird je nach Quelle ins 16. oder ins 17. Jahrhundert datiert. Ein Teil ist Hotel, und der Hof ist ein Kulturraum.",
+      "donde": "Carrer Baronia, 16, gleich bei der Kirche.",
+      "antes": "Frag im Rathaus, ob der Hof geöffnet ist."
+    }
+  }
+}

@@ -1,0 +1,184 @@
+[
+  {
+    "id": "un-hijo-con-su-padre-en-brazos",
+    "titulo": "Un hijo con su padre en brazos",
+    "dato": "El monumento de Llucmajor no enseña una victoria. Es un hijo que sostiene el cuerpo de su padre, el último rey de Mallorca.",
+    "historia": "Jaume III murió aquí el 25 de octubre de 1349, en la batalla contra Pere el Cerimoniós. Se acabó el reino. El hijo, Jaume IV, pasó años preso, hasta 1362. Intentó recuperar la corona, no pudo, y murió en Soria.",
+    "temas": [
+      "Raíces y linajes",
+      "Leyendas y lugares con nombre"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Monumento a Jaume III, en Llucmajor. El Camp de sa Batalla queda a las afueras.",
+    "lugar": [
+      39.4908,
+      2.8903
+    ],
+    "fuentes": [
+      [
+        "Monumento a Jaume III, Visit Llucmajor",
+        "https://visit.llucmajor.org/en/monumento-a-jaume-iii-homenaje-al-ultimo-rey-de-mallorca/"
+      ],
+      [
+        "Llucmajor, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/llucmajor"
+      ],
+      [
+        "Llucmajor, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/llucmajor"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "torres-sin-una-gota-de-mortero",
+    "titulo": "Torres sin una gota de mortero",
+    "dato": "En Capocorb Vell hay cinco talaiots, tres redondos y dos cuadrados, levantados solo con piedras encajadas.",
+    "historia": "Podían tener dos o tres pisos, con una columna en medio para aguantar el techo. Las casas se construían pegadas a las torres. Lo excavó Josep Colominas a partir de 1910 y está protegido desde 1931.",
+    "temas": [
+      "Raíces y linajes",
+      "Oficios y piedra"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Capocorb Vell, en la carretera de Cala Pi.",
+    "lugar": [
+      39.398,
+      2.8242
+    ],
+    "antes": "Se paga entrada y suele cerrar un día entre semana.",
+    "fuentes": [
+      [
+        "Capocorb Vell, Visit Llucmajor",
+        "https://visit.llucmajor.org/en/capocorb-vell-un-viaje-a-la-prehistoria-talayotica-de-llucmajor/"
+      ],
+      [
+        "Llucmajor, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/llucmajor"
+      ],
+      [
+        "Llucmajor, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/llucmajor"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "un-arrecife-fuera-del-agua",
+    "titulo": "Un arrecife fuera del agua",
+    "dato": "Los acantilados de Cap Blanc son un arrecife de coral de hace unos seis millones de años.",
+    "historia": "Creció en aguas tropicales y murió cuando el Mediterráneo se secó. En estas paredes cría el cormorán moñudo y cerca vuela la pardela balear, que solo cría en estas islas y está en peligro crítico.",
+    "temas": [
+      "Naturaleza escondida"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Cap Blanc, en el extremo sur de la costa de Llucmajor.",
+    "lugar": [
+      39.3626,
+      2.7881
+    ],
+    "antes": "Son acantilados altos: no te acerques al borde. Confirma por dónde se puede pasar.",
+    "fuentes": [
+      [
+        "Complejo arrecifal de Cap Blanc, Govern de les Illes Balears",
+        "https://intranet.caib.es/geoturfront/en/puntos_interes/14/descripcion.html"
+      ],
+      [
+        "Cap Enderrocat-Cap Blanc, Visit Llucmajor",
+        "https://visit.llucmajor.org/en/spa-cap-enderrocat-cap-blanc/"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "el-santuario-debajo-de-la-roca",
+    "titulo": "El santuario debajo de la roca",
+    "dato": "Gràcia está metido bajo un acantilado de más de cuarenta metros. Mira también al suelo: en las losas de la terraza se ven las ondas de un mar antiguo.",
+    "historia": "El santuario es de 1497, uno de los tres del Puig de Randa. Las rocas de la base se formaron en un mar profundo, con avalanchas de barro; las de arriba, en agua poco honda. La pared está sujeta con mallas de acero para que no caigan piedras.",
+    "temas": [
+      "Naturaleza escondida",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Santuari de Gràcia, subiendo al Puig de Randa.",
+    "lugar": [
+      39.5193,
+      2.9277
+    ],
+    "fuentes": [
+      [
+        "Las turbiditas de Gràcia, Govern de les Illes Balears",
+        "https://intranet.caib.es/geoturfront/en/puntos_interes/31/descripcion.html"
+      ],
+      [
+        "Puig de Randa, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/EC-GEC-0054261"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "una-feria-desde-1546",
+    "titulo": "Una feria desde 1546",
+    "dato": "Llucmajor tiene permiso para hacer feria por Sant Miquel desde 1546, y para hacer mercado el domingo desde el mismo año.",
+    "historia": "La fecha era el 29 de septiembre, y las ferias siguen siendo la gran cita del otoño. El mercado semanal también sigue, y ahora son varios días. La plaza conserva la antigua pescadería, restaurada.",
+    "temas": [
+      "Mercado y mesa",
+      "Fiesta y tradición"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "dias": [
+      0,
+      3,
+      5
+    ],
+    "donde": "Plaça d’Espanya de Llucmajor.",
+    "lugar": [
+      39.4908,
+      2.8903
+    ],
+    "antes": "El mercado es de mañana. Si cae en festivo, confírmalo con el ayuntamiento.",
+    "fuentes": [
+      [
+        "Llucmajor, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/llucmajor"
+      ],
+      [
+        "Llucmajor, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/llucmajor"
+      ],
+      [
+        "Mercados de Mallorca 2027, Govern de les Illes Balears",
+        "https://www.caib.es/webgoib/documents/81190/4488494/1.+Mercats+Mallorca+2027_v1.pdf/b44812b3-b98d-6455-bf1c-6b7c066bd991?t=1797497143343"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  }
+]

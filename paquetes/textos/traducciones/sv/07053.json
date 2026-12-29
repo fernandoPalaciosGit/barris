@@ -1,0 +1,30 @@
+{
+  "huella": "4b308eea722d",
+  "lema": "Bernat de Santa Eugènias by",
+  "parrafos": [
+    "Det är inte ett helgons by utan en herres. Bernat de Santa Eugènia var kungens första ställföreträdare på ön efter erövringen, och 1232 fick han den här gården, som hette Benibazari.",
+    "Tornet i vapnet är också hans. Bernat kom från släkten Torrella, från Torroella de Montgrí, och den bygdens vapen är nästan likadant."
+  ],
+  "figuras": "Ett silvertorn på de fyra ränderna",
+  "visitas": {
+    "mil-anos-de-agua": {
+      "titulo": "Tusen år av vatten",
+      "dato": "S’Aljub är en cistern från den islamiska tiden. Den gav byn vatten fram till 1950-talet.",
+      "historia": "Den är från någon gång mellan 900- och 1200-talet. I stadsdelen es Puget, alldeles intill, finns tre kvarnar från 1700- och 1800-talen, med en utsiktsplats.",
+      "donde": "S’Aljub, i Santa Eugènia."
+    },
+    "la-ermita-del-buen-viaje": {
+      "titulo": "Den goda resans kapell",
+      "dato": "På berget Son Seguí, som är skyddat, ligger ett kapell med ett namn för resande: Mare de Déu de la Pau i del Bon Viatge, fredens och den goda resans Madonna.",
+      "historia": "Intill finns ett monument över Sagrat Cor, varifrån man ser slätten.",
+      "donde": "Puig de Son Seguí, strax utanför Santa Eugènia."
+    },
+    "sabado-tranquilo": {
+      "titulo": "Lugn lördag",
+      "dato": "På lördagen är det en liten marknad med frukt, grönsaker och växter.",
+      "historia": "En guide tvekar mellan fredag och lördag; regionens officiella lista säger lördag. Titta på kyrkan intill och hur lång tid den tog att bygga: från 1600-talet till 1900-talet.",
+      "donde": "Centrala Santa Eugènia.",
+      "antes": "Marknaden hålls på förmiddagen. Infaller den på en helgdag, kolla med kommunen."
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "leyendas": {
+    "vapor": {
+      "titulo": "Els altres passatgers",
+      "texto": "El febrer de 1839, Chopin i George Sand deixaren l’illa en el vapor «El Mallorquín», que anava carregat de porcs. Ella va escriure que «aquells cavallers» rebien més bon tracte que els passatgers."
+    },
+    "capa": {
+      "titulo": "La capa que encara navega",
+      "texto": "Enfadat amb el rei i sense cap vaixell que el tragués de Mallorca, sant Ramon de Penyafort tirà la capa a l’aigua, hi plantà el bastó com a arbre i arribà a Barcelona en mig dia. Conten que la capa tornà tota sola a la mar i que encara navega."
+    },
+    "avion": {
+      "titulo": "Massa ben rebut",
+      "texto": "El 2 de juliol de 1916, Salvador Hedilla va fer el primer vol de Barcelona a Palma. A l’esplanada de Can Pere Antoni l’esperava tanta gent que no es va atrevir a baixar. Va passar de llarg i aterrà al camp, a Son Sunyer."
+    },
+    "invisible": {
+      "titulo": "L’illa que només té ombra",
+      "texto": "A mig camí de Mallorca diuen que hi ha una illa invisible. Només es veu de molt a prop, amb el sol alt, i se la troba per l’ombra. Els pirates hi enterraven els tresors."
+    },
+    "hondero": {
+      "titulo": "El pa, a cops de fona",
+      "texto": "Conta Estrabó que en aquestes illes els infants no rebien el pa fins que l’encertaven amb la fona. Quan Roma les vengué a conquerir, Metel va fer estendre pells damunt les cobertes per protegir-se de les pedres."
+    },
+    "rosa": {
+      "titulo": "La rosa de Cresques",
+      "texto": "Cresques Abraham feia brúixoles a Palma. Amb el seu fill Jafudà dibuixà l’Atles Català de 1375, un dels grans mapes de l’edat mitjana. A tu la rosa t’ha assenyalat {viento}."
+    },
+    "dragon": {
+      "titulo": "El drac de sa Dragonera",
+      "texto": "Uns diuen que l’illa té aquest nom per la silueta, que recorda un drac ajagut dins la mar. Uns altres, que és per les sargantanes, que hi viuen a balquena."
+    }
+  },
+  "vientos": [
+    "la tramuntana, el vent del nord",
+    "el gregal, el vent del nord-est",
+    "el llevant, el vent de l’est",
+    "el xaloc, el vent del sud-est",
+    "el migjorn, el vent del sud",
+    "el llebeig, el vent del sud-oest",
+    "el ponent, el vent de l’oest",
+    "el mestral, el vent del nord-oest"
+  ],
+  "roqueta": "Així anomenen els mallorquins la seva illa. Ho diuen quan hi tornen."
+}

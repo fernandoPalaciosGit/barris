@@ -1,0 +1,40 @@
+{
+  "huella": "29f573eceee8",
+  "lema": "The old Algebelí",
+  "parrafos": [
+    "In Islamic times it was Algebelí, head of one of the island’s twelve districts. Jaume II made it a town in 1300.",
+    "Here the peasants won. During the revolt of the forans, the country people, they defeated the governor’s army near Muro.",
+    "Two villages came out of its lands: Santa Margalida, in 1300, and Llubí, in 1836."
+  ],
+  "figuras": "Saint John with the lamb on a gold wall",
+  "visitas": {
+    "la-maquina-que-no-pudo-con-el-agua": {
+      "titulo": "The machine that could not beat the water",
+      "dato": "Between 1863 and 1871, an English company set more than 1,500 people to drain s’Albufera. It failed: the salt water kept coming back in.",
+      "historia": "The company closed in 1896. Later there was a factory that made paper from reeds. It has been a nature park since 1988, and the old pump house is now the visitor centre. More than three hundred species of birds have been seen here, and in winter more than ten thousand birds may gather.",
+      "donde": "Parc Natural de s’Albufera. You go in on foot or by bike at the Pont dels Anglesos.",
+      "antes": "You need a free permit. Dogs and picnics are not allowed. Bring binoculars."
+    },
+    "un-pueblo-que-se-llama-muro": {
+      "titulo": "A village called wall",
+      "dato": "Muro has had quarries for centuries. One explanation of the name is just that: from the Latin murus, wall.",
+      "historia": "The bullring, the Monumental, is from 1910, with a white entrance in Andalusian style. There are no bullfights any more; it is sometimes used for cultural events.",
+      "donde": "La Monumental bullring, in Muro.",
+      "antes": "It is usually closed: look at it from the street."
+    },
+    "la-torre-que-va-por-su-cuenta": {
+      "titulo": "The tower that stands apart",
+      "dato": "The bell tower of Muro is square and separate from the church. It was added later.",
+      "historia": "The church of Sant Joan Baptista is Gothic. On Sunday there is a market in the village.",
+      "donde": "Church of Sant Joan Baptista, in Muro.",
+      "antes": "The market is in the morning. If it falls on a public holiday, check with the town hall."
+    },
+    "dos-semanas-de-sant-joan": {
+      "titulo": "Two weeks of Sant Joan",
+      "dato": "At the end of June, Muro celebrates its patron, Sant Joan, for two weeks.",
+      "historia": "In the first half of August there is another festival, at ses Casetes des Capellans, with music and shared suppers.",
+      "donde": "Centre of Muro.",
+      "antes": "Check the programme with the town hall."
+    }
+  }
+}

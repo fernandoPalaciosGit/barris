@@ -1,0 +1,32 @@
+{
+  "huella": "b823321395ef",
+  "lema": "La fe a la primera síl·laba",
+  "parrafos": [
+    "L’escut de Felanitx mostra un calze i una hòstia. S’ha de llegir en veu alta: la figura és la fe, i amb «fe» comença el nom del poble. És un joc, no una etimologia.",
+    "Primer fou l’emblema de la parròquia; les barres s’afegiren per a l’ajuntament. A la portalada de l’església n’hi ha un de tallat el 1604."
+  ],
+  "figuras": "El calze i l’hòstia, sobre les quatre barres",
+  "visitas": {
+    "la-montana-que-se-subio-por-la-peste": {
+      "titulo": "La muntanya que es pujà per la pesta",
+      "dato": "El 1348, l’any de la pesta, el rei donà permís a Felanitx per aixecar una capella dalt d’aquest puig. Segurament fou per demanar protecció.",
+      "historia": "Els darrers monjos se n’anaren el 1992. A dins hi ha un retaule de pedra del segle XV amb la Passió de Crist. Des de dalt es veu gairebé tot: la Tramuntana, la badia d’Alcúdia, Cabrera i, els dies clars, Menorca. Fins i tot l’altura es discuteix: unes fonts diuen 509 metres i d’altres 495.",
+      "donde": "Santuari de Sant Salvador, al sud-est de Felanitx.",
+      "antes": "La carretera té molts de revolts i a dalt sol fer vent."
+    },
+    "el-ultimo-castillo-en-caer": {
+      "titulo": "El darrer castell a caure",
+      "dato": "Santueri fou la darrera fortalesa musulmana de Mallorca que es reté a Jaume I.",
+      "historia": "El castell ocupa un cim de 402 metres i encara conserva merlets i una torre rodona. Aguantà mesos de setge durant les Germanies, i es creu que el 1459 hi tingueren pres el príncep Carles. L’Estat el va vendre el 1811. També el puig és una raresa: roca vella i dura muntada damunt una altra de més jove i tova.",
+      "donde": "Castell de Santueri, al sud de Sant Salvador.",
+      "antes": "Confirma abans si està obert."
+    },
+    "seis-caballos-y-una-dama": {
+      "titulo": "Sis cavalls i una dama",
+      "dato": "Set infants ballen per Felanitx al so dels xeremiers: sis duen un cavall de cartó a la cintura i el setè fa de dama.",
+      "historia": "Els Cavallets els començaren els frares agustins al segle XVII i l’ajuntament els manté des del 1881. Tenen nou balls diferents i també ballen dins l’església. Surten per Santa Margalida, el 19 i el 20 de juliol, i per Sant Agustí, el 27 i el 28 d’agost.",
+      "donde": "Carrers del centre i esglésies de Felanitx.",
+      "antes": "Confirma les hores al programa de festes de l’ajuntament."
+    }
+  }
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "una-losa-de-cemento-para-un-poeta",
+    "titulo": "Una losa de cemento para un poeta",
+    "dato": "Robert Graves, el autor de «Yo, Claudio», está enterrado en Deià bajo un ciprés. Su tumba es una losa de cemento con una inscripción muy simple.",
+    "historia": "A veces le dejan coronas de amapolas de su antiguo regimiento. Cerca están su mujer, Beryl, y su amigo Gelat. Se sube por un camino de piedra con las estaciones del viacrucis. Antes de que hubiera cementerio aquí, los de Deià tenían que llevar a sus muertos a Valldemossa.",
+    "temas": [
+      "Raíces y linajes",
+      "Leyendas y lugares con nombre"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Cementerio de Deià, junto a la iglesia de Sant Joan Baptista, en lo más alto.",
+    "lugar": [
+      39.7491,
+      2.6463
+    ],
+    "antes": "Es un cementerio en uso. La subida es empinada y con adoquines.",
+    "fuentes": [
+      [
+        "Tras los pasos de Robert Graves, Fundació Robert Graves",
+        "https://fundaciorobertgraves.org/en/robert-deia"
+      ],
+      [
+        "Cementerio de Deià, Illes Balears",
+        "https://www.illesbalears.travel/en/mallorca/cemetery-deia"
+      ],
+      [
+        "Església de Sant Joan, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares-de-interes/esglesia-de-sant-joan"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "a-la-cala-entre-ribazos",
+    "titulo": "A la cala, entre ribazos",
+    "dato": "El camino viejo a Cala Deià baja entre bancales y olivos centenarios, con el torrente al lado. Son dos kilómetros.",
+    "historia": "Los ribassos son esas terrazas empinadas que le dan nombre. Se pasa por un lavadero y por la fuente del molino, y abajo hay casetas y varaderos de pescadores. La carretera es posterior: la pagó Robert Graves con lo que ganó con «Yo, Claudio», y luego evitaba usarla.",
+    "temas": [
+      "Naturaleza escondida",
+      "Oficios y piedra"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Camí des Ribassos. Sale del refugio de Can Boi, en la parte baja de Deià.",
+    "lugar": [
+      39.7464,
+      2.6456
+    ],
+    "antes": "La ida es fácil, pero hay que volver a subir.",
+    "fuentes": [
+      [
+        "Camí des Ribassos, Govern de les Illes Balears",
+        "https://www.caib.es/sites/espaisnaturalsprotegits/ca/10_12_cami_dels_ribassos"
+      ],
+      [
+        "De Deià a la cala, Illes Balears",
+        "https://illesbalears.travel/en/mallorca/route-from-deia-to-the-deia-cove"
+      ],
+      [
+        "Tras los pasos de Robert Graves, Fundació Robert Graves",
+        "https://fundaciorobertgraves.org/en/robert-deia"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "y-cuanto-por-el-agujero",
+    "titulo": "¿Y cuánto por el agujero?",
+    "dato": "Sa Foradada es una península con un ojo de unos 18 metros. Cuentan que el archiduque Lluís Salvador bromeó al comprar la finca: había pagado tanto que no le quedaba nada para pagar el agujero.",
+    "historia": "La finca es Son Marroig, con una torre del siglo XVI. El archiduque puso en el jardín un templete de mármol blanco de Seravezza y mandó abrir un camino hasta el mar para llegar a su barco, el Nixe. Siglos antes, en 1582, medio centenar de cristianos venció aquí a unos 150 corsarios.",
+    "temas": [
+      "Leyendas y lugares con nombre",
+      "Naturaleza escondida"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Mirador de Son Marroig, en la carretera Ma-10 entre Valldemossa y Deià.",
+    "lugar": [
+      39.7512,
+      2.629
+    ],
+    "antes": "La casa se visita aparte. El camino hasta sa Foradada cruza una finca privada: pregunta antes de bajar.",
+    "fuentes": [
+      [
+        "Mirador de Son Marroig, Illes Balears",
+        "https://www.illesbalears.travel/en/mallorca/viewpoint-son-marroig"
+      ],
+      [
+        "Son Marroig, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/EC-GEC-0040549"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  }
+]

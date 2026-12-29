@@ -1,0 +1,33 @@
+{
+  "huella": "83fc275c6501",
+  "lema": "Die Salinen des Südens",
+  "parrafos": [
+    "Der Name verbirgt nichts: Hier gewinnt man Salz.",
+    "Das Dorf ist jung. 1840 lebten hier etwa 290 Menschen, fast alle „roters“, Bauern, die gegen einen Anteil fremdes Land urbar machten. Um 1900 wurde ein großes Landgut parzelliert, und es kamen mehr.",
+    "Es trennte sich 1925 von Santanyí."
+  ],
+  "figuras": "Ein Salzhaufen inmitten der Salinen, unter blauem Himmel",
+  "visitas": {
+    "sal-desde-los-punicos": {
+      "titulo": "Salz seit den Puniern",
+      "dato": "Man glaubt, dass in den Salinen der Colònia de Sant Jordi schon im 4. Jahrhundert v. Chr. Salz gewonnen wurde. Sie sind noch in Betrieb.",
+      "historia": "Es sind flache Becken, durch Dämme getrennt. Von hier kommt der Name des Dorfes. Ende April gibt es einen Salzmarkt.",
+      "donde": "Salines de sa Vall, bei der Colònia de Sant Jordi.",
+      "antes": "Die Salinen sind ein Gut in Betrieb: Man schaut vom Weg aus."
+    },
+    "la-torre-joana": {
+      "titulo": "Der Turm Joana",
+      "dato": "Der größte Talayot von els Antigors, ein prähistorischer Turm, hat den Namen einer Person: sa Talaia Joana. Man sieht noch den Eingang, den Gang und einen Teil der Säule im Inneren.",
+      "historia": "Die Siedlung hat eine Mauer, drei Türme und ein Heiligtum. Colominas grub sie in den zwanziger Jahren aus.",
+      "donde": "Els Antigors, einen Kilometer von ses Salines.",
+      "antes": "Es ist offenes Feld ohne Schatten."
+    },
+    "jueves-en-ses-salines": {
+      "titulo": "Donnerstag in ses Salines",
+      "dato": "Donnerstags gibt es vor dem Rathaus einen kleinen Markt mit Gemüse, Eingemachtem, Blumen und Kleidung.",
+      "historia": "Die Kirche, Sant Bartomeu geweiht, hat eine Fassade aus hellem Stein von Santanyí.",
+      "donde": "Plaça Major in ses Salines.",
+      "antes": "Der Markt ist vormittags. Fällt er auf einen Feiertag, frag im Rathaus nach."
+    }
+  }
+}

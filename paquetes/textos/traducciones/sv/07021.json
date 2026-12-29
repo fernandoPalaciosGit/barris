@@ -1,0 +1,30 @@
+{
+  "huella": "2a66d292efa8",
+  "lema": "Vid Galatzós fot",
+  "parrafos": [
+    "Estellencs vapen är nästan utsikten från byn: ett berg, Galatzó, och ett grönt träd på silver.",
+    "Gaspar Valero tror att man dessutom kan läsa trädet. En ”estella” är en vedflisa, och med det ordet börjar namnet."
+  ],
+  "figuras": "Galatzó och ett grönt träd på silver",
+  "visitas": {
+    "un-campanario-contra-piratas": {
+      "titulo": "Ett klocktorn mot pirater",
+      "dato": "Klocktornet i Estellencs byggdes inte för klockorna. Det var ett försvarstorn mot pirater, och kyrkan tog över det.",
+      "historia": "Kyrkan Sant Joan Baptista är från slutet av 1600-talet och byggdes om i början av 1900-talet. De äldsta husen trängs runt den. Det är inte det enda tornet: nära Plaça des Triquet står d’en Telm Alemany, från 1500-talet.",
+      "donde": "Plaça de la Constitució, i centrala Estellencs."
+    },
+    "dos-torrentes-y-un-puerto-diminuto": {
+      "titulo": "Två bäckar och en pytteliten hamn",
+      "dato": "Hamnen i Estellencs är en vrå bland klipporna där två bäckar möts precis före havet.",
+      "historia": "De heter s’Aigua och d’en Miquelet. Man går ner längs Camí de la Mar och kan gå tillbaka längs Camí des Port, som passerar kyrkogården. Det är ingen sandstrand utan en stenig vik, med slip för båtarna och mycket klart vatten.",
+      "donde": "Cala d’Estellencs, till fots från byn.",
+      "antes": "Tillbakavägen är brant och uppför. Gå inte nära vattnet när sjön är grov."
+    },
+    "una-ladera-regada-a-mano": {
+      "titulo": "En sluttning vattnad för hand",
+      "dato": "Berget vid Estellencs är byggt i trappsteg: kallmurar som går ner till kusten, med rännor som fördelar vattnet.",
+      "historia": "Kanalsystemet är ett arabiskt arv. På terrasserna fanns olivträd, vinstockar, tomater, mandelträd och aprikosträd. Vid infarten från Banyalbufar finns tvättplatserna kvar; samma källa som fyllde dem drev två mjölkvarnar.",
+      "donde": "Tvättplatserna vid infarten till Estellencs, från Banyalbufar."
+    }
+  }
+}

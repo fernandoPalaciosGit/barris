@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="4 2 232 284">
+ <defs>
+  <linearGradient id="marco" x1="0" x2="1" y1="0" y2="1">
+   <stop stop-color="#ffe9a3"/>
+   <stop offset=".35" stop-color="#dca02c"/>
+   <stop offset=".6" stop-color="#f6cf62"/>
+   <stop offset="1" stop-color="#a86a12"/>
+  </linearGradient>
+  <linearGradient id="brillo" x1="0" x2="0" y1="0" y2="1">
+   <stop stop-color="#fff" stop-opacity=".34"/>
+   <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient>
+ </defs>
+ <defs>
+  <linearGradient id="azurF" x1="60" x2="180" y1="10" y2="280" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#3a86cf"/>
+   <stop offset="1" stop-color="#174b8c"/>
+  </linearGradient>
+  <linearGradient id="plata" x1="0" x2=".35" y1="0" y2="1">
+   <stop stop-color="#fff"/>
+   <stop offset="1" stop-color="#d3dbe0"/>
+  </linearGradient>
+  <clipPath id="c">
+   <path d="M16 20q52 10 104-6 52 16 104 6v130c0 64-46 96-104 124-58-28-104-60-104-124Z"/>
+  </clipPath>
+  <pattern id="damasco" width="30" height="30" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+   <path fill="none" stroke="#fff" d="M15 6q3 6 9 9-6 3-9 9-3-6-9-9 6-3 9-9Z" opacity=".16"/>
+  </pattern>
+ </defs>
+ <g clip-path="url(#c)">
+  <path fill="url(#azurF)" d="M0 0h240v280H0z"/>
+  <path fill="url(#damasco)" d="M0 0h240v280H0z"/>
+  <g stroke-linejoin="round">
+   <path fill="url(#plata)" stroke="#46555f" stroke-width="3" d="M84 196q36-12 72 0l-6 28q-30 10-60 0Z" transform="matrix(.8 0 0 .8 24 28)"/>
+   <path fill="url(#plata)" stroke="#46555f" stroke-width="3.4" d="m104 214-76.4-67.6q-19.6-23 7.1-28.3-12-28.5 16.2-25.4-2.8-31.1 24-19.1 6.9-30.5 29.4-10.3 15.7-26.7 31.4 0 22.5-20.2 29.4 10.3 26.8-12 24 19.1 28.2-3.1 16.2 25.4 26.7 5.3 7.1 28.3L136 214q-16 8-32 0Z" transform="matrix(.8 0 0 .8 24 28)"/>
+   <path fill="none" stroke="#fff" stroke-linecap="round" stroke-width="4" d="m107.2 184.8-59.76-51.6m62.96 51.6-53.44-73.44m56.64 73.44L73.44 93.2m43.36 91.6L95.2 81.2M120 184.8V77.04m3.2 107.76 21.6-103.6m-18.4 103.6 40.16-91.6m-36.96 91.6 53.44-73.44M132.8 184.8l59.76-51.6"/>
+   <path fill="none" stroke="#5f717c" stroke-linecap="round" stroke-width="2.4" d="m110.48 192.8-58.72-70.32m61.44 70.32-48.48-90.64m51.2 90.64-32-105.92m34.72 105.92-11.2-114.16m13.92 114.16 11.2-114.16m-8.48 114.16 32-105.92M126.8 192.8l48.48-90.64m-45.76 90.64 58.72-70.32"/>
+   <path fill="none" stroke="#9fb0b8" stroke-linecap="round" stroke-width="1.6" d="M65.6 141.6q54.4-40 108.8 0m-97.6 17.6q43.2-32 86.4 0" opacity=".7"/>
+  </g>
+ </g>
+ <path fill="none" stroke="#000" stroke-width="8" d="M22 28q48 8 98-6 50 14 98 6v124c0 56-42 86-98 113-56-27-98-57-98-113Z" opacity=".14"/>
+ <path fill="url(#brillo)" d="M16 20q52 10 104-6 52 16 104 6v76c-64 20-144 20-208 0Z"/>
+ <path fill="none" stroke="#2a1a05" stroke-linejoin="round" stroke-width="17" d="M16 20q52 10 104-6 52 16 104 6v130c0 64-46 96-104 124-58-28-104-60-104-124Z"/>
+ <path fill="none" stroke="url(#marco)" stroke-linejoin="round" stroke-width="12.5" d="M16 20q52 10 104-6 52 16 104 6v130c0 64-46 96-104 124-58-28-104-60-104-124Z"/>
+ <path fill="none" stroke="#fff3c4" stroke-linejoin="round" stroke-width="2" d="M16 20q52 10 104-6 52 16 104 6v130c0 64-46 96-104 124-58-28-104-60-104-124Z" opacity=".85"/>
+</svg>

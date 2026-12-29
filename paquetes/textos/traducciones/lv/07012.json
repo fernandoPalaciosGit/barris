@@ -1,0 +1,39 @@
+{
+  "huella": "907dcb13f9a0",
+  "lema": "Līdzenums, nevis zvans",
+  "parrafos": [
+    "Zelta zvans ģerbonī ir pirmais, ko vārdā sadzird. Galmés de Fuentes domā, ka tur nav nekāda zvana, bet gan „campaña” senajā nozīmē – līdzenums.",
+    "Pirmais ciems bija līdzenumā, ap Sant Miquel baznīcu. 14. gadsimta beigās to nopostīja plūdi, un ļaudis pārcēlās uz pakalnu. Baznīca joprojām ir lejā."
+  ],
+  "figuras": "Zelta zvans uz sarkana",
+  "visitas": {
+    "el-bosque-que-se-pone-a-manar": {
+      "titulo": "Mežs, kas sāk tecēt",
+      "dato": "Gandrīz visu gadu tas ir kluss akmeņozolu mežs. Kad ilgi un stipri līst, ūdens izlaužas no zemes, un dažās minūtēs starp kokiem tek upe.",
+      "historia": "Lietus, kas nolīst Puig Tomir pusē, piepilda pazemes ūdenskrātuvi, kurai nav citas izejas, un te tā plūst pāri. Parasti tas notiek divas vai trīs reizes gadā. Parasti ir līdz 3 kubikmetriem sekundē, bet retos gadījumos bijis ap 100. Ūdens beigās nonāk s’Albufera. Arī sausā laikā ir vērts atnākt: te ir talajots, ogļdeģu apļi un zemeņkoki.",
+      "donde": "Publiskā muiža Gabellí Petit, pie Sant Miquel kapelas. Aplis ir viegls un ilgst apmēram stundu.",
+      "antes": "Lai redzētu avotus tekam, jāiet tūlīt pēc stiprām lietavām. Apauj ūdensizturīgus apavus, suni ved pavadā un klausi darbiniekus."
+    },
+    "la-iglesia-que-se-quedo-sin-pueblo": {
+      "titulo": "Baznīca, kas palika bez ciema",
+      "dato": "Sant Miquel bija Campanet draudzes baznīca līdz 1425. gadam, kad draudze pārcēlās uz jauno ciemu pakalnā. Baznīca palika ielejā viena.",
+      "historia": "Draudze minēta jau 1248. gada bullā. Ēka ir vienkārša lauku gotika, un uzraksts uz altārtelpas arkas vēsta, ka darbi pabeigti 1480. gada 23. jūlijā. Blakus joprojām ir vecā kapsēta. Iekšā ir altārglezna ar svēto Miķeli.",
+      "donde": "Oratori de Sant Miquel, ielejā, netālu no alām.",
+      "antes": "No ārpuses to var redzēt vienmēr. Ja gribi tikt iekšā, jautā ciemā."
+    },
+    "buscaban-agua-y-encontraron-una-cueva": {
+      "titulo": "Meklēja ūdeni un atrada alu",
+      "dato": "1945. gada jūnijā So na Pacs muižā meklēja ūdeni. Bartomeu Palou, saukts „Xineta”, paplašināja caurumu, un aiz tā bija alas.",
+      "historia": "Apmeklētājiem tās atvēra 1948. gada 10. novembrī. Ēkas, terases, dārzus un maršrutu izplānoja arhitekts Josep Ferragut. Alas ir ap 190 metru augstā pakalnā, netālu no kapelas.",
+      "donde": "Coves de Campanet, pie Sant Miquel ielejas.",
+      "antes": "Ieeja ir par maksu, un ir kāpnes. Noskaidro, vai alas ir atvērtas."
+    },
+    "martes-en-la-placa-major": {
+      "titulo": "Otrdiena laukumā Plaça Major",
+      "dato": "Neliels tirgus, tāds, ko iekārto pašiem ciema ļaudīm, baznīcas priekšā.",
+      "historia": "Tirgu iekārto agri un ap pusdienlaiku novāc. Baznīca, kas paceļas virs laukuma, ir jaunā draudzes baznīca, pārbūvēta 18. gadsimtā. Vecā joprojām ir ielejā.",
+      "donde": "Plaça Major, Campanet.",
+      "antes": "Tirgus ir no rīta. Ja diena iekrīt svētkos, noskaidro pašvaldībā."
+    }
+  }
+}

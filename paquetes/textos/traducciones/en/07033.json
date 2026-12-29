@@ -1,0 +1,40 @@
+{
+  "huella": "59df629e42b8",
+  "lema": "A name with three origins",
+  "parrafos": [
+    "The coat of arms is a hand holding a heart: “mà” and “cor”. The Alcover and Moll dictionary calls that explanation “fantastic and absurd”.",
+    "Those who have looked into it seriously do not agree either. Coromines thinks of a community of monks; Galmés de Fuentes, of a building on a hill, in Arabic; Miquel Barceló, of a Berber clan, the Mankur.",
+    "Jaume II created the town in 1300, and it has been a city since 1912."
+  ],
+  "figuras": "A hand holding a heart",
+  "visitas": {
+    "la-torre-del-rey-y-las-perlas": {
+      "titulo": "The king’s tower and the pearls",
+      "dato": "Of the palace that the kings of Mallorca had in Manacor, only a tower remains. It ended up inside a pearl factory.",
+      "historia": "The palace was from the start of the 14th century and was a place to rest on the road. In 1480 it passed into private hands. Imitation pearls arrived around 1900, and in 1931 the factory employed about a thousand people, almost all of them women.",
+      "donde": "Torre del Palau, in the Plaça del Rector Rubí.",
+      "antes": "You see it from outside."
+    },
+    "una-basilica-en-medio-del-campo": {
+      "titulo": "A basilica in the middle of the fields",
+      "dato": "Son Peretó was a Christian basilica before the Muslims arrived. It dates from between the 5th and 7th centuries.",
+      "historia": "It had mosaics on the floor. They are in the Manacor history museum, inside the Torre dels Enagistes, a fortified house from the 14th century.",
+      "donde": "Basílica de Son Peretó, kilometre 7.5 of the road from Manacor to Sant Llorenç.",
+      "antes": "Check with the museum whether the site is open."
+    },
+    "cuatro-mil-anos-en-la-misma-finca": {
+      "titulo": "Four thousand years on the same estate",
+      "dato": "At s’Hospitalet Vell there are houses shaped like boats, a square tower and a wall of enormous stones. Each is from a different time.",
+      "historia": "The houses, up to 16 metres long, are from the Bronze Age. The talaiot, the stone tower, came later and still has some of its roof slabs. The enclosure has a wall of about 22 metres. It stayed in use until the Romans came.",
+      "donde": "S’Hospitalet Vell, beside the Cales de Mallorca road.",
+      "antes": "Close the gate when you leave, because there are animals. The ground is uneven."
+    },
+    "los-demonios-salen-a-la-calle": {
+      "titulo": "The devils take to the streets",
+      "dato": "On 16 January, early in the afternoon, the dimonis of Sant Antoni come out to dance through Manacor while the bells ring.",
+      "historia": "At night the bonfires are lit and compline is sung in the church. On the 17th the animals are blessed in the Beneïdes, and the last dance is danced. There are celebrations in Porto Cristo and Son Macià too.",
+      "donde": "Centre of Manacor, in front of the town hall and the church.",
+      "antes": "Expect fire and big crowds. Check the programme with the Ajuntament de Manacor."
+    }
+  }
+}

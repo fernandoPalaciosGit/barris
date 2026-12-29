@@ -1,0 +1,40 @@
+{
+  "huella": "e29179217deb",
+  "lema": "Den sista byn som ser solen",
+  "parrafos": [
+    "I Andratx vapen finns en sol med ansikte på blå botten. Den har sexton strålar: åtta raka och åtta vågiga.",
+    "Den vackraste förklaringen finns på kartan. Andratx ligger längst i väster, och varje kväll är det den sista byn på ön som ser solen. Kommunen har en annan: att solen kommer från biskoparna av Barcelona, som en gång var baroner här.",
+    "Var namnet kommer ifrån är en annan fråga, och den svarar vapnet inte på."
+  ],
+  "figuras": "En sol med ansikte och sexton strålar, på blått",
+  "visitas": {
+    "el-ayuntamiento-es-un-castillo": {
+      "titulo": "Rådhuset är en borg",
+      "dato": "Rådhuset i Andratx är ett befäst hus på en kulle där det har bott människor i ungefär 2 600 år.",
+      "historia": "Före den katalanska erövringen var det en muslimsk gård. Sedan gick det till familjen Pomar och senare till Guillem Desmàs, som gav det namnet Son Mas. Tornet byggdes till för försvaret. Den nygotiska stilen är mycket yngre, från en stor ombyggnad mellan 1800- och 1900-talen. Kommunen köpte huset på 1990-talet, och under arbetena och utgrävningarna kom det fram lämningar från talaiotkulturen.",
+      "donde": "Avinguda de la Cúria, 1, högst uppe i byn. Från terrassen ser man hela Andratx.",
+      "antes": "Det är en kommunal byggnad i bruk och stängd på helgen."
+    },
+    "la-iglesia-donde-se-refugiaban": {
+      "titulo": "Kyrkan där man tog skydd",
+      "dato": "Intill kyrkan Santa Maria byggdes ett torn av rädsla för pirater. Även kyrkan var en tillflykt.",
+      "historia": "Redan i en påvlig bulla från 1248 nämns en kyrka i Andratx. Försvarstornet restes senare, på 1400- eller 1500-talet beroende på källa. Kyrkan byggdes ut i slutet av 1700-talet, och därifrån kommer dess nuvarande utseende.",
+      "donde": "I den övre delen av centrum, ovanför torgen.",
+      "antes": "Vill du se kyrkan inifrån, kolla med församlingen när den är öppen."
+    },
+    "el-islote-de-la-tormenta-y-la-isla-que-se-salvo": {
+      "titulo": "Stormens holme och ön som räddades",
+      "dato": "Från stranden i Sant Elm ser man två öar med en historia: es Pantaleu, där Jaume I lade sina skepp i skydd, och sa Dragonera, som var nära att bebyggas.",
+      "historia": "I september 1229 sökte flottan skydd för en storm vid holmen, ungefär 300 meter från stranden. Därifrån letade man efter en plats att gå i land på. År 1977 ockuperade en grupp ungdomar sa Dragonera för att stoppa ett bygge. De vann: Consell köpte ön 1987, och den är naturpark sedan 1995.",
+      "donde": "Strandpromenaden i Sant Elm, mot havet. Es Pantaleu får man inte gå i land på: den är reservat.",
+      "antes": "Utsikten finns året om. Båten till sa Dragonera brukar gå från mars till oktober."
+    },
+    "miercoles-en-la-vila": {
+      "titulo": "Onsdag i ”la Vila”",
+      "dato": "Byborna kallar Andratx ”la Vila”, och på onsdagar fylls torgen nedanför kyrkan av stånd.",
+      "historia": "Där finns frukt, grönsaker och fisk, men också kläder och saker till hemmet. Gå dit på morgonen. På lördagar är det en annan marknad i s’Arracó.",
+      "donde": "Torgen i centrum, nedanför kyrkan.",
+      "antes": "Marknaden hålls på förmiddagen. Infaller den på en helgdag, kolla med kommunen."
+    }
+  }
+}

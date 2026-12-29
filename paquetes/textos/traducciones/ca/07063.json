@@ -1,0 +1,45 @@
+{
+  "huella": "a50263341683",
+  "lema": "La vall d’un nom sense resoldre",
+  "parrafos": [
+    "Els puigs verds de l’escut tenen nom: na Fàtima i sa Bombarda. Entre tots dos queda la «vall» amb què comença Valldemossa.",
+    "La segona meitat és més difícil. La tradició diu que és Muça, el senyor musulmà del castell que després fou palau dels reis de Mallorca. Guillem Rosselló Bordoy no s’ho creu i la relaciona amb el districte islàmic de Bunyula-Musu."
+  ],
+  "figuras": "Una vall entre dos puigs, sobre les quatre barres",
+  "visitas": {
+    "antes-de-chopin-hubo-un-rey": {
+      "titulo": "Abans de Chopin hi hagué un rei",
+      "dato": "La Cartoixa fou primer un palau dels reis de Mallorca. El 1399, el rei Martí el donà als monjos.",
+      "historia": "Els cartoixans s’hi quedaren fins al 1835. Tres anys després, Chopin i George Sand passaren un hivern en una de les cel·les.",
+      "donde": "Cartoixa de Valldemossa.",
+      "antes": "Es paga entrada. Confirma l’horari."
+    },
+    "una-escuela-de-lenguas": {
+      "titulo": "Una escola de llengües",
+      "dato": "Ramon Llull demanà al rei que aixecàs Miramar per ensenyar idiomes. Servien per predicar als qui no eren cristians.",
+      "historia": "Segles després, el 1872, s’hi instal·là l’arxiduc Lluís Salvador. Avui és un museu amb un jardí que mira a la costa.",
+      "donde": "Miramar, a la carretera de Valldemossa a Deià.",
+      "antes": "Es paga entrada. Confirma l’horari."
+    },
+    "la-santa-del-pueblo": {
+      "titulo": "La santa del poble",
+      "dato": "Santa Catalina Tomàs nasqué a Valldemossa al segle XVI. Diuen que parlava amb el dimoni.",
+      "historia": "La casa on es creu que nasqué és un oratori des del 1792. A finals de juliol, el poble li fa la festa de la Beata, amb processó, música i ball.",
+      "donde": "Casa natal de Santa Catalina Tomàs, prop de l’església.",
+      "antes": "És un oratori petit: entra-hi en silenci."
+    },
+    "bajar-al-mar": {
+      "titulo": "Baixar a la mar",
+      "dato": "El Port de Valldemossa són unes poques cases i una cala de roca, a gairebé tres quilòmetres del poble.",
+      "historia": "És tranquil i serveix per veure Valldemossa des de l’altra banda: el poble és de muntanya, però arriba a la mar.",
+      "donde": "Port de Valldemossa."
+    },
+    "domingo-temprano": {
+      "titulo": "Diumenge prest",
+      "dato": "El diumenge hi ha mercat a Valldemossa, prop de la carretera: fruita, verdura, menjar de l’illa i artesania.",
+      "historia": "Arriba-hi prest i aparca una mica lluny. Els carrers són costeruts, amb cases de pedra i balcons amb flors.",
+      "donde": "Centre de Valldemossa, prop de la carretera.",
+      "antes": "El mercat és de matí. Si cau en festiu, confirma-ho amb l’ajuntament."
+    }
+  }
+}

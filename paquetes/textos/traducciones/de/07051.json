@@ -1,0 +1,40 @@
+{
+  "huella": "f20aea58477e",
+  "lema": "Sankt Laurentius im Distelfeld",
+  "parrafos": [
+    "Ein „cardassar“ ist ein Ort voller Disteln. Die Legende sagt, in einem davon, wo heute die Kirche steht, habe ein Hirte die Mare de Déu Trobada gefunden, die gefundene Madonna. Antoni Maria Alcover nahm sie in seine Märchen auf.",
+    "Die Pfarrei hieß zuerst Santa Maria de Bellver, 1248. Sant Llorenç kam ein Jahrhundert später, und die Disteln sind 1519 schriftlich belegt.",
+    "Das Wappen vereint alles: den Rost des Martyriums, die Palme und eine blühende Distel. Es ist keine Feder, auch wenn es so aussieht."
+  ],
+  "figuras": "Der Rost des heiligen Laurentius, die Palme und eine Distel, auf den vier Balken",
+  "visitas": {
+    "un-castillo-con-foso-entre-dunas": {
+      "titulo": "Eine Burg mit Graben zwischen Dünen",
+      "dato": "Die Burg auf der Punta de n’Amer ist ein eckiger Turm mit einem in den Fels gehauenen Graben und einer Zugbrücke. Drei Wächter hielten hier nach Korsaren Ausschau.",
+      "historia": "Sie wurde zwischen 1693 und 1696 gebaut, nachdem bei einem Überfall einige Fischer verschleppt worden waren. Der Stein kam aus einem Steinbruch auf derselben Landzunge. Der Weg führt durch Dünen, Kiefern, Rosmarin und Wacholder. Seit 1991 ist es ein Schutzgebiet.",
+      "donde": "Punta de n’Amer, zu Fuß von sa Coma.",
+      "antes": "Es sind hin und zurück etwa sechs Kilometer, fast ohne Steigung. Nimm Wasser mit."
+    },
+    "un-poblado-junto-a-la-playa": {
+      "titulo": "Eine Siedlung neben dem Strand",
+      "dato": "In s’Illot, nahe am Meer, liegt eine fast dreitausend Jahre alte Siedlung mit ihrer Mauer aus riesigen Steinen.",
+      "historia": "Ein Priester machte sie 1955 bekannt, und zehn Jahre später kam ein Team der deutschen Universität Marburg, um hier zu graben. Manche glauben, dass sie das erste Fischerdorf Mallorcas gewesen sein könnte.",
+      "donde": "Talayotische Siedlung s’Illot.",
+      "antes": "Der Eintritt kostet wenig. Prüfe die Öffnungszeiten."
+    },
+    "el-pueblo-de-los-cardos": {
+      "titulo": "Das Dorf der Disteln",
+      "dato": "Cardassar kommt von „card“, Distel. Vorher hieß das Dorf Sant Llorenç de Bellver.",
+      "historia": "Die Kirche war Santa Maria de Bellver geweiht, und es gab sie schon 1236. Der heutige Name ist 1519 belegt. Das Dorf gehörte zu Manacor, versuchte zweimal, sich zu trennen, und schaffte es 1892.",
+      "donde": "Kirche Sant Llorenç.",
+      "antes": "Außerhalb der Messe kann sie geschlossen sein."
+    },
+    "jueves-en-la-calle-mayor": {
+      "titulo": "Donnerstag im Carrer Major",
+      "dato": "Donnerstags füllt der Markt den Carrer Major und den Kirchplatz: Käse, Sobrassada, Honig, Pflanzen und Kleidung.",
+      "historia": "Such unterwegs den Pou Vell, den alten Brunnen, der dem Dorf Wasser gab.",
+      "donde": "Carrer Major und Kirchplatz.",
+      "antes": "Der Markt ist vormittags. Fällt er auf einen Feiertag, frag im Rathaus nach."
+    }
+  }
+}

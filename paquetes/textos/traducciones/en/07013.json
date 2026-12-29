@@ -1,0 +1,47 @@
+{
+  "huella": "35a143365c1d",
+  "lema": "A town born at a crossroads",
+  "parrafos": [
+    "Jaume II founded Campos in 1300, where the roads from Palma, Santanyí, Porreres, Felanitx and the coast met.",
+    "Five towers were built for defence in the 16th century. They speak of a nearby sea that was frightening then.",
+    "Its coat of arms is a standing bear, reddish brown, on silver with a lilac border. That is how the Consell de Mallorca approved it in 2001."
+  ],
+  "figuras": "A standing bear on silver, with a lilac border",
+  "visitas": {
+    "el-jardin-que-fue-cementerio": {
+      "titulo": "The garden that was a cemetery",
+      "dato": "Beside the oratory of Sant Blai there is a botanical garden with plants of the island. Until 1845 it was the main cemetery of Campos.",
+      "historia": "The oratory is the first church Campos had, and it is on record in 1248, just after the conquest. It was the parish church until the parish moved to the town. There is no agreement on when that was: one source says 1405 and another, the 14th century.",
+      "donde": "Oratori de Sant Blai, in the countryside, about three kilometres from the centre.",
+      "antes": "The inside may be closed."
+    },
+    "el-aceite-para-la-garganta": {
+      "titulo": "Oil for the throat",
+      "dato": "On 3 February, oil is blessed at Sant Blai. People rub it on their necks to keep sore throats away.",
+      "historia": "They go in procession from the Plaça Major, on foot or by bike, about three kilometres with xeremiers, the island’s bagpipers. It is called “Sant Blai sense fum”, without smoke. There is Mass at the oratory, and food is blessed too.",
+      "donde": "From the Plaça Major in Campos to the oratory of Sant Blai.",
+      "antes": "It is on the 3rd, although events may be moved. Check the programme with the town hall."
+    },
+    "versos-en-los-bunkeres": {
+      "titulo": "Verses on the bunkers",
+      "dato": "In the sand of es Trenc there are still machine-gun nests, built from 1939 on. In 2014 they were painted white and verses by Miquel Costa i Llobera were written on them.",
+      "historia": "It was the collective Boa Mistura, during the Campos ArtNit, and the poem is “Cala Gentil”. The nests also work as a ruler: erosion has been pushing the beach back for more than forty years.",
+      "donde": "Es Trenc beach. Go in through ses Covetes and walk along the sea.",
+      "antes": "Do not climb on the nests or walk on the dunes. Dogs are not allowed from March to October."
+    },
+    "sal-desde-los-fenicios": {
+      "titulo": "Salt since the Phoenicians",
+      "dato": "Behind the dunes there are lagoons where sea water evaporates by itself and leaves its salt. It has been used since the 4th century BC.",
+      "historia": "Flamingos, avocets and plovers come to the Salobrar, above all when birds are on the move in spring and autumn. It is the second largest wetland on the island. Salt is still harvested, and that work helps to preserve the place.",
+      "donde": "Salobrar de Campos, beside the road to the Colònia de Sant Jordi.",
+      "antes": "The salt pans are a working private property: you go in on a guided visit. Bring binoculars."
+    },
+    "un-ayuntamiento-que-fue-escribania": {
+      "titulo": "A town hall that was a scribe’s office",
+      "dato": "The casa de la vila in Campos was built in 1549 as the escrivania, the notary’s office.",
+      "historia": "Jaume II founded Campos in 1300 at a crossroads. It keeps five defence towers from the 16th century. The church of Sant Julià goes back to that time too, but the one you see was rebuilt between 1858 and 1873. On Thursdays and Saturdays there is a market in these streets.",
+      "donde": "Plaça Major and streets in the centre of Campos.",
+      "antes": "The market is in the morning. If it falls on a public holiday, check with the town hall."
+    }
+  }
+}

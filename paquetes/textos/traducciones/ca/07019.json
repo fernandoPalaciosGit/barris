@@ -1,0 +1,54 @@
+{
+  "huella": "80a083cd53d4",
+  "lema": "El municipi de Lluc",
+  "parrafos": [
+    "Durant segles aquest lloc es digué Lluc, com el santuari. Així surt al mapa del cardenal Despuig, de 1785.",
+    "L’escut posa una creu de plata damunt les barres del rei. Recorda els ordes militars: aquestes muntanyes foren dels templers i, quan es dissolgué l’orde, el 1312, passaren als hospitalers.",
+    "Hi hagué una rivalitat callada entre dos escuts, el de la parròquia i el del santuari, que duu un escaire de fuster."
+  ],
+  "figuras": "Una creu de plata sobre les quatre barres",
+  "visitas": {
+    "la-parroquia-mas-sola": {
+      "titulo": "La parròquia més sola",
+      "dato": "Sant Pere d’Escorca fou de les primeres esglésies que s’aixecaren després de la conquesta. És petita, de pedra sense treballar, i no té poble al voltant.",
+      "historia": "El 1246 ja tenia rector, que atenia també Lluc i Almallutx. A mitjan segle XV la parròquia es traslladà a Lluc i aquesta quedà com està. Per això conserva gairebé tota la forma primitiva: un arc, dos trams i una teulada de dos aiguavessos.",
+      "donde": "Oratori de Sant Pere, a Escorca, devora la carretera Ma-10.",
+      "antes": "Si la vols veure per dins, demana-ho abans a Lluc."
+    },
+    "la-carretera-que-se-anuda": {
+      "titulo": "La carretera que fa un nus",
+      "dato": "Per salvar un desnivell, l’enginyer Antoni Parietti feu passar la carretera per davall ella mateixa. En diuen el Nus de sa Corbata.",
+      "historia": "El revolt gira 270 graus. Els murs s’aixecaren a mà i es mogueren uns 31.000 metres cúbics de roca. L’obra començà el 1928; unes fonts l’acaben el 1933 i d’altres parlen de sis anys de feina. El més estrany és el motiu: es feu perquè la gent pogués veure el lloc.",
+      "donde": "Carretera Ma-2141 de sa Calobra, poc després del Coll de Cal Reis.",
+      "antes": "Hi ha molts de revolts, ciclistes i autocars. Millor a primera hora."
+    },
+    "donde-el-canon-llega-al-mar": {
+      "titulo": "On el canyó arriba a la mar",
+      "dato": "El Torrent de Pareis baixa uns 3.300 metres entre parets de fins a 200. Des de sa Calobra se’n pot veure el final sense fer la travessa.",
+      "historia": "L’han obert l’aigua i una gran fractura de la roca. A dins hi viu el ferreret, un calàpet que només existeix a Mallorca. Un afluent, sa Fosca, és tan estret que gairebé no hi entra la llum. Un altre, el torrent de Lluc, l’empraven els pirates per pujar a saquejar les finques de l’interior.",
+      "donde": "Desembocadura del torrent, a peu des del port de sa Calobra.",
+      "antes": "Queda’t a la desembocadura: la travessa és difícil i perillosa. No t’acostis al llit si ha plogut o ha de ploure."
+    },
+    "buitres-sobre-el-agua": {
+      "titulo": "Voltors damunt l’aigua",
+      "dato": "L’embassament de Cúber és a uns 750 metres, envoltat dels cims més alts de l’illa. Amb sort hi passa per damunt un voltor negre, el rapinyaire més gros d’Europa.",
+      "historia": "Fa uns 250 centímetres d’ala a ala i pot viure quaranta anys. Aquí no cria, però hi ve de visita. L’embassament es feu entre 1970 i 1971 i dona aigua a Palma. Abans hi havia blat i ovelles. El nom, Cúber, és anterior als àrabs.",
+      "donde": "Finca pública de Cúber, cap al quilòmetre 34 de la carretera Ma-10.",
+      "antes": "A dalt fa més fred i més vent que al pla. Du prismàtics."
+    },
+    "la-virgen-que-volvia-a-las-rocas": {
+      "titulo": "La Mare de Déu que tornava a les roques",
+      "dato": "Un pastor i un monjo trobaren una Mare de Déu morena entre les pedres. La dugueren a l’església, però ella tornava al seu lloc, així que li feren la casa allà.",
+      "historia": "Això diu la llegenda de Lluc. La imatge fa 61 centímetres, és dels segles XIV o XV i sempre ha estat negra. Des del 1531 li canten els Blauets, el cor d’infants. Al darrere hi ha un camí empedrat amb els misteris del rosari i un jardí botànic amb unes 200 espècies de l’illa.",
+      "donde": "Santuari de Lluc. El camí dels misteris puja al Pujol en una mitja hora.",
+      "antes": "Si vols sentir els Blauets, confirma abans el dia i l’hora amb el santuari."
+    },
+    "columnas-bajo-el-pantano": {
+      "titulo": "Columnes davall el pantà",
+      "dato": "Quan baixa l’aigua del Gorg Blau treuen el cap les restes d’uns santuaris del segle VII abans de Crist. Un tenia una columna central de 3,7 metres.",
+      "historia": "És Almallutx. S’excavà a corre-cuita el 1969 i el 1970, abans que l’embassament l’inundàs. A Mallorca no es coneix cap altre conjunt amb columnes centrals tan grosses, i no se sap si només aguantaven el sostre. El pantà dona aigua a l’illa.",
+      "donde": "Es mira des de la carretera, a l’altra banda de l’embassament del Gorg Blau.",
+      "antes": "Du prismàtics. Les restes són en una finca privada i amb l’embassament ple no es veuen."
+    }
+  }
+}

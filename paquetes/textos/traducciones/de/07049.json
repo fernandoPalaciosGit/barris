@@ -1,0 +1,39 @@
+{
+  "huella": "268ecedca7c9",
+  "lema": "Sant Joan, das von Sineu",
+  "parrafos": [
+    "Es hieß Sant Joan de Sineu. 1298 wurde die Kapelle Consolació zur Pfarrei, und zwei Jahre später gründete Jaume II. die Stadt.",
+    "Das Lamm im Wappen ist das Johannes des Täufers. Es steht auf einem Buch, mit Krone und Fahne, auf blauem Grund."
+  ],
+  "figuras": "Das Lamm des heiligen Johannes auf dem Buch, mit Krone und Fahne",
+  "visitas": {
+    "el-sol-que-baila": {
+      "titulo": "Die tanzende Sonne",
+      "dato": "Am 24. Juni steigen die Leute von Sant Joan vor Tagesanbruch nach Consolació hinauf. Man sagt, an diesem Tag gehe die Sonne tanzend auf.",
+      "historia": "Während sie aufgeht, läuten die Glocken. Am Nachmittag kommt Sant Joan Pelós, eine behaarte Gestalt, die in Begleitung eines Raben tanzt.",
+      "donde": "Santuari de Consolació, auf einem Hügel neben dem Dorf.",
+      "antes": "Man muss früh aufstehen. Erfrage das Programm im Rathaus."
+    },
+    "pan-y-pescado": {
+      "titulo": "Brot und Fisch",
+      "dato": "Am vierten Sonntag der Fastenzeit steigt Sant Joan nach Consolació hinauf, um Brot und Fisch zu essen, in Erinnerung an das Wunder der Brote und Fische.",
+      "historia": "Sogar auf den Keksen sind fünf Brote und zwei Fische gezeichnet. Eine Zeitung datiert das Fest auf 1662, und ein Führer führt es bis ins 16. Jahrhundert zurück. Das Heiligtum hatte seine erste Kapelle im 13. Jahrhundert. Als 1541 die neue Pfarrkirche entstand, war es fast verlassen, und erst in den sechziger Jahren des 20. Jahrhunderts wurde es ganz restauriert. Achte auf die zwei Sonnenuhren von 1986.",
+      "donde": "Santuari de Consolació, auf einem Hügel neben dem Dorf.",
+      "antes": "Das Datum hängt von Ostern ab. Erfrage es im Rathaus."
+    },
+    "la-casa-del-trigo": {
+      "titulo": "Das Haus des Weizens",
+      "dato": "Els Calderers ist ein herrschaftliches Landhaus, das zeigt, wie man dort das Land bestellte: Werkzeuge, Maschinen und Tiere.",
+      "historia": "Es gibt Esel und schwarze Schweine. Weizen und Knoblauch sind das Typischste der Gegend.",
+      "donde": "Els Calderers, zwischen Sant Joan und Vilafranca.",
+      "antes": "Der Eintritt ist kostenpflichtig. Prüfe die Öffnungszeiten."
+    },
+    "jueves-junto-a-la-iglesia": {
+      "titulo": "Donnerstag neben der Kirche",
+      "dato": "Donnerstags stehen die Stände neben der Kirche: Obst, Gemüse und nicht viel mehr. Es ist ein Markt für die Leute aus dem Dorf.",
+      "historia": "Vor Sant Joan hieß dieser Ort Alahamar. Stadt ist er seit 1300.",
+      "donde": "Plaça de la Constitució in Sant Joan.",
+      "antes": "Der Markt ist vormittags. Fällt er auf einen Feiertag, frag im Rathaus nach."
+    }
+  }
+}

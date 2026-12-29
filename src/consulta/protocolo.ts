@@ -1,0 +1,45 @@
+import type { ANDARES, COMPANIAS, Idioma, TEMAS } from '@pobles/textos'
+
+/** Contrato entre la web y el Worker. La respuesta es un aviso JSON por línea. */
+export const HONDURAS = ['Una curiosidad', 'Con su historia', 'A fondo'] as const
+export const MAX_TEMAS = 2
+export const MAX_DIAS = 14
+
+export type Busqueda = {
+  pueblo: string
+  /** Primer y último día, en formato AAAA-MM-DD. */
+  desde: string
+  hasta: string
+  compania: (typeof COMPANIAS)[number]
+  andar: (typeof ANDARES)[number]
+  /** De uno a MAX_TEMAS, sin repetir. */
+  temas: (typeof TEMAS)[number][]
+  hondura: (typeof HONDURAS)[number]
+  /** En el que se escribe la respuesta. */
+  idioma: Idioma
+}
+
+/** Cómo es la salida, sin el pueblo ni el idioma. Ordena las visitas y completa la búsqueda. */
+export type Gustos = Omit<Busqueda, 'pueblo' | 'idioma'>
+
+/** Un hallazgo de la base, en la lengua pedida. El texto lleva las marcas que lee respuesta.ts. */
+export type Guardado = Pick<Busqueda, 'temas' | 'compania' | 'andar'> & {
+  id: number
+  texto: string
+  fuentes: { url: string; titulo: string }[]
+  /** De 1 a 12, si es de temporada. */
+  meses?: number[]
+  /** Si es un acto con días concretos. */
+  fechas?: { desde: string; hasta: string }
+}
+
+export type Aviso =
+  | { tipo: 'busca'; consulta: string }
+  | { tipo: 'texto'; texto: string }
+  | { tipo: 'cita'; url: string; titulo: string; fragmento: string }
+  | { tipo: 'fin' }
+  | { tipo: 'error'; motivo: MotivoCorte }
+
+/** Por qué una respuesta no llega al final. «cuenta»: la clave no vale o no queda saldo. */
+export type MotivoCorte = 'corte' | 'rechazo' | 'servicio' | 'cuenta'
+export type MotivoHttp = 'sin-configurar' | 'sin-base' | 'codigo' | 'limite' | 'tope' | 'peticion' | 'servicio'

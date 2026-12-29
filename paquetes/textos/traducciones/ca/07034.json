@@ -1,0 +1,32 @@
+{
+  "huella": "d3745a0640a8",
+  "lema": "Potser, la gent de Mankur",
+  "parrafos": [
+    "Mancor i Manacor s’assemblen per alguna cosa. L’historiador Miquel Barceló creu que els dos noms guarden el d’un mateix clan berber, els Mankur, que segurament s’instal·là a tots dos llocs.",
+    "Començà com una alqueria islàmica i depengué de Selva durant més de sis-cents anys. És municipi des del 1925."
+  ],
+  "figuras": "Branques de llorer i palmes d’or, i un pont d’arcs entre muntanyes",
+  "visitas": {
+    "la-santa-escondida-en-la-cueva": {
+      "titulo": "La santa amagada a la cova",
+      "dato": "La tradició diu que la imatge de Santa Llúcia aparegué en una cova del puig, on l’havien amagada els cristians en època musulmana.",
+      "historia": "Durant segles, aquesta capella fou l’església de Mancor, fins que es feu la del poble a finals del segle XVI. El 1394 hi vivien dues ermitanes, Pastora i Nadala, i el bisbe demanà ajuda per fer-los una cisterna.",
+      "donde": "Capella de Santa Llúcia. S’hi puja per un camí empedrat des del Carrer de sa Costa.",
+      "antes": "És una costa curta, però rosta."
+    },
+    "el-pueblo-que-se-movio": {
+      "titulo": "El poble que es mogué",
+      "dato": "El 24 de març de 1721, després de molta pluja, el coster de Biniarroi s’esfondrà i començà a sortir aigua de la terra.",
+      "historia": "Tornà a passar el 1815 i el 1857. Havia estat una alqueria islàmica i arribà a tenir vuit cases i 43 veïns. Se n’anaren partint, i el 1960 només hi quedava una dona. Ara s’hi estan arreglant algunes cases.",
+      "donde": "Biniarroi, pel camí que segueix des de Santa Llúcia.",
+      "antes": "Hi ha cases i camins privats: no surtis de la ruta senyalitzada."
+    },
+    "la-primera-luz-del-gorg-blau": {
+      "titulo": "La primera llum del Gorg Blau",
+      "dato": "Una guia dels anys setanta conta que Mancor fou el primer poble amb llum de la central hidroelèctrica del Gorg Blau.",
+      "historia": "Es vivia de l’oli i del bosc, i després de les sabates. Fins al 1925 no se separà de Selva. A la tardor dedica una fira a l’esclata-sang, un bolet ataronjat.",
+      "donde": "Centre de Mancor de la Vall, devora l’església.",
+      "antes": "La fira depèn de la temporada de bolets. Confirma la data amb l’ajuntament."
+    }
+  }
+}

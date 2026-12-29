@@ -1,0 +1,38 @@
+{
+  "huella": "4382f2a9167b",
+  "lema": "Guillem de Porreres vārds",
+  "parrafos": [
+    "Pēc iekarošanas Nunó Sanç šīs zemes atdeva Guillem de Porreres, un ciems pieņēma viņa vārdu. Galmés de Fuentes dod priekšroku saknei, kas senāka par Romu, tai pašai, ko viņš saskata vārdā Esporles: ganību zeme.",
+    "Ģerbonis ir zaļš koks ar diviem melniem putniem uz sudraba. Ļaudis tos sauc par „fasser” un „passers”, palma un zvirbuļi, kas skan gandrīz vienādi.",
+    "Vecākais saglabātais cilnis ir Casa de la Vila un ir no 1672. gada."
+  ],
+  "figuras": "Palma un divi melni putni uz sudraba",
+  "visitas": {
+    "una-escuela-en-la-cima": {
+      "titulo": "Skola virsotnē",
+      "dato": "Monti-sion mācīja latīņu valodu. Gramatiku apguva, lai pēc tam varētu iestāties universitātē.",
+      "historia": "Skola darbojās no 16. gadsimta sākuma līdz 19. gadsimtam. Ceļmalā ir seni krusti: tie iezīmē septiņus Dievmātes priekus un septiņas sāpes. Pirmajā svētdienā pēc Lieldienām ciems dodas augšup paēst kopā.",
+      "donde": "Santuari de Monti-sion, 245 metru augstumā, netālu no Porreres."
+    },
+    "una-catedral-para-un-pueblo": {
+      "titulo": "Katedrāle ciemam",
+      "dato": "Porreres baznīcu sauc par Maljorkas lauku katedrāli, jo tā ir tik liela.",
+      "historia": "To pārbūvēja 18. gadsimtā. Pretī ir prāvesta māja ar apaļu arku fasādi.",
+      "donde": "Mare de Déu de Consolació baznīca, Porreres.",
+      "antes": "Ārpus mises laika baznīca var būt slēgta."
+    },
+    "el-oratorio-de-la-memoria": {
+      "titulo": "Atmiņas kapela",
+      "dato": "Santa Creu kapela glabā divas atmiņas. Viduslaikos tai piedēvēja brīnumus. Pilsoņu karā te nošāva cilvēkus, un tagad te ir piemiņas vieta.",
+      "historia": "Tas ir īss un nopietns apmeklējums, ciema nomalē.",
+      "donde": "Oratori de la Santa Creu, Porreres nomalē."
+    },
+    "albaricoques-al-sol": {
+      "titulo": "Aprikozes saulē",
+      "dato": "Porreres bija aprikožu zeme. Tās pārdalīja uz pusēm un žāvēja saulē.",
+      "historia": "Jūnijā ir tām veltīts gadatirgus. Tirgus ir otrdienās: vīns, augļi un siers no ciema.",
+      "donde": "Porreres centrs.",
+      "antes": "Tirgus ir no rīta. Ja diena iekrīt svētkos, noskaidro pašvaldībā."
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "huella": "19b0abec737c",
+  "lema": "Die Anhöhe",
+  "parrafos": [
+    "Coromines erklärte den Namen mit dem lateinischen „montorium“, einer Kurzform von „promontorium“. Das beschreibt den Ort gut: Das Dorf sitzt oben auf einem Hügel.",
+    "Bevor Jaume I. kam, war Mallorca in Bezirke geteilt, und Montuïri war der Hauptort eines von ihnen.",
+    "Die erste Kirche, von 1248, entstand im Molinar, dem ältesten und höchsten Viertel. Im 14. Jahrhundert baute man im Zentrum eine neue."
+  ],
+  "figuras": "Eine rote Lilie auf einem Hügel",
+  "visitas": {
+    "la-dama-gana-al-demonio": {
+      "titulo": "Die Dame besiegt den Teufel",
+      "dato": "Im August tanzen die Cossiers durch Montuïri. In dem Tanz gibt es eine Dame und einen Teufel, und sie gewinnt.",
+      "historia": "Es ist zu Sant Bartomeu. Seit 1821 weiß man von ihnen, und sie sind die einzige Gruppe der Insel, die nie aufgehört hat zu tanzen.",
+      "donde": "Straßen im Zentrum von Montuïri.",
+      "antes": "Tage und Uhrzeiten stehen im Programm der Gemeinde."
+    },
+    "dos-mil-toneladas-en-una-torre": {
+      "titulo": "Zweitausend Tonnen in einem Turm",
+      "dato": "Der größte Talayot von Son Fornés, ein prähistorischer Turm, misst 17 Meter im Durchmesser. Es ist der größte, den man auf Mallorca kennt.",
+      "historia": "Man brauchte rund 2.000 Tonnen Stein. Innen stehen noch die vier Blöcke der Mittelsäule. In einen anderen Turm stieg man von oben ein und ging eine Wendeltreppe hinunter. Die Universitat Autònoma de Barcelona gräbt hier seit fünfzig Jahren.",
+      "donde": "Son Fornés, an der Straße nach Pina, am Rand von Montuïri. Das letzte Stück ist unbefestigt."
+    },
+    "el-barrio-de-los-molinos": {
+      "titulo": "Das Viertel der Mühlen",
+      "dato": "Es Molinar ist der höchste und älteste Teil von Montuïri. Die Türme der Windmühlen stehen noch, und von dort sieht man die Ebene.",
+      "historia": "Die erste Kirche des Dorfes stand schon 1248 in diesem Viertel.",
+      "donde": "Viertel es Molinar, in Montuïri.",
+      "antes": "Die Mühlen schaut man von außen an."
+    },
+    "lunes-en-la-plaza": {
+      "titulo": "Montag auf dem Platz",
+      "dato": "Montuïri ist eines der wenigen Dörfer mit Markt am Montag. Er steht auf der Plaça Major.",
+      "historia": "Daneben ist die Kirche Sant Bartomeu. Innen steht ein Altaraufsatz von Mateu Llopis aus dem 16. Jahrhundert.",
+      "donde": "Plaça Major in Montuïri.",
+      "antes": "Der Markt ist vormittags. Fällt er auf einen Feiertag, frag im Rathaus nach."
+    }
+  }
+}

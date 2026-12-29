@@ -1,0 +1,45 @@
+{
+  "huella": "56097654031a",
+  "lema": "Potser, santa Agnès",
+  "parrafos": [
+    "Coromines deixà el nom obert, amb una proposta provisional: «Sancta Agnes», santa Agnès. Seria un record dels cristians que vivien a l’illa abans de la conquesta.",
+    "Fou una alqueria islàmica, i Jaume II la feu vila el 1300. La mar dugué durant segles els corsaris, i el poble es tancà darrere una murada que s’acabà el 1571. En queda dreta una porta, la Porta Murada.",
+    "D’aquí partí molta gent cap a Algèria, Argentina i Cuba."
+  ],
+  "figuras": "L’anyell sobre el llibre dels set segells, i les quatre barres",
+  "visitas": {
+    "la-puerta-que-fue-carcel": {
+      "titulo": "La porta que fou presó",
+      "dato": "La Porta Murada és el que queda de la murada de Santanyí, acabada el 1571 contra els pirates. També fou presó, i la cel·la s’emprà fins al 1980.",
+      "historia": "La por durà molt: hi hagué perill de pirates fins al segle XIX. A prop hi ha la primera església, el Roser, gòtica, del segle XIV.",
+      "donde": "Porta Murada, a una passa de la Plaça Major de Santanyí."
+    },
+    "la-piedra-dorada": {
+      "titulo": "La pedra daurada",
+      "dato": "La pedra de Santanyí és a la catedral de Palma i al castell de Bellver. S’embarcava a Cala Figuera i arribava fins a Nàpols.",
+      "historia": "És un marès daurat, i dona a tot el poble el mateix color. Mira les façanes, les portes i els cantons.",
+      "donde": "Carrers del centre de Santanyí, al voltant de l’església de Sant Andreu."
+    },
+    "estanques-para-pajaros-de-paso": {
+      "titulo": "Estanys per a ocells de pas",
+      "dato": "Als dos estanys de Mondragó descansen les aus que viatgen entre Europa i Àfrica.",
+      "historia": "El parc té cales, dunes, savines i tanques amb ametlers i figueres. Entre les parets de pedra en sec hi ha barraques de carboners, forns de calç i amagatalls de contrabandistes. Hi ha cinc rutes curtes senyalitzades.",
+      "donde": "Parc Natural de Mondragó, des de ses Fonts de n’Alis.",
+      "antes": "No hi ha papereres: endú-te’n els fems. Els cans van fermats i no poden entrar a la platja."
+    },
+    "una-puerta-en-el-mar": {
+      "titulo": "Una porta dins la mar",
+      "dato": "Es Pontàs és un arc de roca que surt de l’aigua, entre Cala Santanyí i Cala Llombards.",
+      "historia": "Es veu bé des de la costa, després d’una passejada curta.",
+      "donde": "Mirador des Pontàs, prop de Cala Santanyí.",
+      "antes": "Mira’l des de dalt, sense acostar-te a la vora."
+    },
+    "dos-mananas-de-mercado": {
+      "titulo": "Dos matins de mercat",
+      "dato": "El dimecres i el dissabte, el mercat omple la plaça i els carrers dels voltants. Hi ha olives, formatge i sal del sud de l’illa.",
+      "historia": "Hi ve molta gent de fora. Si no t’agrada la gentada, arriba-hi prest.",
+      "donde": "Plaça Major de Santanyí.",
+      "antes": "El mercat és de matí. Si cau en festiu, confirma-ho amb l’ajuntament."
+    }
+  }
+}

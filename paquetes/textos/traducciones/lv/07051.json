@@ -1,0 +1,40 @@
+{
+  "huella": "f20aea58477e",
+  "lema": "Svētais Laurencijs dadžu laukā",
+  "parrafos": [
+    "„Cardassar” ir vieta, kur aug daudz dadžu. Leģenda vēsta, ka vienā tādā, kur tagad ir baznīca, gans atrada Dievmāti, Mare de Déu Trobada. To savās pasakās, rondalles, ierakstīja Antoni Maria Alcover.",
+    "Draudzi vispirms, 1248. gadā, sauca Santa Maria de Bellver. Svētais Laurencijs nāca gadsimtu vēlāk, un dadži rakstos parādās 1519. gadā.",
+    "Ģerbonī ir viss: moceklības restes, palmas zars un ziedošs dadzis. Tā nav spalva, kaut arī tā izskatās."
+  ],
+  "figuras": "Svētā Laurencija restes, palmas zars un dadzis, uz četrām svītrām",
+  "visitas": {
+    "un-castillo-con-foso-entre-dunas": {
+      "titulo": "Pils ar grāvi starp kāpām",
+      "dato": "Punta de n’Amer pils ir kantains tornis ar klintī izcirstu grāvi un paceļamo tiltu. No turienes trīs sargi uzmanīja, vai netuvojas korsāri.",
+      "historia": "To uzcēla no 1693. līdz 1696. gadam, pēc tam kad uzbrukumā aizveda vairākus zvejniekus. Akmeni ņēma no karjera tajā pašā ragā. Ceļš iet starp kāpām, priedēm, rozmarīnu un kadiķiem. Vieta ir aizsargāta kopš 1991. gada.",
+      "donde": "Punta de n’Amer, kājām no sa Coma.",
+      "antes": "Turp un atpakaļ ir ap sešiem kilometriem, gandrīz bez kāpumiem. Ņem līdzi ūdeni."
+    },
+    "un-poblado-junto-a-la-playa": {
+      "titulo": "Apmetne pie pludmales",
+      "dato": "S’Illot, netālu no jūras, ir gandrīz trīs tūkstošus gadu veca apmetne ar milzīgu akmeņu mūri.",
+      "historia": "Par to 1955. gadā pastāstīja kāds priesteris, un pēc desmit gadiem to izrakt atbrauca no Vācijas universitātes Mārburgā. Kāds uzskata, ka tas varētu būt bijis pirmais zvejnieku ciems Maljorkā.",
+      "donde": "Poblat talaiòtic de s’Illot.",
+      "antes": "Ieeja maksā nedaudz. Noskaidro darba laiku."
+    },
+    "el-pueblo-de-los-cardos": {
+      "titulo": "Dadžu ciems",
+      "dato": "Cardassar nāk no dadžiem. Agrāk ciemu sauca par Sant Llorenç de Bellver.",
+      "historia": "Baznīca bija veltīta Santa Maria de Bellver, un tā pastāvēja jau 1236. gadā. Tagadējais vārds rakstīts 1519. gadā. Ciems bija pakļauts Manacor, divreiz mēģināja atdalīties, un 1892. gadā tas izdevās.",
+      "donde": "Sant Llorenç baznīca.",
+      "antes": "Ārpus mises laika baznīca var būt slēgta."
+    },
+    "jueves-en-la-calle-mayor": {
+      "titulo": "Ceturtdiena ielā Carrer Major",
+      "dato": "Ceturtdien tirgus aizņem Carrer Major un baznīcas laukumu: siers, sobrassada, medus, augi un apģērbs.",
+      "historia": "Pa ceļam pameklē Pou Vell, aku, kas deva ciemam ūdeni.",
+      "donde": "Carrer Major un baznīcas laukums.",
+      "antes": "Tirgus ir no rīta. Ja diena iekrīt svētkos, noskaidro pašvaldībā."
+    }
+  }
+}

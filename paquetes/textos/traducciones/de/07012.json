@@ -1,0 +1,39 @@
+{
+  "huella": "907dcb13f9a0",
+  "lema": "Die Ebene, nicht die Glocke",
+  "parrafos": [
+    "Die goldene Glocke im Wappen ist das Erste, was man im Namen hört: „Campana“ heißt Glocke. Galmés de Fuentes glaubt, dass darunter keine Glocke steckt, sondern „campaña“, im alten Sinn von Ebene.",
+    "Das erste Dorf lag in der Ebene, rund um die Kirche Sant Miquel. Ende des 14. Jahrhunderts zerstörte es ein Hochwasser, und die Einwohner zogen auf den Hügel. Die Kirche steht noch unten."
+  ],
+  "figuras": "Eine goldene Glocke auf Rot",
+  "visitas": {
+    "el-bosque-que-se-pone-a-manar": {
+      "titulo": "Der Wald, der zu fließen beginnt",
+      "dato": "Fast das ganze Jahr ist es ein stiller Steineichenwald. Wenn es viel und lange regnet, quillt Wasser aus dem Boden, und in Minuten läuft ein Fluss zwischen den Bäumen.",
+      "historia": "Der Regen, der Richtung Puig Tomir fällt, füllt einen Grundwasserspeicher, der keinen anderen Abfluss hat und hier überläuft. Das passiert meist zwei- oder dreimal im Jahr. Normal sind bis zu 3 Kubikmeter pro Sekunde, aber in Ausnahmefällen waren es schon rund 100. Das Wasser endet in s’Albufera. Auch trocken lohnt es sich: Es gibt einen Talayot (einen prähistorischen Steinturm), Köhlerplätze und Erdbeerbäume.",
+      "donde": "Öffentliches Landgut Gabellí Petit, beim Oratorium Sant Miquel. Die Runde ist leicht und dauert etwa eine Stunde.",
+      "antes": "Um die Quellen sprudeln zu sehen, muss man gleich nach starkem Regen kommen. Trag wasserfeste Schuhe, nimm Hunde an die Leine und hör auf das Personal."
+    },
+    "la-iglesia-que-se-quedo-sin-pueblo": {
+      "titulo": "Die Kirche, die ihr Dorf verlor",
+      "dato": "Sant Miquel war die Pfarrkirche von Campanet, bis die Pfarrei 1425 in das neue Dorf oben auf dem Hügel zog. Die Kirche blieb allein im Tal zurück.",
+      "historia": "Die Pfarrei erscheint schon in der Bulle von 1248. Der Bau ist ländliche Gotik, sehr schlicht, und eine Inschrift am Chorbogen nennt den 23. Juli 1480 als Tag der Vollendung. Daneben liegt noch der alte Friedhof. Innen steht ein Altarbild des heiligen Michael.",
+      "donde": "Oratori de Sant Miquel, im Tal, nahe den Höhlen.",
+      "antes": "Von außen sieht man sie immer. Wenn du hineinmöchtest, frag im Dorf."
+    },
+    "buscaban-agua-y-encontraron-una-cueva": {
+      "titulo": "Sie suchten Wasser und fanden eine Höhle",
+      "dato": "Im Juni 1945 suchte man auf dem Landgut So na Pacs nach Wasser. Bartomeu Palou, „Xineta“, weitete ein Loch, und dahinter lagen die Höhlen.",
+      "historia": "Am 10. November 1948 wurden sie für Besucher geöffnet. Der Architekt Josep Ferragut entwarf die Gebäude, die Terrassen, die Gärten und den Rundgang. Sie liegen in einem Hügel von etwa 190 Metern, nahe beim Oratorium.",
+      "donde": "Coves de Campanet, beim Tal von Sant Miquel.",
+      "antes": "Der Besuch kostet Eintritt, und es gibt Treppen. Frag bei den Höhlen, ob geöffnet ist."
+    },
+    "martes-en-la-placa-major": {
+      "titulo": "Dienstag auf der Plaça Major",
+      "dato": "Ein kleiner Markt vor der Kirche, wie er für die Leute aus dem Dorf aufgebaut wird.",
+      "historia": "Er wird früh aufgebaut und mittags wieder abgebaut. Die Kirche, die den Platz beherrscht, ist die neue Pfarrkirche, im 18. Jahrhundert erneuert. Die alte steht noch im Tal.",
+      "donde": "Plaça Major in Campanet.",
+      "antes": "Der Markt ist vormittags. Fällt er auf einen Feiertag, frag im Rathaus nach."
+    }
+  }
+}

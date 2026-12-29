@@ -1,0 +1,43 @@
+{
+  "leyendas": {
+    "vapor": {
+      "titulo": "Los otros pasajeros",
+      "texto": "En febrero de 1839, Chopin y George Sand dejaron la isla en el vapor «El Mallorquín», que iba cargado de cerdos. Ella escribió que a «aquellos caballeros» los trataban mejor que a los pasajeros."
+    },
+    "capa": {
+      "titulo": "La capa que aún navega",
+      "texto": "Enfadado con el rey y sin barco que lo sacara de Mallorca, san Ramón de Penyafort echó su capa al agua, plantó el bastón como mástil y llegó a Barcelona en medio día. Cuentan que la capa volvió sola al mar y que todavía navega."
+    },
+    "avion": {
+      "titulo": "Demasiado bien recibido",
+      "texto": "El 2 de julio de 1916, Salvador Hedilla hizo el primer vuelo de Barcelona a Palma. En la explanada de Can Pere Antoni lo esperaba tanta gente que no se atrevió a bajar. Siguió de largo y aterrizó en el campo, en Son Sunyer."
+    },
+    "invisible": {
+      "titulo": "La isla que solo tiene sombra",
+      "texto": "A medio camino de Mallorca dicen que hay una isla invisible. Solo se ve desde muy cerca, con el sol alto, y se la encuentra por su sombra. Los piratas enterraban allí sus tesoros."
+    },
+    "hondero": {
+      "titulo": "El pan, a pedradas",
+      "texto": "Cuenta Estrabón que en estas islas los niños no recibían el pan hasta que le acertaban con la honda. Cuando Roma vino a conquistarlas, Metelo mandó tender pieles sobre las cubiertas para protegerse de las piedras."
+    },
+    "rosa": {
+      "titulo": "La rosa de Cresques",
+      "texto": "Cresques Abraham hacía brújulas en Palma. Con su hijo Jafudà dibujó el Atlas Catalán de 1375, uno de los grandes mapas de la Edad Media. A ti la rosa te ha señalado {viento}."
+    },
+    "dragon": {
+      "titulo": "El dragón de sa Dragonera",
+      "texto": "Unos dicen que la isla se llama así por su silueta, que recuerda a un dragón tumbado en el mar. Otros, que por las lagartijas que viven en ella a montones."
+    }
+  },
+  "vientos": [
+    "la tramuntana, el viento del norte",
+    "el gregal, el viento del nordeste",
+    "el llevant, el viento del este",
+    "el xaloc, el viento del sudeste",
+    "el migjorn, el viento del sur",
+    "el llebeig, el viento del sudoeste",
+    "el ponent, el viento del oeste",
+    "el mestral, el viento del noroeste"
+  ],
+  "roqueta": "Así llaman los mallorquines a su isla: la rocita. «Como ella no hay nada», dicen al volver."
+}

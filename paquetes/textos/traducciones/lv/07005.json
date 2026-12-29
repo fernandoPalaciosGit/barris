@@ -1,0 +1,40 @@
+{
+  "huella": "e29179217deb",
+  "lema": "Pēdējais ciems, kas redz sauli",
+  "parrafos": [
+    "Andratx ģerbonī uz zila fona ir saule ar seju. Tai ir sešpadsmit stari: astoņi taisni un astoņi viļņoti.",
+    "Skaistākais skaidrojums ir kartē. Andratx ir pašos rietumos, un katru vakaru tas ir pēdējais salas ciems, kas redz sauli. Pašvaldībai ir cits: saule nākusi no Barselonas bīskapiem, kuriem te senāk piederēja barona tiesības.",
+    "No kurienes ir vārds, tas ir cits stāsts, un ģerbonis to neatklāj."
+  ],
+  "figuras": "Saule ar seju un sešpadsmit stariem, uz zila",
+  "visitas": {
+    "el-ayuntamiento-es-un-castillo": {
+      "titulo": "Rātsnams ir pils",
+      "dato": "Andratx rātsnams ir nocietināta māja pakalnā, kur cilvēki dzīvo jau ap 2600 gadu.",
+      "historia": "Pirms katalāņu iekarojuma tā bija musulmaņu sēta. Pēc tam tā piederēja Pomar dzimtai un vēlāk Guillem Desmàs, no kura nāk nosaukums Son Mas. Torni piebūvēja aizsardzībai. Neogotiskais izskats ir daudz jaunāks, no lielas pārbūves 19. un 20. gadsimta mijā. Pašvaldība māju nopirka deviņdesmitajos gados, un būvdarbos un izrakumos atklājās talajotu kultūras paliekas.",
+      "donde": "Avinguda de la Cúria, 1, ciema augšā. No terases redzams viss Andratx.",
+      "antes": "Tā ir pašvaldības ēka, kurā strādā, un nedēļas nogalē tā ir slēgta."
+    },
+    "la-iglesia-donde-se-refugiaban": {
+      "titulo": "Baznīca, kur meklēja patvērumu",
+      "dato": "Pie Santa Maria baznīcas uzcēla torni, baidoties no pirātiem. Patvērums bija arī pati baznīca.",
+      "historia": "Baznīca Andratx minēta jau 1248. gada pāvesta bullā. Aizsardzības torni uzcēla vēlāk, 15. vai 16. gadsimtā, avoti atšķiras. Baznīcu paplašināja 18. gadsimta beigās, un no tā laika ir tās tagadējais izskats.",
+      "donde": "Centra augšdaļā, virs laukumiem.",
+      "antes": "Ja gribi redzēt iekšpusi, noskaidro draudzē, kad ir atvērts."
+    },
+    "el-islote-de-la-tormenta-y-la-isla-que-se-salvo": {
+      "titulo": "Vētras saliņa un izglābtā sala",
+      "dato": "No Sant Elm krasta redzamas divas salas ar savu stāstu: es Pantaleu, kur Jaume I patvēra savus kuģus, un sa Dragonera, ko gandrīz apbūvēja.",
+      "historia": "1229. gada septembrī flote no vētras patvērās pie saliņas, ap 300 metru no pludmales. No turienes meklēja vietu, kur izcelties krastā. 1977. gadā jauniešu grupa ieņēma sa Dragonera, lai apturētu apbūvi. Viņi uzvarēja: Salas padome (Consell) to nopirka 1987. gadā, un kopš 1995. gada tā ir dabas parks.",
+      "donde": "Sant Elm promenāde, pie jūras. Uz es Pantaleu doties nedrīkst: tas ir rezervāts.",
+      "antes": "Skats ir visu gadu. Kuģītis uz sa Dragonera parasti iet no marta līdz oktobrim."
+    },
+    "miercoles-en-la-vila": {
+      "titulo": "Trešdiena ciemā „la Vila”",
+      "dato": "Iedzīvotāji Andratx sauc par „la Vila”, un trešdienās laukumi zem baznīcas pildās ar tirgus galdiem.",
+      "historia": "Te ir augļi, dārzeņi un zivis, arī apģērbs un lietas mājai. Labāk nākt no rīta. Sestdienās ir cits tirgus s’Arracó ciemā.",
+      "donde": "Centra laukumi, zem baznīcas.",
+      "antes": "Tirgus ir no rīta. Ja diena iekrīt svētkos, noskaidro pašvaldībā."
+    }
+  }
+}

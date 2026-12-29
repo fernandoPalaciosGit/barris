@@ -1,0 +1,39 @@
+{
+  "huella": "deb786718bc3",
+  "lema": "Santa Maria pie Inca ceļa",
+  "parrafos": [
+    "Vārds ir adrese. Ciems bija pietura uz Camí Reial, ceļa, kas savienoja Palmu ar Inca.",
+    "Laukumā Plaça de la Vila un rātsnamā vēl jūtama 17. gadsimta gaisotne."
+  ],
+  "figuras": "Dievmāte ar Bērnu uz četrām svītrām, ar zilu apmali",
+  "visitas": {
+    "el-valle-que-se-quedo-vacio": {
+      "titulo": "Ieleja, kas palika tukša",
+      "dato": "14. gadsimta sākumā vall de Coanegra dzīvoja ļaudis. 1348. gada mēris viņus gandrīz iznīcināja.",
+      "historia": "Palikuši olīvkoki, mandeļkoki un ceratonijas pie strauta, priežu un akmeņozolu mežs un ūdenskritumi, kad līst. Ceļš turpinās uz Orient ieleju.",
+      "donde": "Vall de Coanegra, uz ziemeļiem no Santa Maria.",
+      "antes": "Maršrutu izplāno iepriekš: viss gājiens ir garš."
+    },
+    "el-vino-recien-hecho": {
+      "titulo": "Tikko tapis vīns",
+      "dato": "Novembra pēdējā sestdienā Santa Maria svin Festa del Vi Novell, jaunā vīna svētkus.",
+      "historia": "Vīnu te gatavo jau vairāk nekā trīssimt gadu. 1891. gadā kaitēklis filoksera iznīcināja vīnogulājus, un bija jāsāk no jauna. Ir vairāk nekā desmit vīna darītavu.",
+      "donde": "Santa Maria del Camí centrs.",
+      "antes": "Ir daudz ko redzēt, pat ja nedzer. Programmu noskaidro pašvaldībā."
+    },
+    "el-convento-de-la-soledat": {
+      "titulo": "La Soledat klosteris",
+      "dato": "Minimu mūki klosteri nodibināja 1682. gadā. To projektēja Lluc Mesquida, kurš cēla arī rātsnamu.",
+      "historia": "Uz mūriem vēl redzami ģerboņi. Abas ēkas ir centrā, tāpēc pastaigā tās var salīdzināt.",
+      "donde": "Antic Convent dels Mínims, pie laukuma dels Hostals.",
+      "antes": "Ēka var būt slēgta."
+    },
+    "domingo-en-la-placa-nova": {
+      "titulo": "Svētdiena laukumā Plaça Nova",
+      "dato": "Svētdien ciemā Santa Maria ir tirgus, vienā daļā bioloģiskie produkti, otrā lietotas lietas.",
+      "historia": "Viens ceļvedis min sestdienu, bet reģiona valdības sarakstā ir svētdiena.",
+      "donde": "Plaça Nova, Santa Maria del Camí.",
+      "antes": "Tirgus ir no rīta. Ja diena iekrīt svētkos, noskaidro pašvaldībā."
+    }
+  }
+}

@@ -1,0 +1,102 @@
+[
+  {
+    "id": "la-torre-mas-pequena",
+    "titulo": "La torre más pequeña",
+    "dato": "La torre des Verger es tan pequeña que los vigilantes no cabían para vivir: dormían en una caseta a unos cien metros.",
+    "historia": "Se encargó en 1579, después de dos ataques piratas, y en 1597 ya estaba en pie. En 1715 fue la primera en ver llegar la flota de Felipe V. En el siglo XIX la compró el archiduque Lluís Salvador por las vistas. Su otro nombre, torre de ses Ànimes, viene de una leyenda: con cierto viento se oirían los lamentos de un hombre que cayó por el acantilado.",
+    "temas": [
+      "Leyendas y lugares con nombre",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Mirador en la carretera entre Banyalbufar y Estellencs.",
+    "lugar": [
+      39.6837,
+      2.5001
+    ],
+    "antes": "Está al borde del acantilado. A última hora de la tarde hay mucho tráfico.",
+    "fuentes": [
+      [
+        "Torre del Verger, Viquipèdia",
+        "https://www.wikiwand.com/ca/Torre_del_Verger"
+      ],
+      [
+        "Banyalbufar, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/banyalbufar"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "doscientos-kilometros-de-pared",
+    "titulo": "Doscientos kilómetros de pared",
+    "dato": "Los muros de piedra en seco que sostienen los huertos de Banyalbufar suman unos 200 km. Caben en un pueblo de poco más de quinientos vecinos.",
+    "historia": "El agua sale sobre todo de la Font de la Vila, baja sola por dos acequias y se guarda en unos 190 safareigs. Se reparte por turnos: 168 turnos entre 125 propietarios, según el estudio que los contó. El sistema viene de época islámica, aunque la red de ahora tomó forma entre 1915 y 1930. Aquí crecen la malvasía y el tomate de ramellet.",
+    "temas": [
+      "Oficios y piedra",
+      "Naturaleza escondida"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Desde la Plaça de la Vila, calle abajo hacia la cala. Se baja bien; la vuelta es toda en subida.",
+    "lugar": [
+      39.6871,
+      2.5133
+    ],
+    "antes": "Los bancales son privados: se miran desde la calle.",
+    "fuentes": [
+      [
+        "Terrazas de Banyalbufar, Documents d’Anàlisi Geogràfica",
+        "https://dag.revista.uab.cat/article/download/v4-carbonero/pdf-ca/10863"
+      ],
+      [
+        "Banyalbufar, Serra de Tramuntana",
+        "https://serradetramuntana.net/en/-/banyalbufar"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "el-patio-de-los-barones",
+    "titulo": "El patio de los barones",
+    "dato": "Al lado de la plaza hay un patio con el escudo de los Cotoner. Hoy acoge exposiciones y conciertos.",
+    "historia": "La Baronia fue el señorío que mandaba en Banyalbufar, creado tras la conquista de 1229. La casa tiene torre de defensa y se fecha en el siglo XVI o en el XVII, según la fuente. Una parte es hotel y el patio es espacio cultural.",
+    "temas": [
+      "Raíces y linajes",
+      "Oficios y piedra"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Carrer Baronia, 16, a un paso de la iglesia.",
+    "lugar": [
+      39.6872,
+      2.5132
+    ],
+    "antes": "Confirma con el ayuntamiento si el patio está abierto.",
+    "fuentes": [
+      [
+        "Clastra de sa Baronia, Arts Mallorca",
+        "https://www.artsmallorca.com/en/center-/clastra-sa-baronia"
+      ],
+      [
+        "Banyalbufar, Serra de Tramuntana",
+        "https://serradetramuntana.net/en/-/banyalbufar"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  }
+]

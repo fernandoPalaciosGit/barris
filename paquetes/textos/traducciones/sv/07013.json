@@ -1,0 +1,47 @@
+{
+  "huella": "35a143365c1d",
+  "lema": "En by född i en vägkorsning",
+  "parrafos": [
+    "Jaume II grundade Campos år 1300, där vägarna från Palma, Santanyí, Porreres, Felanitx och kusten möttes.",
+    "På 1500-talet restes fem försvarstorn. De berättar om ett hav som låg nära och som man var rädd för.",
+    "Vapnet är en stående björn, rödbrun, på silver med en lila bård. Så godkändes det av Consell de Mallorca 2001."
+  ],
+  "figuras": "En stående björn på silver, med lila bård",
+  "visitas": {
+    "el-jardin-que-fue-cementerio": {
+      "titulo": "Trädgården som var kyrkogård",
+      "dato": "Intill kapellet Sant Blai ligger en botanisk trädgård med öns växter. Fram till 1845 var den Campos största kyrkogård.",
+      "historia": "Kapellet är Campos första kyrka och nämns redan 1248, strax efter erövringen. Det var församlingskyrka tills församlingen flyttade in till byn. När det skedde är man inte överens om: en källa säger 1405 och en annan 1300-talet.",
+      "donde": "Oratori de Sant Blai, ute på landet, ungefär tre kilometer från centrum.",
+      "antes": "Det kan vara stängt för besök."
+    },
+    "el-aceite-para-la-garganta": {
+      "titulo": "Oljan för halsen",
+      "dato": "Den 3 februari välsignas olja i Sant Blai. Folk gnider den på halsen för att slippa halsont.",
+      "historia": "Man går dit i procession från Plaça Major, till fots eller på cykel, ungefär tre kilometer med xeremiers, säckpipsspelare. Den kallas ”Sant Blai sense fum”, utan rök. Det hålls mässa i kapellet, och även mat välsignas.",
+      "donde": "Från Plaça Major i Campos till kapellet Sant Blai.",
+      "antes": "Dagen är den 3:e, men programmet kan flyttas. Kolla med kommunen."
+    },
+    "versos-en-los-bunkeres": {
+      "titulo": "Dikter på bunkrarna",
+      "dato": "I sanden på es Trenc finns kulsprutenästen kvar som byggdes från 1939 och framåt. År 2014 målade man dem vita och skrev verser av Miquel Costa i Llobera på dem.",
+      "historia": "Det var konstnärsgruppen Boa Mistura, under ArtNit i Campos, och dikten är ”Cala Gentil”. Bunkrarna är också en måttstock: erosionen har fått stranden att krympa i över fyrtio år.",
+      "donde": "Stranden es Trenc. Man kommer in via ses Covetes och går längs havet.",
+      "antes": "Klättra inte på bunkrarna och gå inte på dynerna. Hundar får inte vara här från mars till oktober."
+    },
+    "sal-desde-los-fenicios": {
+      "titulo": "Salt sedan fenicierna",
+      "dato": "Bakom dynerna finns dammar där havsvattnet avdunstar av sig självt och lämnar saltet kvar. De har använts sedan 300-talet före Kristus.",
+      "historia": "Till Salobrar kommer flamingor, skärfläckor och strandpipare, mest när fåglarna flyttar, på våren och hösten. Det är öns näst största våtmark. Saltet utvinns fortfarande, och det arbetet hjälper till att bevara platsen.",
+      "donde": "Salobrar de Campos, vid vägen till Colònia de Sant Jordi.",
+      "antes": "Saltdammarna är en egendom i drift: man går in med guidad tur. Ta med kikare."
+    },
+    "un-ayuntamiento-que-fue-escribania": {
+      "titulo": "Ett rådhus som var skrivarstuga",
+      "dato": "Rådhuset i Campos byggdes 1549 som escribania, notariens kontor.",
+      "historia": "Campos grundades av Jaume II år 1300, i en vägkorsning. Från 1500-talet finns fem försvarstorn kvar. Kyrkan Sant Julià är också från den tiden, men den du ser byggdes om mellan 1858 och 1873. På torsdagar och lördagar är det marknad på gatorna här.",
+      "donde": "Plaça Major och gatorna i centrala Campos.",
+      "antes": "Marknaden hålls på förmiddagen. Infaller den på en helgdag, kolla med kommunen."
+    }
+  }
+}

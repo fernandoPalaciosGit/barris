@@ -1,0 +1,46 @@
+{
+  "huella": "9fec6d07739b",
+  "lema": "Stenens udde",
+  "parrafos": [
+    "Capdepera kommer från latinets ”caput petrae”. På gammal katalanska hette sten ”pera”, så namnet är exakt: stenens udde. Här tar ön slut, och den slutar i klippa.",
+    "Folket i byn kallas gabellins, och ingen vet riktigt varför. En lokal förklaring pekar på ”garballons”, dvärgpalmerna som man flätar llata av."
+  ],
+  "figuras": "En guldborg högst uppe på en klippa, vid havet",
+  "visitas": {
+    "la-niebla-que-salvo-el-pueblo": {
+      "titulo": "Dimman som räddade byn",
+      "dato": "Det sägs att piraterna redan var här när byborna bad till Mare de Déu de l’Esperança. En dimma sänkte sig, så tät att angriparna vände om.",
+      "historia": "Legenden brukar förläggas till omkring 1562, men årtalet är osäkert. Borgen är från 1300-talet och var till för att skydda folket och bevaka havet mellan Mallorca och Menorca. Mariakapellet ligger innanför murarna.",
+      "donde": "Castell de Capdepera, högst uppe i byn. Gatorna är mycket branta.",
+      "antes": "Det kostar inträde, och öppettiderna ändras med årstiden."
+    },
+    "la-noche-en-que-los-ninos-juegan-con-fuego": {
+      "titulo": "Natten då barnen leker med eld",
+      "dato": "Den 18 december, när solen går ner, tänder byn facklor av carritx, ett högt gräs, och sjunger Alei-alei på gatorna.",
+      "historia": "Förr var det enda dagen då barnen fick leka med eld. Ingen vet var seden kommer ifrån. Den hölls på julafton och hade gått förlorad: bara de äldsta mindes den. Tre föreningar väckte den till liv 2018.",
+      "donde": "Från borgen till Plaça de l’Orient.",
+      "antes": "Något år har det varit program även dagen före. Kolla dag och tid med Ajuntament de Capdepera."
+    },
+    "las-mujeres-de-la-llata": {
+      "titulo": "Llata-kvinnorna",
+      "dato": "Innan turismen kom på 1960-talet var palmflätning ett av de viktigaste arbetena i Capdepera. Än i dag träffas kvinnor på sjuttio och åttio år för att det inte ska dö ut.",
+      "historia": "Råvaran är garballó, öns dvärgpalm. Den plockas, torkas, bleks och flätas till korgar, rep och kvastar. Hela arbetet förklaras i guvernörens hus, inne i borgen.",
+      "donde": "Museu de la Llata, inne i borgen i Capdepera.",
+      "antes": "Ingår i borgens inträde. Kolla öppettiderna."
+    },
+    "donde-se-acaba-mallorca": {
+      "titulo": "Där Mallorca tar slut",
+      "dato": "Punta de Capdepera är öns östligaste punkt. Klara dagar ser man Menorca på andra sidan sundet.",
+      "historia": "Fyren är från 1861 och en av de fem på Mallorca som fortfarande är i drift. Det berättas att Jaume I väntade här 1231 på budbärarna han hade skickat till Menorca. Bäst är det i gryningen: solen går upp ur havet.",
+      "donde": "Far de Capdepera. Till fots ungefär 40 minuter uppför från hamnen i Cala Rajada.",
+      "antes": "Man kan inte besöka tornet. Vägen är smal, och där uppe är det ont om parkering."
+    },
+    "dunas-con-pinos-detras": {
+      "titulo": "Dyner med tallar bakom",
+      "dato": "Cala Agulla har kvar det som många av öns stränder har förlorat: sand, dyner och tallskog, i den ordningen.",
+      "historia": "Området är skyddat sedan 1991, tillsammans med Cala Moltó och Cala Mesquida. I sanden växer sandrör och strandlilja; bakom finns enar, mastixbuskar, ljung, smultronträd och garballó. En stig genom tallskogen går till Cala Mesquida.",
+      "donde": "Cala Agulla, norr om Cala Rajada.",
+      "antes": "Gå inte på dynerna. På sommaren blir det fullt; utanför säsong är det en annan plats."
+    }
+  }
+}

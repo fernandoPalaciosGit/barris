@@ -1,0 +1,39 @@
+{
+  "huella": "970204a6a135",
+  "lema": "The island’s youngest village",
+  "parrafos": [
+    "Ariany separated from Petra in 1982. It is the youngest municipality in Mallorca, and the coat of arms tells of that separation.",
+    "The keys are Saint Peter’s, which were already on Petra’s coat of arms. Here one is larger than the others: it is the key of independence.",
+    "The cotton plant belongs to the Cotoner family, Marquises of Ariany. The M is for Mary, for the Virgin of Atocha that one of them brought from Madrid in 1717."
+  ],
+  "figuras": "Cotton, the three keys, the M of Mary and the four bars",
+  "visitas": {
+    "el-agua-buena-y-la-mala": {
+      "titulo": "The good water and the bad",
+      "dato": "On the edge of Ariany there are two old wells very close to each other: the Pou Bo, with good water, and the Pou Jurà, with bad water.",
+      "historia": "They are beside the Petra road, less than a kilometre from the village. It is said that both names come from this. The first explains itself, “bo” is good; for Jurà we have not found a better explanation.",
+      "donde": "From the village towards Petra. First comes the Pou Bo and, further south, the Pou Jurà.",
+      "antes": "The wells are beside the road: mind the cars. Do not drink the water."
+    },
+    "un-mirador-entre-rosales": {
+      "titulo": "A viewpoint among roses",
+      "dato": "Ariany church is at the highest point of the village. In front it has a rose garden and, in the distance, the mountain of Randa.",
+      "historia": "It is dedicated to the Virgin of Atocha, a devotion closely linked to Madrid. There is no agreement on its age: some sources date it to 1570 and others to the start of the 19th century. They may be talking about two different buildings. The village is younger as a municipality, because it did not separate from Petra until 1982.",
+      "donde": "Mirador de sa Creu, in front of the church."
+    },
+    "siete-molinos-parados": {
+      "titulo": "Seven idle mills",
+      "dato": "Around Ariany there are seven windmills left. They have not ground anything for more than a hundred years.",
+      "historia": "The nearest, the Molí d’en Marinero, is on the edge of the village. There are others to the north and east.",
+      "donde": "From the church towards the north, through the village streets. Look at the mills from outside.",
+      "antes": "They are private property. Do not go into the plots."
+    },
+    "jueves-el-mercado": {
+      "titulo": "Thursday, the market",
+      "dato": "On Thursdays there is fruit, vegetables, plants and clothes in the centre of Ariany.",
+      "historia": "It is set up early, and by midday they are packing up. A curious fact: the square hides a water tank of 800,000 litres.",
+      "donde": "Plaça Major.",
+      "antes": "The market is in the morning. If it falls on a public holiday, check with the town hall."
+    }
+  }
+}

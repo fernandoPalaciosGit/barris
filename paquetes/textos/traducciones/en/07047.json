@@ -1,0 +1,32 @@
+{
+  "huella": "95fe46d2cce4",
+  "lema": "A bell and a saddle",
+  "parrafos": [
+    "The coat of arms of Sencelles is read in two goes: a silver bell, “seny”, and a saddle, “sella”. It says how the name sounds, not where it comes from.",
+    "Where it comes from is disputed. Perhaps settlers brought it from Centcelles, in Tarragona, or a Pere de Centelles who received land after the conquest. Others think of a Mozarabic origin, earlier than all that.",
+    "The hundred saddles, or the hundred cells, are just a tale."
+  ],
+  "figuras": "A silver bell and a saddle",
+  "visitas": {
+    "la-beata-del-pueblo": {
+      "titulo": "The village’s own Blessed",
+      "dato": "Francinaina Cirer turned her father’s house into a place to pray, and in 1851 she founded a convent in Sencelles.",
+      "historia": "John Paul II beatified her in 1989. The convent has a small museum about her, and beside the church there is a stone monument.",
+      "donde": "Convent de la Caritat and church of Sant Pere, in Sencelles.",
+      "antes": "Check whether the museum is open."
+    },
+    "aldeas-de-cincuenta-vecinos": {
+      "titulo": "Hamlets of fifty people",
+      "dato": "Jornets once had more than three hundred people, when vines were planted there. Today barely fifty remain.",
+      "historia": "Ruberts, another hamlet in the municipality, is about twenty houses and a church from 1770. It is said to bear the name of a knight from Tarragona who came with the conquest.",
+      "donde": "Ruberts and Jornets, two hamlets of Sencelles."
+    },
+    "miercoles-y-sabado": {
+      "titulo": "Wednesday and Saturday",
+      "dato": "Sencelles has a market twice a week. Look for the dried figs, the almonds and the wine, which are from here.",
+      "historia": "The church in the square took almost two centuries to finish: from 1691 to 1864.",
+      "donde": "Plaça de la Vila in Sencelles.",
+      "antes": "The market is in the morning. If it falls on a public holiday, check with the town hall."
+    }
+  }
+}

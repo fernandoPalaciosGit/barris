@@ -1,0 +1,40 @@
+{
+  "huella": "29f573eceee8",
+  "lema": "L’antic Algebelí",
+  "parrafos": [
+    "En època islàmica fou Algebelí, cap d’un dels dotze districtes de l’illa. Jaume II el feu vila el 1300.",
+    "Aquí guanyaren els pagesos. Durant la revolta dels forans, derrotaren devora Muro l’exèrcit del governador.",
+    "Del seu terme sortiren dos pobles: Santa Margalida, el 1300, i Llubí, el 1836."
+  ],
+  "figuras": "Sant Joan amb l’anyell sobre una murada d’or",
+  "visitas": {
+    "la-maquina-que-no-pudo-con-el-agua": {
+      "titulo": "La màquina que no pogué amb l’aigua",
+      "dato": "Entre 1863 i 1871, una companyia anglesa posà més de 1.500 persones a eixugar s’Albufera. No ho aconseguí: l’aigua salada tornava a entrar.",
+      "historia": "La companyia tancà el 1896. Després hi hagué una fàbrica que feia paper amb canyes. Des del 1988 és un parc natural, i la vella casa de bombes és ara el centre d’interpretació. S’hi han vist més de tres-centes espècies d’aus, i a l’hivern se n’arriben a ajuntar més de deu mil.",
+      "donde": "Parc Natural de s’Albufera. S’hi entra a peu o amb bici pel Pont dels Anglesos.",
+      "antes": "S’ha de demanar un permís gratuït. No s’hi pot anar amb cans ni fer pícnic. Du prismàtics."
+    },
+    "un-pueblo-que-se-llama-muro": {
+      "titulo": "Un poble que es diu mur",
+      "dato": "Muro té pedreres des de fa segles. Una explicació del nom és justament aquesta: del llatí murus, paret.",
+      "historia": "La plaça de toros, la Monumental, és de 1910, amb una entrada blanca d’aire andalús. Ja no hi ha corregudes; s’empra de vegades per a actes culturals.",
+      "donde": "Plaça de toros La Monumental, a Muro.",
+      "antes": "Sol estar tancada: es mira des del carrer."
+    },
+    "la-torre-que-va-por-su-cuenta": {
+      "titulo": "La torre que va pel seu compte",
+      "dato": "El campanar de Muro és quadrat i està separat de l’església. S’hi afegí més tard.",
+      "historia": "L’església de Sant Joan Baptista és gòtica. El diumenge hi ha mercat al poble.",
+      "donde": "Església de Sant Joan Baptista, a Muro.",
+      "antes": "El mercat és de matí. Si cau en festiu, confirma-ho amb l’ajuntament."
+    },
+    "dos-semanas-de-sant-joan": {
+      "titulo": "Dues setmanes de Sant Joan",
+      "dato": "A finals de juny, Muro celebra el seu patró, Sant Joan, durant dues setmanes.",
+      "historia": "A la primera quinzena d’agost hi ha una altra festa, la de ses Casetes des Capellans, amb música i sopars en comú.",
+      "donde": "Centre de Muro.",
+      "antes": "Confirma el programa amb l’ajuntament."
+    }
+  }
+}

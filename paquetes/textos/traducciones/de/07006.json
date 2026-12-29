@@ -1,0 +1,45 @@
+{
+  "huella": "04a168a17c45",
+  "lema": "Vielleicht der Eichenwald",
+  "parrafos": [
+    "Niemand weiß sicher, was Artà bedeutet. Manche lesen es griechisch, manche sehen einen Berberstamm, der sich „von Gott erwählt“ nannte, und manche finden eine iberische Wurzel, verwandt mit dem baskischen „arte“, Steineiche.",
+    "Die Burg mit drei Türmen im Wappen erinnert an die Almudaina, die befestigte Anlage über dem Ort. Darüber steht ein goldener Reichsapfel mit einem Kreuz.",
+    "Jeroni de Berard, der 1789 hier vorbeikam, gab schon damals zu, dass man nicht wusste, woher dieses Wappen stammt."
+  ],
+  "figuras": "Eine Burg mit drei Türmen, einer Kugel und einem Kreuz, auf Rot",
+  "visitas": {
+    "el-poblado-y-sus-piedras-de-ocho-toneladas": {
+      "titulo": "Die Siedlung und ihre Steine von acht Tonnen",
+      "dato": "Die Mauer von ses Païsses hat Blöcke von bis zu etwa acht Tonnen, und der Haupteingang besteht aus zwei aufrechten Felsen mit einem dritten darüber.",
+      "historia": "Der Turm in der Mitte wurde um das Jahr 850 v. Chr. gebaut. Die Mauer kam Jahrhunderte später und umgibt die Siedlung mit rund 350 Metern Stein. Als Erster grub hier der Italiener Giovanni Lilliu, der sie mit den Bauten Sardiniens verglich. Dieser Ort inspirierte Costa i Llobera zu „La deixa del geni grec“ von 1900.",
+      "donde": "Camí de sa Corballa, am Rand von Artà, zwischen Steineichen. Der Boden ist uneben.",
+      "antes": "Erfrage die Öffnungszeiten beim Tourismusbüro von Artà. Den mittleren Turm darf man nicht betreten."
+    },
+    "la-fortaleza-que-quemaron-para-curarla": {
+      "titulo": "Die Festung, die man niederbrannte, um sie zu heilen",
+      "dato": "1820, während der Pest, diente die Anlage von Sant Salvador als Krankenhaus. Danach verbrannte man alles, außer der Marienfigur.",
+      "historia": "Die Figur blieb verschont, weil man sie in die Pfarrkirche gebracht hatte. Das heutige Heiligtum wurde 1825 begonnen und 1832 geweiht. Die Mauern sind viel älter: Hier war die muslimische Almudaina, mit einer Moschee, die Jaume I. in eine Kirche verwandelte. Im 16. Jahrhundert wurden sie gegen die Piraten erneuert.",
+      "donde": "Von der Pfarrkirche führt eine Treppe mit 180 Stufen hinauf."
+    },
+    "una-puerta-que-nadie-termino": {
+      "titulo": "Eine Tür, die niemand vollendete",
+      "dato": "Die Pfarrkirche von Artà wurde 1573 begonnen und brauchte Jahrhunderte. Eine ihrer beiden Türen, das Portal dels Homes, das Männerportal, ist bis heute unfertig.",
+      "historia": "Die andere, das Portal de ses Dones, das Frauenportal, wurde im 19. Jahrhundert nach einer Zeichnung von Bartomeu Ferrà vollendet. Die Gewölbe wurden erst 1816 geschlossen. Such auch die Sonnenuhr von 1813.",
+      "donde": "Am Fuß der Treppe von Sant Salvador.",
+      "antes": "Wenn du hineinmöchtest, frag bei der Pfarrei, wann geöffnet ist."
+    },
+    "el-tren-que-duro-56-anos": {
+      "titulo": "Die Bahn, die 56 Jahre fuhr",
+      "dato": "Der Zug kam 1921 nach Artà und fuhr 1977 zum letzten Mal. Der Bahnhof steht noch, und wo die Gleise lagen, geht man heute spazieren.",
+      "historia": "Treibende Kraft der Strecke war der Unternehmer Rafel Blanes. Das Gebäude ist symmetrisch und hat rote und weiße Keramik über den Fenstern; daneben steht der alte Kohlenschuppen. Der grüne Weg, der hier beginnt, führt bis Manacor: 29 km Schotter, aber es genügt, ein Stück zu gehen und umzukehren.",
+      "donde": "Avinguda de Costa i Llobera, 6. Es gibt Parkplätze und einen Spielplatz."
+    },
+    "martes-de-mercado": {
+      "titulo": "Markttag am Dienstag",
+      "dato": "Dienstags zieht sich der Markt von der Plaça del Conqueridor bis zum Carrer de Ciutat durch die Altstadt von Artà.",
+      "historia": "Er wird früh aufgebaut und mittags wieder abgebaut. Es gibt ihn das ganze Jahr, mit mehr oder weniger Ständen je nach Jahreszeit. Die Gegend hat eine Tradition von Keramik und Korbflechterei. An diesem Tag stehen meist auch Handwerksstände in Na Batlessa.",
+      "donde": "Plaça del Conqueridor und Carrer de Ciutat, bei Na Batlessa.",
+      "antes": "Der Markt ist vormittags. Fällt er auf einen Feiertag, frag im Rathaus nach."
+    }
+  }
+}

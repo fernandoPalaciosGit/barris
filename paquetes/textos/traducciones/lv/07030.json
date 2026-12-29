@@ -1,0 +1,45 @@
+{
+  "huella": "dfa3040e200e",
+  "lema": "Varbūt vilka dēls",
+  "parrafos": [
+    "Zemes dalīšanā 1232. gadā vieta minēta kā Aben-Lubi, kas nozīmētu „Vilka dēls”. Tas bija kāda cilvēka vārds.",
+    "Ģerbonis savieno abus ciema skaidrojumus: sarkana pils uz zelta un tās pakājē vilks. Par pili skaidrības ir mazāk. Teika runā par musulmaņu cietoksni, ko neviens nav atradis.",
+    "Llubí no Muro kļuva neatkarīgs 1836. gadā."
+  ],
+  "figuras": "Sarkana pils ar karodziņiem un vilks, uz zelta",
+  "visitas": {
+    "una-ermita-de-seis-lados": {
+      "titulo": "Sešstūra kapela",
+      "dato": "Sant Crist del Remei kapela ir sešstūraina. Tā stāv augstu, un no tās redzams viss līdzenums.",
+      "historia": "Tā ir no 19. gadsimta. Apkārt ir mandeļkoki, labības lauki un atpūtas vieta, kur apsēsties un paēst.",
+      "donde": "Ermita del Sant Crist del Remei, Llubí nomalē."
+    },
+    "el-pueblo-de-las-alcaparras": {
+      "titulo": "Kaperu ciems",
+      "dato": "Llubí ir lielākais kaperu audzētājs Maljorkā. Kapers ir pumpurs: tas jānoplūc, pirms atveras zieds.",
+      "historia": "Kopā ar mandelēm tas 19. gadsimtā bija ciema lielais ienākumu avots. To glabā etiķī. Jūnijā bāri no tā gatavo tapas.",
+      "donde": "Bāri un veikali Llubí centrā.",
+      "antes": "Tapas maršruts katru gadu mainās. Datumu noskaidro Ajuntament de Llubí."
+    },
+    "noviembre-es-dulce": {
+      "titulo": "Novembris ir salds",
+      "dato": "Novembrī Llubí svin Fira de la Mel, medus gadatirgu. Atbrauc biškopji no visām salām.",
+      "historia": "Senās dzirnavās, d’en Suau, ir arī privāts biškopības muzejs ar vairāk nekā 150 priekšmetiem.",
+      "donde": "Llubí centrs.",
+      "antes": "Muzejs ir privāts: pirms ej, pajautā. Noskaidro gadatirgus datumu."
+    },
+    "cuatro-cruces-en-los-limites": {
+      "titulo": "Četri krusti uz robežām",
+      "dato": "17. gadsimtā četri akmens krusti rādīja, cik tālu sniedzas Llubí. Tie ir Son Rafal, Son Ramis, Son Setrill un sa Creu.",
+      "historia": "Tas bija gadsimts, kad ciems auga. No tā laika ir arī Sant Feliu baznīca, kuras vārds radies tāpēc, ka pēc iekarošanas šīs zemes piederēja Sant Feliu de Guíxols abatam. Llubí no Muro atdalījās tikai 1836. gadā.",
+      "donde": "Krusti ir izkaisīti pa visu teritoriju. Laba vieta, kur sākt, ir Sant Feliu baznīca."
+    },
+    "martes-en-la-plaza": {
+      "titulo": "Otrdiena laukumā",
+      "dato": "Īss tirgus ar augļiem, sieru, desām un riekstiem, pašiem ciema ļaudīm.",
+      "historia": "Viens ceļvedis min piektdienu, bet oficiālajā reģiona valdības sarakstā ir otrdiena.",
+      "donde": "Plaça de Llubí.",
+      "antes": "Tirgus ir no rīta. Ja diena iekrīt svētkos, noskaidro pašvaldībā."
+    }
+  }
+}

@@ -1,0 +1,115 @@
+[
+  {
+    "id": "de-la-rueda-al-viento",
+    "titulo": "De la rueda al viento",
+    "dato": "Los campos de la Marjal de sa Pobla se regaban con unas dos mil norias. En 1916 ya había 340 molinos de viento en su lugar.",
+    "historia": "En 1722, parte de la Marjal se repartió en 442 parcelas. Desde 1927, sus patatas se vendieron en Inglaterra. A principios de junio hay una feria de noche dedicada a la patata.",
+    "temas": [
+      "Oficios y piedra",
+      "Mercado y mesa"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Caminos de la Marjal, entre sa Pobla y s’Albufera.",
+    "lugar": [
+      39.785,
+      3.05
+    ],
+    "antes": "Los campos son privados: no salgas de los caminos.",
+    "fuentes": [
+      [
+        "Sa Pobla, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/sa-pobla"
+      ],
+      [
+        "Sa Pobla, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/sa-pobla"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "el-pueblo-de-antes-del-pueblo",
+    "titulo": "El pueblo de antes del pueblo",
+    "dato": "Sa Pobla empezó en Crestatx. Queda un oratorio que pasa por ser uno de los lugares cristianos más antiguos de la isla.",
+    "historia": "El primero era del siglo XIII, y la sacristía conserva algo de él. El de ahora se empezó en 1820. El martes después de Pascua, la gente viene andando desde el pueblo y come en el campo.",
+    "temas": [
+      "Raíces y linajes",
+      "Fiesta y tradición"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Oratori de Crestatx, a unos cuatro kilómetros de sa Pobla.",
+    "lugar": [
+      39.8042,
+      3.0224
+    ],
+    "antes": "Por dentro puede estar cerrado.",
+    "fuentes": [
+      [
+        "Oratori de Crestatx, Illes Balears",
+        "https://www.illesbalears.travel/en/mallorca/oratory-crestatx"
+      ],
+      [
+        "Oratori de Crestatx, Majorcan Villas",
+        "https://www.majorcanvillas.com/oratoridecrestatx.asp"
+      ],
+      [
+        "Sa Pobla, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/sa-pobla"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "una-torre-mas-vieja-que-su-iglesia",
+    "titulo": "Una torre más vieja que su iglesia",
+    "dato": "La torre de la iglesia de sa Pobla es de 1595. La iglesia que tiene al lado se empezó un siglo después, en 1697.",
+    "historia": "El domingo hay mercado, según la lista del Govern. Otra guía dice sábado.",
+    "temas": [
+      "Raíces y linajes",
+      "Mercado y mesa"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "dias": [
+      0
+    ],
+    "donde": "Plaça Major de sa Pobla.",
+    "lugar": [
+      39.7703,
+      3.023
+    ],
+    "antes": "El mercado es de mañana. Si cae en festivo, confírmalo con el ayuntamiento.",
+    "fuentes": [
+      [
+        "Sa Pobla, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/sa-pobla"
+      ],
+      [
+        "Mercados de Mallorca 2027, Govern de les Illes Balears",
+        "https://www.caib.es/webgoib/documents/81190/4488494/1.+Mercats+Mallorca+2027_v1.pdf/b44812b3-b98d-6455-bf1c-6b7c066bd991?t=1797497143343"
+      ],
+      [
+        "Sa Pobla, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/sa-pobla"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  }
+]

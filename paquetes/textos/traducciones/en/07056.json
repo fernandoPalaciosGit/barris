@@ -1,0 +1,39 @@
+{
+  "huella": "deb786718bc3",
+  "lema": "Santa Maria, the one on the Inca road",
+  "parrafos": [
+    "The name is an address. The village was a stop on the Camí Reial, the royal road that joined Palma and Inca.",
+    "The Plaça de la Vila and the town hall still have the feel of the 17th century."
+  ],
+  "figuras": "The Virgin and Child on the four bars, with a blue border",
+  "visitas": {
+    "el-valle-que-se-quedo-vacio": {
+      "titulo": "The valley that emptied",
+      "dato": "At the start of the 14th century there were people living in the valley of Coanegra. The plague of 1348 almost wiped it out.",
+      "historia": "Olives, almonds and carobs remain beside the stream, with pine and holm oak woods, and waterfalls when it rains. A path goes on towards the valley of Orient.",
+      "donde": "Vall de Coanegra, north of Santa Maria.",
+      "antes": "Prepare the route beforehand: the full walk is long."
+    },
+    "el-vino-recien-hecho": {
+      "titulo": "Freshly made wine",
+      "dato": "On the last Saturday of November, Santa Maria celebrates the Festa del Vi Novell, the new wine festival.",
+      "historia": "Wine has been made here for more than three hundred years. In 1891 phylloxera, a pest, wiped out the vines, and they had to start again. There are more than ten wineries.",
+      "donde": "Centre of Santa Maria del Camí.",
+      "antes": "There is plenty to see even if you do not drink. Check the programme with the town hall."
+    },
+    "el-convento-de-la-soledat": {
+      "titulo": "The convent of the Soledat",
+      "dato": "The Minim friars founded the convent in 1682. It was designed by Lluc Mesquida, who also did the town hall.",
+      "historia": "You can still see the coats of arms on the walls. The two buildings are in the centre, so you can compare them in one walk.",
+      "donde": "Old Convent dels Mínims, beside the Plaça dels Hostals.",
+      "antes": "The inside may be closed."
+    },
+    "domingo-en-la-placa-nova": {
+      "titulo": "Sunday in the Plaça Nova",
+      "dato": "On Sunday there is a market in Santa Maria, with an organic section and another of second-hand things.",
+      "historia": "One guide says it is on Saturday, but the Government’s list says Sunday.",
+      "donde": "Plaça Nova in Santa Maria del Camí.",
+      "antes": "The market is in the morning. If it falls on a public holiday, check with the town hall."
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "huella": "dfa3040e200e",
+  "lema": "Perhaps the son of the wolf",
+  "parrafos": [
+    "In the land distribution of 1232 the place appears as Aben-Lubi, which would mean son of Wolf. It was a person’s name.",
+    "The coat of arms joins the village’s two readings: a red castle on gold and, at its feet, a wolf. The castle is less certain. Tradition speaks of a Muslim fortress that nobody has found.",
+    "Llubí became independent from Muro in 1836."
+  ],
+  "figuras": "A red castle with pennants and a wolf, on gold",
+  "visitas": {
+    "una-ermita-de-seis-lados": {
+      "titulo": "A hermitage with six sides",
+      "dato": "The hermitage of the Sant Crist del Remei is hexagonal. It stands on high ground, and from it you can see the whole plain.",
+      "historia": "It is from the 19th century. Around it there are almond trees, fields of grain and a picnic area where you can sit and eat.",
+      "donde": "Hermitage of the Sant Crist del Remei, on the edge of Llubí."
+    },
+    "el-pueblo-de-las-alcaparras": {
+      "titulo": "The village of capers",
+      "dato": "Llubí is the largest producer of capers in Mallorca. A caper is a bud: it has to be picked before the flower opens.",
+      "historia": "Along with almonds, it was the village’s great source of income in the 19th century. It is kept in vinegar. In June the bars make tapas with it.",
+      "donde": "Bars and shops in the centre of Llubí.",
+      "antes": "The tapas route changes every year. Check the date with the Ajuntament de Llubí."
+    },
+    "noviembre-es-dulce": {
+      "titulo": "November is sweet",
+      "dato": "In November Llubí holds the Fira de la Mel, the honey fair. Beekeepers come from all the islands.",
+      "historia": "In an old mill, the Molí d’en Suau, there is also a private beekeeping museum with more than 150 pieces.",
+      "donde": "Centre of Llubí.",
+      "antes": "The museum is private: ask before you go. Check the date of the fair."
+    },
+    "cuatro-cruces-en-los-limites": {
+      "titulo": "Four crosses on the boundary",
+      "dato": "In the 17th century, four stone crosses marked how far Llubí reached. They are the crosses of Son Rafal, Son Ramis, Son Setrill and sa Creu.",
+      "historia": "That was the century when the village grew. The church of Sant Feliu is from then too, and is so called because these lands belonged to the abbot of Sant Feliu de Guíxols after the conquest. Llubí did not separate from Muro until 1836.",
+      "donde": "The crosses are spread around the municipality. The church of Sant Feliu is a good starting point."
+    },
+    "martes-en-la-plaza": {
+      "titulo": "Tuesday in the square",
+      "dato": "A short market, with fruit, cheese, cured meats and nuts, for the people of the village.",
+      "historia": "One guide puts it on Friday, but the official Government list says Tuesday.",
+      "donde": "Plaça de Llubí.",
+      "antes": "The market is in the morning. If it falls on a public holiday, check with the town hall."
+    }
+  }
+}

@@ -1,0 +1,112 @@
+[
+  {
+    "id": "un-campanario-contra-piratas",
+    "titulo": "Un campanario contra piratas",
+    "dato": "El campanario de Estellencs no nació para las campanas. Era una torre de defensa contra los piratas y la iglesia la aprovechó.",
+    "historia": "La iglesia de Sant Joan Baptista es de finales del siglo XVII y se reformó a principios del XX. Las casas más viejas se juntan a su alrededor. No es la única torre: cerca de la Plaça des Triquet está la d’en Telm Alemany, del siglo XVI.",
+    "temas": [
+      "Raíces y linajes",
+      "Oficios y piedra"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Plaça de la Constitució, en el centro de Estellencs.",
+    "lugar": [
+      39.6535,
+      2.4817
+    ],
+    "fuentes": [
+      [
+        "Estellencs, Serra de Tramuntana",
+        "https://www.serradetramuntana.net/-/estellencs"
+      ],
+      [
+        "Estellencs, la vila, Serra de Tramuntana",
+        "https://www.serradetramuntana.net/-/estellencs-la-vila"
+      ],
+      [
+        "Estellencs, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/estellencs"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "dos-torrentes-y-un-puerto-diminuto",
+    "titulo": "Dos torrentes y un puerto diminuto",
+    "dato": "El puerto de Estellencs es un rincón de rocas donde se juntan dos torrentes justo antes del mar.",
+    "historia": "Son el de s’Aigua y el d’en Miquelet. Se baja por el Camí de la Mar y se puede volver por el Camí des Port, que pasa junto al cementerio. No es una playa de arena: es una cala de piedra, con varadero para las barcas y el agua muy clara.",
+    "temas": [
+      "Naturaleza escondida"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Cala d’Estellencs, a pie desde el pueblo.",
+    "lugar": [
+      39.6589,
+      2.4713
+    ],
+    "antes": "La vuelta es en subida y empinada. Con mala mar, no te acerques al agua.",
+    "fuentes": [
+      [
+        "Estellencs, la vila, Serra de Tramuntana",
+        "https://www.serradetramuntana.net/-/estellencs-la-vila"
+      ],
+      [
+        "Estellencs, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/estellencs"
+      ],
+      [
+        "Estellencs, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/estellencs"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "una-ladera-regada-a-mano",
+    "titulo": "Una ladera regada a mano",
+    "dato": "La montaña de Estellencs está hecha a escalones: paredes de piedra seca que bajan hasta la costa, con canales que reparten el agua.",
+    "historia": "El sistema de acequias es herencia árabe. En los bancales había olivos, viña, tomates, almendros y albaricoques. A la entrada del pueblo, viniendo de Banyalbufar, quedan los lavaderos; la misma fuente que los llenaba movía dos molinos de harina.",
+    "temas": [
+      "Oficios y piedra",
+      "Naturaleza escondida"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Lavaderos a la entrada de Estellencs, viniendo de Banyalbufar.",
+    "lugar": [
+      39.6535,
+      2.4817
+    ],
+    "fuentes": [
+      [
+        "Estellencs, Serra de Tramuntana",
+        "https://www.serradetramuntana.net/-/estellencs"
+      ],
+      [
+        "Estellencs, la vila, Serra de Tramuntana",
+        "https://www.serradetramuntana.net/-/estellencs-la-vila"
+      ],
+      [
+        "Estellencs, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/estellencs"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  }
+]

@@ -1,0 +1,46 @@
+{
+  "huella": "2a42c427850b",
+  "lema": "Fem friterade munkar och ett arabiskt namn",
+  "parrafos": [
+    "Bunyolas vapen har fem friterade munkar i kors, för namnet låter som ”bunyol”, munk.",
+    "Ordet berättar en annan historia. Troligast kommer det från arabiskans ”bunia”, en byggnad av kalk och sten.",
+    "Länge ritades munkarna i en hög på ett fat. År 1972 satte kommunen tillbaka dem i kors, som de ligger i de äldsta snidade vapnen."
+  ],
+  "figuras": "Fem friterade munkar i kors på rött",
+  "visitas": {
+    "mira-arriba-al-entrar": {
+      "titulo": "Titta upp när du går in",
+      "dato": "En av de äldsta sakerna i Alfàbia sitter i taket vid ingången: ett snidat trätak i islamisk tradition.",
+      "historia": "Godset var en muslimsk gård. Källorna är inte överens om takets ålder: några säger 1100-talet och andra 1300-talet. I trädgården döljer en pergola vattenlekar, ett mode som kom från renässansens Italien. I huset finns en snidad trästol, troligen från 1300-talet.",
+      "donde": "Vägen mot Sóller, km 17, vid foten av bergen.",
+      "antes": "Det kostar inträde. Kolla på jardinesdealfabia.com om det är öppet när du ska dit."
+    },
+    "el-jardin-de-un-cardenal": {
+      "titulo": "En kardinals trädgård",
+      "dato": "Trädgårdarna i Raixa påbörjades av en kardinal, Antoni Despuig, och de har varit med på film: här spelades ”Bearn” in.",
+      "historia": "De anlades under 1700- och 1800-talen runt huset som tillhörde grevarna av Montenegro. De var också miljö i ”Evil Under the Sun”, från 1982. I dag är godset i offentlig ägo, med audioguide till salarna och trädgården.",
+      "donde": "Vägen mellan Palma och Sóller, km 12,2. Sista biten är grusväg. Det finns parkering.",
+      "antes": "Öppet bara på helgen. Kolla på raixa.conselldemallorca.cat."
+    },
+    "donde-se-cruzan-los-trenes": {
+      "titulo": "Där tågen möts",
+      "dato": "På stationen i Bunyola möts tåget upp mot Sóller och det som är på väg ner. Det är ungefär halva resan.",
+      "historia": "Arbetet med linjen började 1907, och stationen ser nästan ut som då, med planteringar och citronträd. Huset intill är transformatorstationen från 1929, året då tåget blev elektriskt. Strax efter börjar den längsta tunneln, 2 856 meter.",
+      "donde": "Vid infarten till byn, några minuter från torget.",
+      "antes": "Se tidtabellen på trendesoller.com om du vill pricka in ett möte. Trafiken ändras med säsongen."
+    },
+    "orient-una-colina-con-iglesia": {
+      "titulo": "Orient, en kulle med kyrka",
+      "dato": "Orient är några få branta gator ovanför en dal. Högst upp, på 450 meter, ligger kyrkan Sant Jordi; längst ner tvättplatsen.",
+      "historia": "Platsen nämns i handlingar från 1200- och 1300-talen och hette tidigare Aurient. Kyrkan är från 1700-talet och står där det låg ett medeltida kapell. Byn blev delvis tom, och sedan flyttade folk dit igen. Vid infarten från Alaró ligger huset Cals Reis.",
+      "donde": "Väg MA-2100, mellan Bunyola och Alaró. Gatan till kyrkan går uppför."
+    },
+    "sabado-en-sa-placa": {
+      "titulo": "Lördag på sa Plaça",
+      "dato": "Lördagsmarknaden hålls framför kyrkan Sant Mateu, mellan gator som binds ihop av trappor.",
+      "historia": "Där finns frukt och grönsaker efter säsong, växter och färdiglagad mat. Kyrkan påbörjades 1740 och har en Mariabild i alabaster från 1300-talet. Regionen anger marknad även på onsdagar.",
+      "donde": "Sa Plaça, i centrum.",
+      "antes": "Marknaden hålls på förmiddagen. Infaller den på en helgdag, kolla med kommunen."
+    }
+  }
+}

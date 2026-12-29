@@ -1,0 +1,33 @@
+{
+  "huella": "ffd4379bfdf8",
+  "lema": "The building by the sea",
+  "parrafos": [
+    "Gaspar Valero thinks it very likely that Banyalbufar comes from Arabic: “banyal”, building, and “bahar”, sea.",
+    "The coat of arms takes the royal bars and surrounds them with a blue border where five silver stars shine, each with six points. A dictionary of 1858 says King Sanç granted them on 19 January 1312.",
+    "There is no explanation for the stars. Valero offers one, and warns that it is his own: the night sky over the sea."
+  ],
+  "figuras": "The four bars, with a blue border and five silver stars",
+  "visitas": {
+    "la-torre-mas-pequena": {
+      "titulo": "The smallest tower",
+      "dato": "The Torre des Verger is so small that the watchmen could not live in it: they slept in a hut about a hundred metres away.",
+      "historia": "It was ordered in 1579, after two pirate attacks, and by 1597 it was standing. In 1715 it was the first to see the fleet of Philip V arrive. In the 19th century Archduke Lluís Salvador bought it for the views. Its other name, Torre de ses Ànimes, tower of souls, comes from a legend: in a certain wind you are said to hear the cries of a man who fell from the cliff.",
+      "donde": "Viewpoint on the road between Banyalbufar and Estellencs.",
+      "antes": "It is on the edge of the cliff. There is a lot of traffic in the late afternoon."
+    },
+    "doscientos-kilometros-de-pared": {
+      "titulo": "Two hundred kilometres of wall",
+      "dato": "The dry stone walls that hold up the gardens of Banyalbufar add up to about 200 km. They fit in a village of little more than five hundred people.",
+      "historia": "The water comes mostly from the Font de la Vila, runs down by itself along two channels and is stored in some 190 safareigs, open tanks. It is shared out in turns: 168 turns among 125 owners, according to the study that counted them. The system goes back to Islamic times, although the present network took shape between 1915 and 1930. Malvasia grapes and ramellet tomatoes grow here.",
+      "donde": "From the Plaça de la Vila, down the street towards the cove. Going down is easy; the way back is all uphill.",
+      "antes": "The terraces are private: look at them from the street."
+    },
+    "el-patio-de-los-barones": {
+      "titulo": "The barons’ courtyard",
+      "dato": "Beside the square there is a courtyard with the arms of the Cotoner family. Today it hosts exhibitions and concerts.",
+      "historia": "The Baronia was the lordship that ruled Banyalbufar, created after the conquest of 1229. The house has a defence tower and is dated to the 16th or 17th century, depending on the source. Part of it is a hotel, and the courtyard is an arts space.",
+      "donde": "Carrer Baronia, 16, a step from the church.",
+      "antes": "Check with the town hall whether the courtyard is open."
+    }
+  }
+}

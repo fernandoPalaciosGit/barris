@@ -1,0 +1,111 @@
+[
+  {
+    "id": "sal-desde-los-punicos",
+    "titulo": "Sal desde los púnicos",
+    "dato": "Se cree que en las salinas de la Colònia de Sant Jordi ya se sacaba sal en el siglo IV antes de Cristo. Siguen funcionando.",
+    "historia": "Son charcas poco hondas, separadas por diques. El nombre del pueblo viene de aquí. A finales de abril hay una feria de la sal.",
+    "temas": [
+      "Oficios y piedra",
+      "Naturaleza escondida"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Salines de sa Vall, cerca de la Colònia de Sant Jordi.",
+    "lugar": [
+      39.3241,
+      2.9908
+    ],
+    "antes": "Las salinas son una finca en activo: se miran desde el camino.",
+    "fuentes": [
+      [
+        "Ses Salines, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/ses-salines"
+      ],
+      [
+        "Ses Salines, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/ses-salines"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "la-torre-joana",
+    "titulo": "La torre Joana",
+    "dato": "El talaiot mayor de es Antigors tiene nombre de persona: sa Talaia Joana. Aún se ve la entrada, el corredor y parte de la columna de dentro.",
+    "historia": "El poblado tiene muralla, tres torres y un santuario. Lo excavó Colominas en los años veinte.",
+    "temas": [
+      "Raíces y linajes",
+      "Leyendas y lugares con nombre"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Els Antigors, a un kilómetro de ses Salines.",
+    "lugar": [
+      39.3299,
+      3.0558
+    ],
+    "antes": "Es campo abierto, sin sombra.",
+    "fuentes": [
+      [
+        "Ses Salines, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/ses-salines"
+      ],
+      [
+        "Ses Salines, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/ses-salines"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "jueves-en-ses-salines",
+    "titulo": "Jueves en ses Salines",
+    "dato": "El jueves hay un mercado pequeño delante del ayuntamiento, con verdura, conservas, flores y ropa.",
+    "historia": "La iglesia, dedicada a Sant Bartomeu, tiene la fachada de piedra clara de Santanyí.",
+    "temas": [
+      "Mercado y mesa",
+      "Oficios y piedra"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "dias": [
+      4
+    ],
+    "donde": "Plaça Major de ses Salines.",
+    "lugar": [
+      39.3392,
+      3.0535
+    ],
+    "antes": "El mercado es de mañana. Si cae en festivo, confírmalo con el ayuntamiento.",
+    "fuentes": [
+      [
+        "Mercados de Mallorca 2027, Govern de les Illes Balears",
+        "https://www.caib.es/webgoib/documents/81190/4488494/1.+Mercats+Mallorca+2027_v1.pdf/b44812b3-b98d-6455-bf1c-6b7c066bd991?t=1797497143343"
+      ],
+      [
+        "Ses Salines, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/ses-salines"
+      ],
+      [
+        "Ses Salines, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/ses-salines"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  }
+]

@@ -1,0 +1,46 @@
+{
+  "huella": "130028f0d0b0",
+  "lema": "Saule starp diviem lauvām",
+  "parrafos": [
+    "Ģerbonī divi lauvas tur sauli, un ar sauli, „sol”, sākas arī vārds. Parasti to skaidro ar arābu Suliar. Kāds domā par latīņu „solarium”, saulainu vietu, bet tā ir tikai hipotēze.",
+    "1561. gada 11. maijā krastā izcēlās Alžīrijas korsāri. Viņi izlaupīja ciemu un beigās tika padzīti līdz klintīm. To katru gadu atceras svētkos Firó.",
+    "19. gadsimtā apelsīns ieleju savienoja ar Franciju, un daudzi sollerics devās tam līdzi."
+  ],
+  "figuras": "Divi zelta lauvas, kas tur sauli, un rombs ar svītrām",
+  "visitas": {
+    "el-camino-de-piedra": {
+      "titulo": "Akmens ceļš",
+      "dato": "Pa Barranc de Biniaraix augšup ved bruģēts ceļš, kas ieiet kalnos.",
+      "historia": "Lejā ieleja ir pilna ar apelsīnkokiem un citronkokiem. Nav jāiet viss ceļš: pietiek pakāpties gabaliņu un atgriezties.",
+      "donde": "Barranc de Biniaraix, no Biniaraix ciema.",
+      "antes": "Apauj labus apavus."
+    },
+    "hablar-frances-en-soller": {
+      "titulo": "Franču valoda pilsētiņā Sóller",
+      "dato": "Daudzi no Sóller aizbrauca strādāt uz Franciju un Ameriku. Atgriezušies daži uzcēla lielas mājas, un daudzās ģimenēs joprojām runā franciski.",
+      "historia": "Laukumā ir Sant Bartomeu baznīca un Banc de Sóller, abās ir darbi, ko veidoja Joan Rubió, kurš strādāja kopā ar Gaudi.",
+      "donde": "Plaça de la Constitució un apkārtējās ielas."
+    },
+    "un-tren-de-1912": {
+      "titulo": "1912. gada vilciens",
+      "dato": "Koka vilciens, kas savieno Palmu ar Sóller, ir no 1912. gada. Gadu vēlāk ieradās tramvajs, kas brauc lejup līdz ostai.",
+      "historia": "Brauciens ilgst apmēram stundu. Tramvajs šķērso ciema laukumu.",
+      "donde": "Estació de Sóller.",
+      "antes": "Sezonas laikā ir pilns. Noskaidro kustības sarakstu."
+    },
+    "la-batalla-de-mayo": {
+      "titulo": "Maija kauja",
+      "dato": "1561. gadā Sóller zemnieki padzina korsārus. Katru maija otro pirmdienu viss ciems to izspēlē vēlreiz.",
+      "historia": "To sauc es Firó, un piedalās vairāk nekā 1500 cilvēku. Pludmalēs izspēlē korsāru izcelšanos krastā, un beigās uzvar zemnieki, bruņoti ar dakšām un nūjām. To izspēlē kopš 1855. gada.",
+      "donde": "Ostas pludmales un Sóller centrs.",
+      "antes": "Atnāk ļoti daudz ļaužu. Programmu noskaidro pašvaldībā."
+    },
+    "sabado-de-naranjas": {
+      "titulo": "Apelsīnu sestdiena",
+      "dato": "Sestdien Sóller ir tirgus. Ielejas apelsīnus pārdod svaigus, sulā un saldumos.",
+      "historia": "Dārzi ieskauj ciemu.",
+      "donde": "Sóller centrs.",
+      "antes": "Tirgus ir no rīta. Ja diena iekrīt svētkos, noskaidro pašvaldībā."
+    }
+  }
+}

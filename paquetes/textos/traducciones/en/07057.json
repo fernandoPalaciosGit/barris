@@ -1,0 +1,45 @@
+{
+  "huella": "56097654031a",
+  "lema": "Perhaps Saint Agnes",
+  "parrafos": [
+    "Coromines left the name open, with a tentative proposal: “Sancta Agnes”, Saint Agnes. It would be a trace of the Christians who lived on the island before the conquest.",
+    "It was an Islamic farmstead, and Jaume II made it a town in 1300. For centuries the sea brought corsairs, and the town shut itself behind a wall that was finished in 1571. One gate still stands, the Porta Murada.",
+    "Many people left from here for Algeria, Argentina and Cuba."
+  ],
+  "figuras": "The lamb on the book of the seven seals, and the four bars",
+  "visitas": {
+    "la-puerta-que-fue-carcel": {
+      "titulo": "The gate that was a prison",
+      "dato": "The Porta Murada is what is left of the wall of Santanyí, finished in 1571 against pirates. It was also a prison, and the cell was used until 1980.",
+      "historia": "The fear lasted a long time: there was danger from pirates until the 19th century. Nearby is the first church, the Roser, Gothic, from the 14th century.",
+      "donde": "Porta Murada, a step from the Plaça Major in Santanyí."
+    },
+    "la-piedra-dorada": {
+      "titulo": "The golden stone",
+      "dato": "Santanyí stone is in Palma cathedral and Bellver castle. It was shipped from Cala Figuera and went as far as Naples.",
+      "historia": "It is a golden sandstone, and it gives the whole town the same colour. Look at the fronts, the doors and the corners.",
+      "donde": "Streets in the centre of Santanyí, around the church of Sant Andreu."
+    },
+    "estanques-para-pajaros-de-paso": {
+      "titulo": "Ponds for passing birds",
+      "dato": "Birds travelling between Europe and Africa rest on the two ponds at Mondragó.",
+      "historia": "The park has coves, dunes, junipers and plots with almond and fig trees. Among the dry stone walls there are charcoal burners’ huts, lime kilns and smugglers’ hiding places. There are five short signposted routes.",
+      "donde": "Parc Natural de Mondragó, from ses Fonts de n’Alis.",
+      "antes": "There are no bins: take your rubbish with you. Dogs must be on a lead and are not allowed on the beach."
+    },
+    "una-puerta-en-el-mar": {
+      "titulo": "A door in the sea",
+      "dato": "Es Pontàs is an arch of rock that rises from the water, between Cala Santanyí and Cala Llombards.",
+      "historia": "You can see it well from the coast, after a short walk.",
+      "donde": "Mirador des Pontàs, near Cala Santanyí.",
+      "antes": "Look at it from above, and keep away from the edge."
+    },
+    "dos-mananas-de-mercado": {
+      "titulo": "Two market mornings",
+      "dato": "On Wednesday and Saturday, the market fills the square and the streets around. There are olives, cheese and salt from the south of the island.",
+      "historia": "Many people come from elsewhere. If you do not like crowds, get there early.",
+      "donde": "Plaça Major in Santanyí.",
+      "antes": "The market is in the morning. If it falls on a public holiday, check with the town hall."
+    }
+  }
+}

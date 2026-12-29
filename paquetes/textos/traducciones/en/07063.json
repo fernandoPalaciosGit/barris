@@ -1,0 +1,45 @@
+{
+  "huella": "a50263341683",
+  "lema": "The valley with an unsolved name",
+  "parrafos": [
+    "The green hills on the coat of arms have names: na Fàtima and sa Bombarda. Between them lies the “vall”, valley, with which Valldemossa begins.",
+    "The second half is harder. Tradition says it is Muça, the Muslim lord of the castle that later became a palace of the kings of Mallorca. Guillem Rosselló Bordoy does not believe it and links it to the Islamic district of Bunyula-Musu."
+  ],
+  "figuras": "A valley between two hills, on the four bars",
+  "visitas": {
+    "antes-de-chopin-hubo-un-rey": {
+      "titulo": "Before Chopin there was a king",
+      "dato": "The Cartoixa, the Charterhouse, was first a palace of the kings of Mallorca. In 1399, King Martí gave it to the monks.",
+      "historia": "The Carthusians stayed until 1835. Three years later, Chopin and George Sand spent a winter in one of the cells.",
+      "donde": "Cartoixa de Valldemossa.",
+      "antes": "There is an entrance fee. Check the opening hours."
+    },
+    "una-escuela-de-lenguas": {
+      "titulo": "A language school",
+      "dato": "Ramon Llull asked the king to build Miramar to teach languages. The languages were for preaching to those who were not Christians.",
+      "historia": "Centuries later, in 1872, Archduke Lluís Salvador settled there. Today it is a museum with a garden that looks out over the coast.",
+      "donde": "Miramar, on the road from Valldemossa to Deià.",
+      "antes": "There is an entrance fee. Check the opening hours."
+    },
+    "la-santa-del-pueblo": {
+      "titulo": "The village’s saint",
+      "dato": "Santa Catalina Tomàs was born in Valldemossa in the 16th century. They say she spoke with the devil.",
+      "historia": "The house where she is believed to have been born has been an oratory since 1792. At the end of July, the village holds the feast of the Beata, with a procession, music and dancing.",
+      "donde": "Birthplace of Santa Catalina Tomàs, near the church.",
+      "antes": "It is a small oratory: go in quietly."
+    },
+    "bajar-al-mar": {
+      "titulo": "Down to the sea",
+      "dato": "The Port de Valldemossa is a few houses and a rocky cove, almost three kilometres from the village.",
+      "historia": "It is quiet, and it lets you see the other side of Valldemossa: it is a mountain village, but it reaches the sea.",
+      "donde": "Port de Valldemossa."
+    },
+    "domingo-temprano": {
+      "titulo": "Early Sunday",
+      "dato": "On Sunday there is a market in Valldemossa, near the road: fruit, vegetables, food from the island and crafts.",
+      "historia": "Get there early and park a little way off. The streets are steep, with stone houses and balconies with flowers.",
+      "donde": "Centre of Valldemossa, near the road.",
+      "antes": "The market is in the morning. If it falls on a public holiday, check with the town hall."
+    }
+  }
+}

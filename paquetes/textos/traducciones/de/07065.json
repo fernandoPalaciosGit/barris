@@ -1,0 +1,39 @@
+{
+  "huella": "fbc14ae87ad8",
+  "lema": "Die steuerfreie Stadt",
+  "parrafos": [
+    "Pau Sureda parzellierte um 1620 sein Landgut Son Pere Jaume und versprach denen, die kamen, dass sie keine Steuern zahlen und keinen Waffendienst leisten würden. Das ist eine „vila franca“, eine freie Stadt. 1685 gab es schon etwa achtzig Häuser.",
+    "Der Zusatz Bonany ist von 1916, und Gaspar Valero hält ihn für einen Irrtum, denn das Heiligtum von Bonany liegt in Petra.",
+    "Der Turm, der im Tor des Wappens zu sehen ist, gehört der heiligen Barbara, der Patronin."
+  ],
+  "figuras": "Eine silberne Mauer mit offenem Tor, auf Blau",
+  "visitas": {
+    "un-pueblo-hecho-aposta": {
+      "titulo": "Ein geplantes Dorf",
+      "dato": "Vilafranca wuchs nicht nach und nach. 1620 gründete Pau Sureda, dem das Land gehörte, es für seine Arbeiter und verlangte von ihnen keine Steuern. Daher der Name: freie Stadt.",
+      "historia": "Bonany kam 1916 hinzu, um es nicht mit anderen Vilafrancas zu verwechseln. Achte an der Kirche auf die Christusfigur auf der Kuppel.",
+      "donde": "Kirche Santa Bàrbara, in Vilafranca."
+    },
+    "la-feria-del-melon": {
+      "titulo": "Der Melonenmarkt",
+      "dato": "Im September veranstaltet Vilafranca einen Melonenmarkt. Melonen baut man hier am meisten an.",
+      "historia": "Es gibt Melonenwettbewerbe und sogar eine Versteigerung schwarzer Schweine. Früher säte man vor allem Getreide; die Melone kam später.",
+      "donde": "Zentrum von Vilafranca.",
+      "antes": "Erfrage das Datum im Rathaus."
+    },
+    "demonios-en-julio": {
+      "titulo": "Teufel im Juli",
+      "dato": "In der letzten Juliwoche ist das Fest der Beata, Santa Catalina Tomàs. Die Teufel kommen heraus und tanzen durch die Straßen.",
+      "historia": "Es gibt auch Konzerte, Theater und Abendessen unter Nachbarn.",
+      "donde": "Zentrum von Vilafranca.",
+      "antes": "Erfrage das Programm im Rathaus."
+    },
+    "miercoles-de-melones": {
+      "titulo": "Melonenmittwoch",
+      "dato": "Mittwochs ist Markt auf dem Platz von Vilafranca. Im Sommer sind die Melonen direkt von hier.",
+      "historia": "Es gibt auch bemalte Keramik, Stickereien, Pflanzen und Kleidung.",
+      "donde": "Plaça Major in Vilafranca.",
+      "antes": "Der Markt ist vormittags. Fällt er auf einen Feiertag, frag im Rathaus nach."
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "huella": "84e20ffa79a1",
+  "lema": "Svētā Jāņa jērs",
+  "parrafos": [
+    "Sudraba jērs tur karogu ar sarkanu krustu, uz zila fona. Tas ir Jāņa Kristītāja jērs. Viņam draudze bija veltīta jau 1248. gadā, kad vietu rakstīja Caviano.",
+    "Jaume II to par pilsētiņu padarīja 1285. gadā. Kad radās ģerbonis, nevienā papīrā nav teikts, un saistība ar svēto ir pieņēmums."
+  ],
+  "figuras": "Svētā Jāņa jērs ar karogu, uz zila",
+  "visitas": {
+    "el-conde-que-no-descansa": {
+      "titulo": "Grāfs, kam nav miera",
+      "dato": "Galatzó stāsta, ka Comte Mal, Ļaunais grāfs, naktīs joprojām jāj. Pat par zirgu nav vienprātības: vieni saka, ka tas ir melns, citi – ka zaļš un spļauj uguni.",
+      "historia": "Grāfs patiešām bija: viņu sauca Ramon Safortesa, un muiža viņam piederēja 18. gadsimtā. Tagad Galatzó ir publiska. Redzama eļļas spiestuve, kapela, ūdensdzirnavas, veļas mazgātavas, kaļķu cepļi un ogļdeģu darba pēdas, un aizmugurē ir Puig de Galatzó.",
+      "donde": "Publiskā muiža Galatzó, netālu no es Capdellà. Ir maršruti no pusstundas līdz veselai dienai.",
+      "antes": "Jautā Ajuntament de Calvià, kuri maršruti un kuras māju daļas ir atvērtas."
+    },
+    "el-monte-desde-donde-se-hizo-la-senal": {
+      "titulo": "Kalns, no kura deva zīmi",
+      "dato": "Kareivis no Argentona, Bernat de Riudemeia, 1229. gadā pirmais izlēca krastā. Viņš uzkāpa šajā kalnā ar karogu, lai dotu ziņu flotei.",
+      "historia": "Par to stāsta Desclot hronika. Llibre dels Feits runā par izcelšanos krastā, bet viņa vārdu nemin. Kalnam jau tad bija ļoti gara vēsture: te ir talajotu kultūras un islāma laika paliekas. Tagad tas ir 45 hektāru parks ar ap 8 km taku un skatu uz Santa Ponça.",
+      "donde": "Parc Arqueològic Puig de sa Morisca, Santa Ponça.",
+      "antes": "Apauj slēgtus apavus un ņem līdzi ūdeni."
+    },
+    "una-conquista-en-siete-relieves": {
+      "titulo": "Iekarojums septiņos ciļņos",
+      "dato": "Santa Ponça krustu var lasīt kā komiksu: septiņi akmens ciļņi ved no vētras atklātā jūrā līdz Portopí kaujai.",
+      "historia": "To veidoja tēlnieks Tomàs Vila, un to atklāja 1929. gadā, septiņsimt gadus pēc Jaume I izcelšanās krastā. Pameklē vīru, kas kāpj kalnā ar karogu, un pirmo misi, ko noturēja Barselonas bīskaps.",
+      "donde": "Creu del Rei en Jaume, pie jūras, Santa Ponça."
+    },
+    "el-desembarco-otra-vez": {
+      "titulo": "Izcelšanās krastā, vēlreiz",
+      "dato": "Katru septembri Santa Ponça izspēlē Jaume I ierašanos: karaspēks izceļas krastā, abi karaļi risina sarunas, un notiek kauja.",
+      "historia": "Krastā izcēlās 1229. gada 10. septembrī. Festes del Rei en Jaume to atceras ar gājienu, viduslaiku tirgu promenādē un izspēlētām kaujām. Parasti tie sākas augusta beigās.",
+      "donde": "Santa Ponça pludmale un promenāde.",
+      "antes": "Programma katru gadu mainās. Skaties Ajuntament de Calvià tīmekļa vietnē."
+    },
+    "lunes-en-calvia-vila": {
+      "titulo": "Pirmdiena ciemā Calvià vila",
+      "dato": "Ciems, kura vārdu nes pašvaldība ar Magaluf un Santa Ponça, ir iekšzemē, mazs, un pirmdienās tajā ir tirgus.",
+      "historia": "Sant Joan Baptista baznīca izskatās viduslaicīga, bet ir no 19. gadsimta beigām. To uzcēla vietā, kur cita bija jau 13. gadsimtā. Netālu keramikas siena pie strūklakas stāsta ciema vēsturi.",
+      "donde": "Calvià vila centrs, ap baznīcu.",
+      "antes": "Tirgus ir no rīta. Ja diena iekrīt svētkos, noskaidro pašvaldībā."
+    }
+  }
+}

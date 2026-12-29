@@ -1,0 +1,54 @@
+{
+  "huella": "80a083cd53d4",
+  "lema": "The municipality of Lluc",
+  "parrafos": [
+    "For centuries this place was called Lluc, like the sanctuary. That is how it appears on Cardinal Despuig’s map, of 1785.",
+    "The coat of arms sets a silver cross over the king’s bars. It recalls the military orders: these mountains belonged to the Templars and, when the order was dissolved in 1312, passed to the Hospitallers.",
+    "There was a quiet rivalry between two coats of arms, that of the parish and that of the sanctuary, which bears a carpenter’s square."
+  ],
+  "figuras": "A silver cross on the four bars",
+  "visitas": {
+    "la-parroquia-mas-sola": {
+      "titulo": "The loneliest parish",
+      "dato": "Sant Pere d’Escorca was one of the first churches built after the conquest. It is small, of rough stone, and has no village around it.",
+      "historia": "It already had a rector in 1246, who also looked after Lluc and Almallutx. In the mid-15th century the parish moved to Lluc, and this church stayed as it is. That is why it keeps almost all of its early form: one arch, two bays and a pitched roof.",
+      "donde": "Oratori de Sant Pere, in Escorca, beside the Ma-10 road.",
+      "antes": "If you want to see inside, ask first at Lluc."
+    },
+    "la-carretera-que-se-anuda": {
+      "titulo": "The road that ties a knot",
+      "dato": "To deal with a drop, the engineer Antoni Parietti made the road pass under itself. It is called the Nus de sa Corbata, the tie knot.",
+      "historia": "The bend turns through 270 degrees. The walls were built by hand, and about 31,000 cubic metres of rock were moved. Work began in 1928; some sources end it in 1933 and others speak of six years’ work. The odd thing is the reason: it was made so that people could see the place.",
+      "donde": "Ma-2141 road to sa Calobra, just after the Coll de Cal Reis.",
+      "antes": "There are many bends, cyclists and coaches. Best early in the day."
+    },
+    "donde-el-canon-llega-al-mar": {
+      "titulo": "Where the canyon meets the sea",
+      "dato": "The Torrent de Pareis runs down for some 3,300 metres between walls up to 200 metres high. From sa Calobra you can see the end without doing the descent.",
+      "historia": "Water and a great fracture in the rock opened it. Inside lives the ferreret, a tiny toad found only in Mallorca. One side stream, sa Fosca, is so narrow that almost no light gets in. Another, the Lluc stream, was used by pirates to climb up and raid the inland farms.",
+      "donde": "Mouth of the stream, on foot from the harbour of sa Calobra.",
+      "antes": "Stay at the mouth: the descent is difficult and dangerous. Keep away from the stream bed if it has rained or is going to."
+    },
+    "buitres-sobre-el-agua": {
+      "titulo": "Vultures over the water",
+      "dato": "The Cúber reservoir lies at about 750 metres, surrounded by the highest peaks on the island. With luck a black vulture passes over, the largest bird of prey in Europe.",
+      "historia": "It measures about 250 centimetres from wing to wing and can live for forty years. It does not breed here, but it comes to visit. The reservoir was made between 1970 and 1971 and supplies water to Palma. Before that it was wheat and sheep. The name, Cúber, is older than the Arabs.",
+      "donde": "Cúber public estate, around kilometre 34 of the Ma-10 road.",
+      "antes": "It is colder and windier up here than on the plain. Bring binoculars."
+    },
+    "la-virgen-que-volvia-a-las-rocas": {
+      "titulo": "The Virgin who kept going back to the rocks",
+      "dato": "A shepherd and a monk found a dark Virgin among the stones. They took her to the church, but she kept returning to her place, so they built her house there.",
+      "historia": "That is what the legend of Lluc says. The figure is 61 centimetres tall, dates from the 14th or 15th century and has always been black. The Blauets, the children’s choir, have sung to her since 1531. Behind there is a stone-paved path with the mysteries of the rosary, and a botanical garden with about 200 species from the island.",
+      "donde": "Santuari de Lluc. The path of the mysteries climbs to the Pujol in about half an hour.",
+      "antes": "If you want to hear the Blauets, check the day and time with the sanctuary first."
+    },
+    "columnas-bajo-el-pantano": {
+      "titulo": "Columns under the reservoir",
+      "dato": "When the water of the Gorg Blau drops, the remains of sanctuaries from the 7th century BC appear. One had a central column of 3.7 metres.",
+      "historia": "It is Almallutx. It was excavated in a hurry in 1969 and 1970, before the reservoir flooded it. No other group with such large central columns is known in Mallorca, and it is not known whether they only held up the roof. The reservoir supplies water to the island.",
+      "donde": "You look at it from the road, across the Gorg Blau reservoir.",
+      "antes": "Bring binoculars. The remains are on a private estate, and when the reservoir is full you cannot see them."
+    }
+  }
+}

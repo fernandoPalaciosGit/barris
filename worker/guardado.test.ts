@@ -1,0 +1,290 @@
+// @vitest-environment node
+import { readdirSync, readFileSync } from 'node:fs'
+import Anthropic from '@anthropic-ai/sdk'
+import { afterAll, beforeEach, expect, it, vi } from 'vitest'
+import { getPlatformProxy } from 'wrangler'
+import type { Aviso, Busqueda } from '../src/consulta/protocolo.ts'
+import { conocidos, guardar, publicados, reservar, vigente, type Hallazgo } from './almacen.ts'
+import { comprobar, separar } from './comprobar.ts'
+import worker, { type Entorno } from './index.ts'
+import { traducirPendientes } from './traducir.ts'
+
+// Una D1 local y vacía, con las migraciones de verdad.
+const { env, dispose } = await getPlatformProxy<{ PREVIEW_DB: D1Database }>({ configPath: 'wrangler.preview-migrations.jsonc', persist: false })
+const db = env.PREVIEW_DB
+for (const archivo of readdirSync('migrations').sort()) {
+  const sentencias = readFileSync(`migrations/${archivo}`, 'utf8').split(';').filter((s) => s.trim())
+  await db.batch(sentencias.map((s) => db.prepare(s)))
+}
+beforeEach(() => db.batch([db.prepare('DELETE FROM hallazgos'), db.prepare('DELETE FROM consultas')]))
+afterAll(dispose)
+
+const HOY = '2026-12-27'
+const peticion: Busqueda = {
+  pueblo: 'Petra',
+  desde: '2027-01-02',
+  hasta: '2027-01-03',
+  compania: 'Con mis padres',
+  andar: 'Un paseo',
+  temas: ['Raíces y linajes'],
+  hondura: 'Con su historia',
+  idioma: 'es',
+}
+const uso = { respuesta: { entrada: 1, salida: 1, busquedas: 1 } }
+const firme: Hallazgo = {
+  titulo: 'Muestra',
+  avisos: [{ tipo: 'texto', texto: '## Muestra\nTexto.' }],
+  temas: ['Raíces y linajes'],
+  andar: 1,
+  hondura: 1,
+  compania: 'Con mis padres',
+  idioma: 'es',
+  vigencia: { tipo: 'siempre' },
+  reparos: [],
+  repetido: null,
+}
+const consultas = async () => (await db.prepare('SELECT estado, nuevos, uso FROM consultas ORDER BY id').all()).results
+const anotar = async (...hallazgos: Hallazgo[]) => {
+  const id = (await reservar(db, HOY, peticion, 100))!
+  await guardar(db, id, 'Petra', HOY, hallazgos, uso)
+  return (await consultas()).at(-1)!.nuevos
+}
+
+it('el tope aguanta consultas simultáneas y se renueva cada día', async () => {
+  const ids = await Promise.all(Array.from({ length: 25 }, () => reservar(db, HOY, peticion, 10)))
+  expect(ids.filter((id) => id !== null)).toHaveLength(10)
+  expect(await reservar(db, '2026-12-28', peticion, 10)).not.toBeNull()
+})
+
+it('calcula la caducidad según la vigencia', async () => {
+  await anotar(
+    firme,
+    { ...firme, vigencia: { tipo: 'temporada', meses: [11, 12] } },
+    { ...firme, vigencia: { tipo: 'fechas', desde: '2027-01-16', hasta: '2027-01-17' } },
+  )
+  expect((await conocidos(db, 'Petra')).map((h) => h.caduca).sort()).toEqual(['2027-01-17', '2027-12-27', '2028-06-27'])
+})
+
+it('lo dudoso no pisa a lo firme, y solo cuenta como nuevo lo firme que no se tenía', async () => {
+  const dudoso = { ...firme, reparos: ['Sin cita'] }
+  expect(await anotar(dudoso)).toBe(0)
+  let [guardado] = await conocidos(db, 'Petra')
+  expect(vigente(guardado, HOY)).toBe(false)
+
+  expect(await anotar({ ...firme, titulo: 'Confirmado', repetido: guardado })).toBe(1)
+  ;[guardado] = await conocidos(db, 'Petra')
+  expect(guardado).toMatchObject({ titulo: 'Confirmado', firme: true })
+
+  expect(await anotar({ ...dudoso, titulo: 'Peor', repetido: guardado }, { ...firme, titulo: 'Al día', repetido: guardado })).toBe(0)
+  expect((await conocidos(db, 'Petra')).map((h) => h.titulo)).toEqual(['Al día'])
+})
+
+it('una lengua no pisa a otra mientras lo guardado siga valiendo', async () => {
+  await anotar(firme)
+  let [guardado] = await conocidos(db, 'Petra')
+  const enCatalan: Hallazgo = { ...firme, titulo: 'Mostra', idioma: 'ca', repetido: guardado }
+  await anotar(enCatalan)
+  expect((await conocidos(db, 'Petra')).map((h) => h.titulo)).toEqual(['Muestra'])
+  await db.prepare("UPDATE hallazgos SET caduca = '2026-01-01'").run()
+  ;[guardado] = await conocidos(db, 'Petra')
+  expect(await anotar({ ...enCatalan, repetido: guardado })).toBe(1)
+  expect(await db.prepare('SELECT titulo, idioma FROM hallazgos').all()).toMatchObject({ results: [{ titulo: 'Mostra', idioma: 'ca' }] })
+})
+
+it('si algo falla al guardar, no queda nada a medias', async () => {
+  const id = (await reservar(db, HOY, peticion, 100))!
+  await expect(guardar(db, id, 'Petra', HOY, [firme, { ...firme, andar: 9 }], uso)).rejects.toThrow()
+  expect(await conocidos(db, 'Petra')).toEqual([])
+  expect((await consultas())[0].estado).toBe('en-curso')
+})
+
+const cita = (url: string): Aviso => ({ tipo: 'cita', url, titulo: 'F', fragmento: 'f' })
+const texto = (t: string): Aviso => ({ tipo: 'texto', texto: t })
+
+it('separa los hallazgos, sin «Cuándo» y con cada cita en su sitio', () => {
+  const avisos = [
+    texto('## U'),
+    texto('no\nCuerpo'),
+    cita('https://a.es'),
+    texto('.\n- Vigencia: todo el año\n'),
+    cita('https://b.es'),
+    texto('- Cuándo: el sábado'),
+    cita('https://c.es'),
+    texto('\n- Certeza: alta\n\n## Sin vigencia\nCuerpo\n\n## Esta vez no\nNada.'),
+    { tipo: 'fin' } as const,
+  ]
+  expect(separar(avisos)).toEqual([
+    {
+      titulo: 'Uno',
+      avisos: [texto('## Uno\nCuerpo'), cita('https://a.es'), texto('.\n- Vigencia: todo el año'), cita('https://b.es'), texto('\n- Certeza: alta')],
+    },
+  ])
+})
+
+it('reconoce las etiquetas aunque lleguen traducidas', () => {
+  const [uno] = separar([texto('## U\nCos.\n- Vigència: tot l’any\n- Quan: dissabte\n- Certeza: alta')])
+  expect(uno.avisos).toEqual([texto('## U\nCos.\n- Vigència: tot l’any\n- Certeza: alta')])
+})
+
+it('duda si las fuentes son del mismo sitio o falta respaldo, y descarta una vigencia imposible', async () => {
+  const ficha = { temas: [], andar: 'Un paseo', vigencia: 'siempre', meses: [], desde: '', hasta: '', sin_respaldo: [], repetido: 7 }
+  const fichas = [ficha, { ...ficha, repetido: 99 }, { ...ficha, sin_respaldo: ['el año'] }, { ...ficha, vigencia: 'temporada', meses: [13] }]
+  const fetch = async () =>
+    Response.json({
+      type: 'message',
+      content: [{ type: 'text', text: JSON.stringify({ hallazgos: fichas.map((f, i) => ({ ...f, numero: i + 1 })) }) }],
+      stop_reason: 'end_turn',
+      usage: { input_tokens: 5, output_tokens: 6 },
+    })
+  const con = (...urls: string[]) => ({ titulo: 'T', avisos: [{ tipo: 'texto' as const, texto: '## T' }, ...urls.map((u) => cita(u) as Extract<Aviso, { tipo: 'cita' }>)] })
+  const dos = con('https://a.es/1', 'https://b.es')
+  const guardado = { id: 7, titulo: 'T', firme: true, caduca: HOY, avisos: [] }
+  const { hallazgos, gasto } = await comprobar(
+    new Anthropic({ apiKey: 'x', fetch }),
+    [dos, con('https://a.es/1', 'https://www.a.es/2'), dos, dos],
+    peticion,
+    HOY,
+    [guardado],
+  )
+  expect(hallazgos.map((h) => h.reparos)).toEqual([[], ['Menos de dos fuentes de sitios distintos'], ['el año']])
+  expect(hallazgos.map((h) => h.repetido)).toEqual([guardado, null, guardado])
+  expect(hallazgos[0].temas).toEqual(peticion.temas)
+  expect(gasto).toEqual({ entrada: 5, salida: 6, busquedas: 0 })
+})
+
+const pedir = async (cambio: Partial<Entorno> = {}) => {
+  vi.stubGlobal('caches', { default: { match: async () => undefined, put: async () => {} } })
+  const entorno = { DB: db, CLAUDE: 'grabado', MODELO: 'x', CONSULTAS_AL_DIA: 1, LIMITE: { limit: async () => ({ success: true }) }, ...cambio } as unknown as Entorno
+  const tareas: Promise<unknown>[] = []
+  const ctx = { waitUntil: (p: Promise<unknown>) => tareas.push(p) } as unknown as ExecutionContext
+  const manana = new Date(Date.now() + 86_400_000).toISOString().slice(0, 10)
+  const request = new Request('https://x.es/api/consulta', { method: 'POST', body: JSON.stringify({ ...peticion, desde: manana, hasta: manana, codigo: 'muestra' }) })
+  const respuesta = await worker.fetch(request as Parameters<typeof worker.fetch>[0], entorno, ctx)
+  const cuerpo = await respuesta.text()
+  await Promise.all(tareas)
+  return { estado: respuesta.status, cuerpo }
+}
+
+it('de punta a punta con la respuesta grabada: contesta, guarda y corta al llegar al tope', async () => {
+  const { estado, cuerpo } = await pedir()
+  expect(estado).toBe(200)
+  expect(cuerpo.trimEnd().endsWith('{"tipo":"fin"}')).toBe(true)
+  expect((await conocidos(db, 'Petra')).map((h) => h.firme).sort()).toEqual([false, true])
+  expect(await consultas()).toEqual([
+    {
+      estado: 'hecha',
+      nuevos: 1,
+      uso: JSON.stringify({ respuesta: { entrada: 1000, salida: 200, busquedas: 0, cacheEscrita: 0, cacheLeida: 0 }, comprobacion: { entrada: 1000, salida: 200, busquedas: 0 } }),
+    },
+  ])
+  expect(await pedir()).toEqual({ estado: 429, cuerpo: '{"motivo":"tope"}' })
+  expect((await pedir({ CONSULTAS_AL_DIA: '1' as unknown as number })).estado).toBe(429)
+})
+
+it('mientras Claude piensa, la conexión no se queda callada', async () => {
+  vi.useFakeTimers({ toFake: ['setTimeout', 'clearTimeout', 'setInterval', 'clearInterval'] })
+  let lista = false
+  const respuesta = pedir({ CLAUDE: 'grabado-lento' }).finally(() => (lista = true))
+  while (!lista) {
+    await vi.advanceTimersByTimeAsync(1000)
+    // La base y las huellas no usan estos relojes: hay que dejarles paso.
+    await new Promise(setImmediate)
+  }
+  vi.useRealTimers()
+  const { cuerpo } = await respuesta
+  expect(/^\n*/.exec(cuerpo)![0].length).toBeGreaterThan(15)
+  expect(cuerpo.trimEnd().endsWith('{"tipo":"fin"}')).toBe(true)
+})
+
+it('sin base no se consulta', async () => {
+  vi.spyOn(console, 'error').mockImplementation(() => {})
+  const rota = { prepare: () => { throw new Error('caída') } } as unknown as D1Database
+  expect(await pedir({ DB: rota })).toEqual({ estado: 503, cuerpo: '{"motivo":"sin-base"}' })
+})
+
+it('si falla la clave o el saldo, la web lo sabe', async () => {
+  vi.spyOn(console, 'error').mockImplementation(() => {})
+  // Solo existe en Cloudflare.
+  Object.assign(crypto.subtle, { timingSafeEqual: () => true })
+  vi.stubGlobal('fetch', async () => Response.json({ type: 'error', error: { type: 'authentication_error', message: 'x' } }, { status: 401 }))
+  const respuesta = await pedir({ CLAUDE: undefined, ANTHROPIC_API_KEY: 'x', CODIGO_FAMILIAR: 'muestra' })
+  vi.unstubAllGlobals()
+  expect(respuesta).toEqual({ estado: 200, cuerpo: '{"tipo":"error","motivo":"cuenta"}\n' })
+})
+
+it('un fallo inesperado contesta con su motivo, no con una página de error', async () => {
+  vi.spyOn(console, 'error').mockImplementation(() => {})
+  const roto = { limit: async () => Promise.reject(new Error('roto')) } as unknown as RateLimit
+  const respuesta = await worker.fetch(
+    new Request('https://x.es/api/consulta', { method: 'POST' }) as never,
+    { CLAUDE: 'grabado', LIMITE: roto } as Entorno,
+    {} as ExecutionContext,
+  )
+  expect([respuesta.status, await respuesta.json()]).toEqual([500, { motivo: 'servicio' }])
+})
+
+it('lo que no existe no se guarda, aunque _headers lo mande', async () => {
+  const web = { fetch: async () => new Response('', { status: 404, headers: { 'cache-control': 'immutable' } }) } as unknown as Fetcher
+  const respuesta = await worker.fetch(new Request('https://x.es/assets/a.js') as never, { ASSETS: web } as Entorno, {} as ExecutionContext)
+  expect(respuesta.headers.get('cache-control')).toBe('no-store')
+})
+
+/** Hace de Claude: «traduce» añadiendo la lengua al título. */
+const traductor = (responder = (texto: string, lengua: string) => texto.replace('## ', `## ${lengua} `)) => {
+  const pedidas: string[] = []
+  const fetch = async (_: unknown, init?: { body?: unknown }) => {
+    const { content } = JSON.parse(String(init?.body)).messages[0] as { content: string }
+    const [, lengua, texto] = /^Traduce al (\S+?),? [^]*?<ficha>\n([^]*)\n<\/ficha>$/.exec(content)!
+    pedidas.push(lengua)
+    return Response.json({ type: 'message', content: [{ type: 'text', text: responder(texto, lengua) }], stop_reason: 'end_turn', usage: { input_tokens: 1, output_tokens: 1 } })
+  }
+  return { pedidas, cliente: new Anthropic({ apiKey: 'x', fetch: fetch as typeof globalThis.fetch }) }
+}
+const titulo = async (idioma: 'es' | 'ca' | 'de') => (await publicados(db, 'Petra', idioma, HOY)).map((h) => h.texto.split('\n')[0])
+
+it('cualquiera lee lo firme y vigente, en su lengua cuando está traducido', async () => {
+  vi.spyOn(console, 'log').mockImplementation(() => {})
+  await anotar(firme, { ...firme, titulo: 'Dudoso', reparos: ['Sin cita'] }, { ...firme, titulo: 'Pasado', vigencia: { tipo: 'fechas', desde: '2026-12-01', hasta: '2026-12-02' } })
+  expect(await titulo('es')).toEqual(['## Muestra'])
+  expect(await titulo('de')).toEqual([])
+  const { pedidas, cliente } = traductor()
+  await traducirPendientes(db, cliente, HOY)
+  expect(pedidas).toHaveLength(5)
+  expect(await titulo('de')).toEqual(['## alemán Muestra'])
+  // Hecho una vez, no se vuelve a pagar.
+  await traducirPendientes(db, cliente, HOY)
+  expect(pedidas).toHaveLength(5)
+
+  // Si otra búsqueda lo cambia, la traducción de antes se va y se hace otra.
+  const [guardado] = (await conocidos(db, 'Petra')).filter((h) => h.titulo === 'Muestra')
+  await anotar({ ...firme, avisos: [{ tipo: 'texto', texto: '## Al día\nTexto.' }], repetido: guardado })
+  expect(await titulo('de')).toEqual([])
+  await traducirPendientes(db, cliente, HOY)
+  expect(await titulo('de')).toEqual(['## alemán Al día'])
+})
+
+it('una traducción rota no se enseña ni se paga sin fin, y una caída no gasta intentos', async () => {
+  vi.spyOn(console, 'log').mockImplementation(() => {})
+  await anotar(firme)
+  const caido = new Anthropic({ apiKey: 'x', fetch: async () => new Response('{}', { status: 529 }) })
+  for (let i = 0; i < 4; i++) await expect(traducirPendientes(db, caido, HOY)).rejects.toThrow()
+  const { pedidas, cliente } = traductor((texto, lengua) => (lengua === 'alemán' ? `Aquí va: ${texto}` : texto))
+  for (let i = 0; i < 5; i++) await traducirPendientes(db, cliente, HOY)
+  expect(await titulo('de')).toEqual([])
+  expect(await titulo('ca')).toEqual(['## Muestra'])
+  // Las cinco la primera vez; después, solo la que falta.
+  expect(pedidas).toHaveLength(7)
+})
+
+it('la lista de un pueblo se pide sin palabra', async () => {
+  await anotar(firme)
+  const pedirLista = (consulta: string, success = true) =>
+    worker.fetch(new Request(`https://x.es/api/hallazgos?${consulta}`) as never, { DB: db, LIMITE_LECTURA: { limit: async () => ({ success }) } } as unknown as Entorno, {} as ExecutionContext)
+  const respuesta = await pedirLista('pueblo=Petra&idioma=es')
+  const [uno] = (await respuesta.json()) as object[]
+  // Ni los reparos ni nada de quien buscó.
+  expect(Object.keys(uno).sort()).toEqual(['andar', 'compania', 'fuentes', 'id', 'temas', 'texto'])
+  expect((await pedirLista('pueblo=Otro&idioma=es')).status).toBe(400)
+  expect((await pedirLista('pueblo=Petra&idioma=xx')).status).toBe(400)
+  expect((await pedirLista('pueblo=Petra&idioma=es', false)).status).toBe(429)
+})

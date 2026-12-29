@@ -1,0 +1,39 @@
+{
+  "huella": "05fb6f8af423",
+  "lema": "Perhaps the people from Marrakesh",
+  "parrafos": [
+    "In Marratxí, Alcover and Moll read the name given to the people of Marrakesh. Coromines did not see it that way and thought of a “barraca”, a hut. Guillem Rosselló Bordoy doubts both and leaves the question open.",
+    "The parish already existed in 1248. The village, though, was never just one: Pòrtol, sa Cabaneta, the Pla de na Tesa and the Pont d’Inca each grew on their own, and the town hall moved to sa Cabaneta in 1864."
+  ],
+  "figuras": "Five gold pieces and two silver fish, on blue",
+  "visitas": {
+    "un-molino-lleno-de-barro": {
+      "titulo": "A mill full of clay",
+      "dato": "The Museu del Fang, the clay museum, is inside a flour mill. In the tower there is an empty niche that once held Saint Barbara, patron of the mill, and below it a date: 1809.",
+      "historia": "It keeps more than 900 pieces: pots, jars, tiles and siurells, the clay whistles. The town hall bought the mill in 1977 and opened the museum in 2002.",
+      "donde": "Museu del Fang, in sa Cabaneta.",
+      "antes": "Check the opening hours with the museum."
+    },
+    "nueve-alfareros": {
+      "titulo": "Nine potters",
+      "dato": "Pòrtol once had as many as twenty clay workshops. Today nine potters remain, and two more in sa Cabaneta, the village next door.",
+      "historia": "The clay comes from the fields around. The pots and the earthenware dishes in many Mallorcan kitchens are from here. You buy directly from the people who make them.",
+      "donde": "Workshops spread around Pòrtol.",
+      "antes": "Each workshop keeps its own hours. Phone first if you are going to a particular one."
+    },
+    "el-silbato-blanco": {
+      "titulo": "The white whistle",
+      "dato": "The siurell is a clay whistle painted white, with strokes of red and green. It may be a man, a rider, an animal or a devil.",
+      "historia": "Country people made them. Joan Miró liked them so much that they influenced his work. In March, the Fira del Fang, the clay fair, brings the potters together for a week.",
+      "donde": "Fira del Fang, in Marratxí.",
+      "antes": "Check the dates and the venue with the Ajuntament de Marratxí."
+    },
+    "la-parroquia-y-su-santo": {
+      "titulo": "The parish and its saint",
+      "dato": "Marratxí was already a parish in 1248, and its saint is Sant Marçal. At the end of June, the village holds his feast.",
+      "historia": "The municipality has no single centre: it is several villages. Sa Cabaneta has been its capital since 1864.",
+      "donde": "Church of Sant Marçal, in sa Cabaneta.",
+      "antes": "Check the programme with the Ajuntament de Marratxí."
+    }
+  }
+}

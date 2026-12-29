@@ -1,0 +1,39 @@
+{
+  "huella": "907dcb13f9a0",
+  "lema": "The plain, not the bell",
+  "parrafos": [
+    "The gold bell on the coat of arms is the first thing you hear in the name: “campana” is bell. Galmés de Fuentes believes that what lies beneath is not a bell but “campaña”, in the old sense of plain.",
+    "The first village was on the plain, around the church of Sant Miquel. At the end of the 14th century a flood destroyed it, and the people moved up the hill. The church is still down there."
+  ],
+  "figuras": "A gold bell on red",
+  "visitas": {
+    "el-bosque-que-se-pone-a-manar": {
+      "titulo": "The wood that starts to flow",
+      "dato": "For most of the year it is a quiet holm oak wood. When it rains hard for days, water springs from the ground, and within minutes a river runs among the trees.",
+      "historia": "The rain that falls towards the Puig Tomir fills an aquifer that has no other way out, and it overflows here. It usually happens two or three times a year. Up to 3 cubic metres a second is normal, but in exceptional episodes it has reached about 100. The water ends up in s’Albufera. It is worth coming when dry too: there is a talaiot, a prehistoric stone tower, and there are charcoal burners’ circles and strawberry trees.",
+      "donde": "Gabellí Petit public estate, beside the oratory of Sant Miquel. The loop is easy and takes about an hour.",
+      "antes": "To see the springs flow you have to go straight after heavy rain. Wear waterproof shoes, keep dogs on a lead and do as the staff say."
+    },
+    "la-iglesia-que-se-quedo-sin-pueblo": {
+      "titulo": "The church left without a village",
+      "dato": "Sant Miquel was the parish church of Campanet until, in 1425, the parish moved to the new village on top of the hill. The church was left alone in the valley.",
+      "historia": "The parish already appears in the papal bull of 1248. The building is rural Gothic, very plain, and an inscription on the chancel arch gives the work as finished on 23 July 1480. The old cemetery is still beside it. Inside there is an altarpiece of Saint Michael.",
+      "donde": "Oratori de Sant Miquel, in the valley, near the caves.",
+      "antes": "You can always see the outside. To go in, ask in the village."
+    },
+    "buscaban-agua-y-encontraron-una-cueva": {
+      "titulo": "They were looking for water and found a cave",
+      "dato": "In June 1945 they were looking for water on the estate of So na Pacs. Bartomeu Palou, “Xineta”, widened a hole, and behind it were the caves.",
+      "historia": "They opened to the public on 10 November 1948. The architect Josep Ferragut designed the buildings, the terraces, the gardens and the route. They are in a hill of about 190 metres, near the oratory.",
+      "donde": "Coves de Campanet, beside the valley of Sant Miquel.",
+      "antes": "There is an entrance fee, and there are steps. Check with the caves that they are open."
+    },
+    "martes-en-la-placa-major": {
+      "titulo": "Tuesday in the Plaça Major",
+      "dato": "A small market, the kind set up for the people of the village, in front of the church.",
+      "historia": "It is set up early and packed away by midday. The church that dominates the square is the new parish church, rebuilt in the 18th century. The old one is still in the valley.",
+      "donde": "Plaça Major de Campanet.",
+      "antes": "The market is in the morning. If it falls on a public holiday, check with the town hall."
+    }
+  }
+}

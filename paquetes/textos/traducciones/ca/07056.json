@@ -1,0 +1,39 @@
+{
+  "huella": "deb786718bc3",
+  "lema": "Santa Maria, la del camí d’Inca",
+  "parrafos": [
+    "El nom és una adreça. El poble fou aturada al Camí Reial, el que unia Palma amb Inca.",
+    "La plaça de la Vila i l’ajuntament guarden l’aire del segle XVII."
+  ],
+  "figuras": "La Mare de Déu amb l’Infant sobre les quatre barres, amb orla blava",
+  "visitas": {
+    "el-valle-que-se-quedo-vacio": {
+      "titulo": "La vall que quedà buida",
+      "dato": "A principis del segle XIV vivia gent a la vall de Coanegra. La pesta de 1348 gairebé hi acabà.",
+      "historia": "Hi queden oliveres, ametlers i garrovers devora el torrent, bosc de pins i alzines, i salts d’aigua quan plou. Un camí segueix cap a la vall d’Orient.",
+      "donde": "Vall de Coanegra, al nord de Santa Maria.",
+      "antes": "Prepara la ruta abans: la caminada completa és llarga."
+    },
+    "el-vino-recien-hecho": {
+      "titulo": "El vi acabat de fer",
+      "dato": "El darrer dissabte de novembre, Santa Maria celebra la Festa del Vi Novell.",
+      "historia": "Aquí es fa vi des de fa més de tres-cents anys. El 1891, la fil·loxera, una plaga, acabà amb les vinyes, i s’hagué de començar de nou. Hi ha més de deu cellers.",
+      "donde": "Centre de Santa Maria del Camí.",
+      "antes": "Hi ha molt per veure encara que no beguis. Confirma el programa amb l’ajuntament."
+    },
+    "el-convento-de-la-soledat": {
+      "titulo": "El convent de la Soledat",
+      "dato": "Els frares mínims fundaren el convent el 1682. El dissenyà Lluc Mesquida, que també feu l’ajuntament.",
+      "historia": "Encara es veuen els escuts als murs. Els dos edificis són al centre, així que es poden comparar en una passejada.",
+      "donde": "Antic Convent dels Mínims, devora la plaça dels Hostals.",
+      "antes": "Per dins pot estar tancat."
+    },
+    "domingo-en-la-placa-nova": {
+      "titulo": "Diumenge a la Plaça Nova",
+      "dato": "El diumenge hi ha mercat a Santa Maria, amb una part ecològica i una altra de coses de segona mà.",
+      "historia": "Una guia diu que és en dissabte, però la llista del Govern diu diumenge.",
+      "donde": "Plaça Nova de Santa Maria del Camí.",
+      "antes": "El mercat és de matí. Si cau en festiu, confirma-ho amb l’ajuntament."
+    }
+  }
+}

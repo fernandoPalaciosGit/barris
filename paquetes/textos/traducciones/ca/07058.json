@@ -1,0 +1,39 @@
+{
+  "huella": "5454f5bc9c79",
+  "lema": "El bosc que abans fou Xílvar",
+  "parrafos": [
+    "En català, selva és bosc. El nom antic del lloc era Xílvar.",
+    "La parròquia de Sant Llorenç és de 1248, i Jaume II feu vila el poble el 1300. L’església es cremà el 1855 i es refeu més grossa.",
+    "Mancor en formà part fins al 1925."
+  ],
+  "figuras": "Un món blau amb una creu vermella, entre branques de llorer",
+  "visitas": {
+    "cuarenta-y-dos-escalones": {
+      "titulo": "Quaranta-dos escalons",
+      "dato": "A l’església de Selva s’hi arriba pujant 42 escalons. A dalt hi ha una terrassa amb vistes a les teulades, el camp i la serra.",
+      "historia": "És de Sant Llorenç, amb façana gòtica. A dins hi ha un retaule del Calvari del segle XV, de Gabriel Mòger.",
+      "donde": "Església de Sant Llorenç, dalt de Selva.",
+      "antes": "Fora de missa pot estar tancada."
+    },
+    "oficios-que-ya-no-estan": {
+      "titulo": "Oficis que ja no hi són",
+      "dato": "A Caimari han reconstruït a l’aire lliure el que hi havia al bosc: una barraca de carboner, un forn de calç, una casa de neu i trampes per caçar.",
+      "historia": "Una sitja és el rotlo de pedres on es feia el carbó. El parc s’obrí el 2002, durant la fira de l’oliva.",
+      "donde": "Parc Etnològic de Caimari, a l’entrada del poble, devora la piscina."
+    },
+    "la-feria-de-las-hierbas": {
+      "titulo": "La fira de les herbes",
+      "dato": "Al juny, Selva dedica una fira a les herbes que curen, fan olor i donen gust. S’hi destil·la aigua de murta en un alambí de coure.",
+      "historia": "Sol ser el segon diumenge del mes. Hi ha tallers, música i ball, i una nit de tapes.",
+      "donde": "Centre de Selva.",
+      "antes": "Confirma la data amb l’ajuntament."
+    },
+    "miercoles-en-selva": {
+      "titulo": "Dimecres a Selva",
+      "dato": "El dimecres hi ha mercat a la plaça: fruita, pa, oli, formatge i embotit.",
+      "historia": "Una guia diu dissabte, però la llista del Govern i dues més diuen dimecres. El municipi té tres pobles més, Caimari, Moscari i Biniamar.",
+      "donde": "Plaça Major de Selva.",
+      "antes": "El mercat és de matí. Si cau en festiu, confirma-ho amb l’ajuntament."
+    }
+  }
+}

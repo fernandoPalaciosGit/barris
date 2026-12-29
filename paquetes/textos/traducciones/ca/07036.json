@@ -1,0 +1,39 @@
+{
+  "huella": "05fb6f8af423",
+  "lema": "Potser, els de Marràqueix",
+  "parrafos": [
+    "Alcover i Moll llegien en Marratxí el nom que es donava a la gent de Marràqueix. Coromines no ho veia així i pensava en una barraca. Guillem Rosselló Bordoy dubta de tots dos i deixa la pregunta oberta.",
+    "La parròquia ja existia el 1248. El poble, en canvi, no fou mai un de sol: Pòrtol, sa Cabaneta, el Pla de na Tesa i el Pont d’Inca cresqueren cadascun pel seu vent, i la casa de la vila es mudà a sa Cabaneta el 1864."
+  ],
+  "figuras": "Cinc peces d’or i dos peixos de plata, sobre blau",
+  "visitas": {
+    "un-molino-lleno-de-barro": {
+      "titulo": "Un molí ple de fang",
+      "dato": "El Museu del Fang és dins un molí de farina. A la torre hi ha una fornícula buida on hi hagué Santa Bàrbara, patrona del molí, i a sota una data: 1809.",
+      "historia": "Guarda més de 900 peces: olles, gerres, teules i siurells, els xiulets de fang. L’ajuntament comprà el molí el 1977 i obrí el museu el 2002.",
+      "donde": "Museu del Fang, a sa Cabaneta.",
+      "antes": "Confirma l’horari amb el museu."
+    },
+    "nueve-alfareros": {
+      "titulo": "Nou terrissers",
+      "dato": "A Pòrtol hi arribà a haver vint tallers de fang. Avui hi queden nou terrissers, i dos més a sa Cabaneta, el poble del costat.",
+      "historia": "L’argila surt dels camps dels voltants. D’aquí són les olles i les greixoneres de moltes cuines mallorquines. Es compra directament a qui les fa.",
+      "donde": "Tallers repartits per Pòrtol.",
+      "antes": "Cada taller té el seu horari. Telefona abans si vas a un de concret."
+    },
+    "el-silbato-blanco": {
+      "titulo": "El xiulet blanc",
+      "dato": "El siurell és un xiulet de fang pintat de blanc, amb pinzellades vermelles i verdes. Pot ser un home, un genet, un animal o un dimoni.",
+      "historia": "Els feia la gent del camp. A Joan Miró li agradaren tant que influïren en la seva obra. Al març, la Fira del Fang reuneix els terrissers durant una setmana.",
+      "donde": "Fira del Fang, a Marratxí.",
+      "antes": "Confirma les dates i el recinte amb l’Ajuntament de Marratxí."
+    },
+    "la-parroquia-y-su-santo": {
+      "titulo": "La parròquia i el seu sant",
+      "dato": "Marratxí ja era parròquia el 1248, i el seu sant és Sant Marçal. A finals de juny, el poble li fa la festa.",
+      "historia": "El municipi no té un sol centre: són diversos nuclis. Sa Cabaneta n’és la capital des del 1864.",
+      "donde": "Església de Sant Marçal, a sa Cabaneta.",
+      "antes": "Confirma el programa amb l’Ajuntament de Marratxí."
+    }
+  }
+}

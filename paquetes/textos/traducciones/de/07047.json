@@ -1,0 +1,32 @@
+{
+  "huella": "95fe46d2cce4",
+  "lema": "Eine Glocke und ein Sattel",
+  "parrafos": [
+    "Das Wappen von Sencelles liest man in zwei Schritten: eine silberne Glocke, „seny“, und ein Sattel, „sella“. Es sagt, wie der Name klingt, nicht woher er kommt.",
+    "Woher er kommt, ist umstritten. Vielleicht brachten ihn Siedler aus Centcelles bei Tarragona mit oder ein Pere de Centelles, der nach der Eroberung Land erhielt. Andere denken an einen mozarabischen Ursprung, älter als all das.",
+    "Das mit den hundert Sätteln oder den hundert Zellen ist ein Märchen."
+  ],
+  "figuras": "Eine silberne Glocke und ein Sattel",
+  "visitas": {
+    "la-beata-del-pueblo": {
+      "titulo": "Die Selige des Dorfes",
+      "dato": "Francinaina Cirer machte aus dem Haus ihres Vaters einen Ort zum Beten, und 1851 gründete sie ein Kloster in Sencelles.",
+      "historia": "Johannes Paul II. sprach sie 1989 selig. Das Kloster hat ein kleines Museum über sie, und neben der Kirche steht ein Denkmal aus Stein.",
+      "donde": "Convent de la Caritat und Kirche Sant Pere, in Sencelles.",
+      "antes": "Frag, ob das Museum geöffnet ist."
+    },
+    "aldeas-de-cincuenta-vecinos": {
+      "titulo": "Weiler mit fünfzig Einwohnern",
+      "dato": "Jornets hatte einmal mehr als dreihundert Einwohner, als man dort Reben pflanzte. Heute sind es kaum fünfzig.",
+      "historia": "Ruberts, ein weiterer Weiler der Gemeinde, besteht aus rund zwanzig Häusern und einer Kirche von 1770. Es heißt, er trage den Namen eines Ritters aus Tarragona, der zur Eroberung kam.",
+      "donde": "Ruberts und Jornets, zwei Weiler von Sencelles."
+    },
+    "miercoles-y-sabado": {
+      "titulo": "Mittwoch und Samstag",
+      "dato": "Sencelles hat an zwei Tagen Markt. Such die getrockneten Feigen, die Mandeln und den Wein, sie sind von hier.",
+      "historia": "Die Kirche am Platz brauchte fast zwei Jahrhunderte, bis sie fertig war: von 1691 bis 1864.",
+      "donde": "Plaça de la Vila in Sencelles.",
+      "antes": "Der Markt ist vormittags. Fällt er auf einen Feiertag, frag im Rathaus nach."
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "huella": "e29179217deb",
+  "lema": "El darrer poble que veu el sol",
+  "parrafos": [
+    "A l’escut d’Andratx hi ha un sol amb cara sobre fons blau. Té setze raigs: vuit de rectes i vuit d’ondulats.",
+    "L’explicació més bella és al mapa. Andratx queda a l’extrem de ponent, i cada capvespre és el darrer poble de l’illa que veu el sol. L’ajuntament en dona una altra: diu que el sol ve de l’antiga baronia dels bisbes de Barcelona.",
+    "L’origen del nom és un altre assumpte, i l’escut no el conta."
+  ],
+  "figuras": "Un sol amb cara, de setze raigs, sobre blau",
+  "visitas": {
+    "el-ayuntamiento-es-un-castillo": {
+      "titulo": "L’ajuntament és un castell",
+      "dato": "L’ajuntament d’Andratx és una casa fortificada, damunt un turó habitat des de fa uns 2.600 anys.",
+      "historia": "Abans de la conquesta catalana fou una finca musulmana. Després passà als Pomar i més tard a Guillem Desmàs, de qui li ve el nom: Son Mas. La torre s’hi afegí per defensar-se. L’aire neogòtic és molt posterior, d’una gran reforma feta entre els segles XIX i XX. L’ajuntament la comprà als anys noranta, i a les obres i excavacions sortiren restes talaiòtiques.",
+      "donde": "Avinguda de la Cúria, 1, dalt del poble. Des de la terrassa es veu Andratx sencer.",
+      "antes": "És un edifici municipal en ús i tanca el cap de setmana."
+    },
+    "la-iglesia-donde-se-refugiaban": {
+      "titulo": "L’església on es refugiaven",
+      "dato": "Devora l’església de Santa Maria es construí una torre per por dels pirates. L’església també era el refugi.",
+      "historia": "Una butlla de 1248 ja anomena una església a Andratx. La torre de defensa s’aixecà després, al segle XV o al XVI segons la font. L’església s’amplià a finals del XVIII, i d’aleshores és l’aspecte que té ara.",
+      "donde": "A la part alta del centre, damunt les places.",
+      "antes": "Si vols veure l’interior, confirma amb la parròquia quan obre."
+    },
+    "el-islote-de-la-tormenta-y-la-isla-que-se-salvo": {
+      "titulo": "L’illot de la tempesta i l’illa que se salvà",
+      "dato": "Des de la vorera de Sant Elm es veuen dues illes amb història: es Pantaleu, on Jaume I resguardà els vaixells, i sa Dragonera, que estigué a punt d’urbanitzar-se.",
+      "historia": "El setembre de 1229 la flota es protegí d’una tempesta devora l’illot, a uns 300 metres de la platja. Des d’allà se cercà el lloc per desembarcar. El 1977 un grup de joves ocupà sa Dragonera per aturar una urbanització. Guanyaren: el Consell la comprà el 1987 i és parc natural des del 1995.",
+      "donde": "Passeig de Sant Elm, davant la mar. A es Pantaleu no s’hi pot entrar: és reserva.",
+      "antes": "La vista val la pena tot l’any. La barca a sa Dragonera sol sortir de març a octubre."
+    },
+    "miercoles-en-la-vila": {
+      "titulo": "Dimecres a «la Vila»",
+      "dato": "Els veïns anomenen Andratx «la Vila», i els dimecres les places de davall l’església s’omplen de parades.",
+      "historia": "Hi ha fruita, verdura i peix, i també roba i coses per a la casa. Convé anar-hi de matí. Els dissabtes hi ha un altre mercat a s’Arracó.",
+      "donde": "Places del centre, davall l’església.",
+      "antes": "El mercat és de matí. Si cau en festiu, confirma-ho amb l’ajuntament."
+    }
+  }
+}

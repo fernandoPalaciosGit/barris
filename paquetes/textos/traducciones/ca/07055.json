@@ -1,0 +1,33 @@
+{
+  "huella": "ede7e75707b3",
+  "lema": "La santa que vencé el drac",
+  "parrafos": [
+    "Conta la llegenda que un drac s’engolí santa Margalida i que ella li obrí el ventre amb la creu. L’escut ho resumeix: un drac verd i, al darrere, una creu vermella sobre plata. Està documentat des del 1679.",
+    "El poble cresqué al voltant de la parròquia, prop de l’antiga alqueria d’Hero. Un incendi la destruí el 1320 i es tornà a aixecar al mateix lloc.",
+    "Els veïns anomenen el poble la Vila, i per això ells són vilers."
+  ],
+  "figuras": "Un drac verd i una creu vermella sobre plata",
+  "visitas": {
+    "tumbas-con-forma-de-casa": {
+      "titulo": "Tombes amb forma de casa",
+      "dato": "Devora la mar, a Son Real, hi ha més de cent tombes de pedra. Són rodones, quadrades o amb forma de vaixell: copien en petit les torres i les cases d’aleshores.",
+      "historia": "Les més antigues són del segle VII abans de Crist. Els ossos mostren pocs senyals de feina dura, i per això es pensa que aquí s’enterrava la gent que comandava.",
+      "donde": "Necròpolis de Son Real. Uns vint minuts a peu per la costa des de Son Bauló.",
+      "antes": "No pugis damunt les tombes: són fràgils."
+    },
+    "una-finca-entera-para-andar": {
+      "titulo": "Una finca sencera per caminar",
+      "dato": "Son Real és una finca pública de gairebé quatre-centes hectàrees. En una sola passejada hi ha pinar, alzines, dunes i camps de conreu.",
+      "historia": "El Govern la comprà el 2002. Hi ha quatre rutes senyalitzades. A les cases s’hi crien ovelles mallorquines i porcs negres, i s’hi guarden varietats antigues d’ametler, garrover i figuera.",
+      "donde": "Cases de Son Real, devora la carretera d’Alcúdia a Artà.",
+      "antes": "Du aigua i gorra."
+    },
+    "los-cantaros-rotos": {
+      "titulo": "Les gerres rompudes",
+      "dato": "El primer diumenge de setembre, els dimonis de Santa Margalida prenen les gerres als veïns i les rompen davant la Beata.",
+      "historia": "La Beata és Santa Catalina Tomàs. Al matí els dimonis desperten el poble amb picarols. La processó surt quan es pon el sol, amb gent vestida de pagès i carrosses que conten la vida de la santa.",
+      "donde": "Centre de Santa Margalida. Acaba a la plaça de l’església.",
+      "antes": "Ves-hi prest i aparca fora del centre."
+    }
+  }
+}

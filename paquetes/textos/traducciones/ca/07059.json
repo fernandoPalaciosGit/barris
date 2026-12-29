@@ -1,0 +1,33 @@
+{
+  "huella": "83fc275c6501",
+  "lema": "Les salines del sud",
+  "parrafos": [
+    "El nom no amaga res: aquí es treu sal.",
+    "El poble és jove. El 1840 hi vivien unes 290 persones, gairebé totes «roters», pagesos que rompien terra d’altri a canvi d’una part. Cap al 1900 es parcel·là una gran finca i en vingueren més.",
+    "Se separà de Santanyí el 1925."
+  ],
+  "figuras": "Un caramull de sal enmig de les salines, davall un cel blau",
+  "visitas": {
+    "sal-desde-los-punicos": {
+      "titulo": "Sal des dels púnics",
+      "dato": "Es creu que a les salines de la Colònia de Sant Jordi ja es treia sal al segle IV abans de Crist. Encara funcionen.",
+      "historia": "Són basses poc fondes, separades per dics. El nom del poble ve d’aquí. A finals d’abril hi ha una fira de la sal.",
+      "donde": "Salines de sa Vall, prop de la Colònia de Sant Jordi.",
+      "antes": "Les salines són una finca en actiu: es miren des del camí."
+    },
+    "la-torre-joana": {
+      "titulo": "La torre Joana",
+      "dato": "El talaiot major dels Antigors té nom de persona: sa Talaia Joana. Encara se’n veu l’entrada, el corredor i part de la columna de dins.",
+      "historia": "El poblat té murada, tres torres i un santuari. L’excavà Colominas als anys vint.",
+      "donde": "Els Antigors, a un quilòmetre de ses Salines.",
+      "antes": "És camp obert, sense ombra."
+    },
+    "jueves-en-ses-salines": {
+      "titulo": "Dijous a ses Salines",
+      "dato": "El dijous hi ha un mercat petit davant l’ajuntament, amb verdura, conserves, flors i roba.",
+      "historia": "L’església, dedicada a Sant Bartomeu, té la façana de pedra clara de Santanyí.",
+      "donde": "Plaça Major de ses Salines.",
+      "antes": "El mercat és de matí. Si cau en festiu, confirma-ho amb l’ajuntament."
+    }
+  }
+}

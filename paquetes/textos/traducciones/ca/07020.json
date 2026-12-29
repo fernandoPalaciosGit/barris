@@ -1,0 +1,39 @@
+{
+  "huella": "d5ae6cd99978",
+  "lema": "Paneretes o terra de pastures",
+  "parrafos": [
+    "Hi ha dues maneres de llegir Esporles. Per a Alcover, Moll i Coromines ve del llatí «sportulas», paneretes. Galmés de Fuentes no ho accepta i proposa una arrel més antiga, anterior a Roma, que volia dir pastura.",
+    "L’escut no entra en la discussió. Duu les claus i la tiara de sant Pere, el patró, damunt les barres del rei.",
+    "El 1789 Berard contava que aquestes armes eren un invent recent, idea d’un caputxí que havia vingut a predicar la Quaresma."
+  ],
+  "figuras": "La tiara i les claus de sant Pere, sobre les quatre barres",
+  "visitas": {
+    "la-mula-sabia-el-camino": {
+      "titulo": "La mula sabia el camí",
+      "dato": "Fins al segle XIX, el Camí des Correu era l’única comunicació entre Banyalbufar i Esporles. S’hi duien tantes tomàtigues que la mula hi anava tota sola.",
+      "historia": "Era camí reial: per aquí passaven el menjar i els carros cap a Palma. Els dos pobles foren un sol municipi fins al 1836. Són 7,7 km fàcils, unes dues hores i mitja. Avui està senyalitzat com a sender de gran recorregut.",
+      "donde": "Surt d’Esporles, per la carretera de Banyalbufar.",
+      "antes": "La distància és només d’anada. Mira abans l’autobús de tornada des de Banyalbufar."
+    },
+    "mira-bajo-los-aleros": {
+      "titulo": "Mira davall les volades",
+      "dato": "A la Vila Vella, algunes cases senzilles tenen pintades les teules de la volada. Són de mitjan segle XIX.",
+      "historia": "Són als carrers de Darrere sa Paret i des Gorg, devora el torrent. Més amunt, la font de Son Tries encara abasteix el poble per una galeria subterrània i té un rentador. Les primeres cases d’Esporles són del segle XIII.",
+      "donde": "Vila Vella, a la riba est del torrent, des del Passeig del Rei."
+    },
+    "de-telares-a-libros": {
+      "titulo": "De telers a llibres",
+      "dato": "Esporles tingué fàbriques de paper i de teixits fins al 1959. Les hi atragué l’abundància d’aigua. Una de les més grosses és ara la biblioteca.",
+      "historia": "Es diu Sa Fàbrica i obrí el 2010. Les altres són habitatges o estan buides, però si passeges devora l’aigua es reconeixen. L’església de Sant Pere es refeu en aquella mateixa època, a principis del segle XX.",
+      "donde": "Centre d’Esporles, seguint el torrent.",
+      "antes": "Per entrar a la biblioteca, mira abans l’horari."
+    },
+    "el-domingo-mas-dulce": {
+      "titulo": "El diumenge més dolç",
+      "dato": "El primer diumenge d’octubre, el Passeig del Rei s’omple d’ensaïmades, crespells, coques i xocolata.",
+      "historia": "És la Fira Dolça, que es fa des del 2005. Els crespells, unes galetes amb forma d’estrella o de flor, són d’origen jueu. Hi ha tallers per a infants i concurs de rebosteria.",
+      "donde": "Passeig del Rei, a Esporles.",
+      "antes": "Hi va molta gent. Confirma la data amb l’Ajuntament d’Esporles."
+    }
+  }
+}

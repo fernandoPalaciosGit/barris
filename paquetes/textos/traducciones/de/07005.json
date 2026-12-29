@@ -1,0 +1,40 @@
+{
+  "huella": "e29179217deb",
+  "lema": "Das letzte Dorf, das die Sonne sieht",
+  "parrafos": [
+    "Im Wappen von Andratx steht eine Sonne mit Gesicht auf blauem Grund. Sie hat sechzehn Strahlen: acht gerade und acht gewellte.",
+    "Die schönste Erklärung steht auf der Karte. Andratx liegt ganz im Westen, und jeden Abend ist es das letzte Dorf der Insel, das die Sonne sieht. Das Rathaus gibt eine andere: Die Sonne stamme von der alten Baronie der Bischöfe von Barcelona.",
+    "Woher der Name kommt, ist eine andere Frage, und das Wappen verrät es nicht."
+  ],
+  "figuras": "Eine Sonne mit Gesicht und sechzehn Strahlen, auf Blau",
+  "visitas": {
+    "el-ayuntamiento-es-un-castillo": {
+      "titulo": "Das Rathaus ist eine Burg",
+      "dato": "Das Rathaus von Andratx ist ein befestigtes Haus auf einem Hügel, der seit etwa 2.600 Jahren bewohnt ist.",
+      "historia": "Vor der katalanischen Eroberung war es ein muslimisches Landgut. Danach ging es an die Familie Pomar und später an Guillem Desmàs, von dem der Name kommt: Son Mas. Der Turm kam zur Verteidigung dazu. Das neugotische Aussehen ist viel jünger, von einem großen Umbau zwischen dem 19. und dem 20. Jahrhundert. Die Gemeinde kaufte es in den neunziger Jahren, und bei Bauarbeiten und Grabungen kamen Reste der Talayot-Kultur zum Vorschein.",
+      "donde": "Avinguda de la Cúria, 1, oben im Dorf. Von der Terrasse sieht man ganz Andratx.",
+      "antes": "Es ist ein genutztes Amtsgebäude und am Wochenende geschlossen."
+    },
+    "la-iglesia-donde-se-refugiaban": {
+      "titulo": "Die Kirche, in die man flüchtete",
+      "dato": "Neben der Kirche Santa Maria baute man aus Angst vor Piraten einen Turm. Auch die Kirche war Zufluchtsort.",
+      "historia": "Schon eine Bulle von 1248 nennt eine Kirche in Andratx. Der Wehrturm kam später, im 15. oder im 16. Jahrhundert, je nach Quelle. Die Kirche wurde Ende des 18. Jahrhunderts vergrößert, und seither sieht sie so aus wie heute.",
+      "donde": "Im oberen Teil des Zentrums, über den Plätzen.",
+      "antes": "Wenn du hineinmöchtest, frag bei der Pfarrei, wann geöffnet ist."
+    },
+    "el-islote-de-la-tormenta-y-la-isla-que-se-salvo": {
+      "titulo": "Das Inselchen im Sturm und die gerettete Insel",
+      "dato": "Vom Ufer in Sant Elm sieht man zwei Inseln mit Geschichte: es Pantaleu, wo Jaume I. seine Schiffe in Schutz brachte, und sa Dragonera, die beinahe bebaut worden wäre.",
+      "historia": "Im September 1229 suchte die Flotte bei dem Inselchen Schutz vor einem Sturm, etwa 300 Meter vom Strand. Von dort aus suchte man einen Platz zum Landen. 1977 besetzte eine Gruppe junger Leute sa Dragonera, um eine Siedlung zu verhindern. Sie gewannen: Der Consell kaufte die Insel 1987, und seit 1995 ist sie Naturpark.",
+      "donde": "Promenade von Sant Elm, am Meer. Es Pantaleu darf man nicht betreten: Es ist ein Schutzgebiet.",
+      "antes": "Der Blick lohnt sich das ganze Jahr. Das Boot nach sa Dragonera fährt meist von März bis Oktober."
+    },
+    "miercoles-en-la-vila": {
+      "titulo": "Mittwoch in „la Vila“",
+      "dato": "Die Einheimischen nennen Andratx „la Vila“, die Stadt, und mittwochs füllen sich die Plätze unterhalb der Kirche mit Ständen.",
+      "historia": "Es gibt Obst, Gemüse und Fisch, auch Kleidung und Dinge fürs Haus. Am besten geht man vormittags. Samstags ist ein weiterer Markt in s’Arracó.",
+      "donde": "Plätze im Zentrum, unterhalb der Kirche.",
+      "antes": "Der Markt ist vormittags. Fällt er auf einen Feiertag, frag im Rathaus nach."
+    }
+  }
+}

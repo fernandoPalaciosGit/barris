@@ -1,0 +1,39 @@
+{
+  "huella": "fbc14ae87ad8",
+  "lema": "The town free of taxes",
+  "parrafos": [
+    "Pau Sureda divided his estate of Son Pere Jaume into plots around 1620, and promised those who came that they would pay no taxes and do no military service. That is a “vila franca”, a free town. By 1685 there were already about eighty houses.",
+    "The Bonany part is from 1916, and Gaspar Valero considers it a mistake, because the sanctuary of Bonany is in Petra.",
+    "The tower that shows in the gate on the coat of arms is that of Saint Barbara, the patron."
+  ],
+  "figuras": "A silver wall with the gate open, on blue",
+  "visitas": {
+    "un-pueblo-hecho-aposta": {
+      "titulo": "A village built on purpose",
+      "dato": "Vilafranca did not grow little by little. In 1620, Pau Sureda, the owner of the land, founded it for his workers and charged them no taxes. Hence the name: free town.",
+      "historia": "Bonany was added in 1916, so as not to confuse it with other Vilafrancas. At the church, look for the figure of Christ on top of the dome.",
+      "donde": "Church of Santa Bàrbara, in Vilafranca."
+    },
+    "la-feria-del-melon": {
+      "titulo": "The melon fair",
+      "dato": "In September, Vilafranca holds a melon fair. It is what is grown most here.",
+      "historia": "There are melon contests and even an auction of black pigs. In the past they sowed mostly grain; melons came later.",
+      "donde": "Centre of Vilafranca.",
+      "antes": "Check the date with the town hall."
+    },
+    "demonios-en-julio": {
+      "titulo": "Devils in July",
+      "dato": "The last week of July is the feast of the Beata, Santa Catalina Tomàs. The devils come out to dance through the streets.",
+      "historia": "There are also concerts, theatre and shared suppers.",
+      "donde": "Centre of Vilafranca.",
+      "antes": "Check the programme with the town hall."
+    },
+    "miercoles-de-melones": {
+      "titulo": "Melon Wednesday",
+      "dato": "On Wednesday there is a market in the square in Vilafranca. In summer, the melons are from right here.",
+      "historia": "There is also painted pottery, embroidery, plants and clothes.",
+      "donde": "Plaça Major in Vilafranca.",
+      "antes": "The market is in the morning. If it falls on a public holiday, check with the town hall."
+    }
+  }
+}

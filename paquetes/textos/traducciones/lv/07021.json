@@ -1,0 +1,30 @@
+{
+  "huella": "2a66d292efa8",
+  "lema": "Galatzó pakājē",
+  "parrafos": [
+    "Estellencs ģerbonis ir gandrīz kā skats no ciema: kalns Galatzó un zaļš koks uz sudraba.",
+    "Gaspar Valero domā, ka koku var arī izlasīt. „Estella” ir malkas šķila, un ar to sākas ciema vārds."
+  ],
+  "figuras": "Galatzó un zaļš koks uz sudraba",
+  "visitas": {
+    "un-campanario-contra-piratas": {
+      "titulo": "Zvanu tornis pret pirātiem",
+      "dato": "Estellencs zvanu torni necēla zvaniem. Tas bija aizsardzības tornis pret pirātiem, un baznīca to pārņēma.",
+      "historia": "Sant Joan Baptista baznīca ir no 17. gadsimta beigām, un 20. gadsimta sākumā to pārbūvēja. Vecākās mājas ir sablīvējušās ap to. Tas nav vienīgais tornis: netālu no Plaça des Triquet ir tornis d’en Telm Alemany, no 16. gadsimta.",
+      "donde": "Plaça de la Constitució, Estellencs centrā."
+    },
+    "dos-torrentes-y-un-puerto-diminuto": {
+      "titulo": "Divi strauti un pavisam maza osta",
+      "dato": "Estellencs osta ir stūrītis klintīs, kur divi strauti satiekas tieši pirms jūras.",
+      "historia": "Tie ir s’Aigua un d’en Miquelet. Lejup iet pa Camí de la Mar, un atpakaļ var nākt pa Camí des Port, kas ved garām kapsētai. Tā nav smilšu pludmale, bet akmeņains līcis ar slipu laivām un ļoti dzidru ūdeni.",
+      "donde": "Cala d’Estellencs, kājām no ciema.",
+      "antes": "Atpakaļceļš ir kalnup un stāvs. Kad jūra ir nemierīga, netuvojies ūdenim."
+    },
+    "una-ladera-regada-a-mano": {
+      "titulo": "Nogāze, ko laista ar rokām",
+      "dato": "Estellencs kalns izveidots pakāpienos: sausā mūra sienas iet lejup līdz krastam, un kanāli dala ūdeni.",
+      "historia": "Ūdens kanālu sistēma ir arābu mantojums. Terasēs auga olīvkoki, vīnogas, tomāti, mandeļkoki un aprikožu koki. Pie iebrauktuves ciemā no Banyalbufar puses saglabājušās veļas mazgātavas; tas pats avots, kas tās pildīja, grieza divas miltu dzirnavas.",
+      "donde": "Veļas mazgātavas, iebraucot Estellencs no Banyalbufar puses."
+    }
+  }
+}

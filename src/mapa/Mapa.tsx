@@ -1,0 +1,303 @@
+import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore, type PointerEvent } from 'react'
+import { Escudo } from '../pueblos/Escudo.tsx'
+import { DE_LEJOS, encuadrar, MAR_ADENTRO, proyectar, type Lienzo, type Zona } from './camara.ts'
+import { ErrorDeCarga, olvidarCarga } from './carga.ts'
+import { Escena, type ManejoEscena, type Pulso } from './Escena.tsx'
+import { NoLlega } from '../fallos/Avisos.tsx'
+import { Cortafuegos } from '../fallos/Cortafuegos.tsx'
+import { registrar } from '../fallos/registro.ts'
+import type { ManejoMar } from '../leyendas/Mar.tsx'
+import { Lienzo3D } from './Lienzo3D.tsx'
+import { Mano } from './Mano.tsx'
+import { Navegador } from './Navegador.ts'
+import { ISLA, MAPA } from './marco.ts'
+import { pueblo, PUEBLOS, type Caja } from '../pueblos/pueblos.ts'
+import { useTextos } from '../idiomas/idioma.ts'
+import { useNucleos } from '../nucleos/useNucleos.ts'
+import { anchoEscudo, centrada, CON_ESCUDO, enPlano, escudoEn, MAYOR, nucleosVisibles, pisados, rotularNucleos, situar, visibles, type Rotulo, type Vistos } from './rotulos.ts'
+
+type Props = {
+  lienzo: Lienzo
+  /** Parte de la pantalla que no tapa el panel. */
+  zona: Zona
+  elegido: string | null
+  /** Cada vez que cambia, una onda recorre el pueblo elegido. */
+  latido: number
+  onElegir: (id: string) => void
+}
+
+const QUIETUD = matchMedia('(prefers-reduced-motion: reduce)')
+const suscribirQuietud = (avisar: () => void) => {
+  QUIETUD.addEventListener('change', avisar)
+  return () => QUIETUD.removeEventListener('change', avisar)
+}
+
+/** Las figuras del mar llegan cuando el mapa ya se ve. */
+const Mar = lazy(() => import('../leyendas/Mar.tsx'))
+
+/** Píxeles entre el centro de un nombre y la punta del dedo que guía. */
+const BAJO_NOMBRE = 14
+
+/** Parte del ancho que la isla puede salirse por cada lado al abrir: en un móvil de pie es lo único que la frena. */
+const ASOMA = 0.03
+
+/** Un pueblo pequeño se enseña con algo de su comarca alrededor. */
+const conAire = ([x0, z0, x1, z1]: Caja): Caja => {
+  const lado = Math.max(130, (x1 - x0) * 1.25, (z1 - z0) * 1.25) / 2
+  const [x, z] = [(x0 + x1) / 2, (z0 + z1) / 2]
+  return [x - lado, z - lado, x + lado, z + lado]
+}
+
+export function Mapa({ lienzo, zona, elegido, latido, onElegir }: Props) {
+  const t = useTextos()
+  const quieto = useSyncExternalStore(suscribirQuietud, () => QUIETUD.matches)
+  const escena = useRef<ManejoEscena>(null)
+  const marco = useRef<HTMLDivElement>(null)
+  const nombres = useRef(new Map<string, HTMLButtonElement>())
+  const nombresCaja = useRef<HTMLElement>(null)
+  const mano = useRef<HTMLDivElement>(null)
+  const mar = useRef<ManejoMar>(null)
+  const alListo = useCallback(() => escena.current?.repintar(), [])
+  /** El dedo que está usando una figura del mar, y los que mueven el mapa. */
+  const enFigura = useRef<number | null>(null)
+  const enMapa = useRef(new Set<number>())
+  const [conMar, setConMar] = useState(false)
+  const nucleos = useNucleos(elegido)
+  const rotulados = useMemo(() => (elegido && Array.isArray(nucleos) ? rotularNucleos(elegido, nucleos) : null), [elegido, nucleos])
+  const listaNucleos = useRef<HTMLUListElement>(null)
+  const [cerca, setCerca] = useState(false)
+  // Los 53 dibujos no se piden hasta que hacen falta.
+  const [conEscudos, setConEscudos] = useState(false)
+  /** Sin gráfica o sin relieve quedan los nombres, como lista. Lo segundo tiene arreglo. */
+  const [sinMapa, setSinMapa] = useState<'sin-grafica' | 'sin-relieve' | null>(null)
+  const [intento, setIntento] = useState(0)
+  const alFallar = useCallback((causa: unknown) => {
+    registrar('mapa', causa)
+    setSinMapa(causa instanceof ErrorDeCarga ? 'sin-relieve' : 'sin-grafica')
+  }, [])
+  const recargar = useCallback(() => {
+    olvidarCarga()
+    setSinMapa(null)
+    setIntento((n) => n + 1)
+  }, [])
+  useEffect(() => {
+    if (sinMapa !== 'sin-relieve') return
+    window.addEventListener('online', recargar)
+    return () => window.removeEventListener('online', recargar)
+  }, [sinMapa, recargar])
+
+  /** Lo último que se pintó. `d` y `de` dicen con qué distancia y elegido se decidieron los `vistos`. */
+  const memoria = useRef({ rotulos: [] as Rotulo[], vistos: new Map() as Vistos, t: 0, d: 0, de: '', escala: '' })
+
+  const isla = encuadrar(ISLA, lienzo, zona)
+  const limites = { caja: MAPA, entera: isla.d * 1.05, lejos: isla.d * 1.05 * MAR_ADENTRO, lienzo, zona }
+  const [nav] = useState(() => {
+    const sale = lienzo.ancho * ASOMA
+    return new Navegador(encuadrar(ISLA, lienzo, { ...zona, x0: zona.x0 - sale, x1: zona.x1 + sale }), limites)
+  })
+  useEffect(() => {
+    nav.conectar({
+      limites,
+      sinMovimiento: quieto,
+      onCambio: () => escena.current?.repintar(),
+      onToque: (punto) => {
+        if (mar.current?.cerrar()) return
+        const { rotulos, vistos } = memoria.current
+        const id = escudoEn(rotulos, vistos, nav.camara.d, elegido, punto) ?? escena.current?.puebloEn(punto)
+        escena.current?.ondaEn(nav.dedo)
+        if (!id) return
+        navigator.vibrate?.(12)
+        onElegir(id)
+      },
+    })
+  })
+
+  // Vuela solo cuando cambia el pueblo o el hueco que deja el panel.
+  const { x0, y0, x1, y1 } = zona
+  useEffect(() => {
+    if (elegido) nav.volarA(encuadrar(conAire(pueblo(elegido).caja), lienzo, { x0: x0 + 24, y0: y0 + 24, x1: x1 - 24, y1: y1 - 24 }))
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [elegido, nav, lienzo.ancho, lienzo.alto, x0, y0, x1, y1])
+
+  useEffect(() => {
+    if (!latido || !elegido) return
+    const [x, z] = pueblo(elegido).centro
+    escena.current?.ondaEn({ x, z })
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [latido])
+
+  /** El dedo que guía toca justo debajo de los nombres que se leen, para no taparlos. */
+  const dianas = useCallback(() => {
+    const { lienzo, zona } = nav.limites
+    return situar(nav.camara, lienzo, 1, () => 0)
+      .filter(({ id }) => memoria.current.vistos.has(id))
+      .map((r) => ({ ...r, y: r.y + BAJO_NOMBRE }))
+      .filter(({ x, y }) => x > zona.x0 + 20 && x < zona.x1 - 20 && y > zona.y0 && y < zona.y1)
+  }, [nav])
+  const alPulso = useCallback(
+    ({ camara, alza, levantado, volumen, quieto: parado, guia }: Pulso) => {
+      const rotulos = situar(camara, nav.limites.lienzo, alza, levantado)
+      for (const { id, x, y } of rotulos) {
+        const boton = nombres.current.get(id)
+        if (boton) boton.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px)`
+      }
+      memoria.current.rotulos = rotulos
+      mar.current?.mover(camara, nav.limites.lienzo, nav.limites.entera)
+      // Mar adentro los nombres se apagan: no cabrían.
+      const nitidez = Math.min(1, Math.max(0, (1.45 - camara.d / nav.limites.entera) / 0.2)).toFixed(2)
+      nombresCaja.current?.style.setProperty('opacity', nitidez)
+      if (alza === 1) setConMar(true)
+      const escala = (anchoEscudo(camara.d) / MAYOR).toFixed(3)
+      if (escala !== memoria.current.escala) nombresCaja.current?.style.setProperty('--escala', escala)
+      memoria.current.escala = escala
+      mano.current?.classList.toggle('visible', !!guia)
+      if (guia) {
+        // Sube con la pieza que toca.
+        const p = proyectar(camara, nav.limites.lienzo, guia.x, levantado(guia.id), guia.z)
+        mano.current?.style.setProperty('transform', `translate(${p.x.toFixed(1)}px, ${p.y.toFixed(1)}px)`)
+        mano.current?.style.setProperty('--alto', guia.alto.toFixed(3))
+      }
+      const actual = marco.current?.dataset.elegido || null
+      const suyos = listaNucleos.current?.children as HTMLCollectionOf<HTMLElement> | undefined
+      const alto = actual ? levantado(actual) : 0
+      rotulados?.forEach(({ x, y, z }, i) => {
+        const p = proyectar(camara, nav.limites.lienzo, x, y + alto, z)
+        suyos?.[i]?.style.setProperty('transform', `translate(${p.x.toFixed(1)}px, ${p.y.toFixed(1)}px)`)
+      })
+      const ahora = performance.now()
+      if (!parado && ahora - memoria.current.t < 110) return
+      const deCerca = camara.d < CON_ESCUDO
+      // Los nombres que caben dependen del zoom y del elegido, no de por dónde se va: arrastrar no los cambia.
+      const { d, de } = memoria.current
+      const clave = `${nav.limites.lienzo.ancho} ${actual} ${rotulados?.length ?? ''} ${parado ? alto.toFixed(1) : ''}`
+      memoria.current.t = ahora
+      if (clave !== de || Math.abs(Math.log(camara.d / d)) > (parado ? 0.002 : 0.04)) {
+        const caben = rotulados && nucleosVisibles(rotulados, camara.d, nav.limites.lienzo, alto)
+        caben?.vistos.forEach((cabe, i) => suyos?.[i]?.classList.toggle('visible', cabe))
+        const { lienzo, zona } = nav.limites
+        const centro = { x: (zona.x0 + zona.x1) / 2, y: (zona.y0 + zona.y1) / 2 }
+        const vistos = visibles(enPlano(camara.d, lienzo, levantado), {
+          d: camara.d,
+          elegido: actual,
+          antes: memoria.current.vistos,
+          nucleos: caben?.puestas,
+          pisados: actual ? pisados(centrada(actual, camara, lienzo, centro), lienzo, actual, volumen(actual)) : undefined,
+        })
+        Object.assign(memoria.current, { vistos, d: camara.d, de: clave })
+      }
+      const { vistos } = memoria.current
+      nombresCaja.current?.classList.toggle('de-cerca', deCerca)
+      if (deCerca) setConEscudos(true)
+      for (const [id, boton] of nombres.current) {
+        boton.classList.toggle('visible', vistos.has(id))
+        boton.classList.toggle('con-escudo', !!vistos.get(id))
+      }
+      setCerca(camara.d < nav.limites.entera * DE_LEJOS)
+    },
+    [nav, rotulados],
+  )
+
+  const punto = (e: PointerEvent) => ({ x: e.clientX, y: e.clientY })
+  const alMapa = (id: number, donde: { x: number; y: number }, t: number) => {
+    if (enFigura.current === id) enFigura.current = null
+    enMapa.current.add(id)
+    nav.baja(id, donde, t)
+  }
+  const levantar = (e: PointerEvent, cancelado: boolean) => {
+    if (e.pointerId === enFigura.current) {
+      enFigura.current = null
+      if (cancelado) mar.current?.suelta()
+      else mar.current?.sube()
+      return
+    }
+    enMapa.current.delete(e.pointerId)
+    nav.sube(e.pointerId, e.timeStamp, cancelado)
+  }
+  useEffect(() => {
+    // React registra la rueda como pasiva, y aquí hay que impedir el zoom de la página.
+    const caja = marco.current
+    const rodar = (e: WheelEvent) => {
+      e.preventDefault()
+      nav.rueda({ x: e.clientX, y: e.clientY }, e.deltaY * (e.ctrlKey ? 0.012 : e.deltaMode ? 0.05 : 0.0016))
+    }
+    caja?.addEventListener('wheel', rodar, { passive: false })
+    return () => caja?.removeEventListener('wheel', rodar)
+  }, [nav])
+
+  return (
+    <div className={['mapa', cerca && 'cerca', sinMapa && 'sin-mapa', nucleos !== 'fallo' && 'con-nucleos'].filter(Boolean).join(' ')} ref={marco} data-elegido={elegido ?? ''}>
+      <div
+        className="tacto"
+        onPointerDown={(e) => {
+          if (e.button > 0) return
+          e.currentTarget.setPointerCapture(e.pointerId)
+          if (!enMapa.current.size && enFigura.current === null && mar.current?.baja(punto(e))) {
+            enFigura.current = e.pointerId
+            escena.current?.repintar()
+            return
+          }
+          // Con un segundo dedo era un pellizco: el primero también es del mapa.
+          if (enFigura.current !== null) alMapa(enFigura.current, mar.current?.suelta() ?? punto(e), e.timeStamp)
+          alMapa(e.pointerId, punto(e), e.timeStamp)
+        }}
+        onPointerMove={(e) => {
+          if (e.pointerId === enFigura.current) {
+            const inicio = mar.current?.mueve(punto(e))
+            if (!inicio) return
+            alMapa(e.pointerId, inicio, e.timeStamp)
+          }
+          if (!enMapa.current.size) e.currentTarget.classList.toggle('en-figura', !!mar.current?.hay(punto(e)))
+          nav.mueve(e.pointerId, punto(e), e.timeStamp)
+        }}
+        onPointerUp={(e) => levantar(e, false)}
+        onPointerCancel={(e) => levantar(e, true)}
+        onPointerLeave={() => nav.sale()}
+      >
+        {!sinMapa && (
+          <Lienzo3D key={intento} onFallo={alFallar}>
+            <Suspense fallback={null}>
+              <Escena ref={escena} nav={nav} elegido={elegido} nucleos={nucleos} dianas={dianas} onPulso={alPulso} />
+            </Suspense>
+          </Lienzo3D>
+        )}
+      </div>
+      <nav className="nombres" ref={nombresCaja} aria-label={t.mapa.pueblos}>
+        {sinMapa === 'sin-relieve' && <NoLlega texto={t.mapa.sinRelieve} onReintentar={recargar} />}
+        {sinMapa === 'sin-grafica' && <p className="aviso">{t.mapa.sinGrafica}</p>}
+        {PUEBLOS.map(({ id, nombre }) => (
+          <button
+            key={id}
+            type="button"
+            className={id === elegido ? 'nombre elegido' : 'nombre'}
+            aria-pressed={id === elegido}
+            ref={(boton) => {
+              if (boton) nombres.current.set(id, boton)
+              return () => void nombres.current.delete(id)
+            }}
+            onClick={() => onElegir(id)}
+          >
+            {(conEscudos || id === elegido) && <Escudo id={id} />}
+            <span>{nombre}</span>
+          </button>
+        ))}
+      </nav>
+      {elegido && rotulados && (
+        <ul className="nucleos" key={elegido} ref={listaNucleos} aria-label={t.mapa.nucleos(pueblo(elegido).nombre)}>
+          {rotulados.map(({ nombre, cabeza }) => (
+            <li key={nombre} className={cabeza ? 'nucleo cabeza' : 'nucleo'}>
+              <span>{nombre}</span>
+            </li>
+          ))}
+        </ul>
+      )}
+      {conMar && !sinMapa && (
+        <Cortafuegos sitio="pantalla">
+          <Suspense fallback={null}>
+            <Mar ref={mar} oculto={elegido !== null} onListo={alListo} />
+          </Suspense>
+        </Cortafuegos>
+      )}
+      <Mano ref={mano} />
+    </div>
+  )
+}

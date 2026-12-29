@@ -1,0 +1,184 @@
+[
+  {
+    "id": "la-puerta-que-fue-carcel",
+    "titulo": "La puerta que fue cárcel",
+    "dato": "La Porta Murada es lo que queda de la muralla de Santanyí, acabada en 1571 contra los piratas. También fue cárcel, y la celda se usó hasta 1980.",
+    "historia": "El miedo duró mucho: hubo peligro de piratas hasta el siglo XIX. Cerca está la primera iglesia, el Roser, gótica, del siglo XIV.",
+    "temas": [
+      "Raíces y linajes",
+      "Oficios y piedra"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Porta Murada, a un paso de la Plaça Major de Santanyí.",
+    "lugar": [
+      39.3547,
+      3.1295
+    ],
+    "fuentes": [
+      [
+        "Santanyí, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/santanyi"
+      ],
+      [
+        "Santanyí, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/santanyi"
+      ],
+      [
+        "Santanyí, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/santanyi"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "la-piedra-dorada",
+    "titulo": "La piedra dorada",
+    "dato": "La piedra de Santanyí está en la catedral de Palma y en el castillo de Bellver. Se embarcaba en Cala Figuera y llegaba hasta Nápoles.",
+    "historia": "Es una arenisca dorada, y le da a todo el pueblo el mismo color. Mira las fachadas, las puertas y las esquinas.",
+    "temas": [
+      "Oficios y piedra",
+      "Naturaleza escondida"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Calles del centro de Santanyí, alrededor de la iglesia de Sant Andreu.",
+    "lugar": [
+      39.3547,
+      3.1295
+    ],
+    "fuentes": [
+      [
+        "Santanyí, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/santanyi"
+      ],
+      [
+        "Santanyí, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/santanyi"
+      ],
+      [
+        "Santanyí, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/santanyi"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "estanques-para-pajaros-de-paso",
+    "titulo": "Estanques para pájaros de paso",
+    "dato": "En los dos estanques de Mondragó descansan las aves que viajan entre Europa y África.",
+    "historia": "El parque tiene calas, dunas, sabinas y parcelas con almendros e higueras. Entre las paredes de piedra seca hay chozas de carboneros, hornos de cal y escondites de contrabandistas. Hay cinco rutas cortas señalizadas.",
+    "temas": [
+      "Naturaleza escondida",
+      "Oficios y piedra"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Parc Natural de Mondragó, desde ses Fonts de n’Alis.",
+    "lugar": [
+      39.3529,
+      3.1839
+    ],
+    "antes": "No hay papeleras: llévate la basura. Los perros van atados y no pueden entrar en la playa.",
+    "fuentes": [
+      [
+        "Parque Natural de Mondragó, Govern de les Illes Balears",
+        "https://www.caib.es/sites/espaisnaturalsprotegits/es/parque_natural_de_mondrago/"
+      ],
+      [
+        "Santanyí, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/santanyi"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "una-puerta-en-el-mar",
+    "titulo": "Una puerta en el mar",
+    "dato": "Es Pontàs es un arco de roca que sale del agua, entre Cala Santanyí y Cala Llombards.",
+    "historia": "Se ve bien desde la costa, después de un paseo corto.",
+    "temas": [
+      "Naturaleza escondida"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Mirador des Pontàs, cerca de Cala Santanyí.",
+    "lugar": [
+      39.328,
+      3.1431
+    ],
+    "antes": "Míralo desde arriba, sin acercarte al borde.",
+    "fuentes": [
+      [
+        "Santanyí, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/santanyi"
+      ],
+      [
+        "Santanyí, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/santanyi"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "dos-mananas-de-mercado",
+    "titulo": "Dos mañanas de mercado",
+    "dato": "El miércoles y el sábado, el mercado llena la plaza y las calles de alrededor. Hay aceitunas, queso y sal del sur de la isla.",
+    "historia": "Mucha gente viene de fuera. Si no te gusta el gentío, llega pronto.",
+    "temas": [
+      "Mercado y mesa"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "dias": [
+      3,
+      6
+    ],
+    "donde": "Plaça Major de Santanyí.",
+    "lugar": [
+      39.3547,
+      3.1295
+    ],
+    "antes": "El mercado es de mañana. Si cae en festivo, confírmalo con el ayuntamiento.",
+    "fuentes": [
+      [
+        "Mercados de Mallorca 2027, Govern de les Illes Balears",
+        "https://www.caib.es/webgoib/documents/81190/4488494/1.+Mercats+Mallorca+2027_v1.pdf/b44812b3-b98d-6455-bf1c-6b7c066bd991?t=1797497143343"
+      ],
+      [
+        "Santanyí, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/santanyi"
+      ],
+      [
+        "Santanyí, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/santanyi"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  }
+]

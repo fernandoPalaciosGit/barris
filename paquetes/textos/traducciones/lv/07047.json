@@ -1,0 +1,32 @@
+{
+  "huella": "95fe46d2cce4",
+  "lema": "Zvans un segli",
+  "parrafos": [
+    "Sencelles ģerboni lasa divos piegājienos: sudraba zvans, „seny”, un segli, „sella”. Tas pasaka, kā vārds skan, nevis no kurienes tas nāk.",
+    "No kurienes tas nāk, par to strīdas. Varbūt to atnesa ieceļotāji no Centcelles Taragonā vai kāds Pere de Centelles, kurš pēc iekarošanas saņēma zemi. Citi domā par mozarabu izcelsmi, senāku par to visu.",
+    "Stāsts par simt segliem vai simt cellēm ir pasaka."
+  ],
+  "figuras": "Sudraba zvans un segli",
+  "visitas": {
+    "la-beata-del-pueblo": {
+      "titulo": "Ciema svētīgā",
+      "dato": "Francinaina Cirer tēva māju pārvērta par lūgšanu vietu un 1851. gadā nodibināja klosteri Sencelles.",
+      "historia": "Jānis Pāvils II viņu 1989. gadā pasludināja par svētīgu. Klosterī ir neliels viņai veltīts muzejs, un pie baznīcas ir akmens piemineklis.",
+      "donde": "Convent de la Caritat un Sant Pere baznīca, Sencelles.",
+      "antes": "Noskaidro, vai muzejs ir atvērts."
+    },
+    "aldeas-de-cincuenta-vecinos": {
+      "titulo": "Ciemati ar piecdesmit iedzīvotājiem",
+      "dato": "Ciematā Jornets savulaik bija vairāk nekā trīssimt iedzīvotāju, kad stādīja vīnogas. Tagad palikuši knapi piecdesmit.",
+      "historia": "Ruberts, cits pašvaldības ciemats, ir ap divdesmit māju un 1770. gada baznīca. Saka, ka tas nosaukts kāda Taragonas bruņinieka vārdā, kurš piedalījās iekarojumā.",
+      "donde": "Ruberts un Jornets, divi Sencelles ciemati."
+    },
+    "miercoles-y-sabado": {
+      "titulo": "Trešdiena un sestdiena",
+      "dato": "Ciemā Sencelles tirgus ir divreiz nedēļā. Meklē žāvētas vīģes, mandeles un vīnu, kas ir vietējie.",
+      "historia": "Laukuma baznīcu cēla gandrīz divus gadsimtus: no 1691. līdz 1864. gadam.",
+      "donde": "Plaça de la Vila, Sencelles.",
+      "antes": "Tirgus ir no rīta. Ja diena iekrīt svētkos, noskaidro pašvaldībā."
+    }
+  }
+}

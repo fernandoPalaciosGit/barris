@@ -1,0 +1,39 @@
+{
+  "huella": "fbc14ae87ad8",
+  "lema": "La vila lliure d’imposts",
+  "parrafos": [
+    "Pau Sureda parcel·là la seva finca de Son Pere Jaume cap al 1620 i prometé als qui hi venguessin que no pagarien imposts ni farien el servei d’armes. Això és una vila franca. El 1685 ja hi havia unes vuitanta cases.",
+    "Això de Bonany és de 1916, i Gaspar Valero ho considera un error, perquè el santuari de Bonany és a Petra.",
+    "La torre que treu el cap a la porta de l’escut és la de santa Bàrbara, la patrona."
+  ],
+  "figuras": "Una murada de plata amb la porta oberta, sobre blau",
+  "visitas": {
+    "un-pueblo-hecho-aposta": {
+      "titulo": "Un poble fet a posta",
+      "dato": "Vilafranca no cresqué a poc a poc. El 1620, Pau Sureda, el propietari de les terres, la fundà per als seus treballadors i no els cobrava imposts. D’aquí el nom: vila lliure.",
+      "historia": "Això de Bonany s’hi afegí el 1916, per no confondre-la amb altres Vilafranques. A l’església, fixa’t en la figura de Crist que hi ha damunt la cúpula.",
+      "donde": "Església de Santa Bàrbara, a Vilafranca."
+    },
+    "la-feria-del-melon": {
+      "titulo": "La fira del meló",
+      "dato": "Al setembre, Vilafranca fa una fira del meló. És el que més es conrea aquí.",
+      "historia": "Hi ha concursos de melons i fins i tot una subhasta de porcs negres. Abans se sembrava sobretot cereal; el meló vingué després.",
+      "donde": "Centre de Vilafranca.",
+      "antes": "Confirma la data amb l’ajuntament."
+    },
+    "demonios-en-julio": {
+      "titulo": "Dimonis al juliol",
+      "dato": "La darrera setmana de juliol són les festes de la Beata, Santa Catalina Tomàs. Els dimonis surten a ballar pels carrers.",
+      "historia": "També hi ha concerts, teatre i sopars entre veïns.",
+      "donde": "Centre de Vilafranca.",
+      "antes": "Confirma el programa amb l’ajuntament."
+    },
+    "miercoles-de-melones": {
+      "titulo": "Dimecres de melons",
+      "dato": "El dimecres hi ha mercat a la plaça de Vilafranca. A l’estiu, els melons són d’aquí mateix.",
+      "historia": "També hi ha ceràmica pintada, brodats, plantes i roba.",
+      "donde": "Plaça Major de Vilafranca.",
+      "antes": "El mercat és de matí. Si cau en festiu, confirma-ho amb l’ajuntament."
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "huella": "5454f5bc9c79",
+  "lema": "Skogen som en gång var Xílvar",
+  "parrafos": [
+    "På katalanska betyder selva skog. Platsens gamla namn var Xílvar.",
+    "Församlingen Sant Llorenç är från 1248, och Jaume II gjorde byn till köping år 1300. Kyrkan brann 1855 och byggdes upp igen, större.",
+    "Mancor hörde hit fram till 1925."
+  ],
+  "figuras": "Ett blått jordklot med ett rött kors, mellan lagerkvistar",
+  "visitas": {
+    "cuarenta-y-dos-escalones": {
+      "titulo": "Fyrtiotvå trappsteg",
+      "dato": "Till kyrkan i Selva kommer man upp för 42 trappsteg. Där uppe finns en terrass med utsikt över taken, fälten och bergen.",
+      "historia": "Den heter Sant Llorenç och har en gotisk fasad. Inne finns en altartavla med Golgata från 1400-talet, av Gabriel Mòger.",
+      "donde": "Kyrkan Sant Llorenç, högst uppe i Selva.",
+      "antes": "Kan vara stängd när det inte är mässa."
+    },
+    "oficios-que-ya-no-estan": {
+      "titulo": "Yrken som inte finns längre",
+      "dato": "I Caimari har man byggt upp det som fanns i skogen, i det fria: en kolarkoja, en kalkugn, ett snömagasin och jaktfällor.",
+      "historia": "En sitja är stenringen där man gjorde kolet. Parken öppnade 2002, under olivmässan.",
+      "donde": "Parc Etnològic de Caimari, vid infarten till byn, intill simbassängen."
+    },
+    "la-feria-de-las-hierbas": {
+      "titulo": "Örtmarknaden",
+      "dato": "I juni har Selva en marknad för örterna som botar, doftar och ger smak. Man destillerar myrtenvatten i en kopparpanna.",
+      "historia": "Den brukar vara den andra söndagen i månaden. Det är verkstäder, musik och dans och en tapaskväll.",
+      "donde": "Centrala Selva.",
+      "antes": "Kolla datumet med kommunen."
+    },
+    "miercoles-en-selva": {
+      "titulo": "Onsdag i Selva",
+      "dato": "På onsdagen är det marknad på torget: frukt, bröd, olja, ost och chark.",
+      "historia": "En guide säger lördag, men regionens lista och två till säger onsdag. Kommunen har tre byar till, Caimari, Moscari och Biniamar.",
+      "donde": "Plaça Major i Selva.",
+      "antes": "Marknaden hålls på förmiddagen. Infaller den på en helgdag, kolla med kommunen."
+    }
+  }
+}

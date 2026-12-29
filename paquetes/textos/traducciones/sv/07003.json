@@ -1,0 +1,46 @@
+{
+  "huella": "dde0a767d0e7",
+  "lema": "Kullen, på arabiska",
+  "parrafos": [
+    "Alcúdia betyder ungefär ”på kullen” på arabiska. Det var en lantgård intill ruinerna av Pollentia, den romerska staden.",
+    "Jaume II köpte gården 1298 och grundade staden där. Murarna blev klara 1362.",
+    "Under Germanías-upproret stod staden emot belägringen, och Karl V gav den titeln ”den trognaste staden”. Därför sitter kejsarens vapen ovanför stadsporten i stadens eget vapen."
+  ],
+  "figuras": "Stadsporten vid havet, med två gripar och Karl V:s örn",
+  "visitas": {
+    "un-teatro-que-acabo-en-cementerio": {
+      "titulo": "En teater som slutade som gravplats",
+      "dato": "Den romerska teatern i Pol·lèntia är huggen direkt i klippan. När den inte längre användes högg man ut gravar i själva läktarna.",
+      "historia": "Den är från det första århundradet och låg i utkanten av den romerska staden. Man räknar med att den rymde mellan 1 500 och 2 000 personer. Under senantiken, när den redan var övergiven, blev den gravplats: de trapetsformade gravarna syns på läktarna och på scenen. I slutet av 1800-talet skrev Costa i Llobera om den.",
+      "donde": "Camí des Teatre Romà, söder om centrum, inne på det arkeologiska området. Marken är klippa och ojämn.",
+      "antes": "Det kostar inträde. Kolla öppettiderna med museet i Pol·lèntia."
+    },
+    "una-plaza-de-toros-dentro-de-la-muralla": {
+      "titulo": "En tjurfäktningsarena inne i muren",
+      "dato": "Alcúdia har haft två murar. Av den andra finns bara en bastion kvar hel, och inuti den byggde man en tjurfäktningsarena.",
+      "historia": "Den första lät Jaume II bygga: en och en halv kilometer lång, sex meter hög och med 26 torn. I slutet av 1500-talet, under Filip II, restes en till i renässansstil, som revs på 1800-talet. Bastionen som klarade sig är Sant Ferran. Av den medeltida muren finns två portar kvar, Porta del Moll och Sant Sebastià.",
+      "donde": "Börja vid Porta del Moll och följ muren. Hela rundan är ungefär en och en halv kilometer, på plan mark."
+    },
+    "surcos-romanos-bajo-una-iglesia": {
+      "titulo": "Romerska fåror under en kyrka",
+      "dato": "Under den lilla kyrkan Santa Anna hittade man fem romerska odlingsdiken. De som grävde ut dem kände inte till några liknande på Mallorca.",
+      "historia": "Kyrkan är från 1200-talet, en av de första som byggdes efter erövringen, och kanske ledde Diego Español bygget. De äldsta handlingarna kallar den Santa Maria de la Torre. Vid utgrävningen 2014 kom tre tider fram, ovanpå varandra: de romerska fälten, ett islamiskt lager och den första kyrkan.",
+      "donde": "Mitt emot kyrkogården, halvvägs mellan Alcúdia och hamnen. Dikena syns inte.",
+      "antes": "Vill du se kyrkan inifrån, kolla med församlingen när den är öppen."
+    },
+    "la-iglesia-que-era-muralla": {
+      "titulo": "Kyrkan som var mur",
+      "dato": "Den första kyrkan Sant Jaume var en del av stadsmuren, och från taket höll man vakt.",
+      "historia": "År 1870 rasade en del av taket, och kyrkan fick byggas om i nygotisk stil. Arbetet blev klart 1893. Inne finns ett äldre barockkapell kvar, gjort för Sant Crist, en träskulptur från 1400-talet. Traditionen berättar att bilden svettades vatten och blod år 1507, mitt i en torka.",
+      "donde": "Intill muren, i den gamla stadskärnan.",
+      "antes": "Vill du se kyrkan inifrån, kolla med församlingen när den är öppen."
+    },
+    "dos-mercados-junto-a-la-muralla": {
+      "titulo": "Två marknader intill muren",
+      "dato": "Alcúdia har marknad två gånger i veckan, tisdag och söndag, vid foten av den medeltida muren.",
+      "historia": "Muren som i dag är bakgrund till stånden restes för att försvara staden. Har du tid kan du gå in genom Porta del Moll, som var vägen ut mot hamnen.",
+      "donde": "Intill den medeltida muren. Punkten på kartan är Porta del Moll.",
+      "antes": "Marknaden hålls på förmiddagen. Infaller den på en helgdag, kolla med kommunen."
+    }
+  }
+}

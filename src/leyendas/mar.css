@@ -1,0 +1,101 @@
+/* Figuras del mar. El punto (0, 0) de cada una es su centro; los gestos los recoge .tacto, por debajo. */
+.mar { position: absolute; inset: 0; pointer-events: none; }
+.figura { --tx: 0px; --ty: 0px; --giro: 0deg; position: absolute; left: 0; top: 0; width: 0; height: 0; visibility: hidden; will-change: transform; }
+.figura > button { position: absolute; width: var(--ancho); translate: -50% -50%; pointer-events: none; }
+.figura > button:focus-visible { outline: 3px solid #fff; outline-offset: 4px; border-radius: 8px; }
+.figura svg { display: block; width: 100%; overflow: visible; transform-origin: 50% 80%; }
+.f-vapor svg, .f-capa svg, .f-hondero svg { animation: mecer 6s ease-in-out infinite; }
+@keyframes mecer { 0%, 100% { transform: rotate(-1.3deg); } 50% { transform: rotate(1.3deg) translateY(-1.5px); } }
+.agua { animation: agua 5s ease-in-out infinite; }
+@keyframes agua { 50% { transform: translateX(6px); } }
+.figura > button { animation: asomar 1.6s 0.3s cubic-bezier(0.2, 0.8, 0.3, 1) both; }
+@keyframes asomar { from { opacity: 0; scale: 0.5; } }
+
+/* Vapor: con un toque asoma el pasaje */
+.humo { transform-origin: 118px 46px; animation: humo 5s ease-in-out infinite; }
+@keyframes humo { 50% { transform: translate(5px, -3px) scale(1.06, 1.03); } }
+.flama { transform-origin: 196px 52px; animation: flama 2.2s ease-in-out infinite; }
+@keyframes flama { 50% { transform: skewY(5deg) scaleX(0.94); } }
+.cerdo { transform: translateY(26px); transition: transform 0.6s cubic-bezier(0.3, 1.5, 0.5, 1); }
+.hecha .cerdo { transform: none; }
+.hecha .c1 { transition-delay: 0.1s; }
+.hecha .c2 { transition-delay: 0.22s; }
+.hecha .c3 { transition-delay: 0.34s; }
+
+/* Capa y avión: se empujan, y siguen solos */
+.f-capa > button, .f-avion > button { transform: translate(var(--tx), var(--ty)); transition: transform 1.4s ease-in-out; }
+.f-capa.en-mano > button, .f-avion.en-mano > button { transition: none; }
+.f-capa.hecha > button { transform: translate(calc(var(--hx) * 0.3), calc(var(--hy) * 0.3)); transition: transform 4s cubic-bezier(0.3, 0, 0.3, 1); }
+.f-avion.hecha > button { transform: translate(var(--hx), var(--hy)) scale(0.42); transition: transform 2.6s cubic-bezier(0.35, 0, 0.3, 1); }
+.aire { animation: aire 5s ease-in-out infinite; }
+@keyframes aire { 50% { transform: translateY(-7px) rotate(-1.5deg); } }
+.bufanda { transform-origin: 143px 80px; animation: flama 1.4s ease-in-out infinite; }
+
+/* Isla invisible: una sombra, hasta que se la mira */
+.f-invisible svg { opacity: 0.4; transition: opacity 0.9s; }
+.f-invisible.en-mano svg, .f-invisible.hecha svg { opacity: 1; }
+
+/* Dragón: se le frota el lomo y era una lagartija */
+.f-dragon svg { animation: nadar 7s ease-in-out infinite; }
+@keyframes nadar { 50% { transform: translateY(3px); } }
+.lengua { transform-origin: 22px 71px; animation: lengua 4s steps(1) infinite; }
+@keyframes lengua { 0%, 70% { transform: scaleX(0); } 72%, 82%, 88% { transform: none; } 85% { transform: scaleX(0.6); } }
+.serpiente, .lagartija { transition: opacity 0.7s, transform 0.9s; }
+.serpiente { transform-origin: 120px 156px; }
+.lagartija { opacity: 0; }
+.f-dragon.en-mano .serpiente { transform: translateY(5px) scaleY(0.95); }
+.f-dragon.hecha .serpiente { opacity: 0; transform: translateY(40px) scaleY(0.4); }
+.f-dragon.hecha .lagartija { opacity: 1; transition-delay: 0.35s; }
+
+/* Barco de Metelo: se tira hacia atrás y la piedra da en las pieles */
+.piedra { opacity: 0; transform: translate(var(--tx), var(--ty)); }
+.f-hondero.en-mano .piedra { opacity: 1; }
+.f-hondero.hecha .piedra { animation: pedrada 1.5s linear both; }
+@keyframes pedrada {
+  0% { opacity: 1; transform: translate(var(--tx), var(--ty)); animation-timing-function: ease-in; }
+  16% { transform: translate(24px, 30px); animation-timing-function: ease-out; }
+  50% { transform: translate(-26px, -26px); animation-timing-function: ease-in; }
+  85% { opacity: 1; transform: translate(-70px, 70px); }
+  100% { opacity: 0; transform: translate(-72px, 76px); }
+}
+
+/* Rosa de los vientos: se hace girar y ella elige */
+.aguja { transform: rotate(var(--giro)); transform-origin: 120px 100px; }
+.f-rosa.hecha .aguja { transition: transform 2.6s cubic-bezier(0.12, 0.7, 0.2, 1); }
+
+/* Lejos del todo, la isla es una piedra */
+.roqueta { position: absolute; left: 0; top: 0; width: 0; opacity: 0; visibility: hidden; color: #f8edcf; text-align: center; }
+.roqueta > * { display: block; width: 300px; margin-left: -150px; }
+.roqueta b { font: italic 500 2rem/1.2 'Literata Variable', serif; }
+.roqueta i { margin-top: 4px; font: italic 400 1.0625rem/1.3 'Literata Variable', serif; }
+.roqueta span { margin-top: 10px; font: 400 0.9375rem/1.4 'Literata Variable', serif; opacity: 0.85; text-wrap: balance; }
+@media (orientation: portrait) and (max-height: 620px) {
+  .roqueta b { font-size: 1.5rem; }
+  .roqueta i { margin-top: 0; font-size: 0.9375rem; }
+  .roqueta span { margin-top: 4px; font-size: 0.8125rem; line-height: 1.3; }
+}
+
+/* La leyenda va sobre un pergamino que ya tuvo otra cosa escrita. */
+.leyenda {
+  position: fixed; z-index: 3; left: 4px; right: 4px; bottom: calc(12px + env(safe-area-inset-bottom)); max-width: 460px; max-height: calc(100dvh - 76px); margin: auto; padding: 34px 40px 42px; overflow-y: auto; color: #33241a;
+  background: url('/leyendas/pergamino.webp') center / 100% 100% no-repeat; filter: drop-shadow(0 10px 14px rgb(4 30 40 / 0.45)); animation: extender 0.8s 0.5s var(--salida) both; transform-origin: 50% 100%;
+}
+.leyenda.arriba { top: calc(62px + env(safe-area-inset-top)); bottom: auto; transform-origin: 50% 0; }
+/* Tumbada, la figura está a un lado y la leyenda va al otro. */
+@media (orientation: landscape) {
+  .leyenda, .leyenda.arriba { inset: calc(60px + env(safe-area-inset-top)) auto 8px calc(12px + env(safe-area-inset-left)); width: min(460px, 50vw); height: fit-content; margin: auto 0; transform-origin: 50% 50%; }
+  .leyenda.derecha { right: calc(12px + env(safe-area-inset-right)); left: auto; }
+}
+.l-avion, .l-rosa { animation-delay: 2s; }
+.l-capa, .l-hondero { animation-delay: 1.2s; }
+@keyframes extender { from { opacity: 0; transform: translateY(30px) rotate(-2deg) scale(0.94); } }
+.leyenda small { display: block; color: #8f3522; font: italic 500 0.95rem/1.2 'Literata Variable', serif; }
+.leyenda h2 { margin: 2px 34px 8px 0; font: 600 1.45rem/1.15 'Literata Variable', serif; }
+.leyenda p { font: 450 1.03rem/1.48 'Literata Variable', serif; text-shadow: 0 0 5px #f4e6c0, 0 0 9px #f4e6c0; }
+.leyenda p::first-letter { float: left; padding: 5px 5px 0 0; font-size: 3.1rem; font-weight: 600; line-height: 0.82; color: #8f3522; }
+.leyenda button { position: absolute; top: 20px; right: 22px; width: 44px; height: 44px; }
+.leyenda button svg { display: block; width: 24px; margin: auto; fill: none; stroke: #6b431d; stroke-width: 1.8; stroke-linecap: round; }
+
+@media (prefers-reduced-motion: reduce) {
+  .mar *, .leyenda { animation: none !important; transition: none !important; }
+}

@@ -1,0 +1,39 @@
+{
+  "huella": "48488bcadd55",
+  "lema": "Stein, wie der heilige Petrus",
+  "parrafos": [
+    "Die Tiara und die gekreuzten Schlüssel des heiligen Petrus füllen das Wappen von Petra, auf rotem Grund.",
+    "Der Name des Dorfes bedeutet Stein, und vom selben Wort kommt Petrus. Mit zwei Schlüsseln sagt das Wappen beides.",
+    "In der Kirche steht ein Taufbecken von 1588 mit den Zeichen des Heiligen auf den acht Seiten."
+  ],
+  "figuras": "Die Tiara und die Schlüssel des heiligen Petrus, auf Rot",
+  "visitas": {
+    "el-monte-del-buen-ano": {
+      "titulo": "Der Berg des guten Jahres",
+      "dato": "Bonany heißt „gutes Jahr“. 1609 stiegen die Leute aus Petra hinauf, um die Madonna um Regen zu bitten, es regnete, und der Name blieb.",
+      "historia": "Eine andere Legende sagt, ein Hirte habe die Figur in einer Höhle gefunden, wo die Christen sie in muslimischer Zeit versteckt hatten. Die heutige Kirche ist von 1925, denn die barocke wurde 1919 abgerissen. Hier hielt Juníper Serra seine letzte Predigt auf der Insel, bevor er nach Amerika ging. Von der Terrasse sieht man fast die ganze Ebene.",
+      "donde": "Ermita de Bonany, auf 313 Metern, bei Petra."
+    },
+    "el-fraile-de-california": {
+      "titulo": "Der Mönch von Kalifornien",
+      "dato": "Juníper Serra, der Mönch, der die Missionen Kaliforniens gründete, wurde in Petra geboren. Im Dorf gibt es ein Museum über ihn.",
+      "historia": "Nicht alle Führer nennen dasselbe Jahr: Einer sagt 1713, ein anderer 1714. Das Kloster Sant Bernadí ist von 1607.",
+      "donde": "Convent de Sant Bernadí und die Straßen ringsum, in Petra.",
+      "antes": "Frag, ob das Museum geöffnet ist."
+    },
+    "cascaras-y-agua": {
+      "titulo": "Schalen und Wasser",
+      "dato": "Im Juli feiert Petra ses Clovelles, ein Fest mit Mandelschalen und viel Wasser.",
+      "historia": "Es ist zu Santa Pràxedis, der Patronin, am 21. Juli.",
+      "donde": "Zentrum von Petra.",
+      "antes": "Zieh alte Kleidung an. Erfrage den Tag im Rathaus."
+    },
+    "miercoles-por-la-manana": {
+      "titulo": "Mittwochvormittag",
+      "dato": "Mittwochs ist Markt in Petra.",
+      "historia": "Wenige Schritte entfernt steht die gotische Kirche Sant Pere aus dem 16. Jahrhundert.",
+      "donde": "Zentrum von Petra, nahe der Kirche Sant Pere.",
+      "antes": "Der Markt ist vormittags. Fällt er auf einen Feiertag, frag im Rathaus nach."
+    }
+  }
+}

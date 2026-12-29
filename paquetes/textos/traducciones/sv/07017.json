@@ -1,0 +1,39 @@
+{
+  "huella": "93bc42ec4191",
+  "lema": "Byn i backen",
+  "parrafos": [
+    "Costitx kommer från latinets ”costa”, backe, med en ändelse som araberna uttalade på sitt sätt. Husen växte fram mot en sluttning, därav namnet.",
+    "Vapnet tecknar det: ett grönt berg med ett guldkors mot blå himmel. Berget är inte högt, men vapnet följer namnet, inte landskapet.",
+    "Det är troligen från när byn skildes från Sencelles, i mitten av 1800-talet."
+  ],
+  "figuras": "En grön sluttning med ett guldkors, på blått",
+  "visitas": {
+    "los-toros-que-se-fueron-a-madrid": {
+      "titulo": "Tjurarna som for till Madrid",
+      "dato": "År 1895, när man byggde om en mur för att få mer åker, dök tre tjurhuvuden av brons upp. Säljarna ville ha 3 500 pesetas, och Louvren var intresserat, men staten köpte dem.",
+      "historia": "De låg intill en helgedom från talaiotkulturen. Ingen vet säkert om de var gudar, eller om de gjordes här eller kom utifrån. Costitx har i årtionden bett att få tillbaka dem. På platsen finns sex stenpelare kvar; restaureringen 1995 blev omdiskuterad, så lita inte helt på det du ser.",
+      "donde": "Santuari de Son Corró, kilometer 2,8 på vägen mellan Sencelles och Costitx. Ungefär 100 meter från asfalten."
+    },
+    "la-virgen-de-los-ninos-del-coro": {
+      "titulo": "Korgossarnas Maria",
+      "dato": "Legenden säger att några korgossar hittade Mare de Déu de Costitx i slutet av 1300-talet.",
+      "historia": "Bilden är verkligen gammal: historikerna placerar den i den första tiden efter erövringen. Kyrkan är mest från 1700-talet. Costitx hörde till Sencelles fram till 1858.",
+      "donde": "Kyrkan Mare de Déu de Costitx, i centrum.",
+      "antes": "Kan vara stängd när det inte är mässa."
+    },
+    "el-pueblo-en-flor": {
+      "titulo": "Byn i blom",
+      "dato": "På våren smyckar byborna gator, portar och torg i Costitx med blommor.",
+      "historia": "Det är blomstermarknaden Costitx en Flor. Bybor, florister och konstnärer gör den tillsammans, och man pratar också om köksland och trädgård. Den brukar infalla mellan slutet av april och maj.",
+      "donde": "Gator och torg i centrala Costitx.",
+      "antes": "Datumet ändras varje år. Kolla med Ajuntament de Costitx."
+    },
+    "sabado-junto-a-la-iglesia": {
+      "titulo": "Lördag vid kyrkan",
+      "dato": "En marknad för en liten by: grönsaker, nötter, ost, blommor och lite hantverk.",
+      "historia": "Den hålls på lördagsmorgnar på torget vid kyrkan. Runt om är landskapet fullt av mandelträd, och mandeln är fortfarande den viktigaste grödan.",
+      "donde": "Plaça del Jardí, intill kyrkan.",
+      "antes": "Marknaden hålls på förmiddagen. Infaller den på en helgdag, kolla med kommunen."
+    }
+  }
+}

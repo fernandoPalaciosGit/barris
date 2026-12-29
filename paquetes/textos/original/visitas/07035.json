@@ -1,0 +1,150 @@
+[
+  {
+    "id": "el-conde-malo",
+    "titulo": "El conde malo",
+    "dato": "En el siglo XVII, el conde de Formiguera cargó de impuestos a Maria. Hubo una revuelta, y Joan Font Roig y Antoni Quetgles murieron a manos de sus hombres.",
+    "historia": "El pueblo creció alrededor del santuario de la Mare de Déu de la Salut, de finales del siglo XVI. El edificio de ahora se acabó en 1786. Maria no fue municipio hasta 1836, después de varios intentos.",
+    "temas": [
+      "Leyendas y lugares con nombre",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Iglesia de la Mare de Déu de la Salut, en lo más alto del pueblo.",
+    "lugar": [
+      39.6667,
+      3.0731
+    ],
+    "antes": "Fuera de misa puede estar cerrada.",
+    "fuentes": [
+      [
+        "Maria de la Salut, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/maria-salut"
+      ],
+      [
+        "Maria de la Salut, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/maria-de-la-salut"
+      ],
+      [
+        "Maria de la Salut, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/maria-de-la-salut"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "tomates-para-todo-el-invierno",
+    "titulo": "Tomates para todo el invierno",
+    "dato": "El tomate de ramellet se cuelga en ristras dentro de casa y aguanta meses. En agosto, Maria le dedica una feria de noche.",
+    "historia": "Hay puestos de artesanos y de producto de la zona. En agosto también hay una fiesta de glosadors, los que improvisan versos cantando y se contestan unos a otros.",
+    "temas": [
+      "Fiesta y tradición",
+      "Mercado y mesa"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "meses": [
+      8
+    ],
+    "donde": "Centro de Maria de la Salut.",
+    "lugar": [
+      39.6667,
+      3.0731
+    ],
+    "antes": "La fecha cambia cada año. Confírmala con el ayuntamiento.",
+    "fuentes": [
+      [
+        "Maria de la Salut, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/maria-salut"
+      ],
+      [
+        "Maria de la Salut, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/maria-de-la-salut"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "la-tierra-del-trigo",
+    "titulo": "La tierra del trigo",
+    "dato": "Los campos de alrededor de Maria están entre las mejores tierras de cereal de la isla. Cambian de color con cada estación.",
+    "historia": "Debajo hay margas de un mar de hace millones de años. Entre los sembrados hay almendros, algarrobos y viña. Hay caminos tranquilos para ir en bicicleta o andar.",
+    "temas": [
+      "Naturaleza escondida"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Caminos rurales alrededor de Maria, por ejemplo hacia Roqueta.",
+    "lugar": [
+      39.662,
+      3.0653
+    ],
+    "antes": "Hay muy poca sombra. En verano, mejor a primera hora.",
+    "fuentes": [
+      [
+        "Maria de la Salut, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/maria-de-la-salut"
+      ],
+      [
+        "Maria de la Salut, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/maria-salut"
+      ],
+      [
+        "Maria de la Salut, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/maria-de-la-salut"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "viernes-delante-del-ayuntamiento",
+    "titulo": "Viernes delante del ayuntamiento",
+    "dato": "Los viernes hay mercado en la Plaça des Pou: fruta, verdura, plantas, ropa y zapatos.",
+    "historia": "Fíjate en los melones, los ajos y las almendras, que son de aquí.",
+    "temas": [
+      "Mercado y mesa"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "dias": [
+      5
+    ],
+    "donde": "Plaça des Pou, delante del ayuntamiento.",
+    "lugar": [
+      39.6667,
+      3.0731
+    ],
+    "antes": "El mercado es de mañana. Si cae en festivo, confírmalo con el ayuntamiento.",
+    "fuentes": [
+      [
+        "Maria de la Salut, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/maria-de-la-salut"
+      ],
+      [
+        "Maria de la Salut, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/maria-salut"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  }
+]

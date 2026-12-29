@@ -1,0 +1,30 @@
+{
+  "huella": "2a66d292efa8",
+  "lema": "Zu Füßen des Galatzó",
+  "parrafos": [
+    "Das Wappen von Estellencs ist fast ein Blick aus dem Dorf: ein Berg, der Galatzó, und ein grüner Baum auf Silber.",
+    "Gaspar Valero glaubt, dass man den Baum außerdem lesen kann. Eine „estella“ ist ein Holzscheit, und mit diesem Wort beginnt der Name."
+  ],
+  "figuras": "Der Galatzó und ein grüner Baum auf Silber",
+  "visitas": {
+    "un-campanario-contra-piratas": {
+      "titulo": "Ein Glockenturm gegen Piraten",
+      "dato": "Der Glockenturm von Estellencs war nicht für Glocken gedacht. Er war ein Wehrturm gegen die Piraten, und die Kirche nutzte ihn weiter.",
+      "historia": "Die Kirche Sant Joan Baptista ist vom Ende des 17. Jahrhunderts und wurde Anfang des 20. Jahrhunderts umgebaut. Die ältesten Häuser drängen sich um sie. Es ist nicht der einzige Turm: Nahe der Plaça des Triquet steht der von Telm Alemany, aus dem 16. Jahrhundert.",
+      "donde": "Plaça de la Constitució, im Zentrum von Estellencs."
+    },
+    "dos-torrentes-y-un-puerto-diminuto": {
+      "titulo": "Zwei Bäche und ein winziger Hafen",
+      "dato": "Der Hafen von Estellencs ist eine Felsenecke, in der sich kurz vor dem Meer zwei Bäche treffen.",
+      "historia": "Es sind der Torrent de s’Aigua und der Torrent d’en Miquelet. Hinab geht es auf dem Camí de la Mar, und zurück kann man den Camí des Port nehmen, der am Friedhof vorbeiführt. Es ist kein Sandstrand, sondern eine steinige Bucht mit einer Rampe für die Boote und sehr klarem Wasser.",
+      "donde": "Cala d’Estellencs, zu Fuß vom Dorf.",
+      "antes": "Der Rückweg geht steil bergauf. Bei hohem Seegang halte dich vom Wasser fern."
+    },
+    "una-ladera-regada-a-mano": {
+      "titulo": "Ein Hang, von Hand bewässert",
+      "dato": "Der Berg von Estellencs besteht aus Stufen: Trockenmauern, die bis zur Küste hinabreichen, mit Kanälen, die das Wasser verteilen.",
+      "historia": "Das Kanalsystem ist arabisches Erbe. Auf den Terrassen gab es Oliven, Wein, Tomaten, Mandeln und Aprikosen. Am Ortseingang, von Banyalbufar kommend, stehen noch die Waschplätze; dieselbe Quelle, die sie füllte, trieb zwei Getreidemühlen an.",
+      "donde": "Waschplätze am Ortseingang von Estellencs, von Banyalbufar kommend."
+    }
+  }
+}

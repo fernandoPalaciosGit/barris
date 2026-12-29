@@ -1,0 +1,40 @@
+{
+  "huella": "f20aea58477e",
+  "lema": "Sant Llorenç al camp de cards",
+  "parrafos": [
+    "Un «cardassar» és un lloc ple de cards. La llegenda diu que en un d’ells, on avui hi ha l’església, un pastor trobà la Mare de Déu Trobada. La recollí Antoni Maria Alcover a les seves rondalles.",
+    "La parròquia es digué primer Santa Maria de Bellver, el 1248. Sant Llorenç arribà un segle després, i els cards surten per escrit el 1519.",
+    "L’escut ho reuneix tot: la graella del martiri, la palma i un card en flor. No és una ploma, encara que ho sembli."
+  ],
+  "figuras": "La graella de sant Llorenç, la palma i un card, sobre les quatre barres",
+  "visitas": {
+    "un-castillo-con-foso-entre-dunas": {
+      "titulo": "Un castell amb fossat entre dunes",
+      "dato": "El castell de la Punta de n’Amer és una torre quadrada amb un fossat tallat a la roca i un pont llevadís. Tres guardes hi vigilaven els corsaris.",
+      "historia": "Es construí entre 1693 i 1696, després que un atac s’endugués uns quants pescadors. La pedra sortí d’una pedrera de la mateixa punta. El camí passa entre dunes, pins, romaní i savines. És una zona protegida des del 1991.",
+      "donde": "Punta de n’Amer, caminant des de sa Coma.",
+      "antes": "Són uns sis quilòmetres entre anada i tornada, gairebé sense costes. Du aigua."
+    },
+    "un-poblado-junto-a-la-playa": {
+      "titulo": "Un poblat devora la platja",
+      "dato": "A s’Illot, prop de la mar, hi ha un poblat de fa gairebé tres mil anys, amb la seva murada de pedres enormes.",
+      "historia": "El donà a conèixer un capellà el 1955, i deu anys després el vingueren a excavar de la universitat alemanya de Marburg. Hi ha qui pensa que pogué ser el primer poble de pescadors de Mallorca.",
+      "donde": "Poblat talaiòtic de s’Illot.",
+      "antes": "Es paga una entrada petita. Confirma l’horari."
+    },
+    "el-pueblo-de-los-cardos": {
+      "titulo": "El poble dels cards",
+      "dato": "Cardassar ve de cards. Abans, el poble es deia Sant Llorenç de Bellver.",
+      "historia": "L’església estava dedicada a Santa Maria de Bellver, i ja existia el 1236. El nom d’ara consta el 1519. El poble depenia de Manacor, intentà separar-se’n dos pics i ho aconseguí el 1892.",
+      "donde": "Església de Sant Llorenç.",
+      "antes": "Fora de missa pot estar tancada."
+    },
+    "jueves-en-la-calle-mayor": {
+      "titulo": "Dijous al carrer Major",
+      "dato": "El dijous, el mercat ocupa el carrer Major i la plaça de l’església: formatge, sobrassada, mel, plantes i roba.",
+      "historia": "De camí, cerca el Pou Vell, el pou que donava aigua al poble.",
+      "donde": "Carrer Major i plaça de l’església.",
+      "antes": "El mercat és de matí. Si cau en festiu, confirma-ho amb l’ajuntament."
+    }
+  }
+}

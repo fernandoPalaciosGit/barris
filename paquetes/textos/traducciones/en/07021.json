@@ -1,0 +1,30 @@
+{
+  "huella": "2a66d292efa8",
+  "lema": "At the foot of the Galatzó",
+  "parrafos": [
+    "The coat of arms of Estellencs is almost a view from the village: a mountain, the Galatzó, and a green tree on silver.",
+    "Gaspar Valero believes that the tree can also be read. An “estella” is a splinter of firewood, and the name begins with that word."
+  ],
+  "figuras": "The Galatzó and a green tree on silver",
+  "visitas": {
+    "un-campanario-contra-piratas": {
+      "titulo": "A bell tower against pirates",
+      "dato": "The bell tower of Estellencs was not built for bells. It was a defence tower against pirates, and the church made use of it.",
+      "historia": "The church of Sant Joan Baptista is from the end of the 17th century and was altered at the start of the 20th century. The oldest houses gather round it. It is not the only tower: near the Plaça des Triquet is the tower of Telm Alemany, from the 16th century.",
+      "donde": "Plaça de la Constitució, in the centre of Estellencs."
+    },
+    "dos-torrentes-y-un-puerto-diminuto": {
+      "titulo": "Two streams and a tiny harbour",
+      "dato": "The harbour of Estellencs is a rocky corner where two streams meet just before the sea.",
+      "historia": "They are the Torrent de s’Aigua and the Torrent d’en Miquelet. You go down the Camí de la Mar and can come back by the Camí des Port, which passes the cemetery. It is not a sandy beach: it is a stony cove, with a slipway for the boats and very clear water.",
+      "donde": "Cala d’Estellencs, on foot from the village.",
+      "antes": "The way back is uphill and steep. In rough seas, keep away from the water."
+    },
+    "una-ladera-regada-a-mano": {
+      "titulo": "A hillside watered by hand",
+      "dato": "The mountain of Estellencs is made of steps: dry stone walls that go down to the coast, with channels that share out the water.",
+      "historia": "The system of channels is an Arab legacy. On the terraces there were olives, vines, tomatoes, almonds and apricots. At the entrance to the village, coming from Banyalbufar, the old washing places remain; the same spring that filled them drove two flour mills.",
+      "donde": "Washing places at the entrance to Estellencs, coming from Banyalbufar."
+    }
+  }
+}

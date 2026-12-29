@@ -1,0 +1,33 @@
+{
+  "huella": "ffd4379bfdf8",
+  "lema": "Celtne pie jūras",
+  "parrafos": [
+    "Gaspar Valero uzskata par ļoti ticamu, ka Banyalbufar nāk no arābu valodas: „banyal”, celtne, un „bahar”, jūra.",
+    "Ģerbonī ir karaliskās svītras, un tām apkārt ir zila apmale, kurā spīd piecas sudraba zvaigznes ar sešiem stariem katra. 1858. gada vārdnīcā teikts, ka tās piešķīris karalis Sanç 1312. gada 19. janvārī.",
+    "Zvaigznēm skaidrojuma nav. Valero piedāvā vienu un brīdina, ka tas ir viņa paša: nakts debesis virs jūras."
+  ],
+  "figuras": "Četras svītras ar zilu apmali un piecām sudraba zvaigznēm",
+  "visitas": {
+    "la-torre-mas-pequena": {
+      "titulo": "Mazākais tornis",
+      "dato": "Tornis Torre des Verger ir tik mazs, ka sargi tur nevarēja dzīvot: viņi gulēja būdā ap simt metru tālāk.",
+      "historia": "To pasūtīja 1579. gadā, pēc diviem pirātu uzbrukumiem, un 1597. gadā tas jau stāvēja. 1715. gadā tieši no tā vispirms ieraudzīja tuvojamies Filipa V floti. 19. gadsimtā to skata dēļ nopirka erchercogs Lluís Salvador. Otrs vārds, Torre de ses Ànimes, „dvēseļu tornis”, nāk no leģendas: pie noteikta vēja esot dzirdami vaidi, ko izdod vīrs, kurš nokrita no klints.",
+      "donde": "Skatu laukums pie ceļa starp Banyalbufar un Estellencs.",
+      "antes": "Tas ir pašā klints malā. Vēlā pēcpusdienā ir liela satiksme."
+    },
+    "doscientos-kilometros-de-pared": {
+      "titulo": "Divsimt kilometru sienas",
+      "dato": "Sausā mūra sienas, kas tur Banyalbufar dārzus, kopā ir ap 200 km garas. Tās ietilpst ciemā, kur dzīvo nedaudz vairāk par piecsimt cilvēkiem.",
+      "historia": "Ūdens lielākoties nāk no avota Font de la Vila, pats tek lejup pa diviem kanāliem un krājas ap 190 baseinos, ko sauc par safareigs. To dala pēc kārtas: 168 kārtas 125 īpašniekiem, kā liecina pētījums, kurā tās saskaitīja. Sistēma ir no islāma laika, lai gan tagadējais tīkls izveidojās no 1915. līdz 1930. gadam. Te aug malvāzijas vīnogas un karināmie ramellet tomāti.",
+      "donde": "No Plaça de la Vila lejup pa ielu uz līci. Lejā iet ir viegli; atpakaļ viss ceļš ir kalnup.",
+      "antes": "Terases ir privātas: skaties no ielas."
+    },
+    "el-patio-de-los-barones": {
+      "titulo": "Baronu pagalms",
+      "dato": "Blakus laukumam ir pagalms ar Cotoner dzimtas ģerboni. Tagad tur notiek izstādes un koncerti.",
+      "historia": "La Baronia bija senjorija, kas valdīja pār Banyalbufar un ko izveidoja pēc 1229. gada iekarojuma. Mājai ir aizsardzības tornis, un tā ir no 16. vai 17. gadsimta, avoti atšķiras. Daļa ir viesnīca, un pagalms ir kultūras telpa.",
+      "donde": "Carrer Baronia, 16, pāris soļu no baznīcas.",
+      "antes": "Noskaidro pašvaldībā, vai pagalms ir atvērts."
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "huella": "ef1bff48ab29",
+  "lema": "The castle on the rock",
+  "parrafos": [
+    "Arab chronicles called the fortress Hisn Alarum. They say the Byzantines held out up there for more than eight years after the rest of the island had fallen, and gave in only when the food ran out.",
+    "The name is older than the castle, and nobody has quite settled it. Álvaro Galmés de Fuentes links it to Oloron, at the foot of the Pyrenees, and reads the same Iberian root in both: town and water.",
+    "In 1285 Guillem Cabrit and Guillem Bassa defended the rock against Alfonso of Aragon. The people made heroes of them."
+  ],
+  "figuras": "A gold wing and a silver tower on blue",
+  "visitas": {
+    "la-higuera-del-portal": {
+      "titulo": "The fig tree over the door",
+      "dato": "Above the main door of Sant Bartomeu, a fig tree grows out of a gap in the stone. In the village they say it has always been there and never changes size.",
+      "historia": "The church was begun in 1626 for a population that no longer fitted in the old one, and the doorway bears the date 1785. The municipal guide reckons its walls hold more than 20,000 blocks of stone. The story of the fig tree is what the villagers tell.",
+      "donde": "Plaça de la Vila. Look above the main door."
+    },
+    "la-chimenea-que-encendio-la-isla": {
+      "titulo": "The chimney that lit the island",
+      "dato": "Alaró had mains electricity before Palma did. All that is left of that power station is a stone tower: its chimney.",
+      "historia": "The brothers Gaspar and Josep Perelló had a soap and oil business. Gaspar had seen electricity in Barcelona and wanted to bring it to the village. The station opened on 15 August 1901, in the middle of the summer fiestas, and burned lignite from nearby mines. In 1916, ill and almost ruined, he sold it. The tower was restored in 2001 for its centenary.",
+      "donde": "Avinguda de la Constitució, not far from the square. You can see it from the street."
+    },
+    "los-damunt-donde-empezo-el-pueblo": {
+      "titulo": "Los Damunt, where the village began",
+      "dato": "The first Alaró stands on high ground, around a square with an eight-sided cistern. The square is named after two men who did not surrender.",
+      "historia": "Guillem Cabrit and Guillem Bassa held the castle for Jaume II of Mallorca. Tradition says the King of Aragon had them burned here. It is also said that Cabrit mocked him: Anfós means Alfonso, and it is also the name of a fish eaten with alioli. Their death comes down to us as legend, and the details are not documented. There is a chapel to the two of them in the square.",
+      "donde": "Plaça de Cabrit i Bassa, in the upper part of the village. The streets are steep."
+    },
+    "el-castillo-que-compraron-los-vecinos": {
+      "titulo": "The castle the villagers bought",
+      "dato": "In 1811 the State put Alaró castle up for sale, and the villagers bought it with the money from the harvest.",
+      "historia": "The rock was already fortified in Muslim times, and it had a garrison until 1741. The wall, five towers and five cisterns remain. In 1622 the oratory of the Mare de Déu del Refugi was built; its first stone was laid during a pilgrimage to pray for rain. Today the esplanade belongs half to the town hall and half to the bishopric.",
+      "donde": "You walk up from Alaró on the signposted path: 4 to 5 km each way, with the last stretch paved in stone.",
+      "antes": "It is a long climb with loose stones. Check the weather and carry water: there is little at the top."
+    },
+    "el-sabado-en-la-placa-de-la-vila": {
+      "titulo": "Saturday in the Plaça de la Vila",
+      "dato": "The market is set up between the church and the arches of the town hall, and spills into the streets around.",
+      "historia": "There is seasonal fruit and veg, olives, cheese, cured meats, oil and honey, as well as clothes and pottery. The square is younger than it looks: it was opened in the late thirties, in the works that produced the present town hall. Under its arches there is a fountain from 1742.",
+      "donde": "Plaça de la Vila and the streets around it.",
+      "antes": "The market is in the morning. If it falls on a public holiday, check with the town hall."
+    }
+  }
+}

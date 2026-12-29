@@ -1,0 +1,39 @@
+{
+  "huella": "ec69b3440da5",
+  "lema": "Det spetsiga berget",
+  "parrafos": [
+    "År 1248 skrivs platsen på latin, Podio Pungenti: spetsigt berg. Puigpunyent säger samma sak i dag. Berget är Galatzó.",
+    "Alla är inte lika säkra. Coromines fäste sig vid att man i flera hundra år skrev Purpunyent eller Perpunxent, som inte längre låter som puig, berg.",
+    "Trädet på toppen kom sent in i vapnet: 1785 fanns bara ett berg. Det kan vara en stenek, för kolarnas skull, eller ett olivträd."
+  ],
+  "figuras": "Ett spetsigt berg med ett träd på toppen, på silver",
+  "visitas": {
+    "agua-para-harina-y-papel": {
+      "titulo": "Vatten till mjöl och papper",
+      "dato": "I Son Nét drev källornas vatten flera mjölkvarnar och ett pappersbruk.",
+      "historia": "På berget fanns fler yrken. Kvar finns mulåsnestigar, kolarkojor, kalkugnar och snömagasin.",
+      "donde": "Runt Son Nét, intill Puigpunyent.",
+      "antes": "Son Nét är privat: titta från vägen."
+    },
+    "el-altar-de-la-catedral": {
+      "titulo": "Katedralens altare",
+      "dato": "Högaltaret i kyrkan i Puigpunyent stod tidigare i katedralen i Palma.",
+      "historia": "Kyrkan byggdes mellan 1730 och 1757, i stället för en från 1300-talet. Byn är yngre än den: husen växte ihop först på 1800-talet.",
+      "donde": "Kyrkan i Puigpunyent.",
+      "antes": "Kan vara stängd när det inte är mässa."
+    },
+    "el-balcon-de-galilea": {
+      "titulo": "Galileas balkong",
+      "dato": "Galilea är en handfull hus högt uppe, med kyrkan vänd mot ett väldigt landskap.",
+      "historia": "Det ligger ungefär tre kilometer från Puigpunyent. Bakom reser sig Galatzó, 1 026 meter.",
+      "donde": "Kyrkan i Galilea."
+    },
+    "sabado-o-domingo": {
+      "titulo": "Lördag eller söndag?",
+      "dato": "Marknaden i Puigpunyent är liten, och guiderna är inte överens om dagen.",
+      "historia": "Regionens lista och Serra de Tramuntanas webbplats säger lördag. En annan guide säger söndag.",
+      "donde": "Centrala Puigpunyent.",
+      "antes": "Marknaden hålls på förmiddagen. Infaller den på en helgdag, kolla med kommunen."
+    }
+  }
+}

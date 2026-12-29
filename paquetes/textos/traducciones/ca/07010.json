@@ -1,0 +1,46 @@
+{
+  "huella": "2a42c427850b",
+  "lema": "Cinc bunyols i un nom àrab",
+  "parrafos": [
+    "L’escut de Bunyola duu cinc bunyols en creu, perquè el nom sona a «bunyol».",
+    "La paraula conta una altra història. El més probable és que vengui de l’àrab «bunia», una construcció de calç i pedra.",
+    "Durant molt de temps els bunyols es dibuixaren amuntegats en un plat. El 1972 l’ajuntament els tornà a la creu, com són a les talles més antigues."
+  ],
+  "figuras": "Cinc bunyols en creu sobre vermell",
+  "visitas": {
+    "mira-arriba-al-entrar": {
+      "titulo": "Mira amunt en entrar",
+      "dato": "Una de les peces més antigues d’Alfàbia és al sostre de l’entrada: un enteixinat de tradició islàmica.",
+      "historia": "La finca fou una alqueria musulmana. Les fonts no coincideixen en l’edat del sostre: unes el duen al segle XII i d’altres al XIV. Al jardí, una pèrgola amaga jocs d’aigua, una moda que venia de la Itàlia del Renaixement. A la casa es guarda una cadira de braços de fusta tallada, probablement del segle XIV.",
+      "donde": "Carretera de Sóller, km 17, al peu de la serra.",
+      "antes": "És de pagament. Confirma a jardinesdealfabia.com si obre a l’època en què hi vas."
+    },
+    "el-jardin-de-un-cardenal": {
+      "titulo": "El jardí d’un cardenal",
+      "dato": "Els jardins de Raixa els començà un cardenal, Antoni Despuig, i han sortit al cinema: aquí es rodà «Bearn».",
+      "historia": "Es feren entre els segles XVIII i XIX, al voltant de la casa dels comtes de Montenegro. També serviren d’escenari a «Mort sota el sol», de 1982. Avui la finca és pública, amb audioguia de les sales i del jardí.",
+      "donde": "Carretera de Palma a Sóller, km 12,2. El darrer tram és de terra. Hi ha aparcament.",
+      "antes": "Només obre el cap de setmana. Confirma-ho a raixa.conselldemallorca.cat."
+    },
+    "donde-se-cruzan-los-trenes": {
+      "titulo": "On es creuen els trens",
+      "dato": "A l’estació de Bunyola es creuen el tren que puja a Sóller i el que baixa. És més o manco la meitat del viatge.",
+      "historia": "Les obres de la línia començaren el 1907, i l’estació està gairebé igual que aleshores, amb jardins i llimoners. L’edifici del costat és la subcentral de 1929, l’any en què el tren passà a ser elèctric. Poc després comença el túnel més llarg, de 2.856 metres.",
+      "donde": "A l’entrada del poble, a pocs minuts de la plaça.",
+      "antes": "Mira l’horari a trendesoller.com per coincidir amb un encreuament. El servei canvia segons l’època."
+    },
+    "orient-una-colina-con-iglesia": {
+      "titulo": "Orient, un turó amb església",
+      "dato": "Orient són uns quants carrers en pendent damunt una vall. A dalt, a 450 metres, hi ha l’església de Sant Jordi; a baix, el rentador.",
+      "historia": "El lloc surt en documents dels segles XIII i XIV, i abans es digué Aurient. L’església és del XVIII i ocupa el lloc d’una capella medieval. El poble arribà a buidar-se en part i després tornà a tenir veïns. A l’entrada, venint d’Alaró, hi ha la casa de Cals Reis.",
+      "donde": "Carretera MA-2100, entre Bunyola i Alaró. El carrer fins a l’església fa costa."
+    },
+    "sabado-en-sa-placa": {
+      "titulo": "Dissabte a sa Plaça",
+      "dato": "El mercat del dissabte es munta davant l’església de Sant Mateu, entre carrers que es comuniquen per escales.",
+      "historia": "Hi ha fruita i verdura de temporada, plantes i menjar preparat. L’església es començà el 1740 i guarda una Mare de Déu d’alabastre del segle XIV. El Govern hi anota també mercat els dimecres.",
+      "donde": "Sa Plaça, al centre.",
+      "antes": "El mercat és de matí. Si cau en festiu, confirma-ho amb l’ajuntament."
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "huella": "48488bcadd55",
+  "lema": "Pedra, com sant Pere",
+  "parrafos": [
+    "La tiara i les claus creuades de sant Pere ocupen l’escut de Petra, sobre fons vermell.",
+    "El nom del poble vol dir pedra, i d’aquesta mateixa paraula surt Pere. Amb dues claus, l’escut diu les dues coses.",
+    "A l’església hi ha una pica de 1588 amb els atributs del sant repartits pels vuit costats."
+  ],
+  "figuras": "La tiara i les claus de sant Pere, sobre vermell",
+  "visitas": {
+    "el-monte-del-buen-ano": {
+      "titulo": "El puig del bon any",
+      "dato": "Bonany significa «bon any». El 1609, la gent de Petra pujà a demanar pluja a la Mare de Déu, plogué, i el nom hi quedà.",
+      "historia": "Una altra llegenda diu que un pastor trobà la imatge en una cova, on l’havien amagada els cristians en època musulmana. L’església d’ara és de 1925, perquè la barroca es tomà el 1919. Aquí feu Juníper Serra el darrer sermó a l’illa abans d’anar-se’n a Amèrica. Des de la terrassa es veu gairebé tot el pla.",
+      "donde": "Ermita de Bonany, a 313 metres, prop de Petra."
+    },
+    "el-fraile-de-california": {
+      "titulo": "El frare de Califòrnia",
+      "dato": "Juníper Serra, el frare que fundà les missions de Califòrnia, nasqué a Petra. Al poble hi ha un museu sobre ell.",
+      "historia": "No totes les guies coincideixen en l’any: una diu 1713 i una altra 1714. El convent de Sant Bernadí és de 1607.",
+      "donde": "Convent de Sant Bernadí i carrers dels voltants, a Petra.",
+      "antes": "Confirma si el museu està obert."
+    },
+    "cascaras-y-agua": {
+      "titulo": "Clovelles i aigua",
+      "dato": "Al juliol, Petra celebra ses Clovelles, una festa amb clovelles d’ametla i molta aigua.",
+      "historia": "És per Santa Pràxedis, la patrona, que cau el 21 de juliol.",
+      "donde": "Centre de Petra.",
+      "antes": "Ves-hi amb roba vella. Confirma el dia amb l’ajuntament."
+    },
+    "miercoles-por-la-manana": {
+      "titulo": "Dimecres de matí",
+      "dato": "Els dimecres hi ha mercat a Petra.",
+      "historia": "A poques passes hi ha l’església gòtica de Sant Pere, del segle XVI.",
+      "donde": "Centre de Petra, prop de l’església de Sant Pere.",
+      "antes": "El mercat és de matí. Si cau en festiu, confirma-ho amb l’ajuntament."
+    }
+  }
+}

@@ -1,0 +1,114 @@
+[
+  {
+    "id": "la-santa-escondida-en-la-cueva",
+    "titulo": "La santa escondida en la cueva",
+    "dato": "La tradición dice que la imagen de Santa Llúcia apareció en una cueva del monte, donde la habían escondido los cristianos en época musulmana.",
+    "historia": "Durante siglos, esta capilla fue la iglesia de Mancor, hasta que se hizo la del pueblo a finales del siglo XVI. En 1394 vivían aquí dos ermitañas, Pastora y Nadala, y el obispo pidió ayuda para hacerles una cisterna.",
+    "temas": [
+      "Leyendas y lugares con nombre",
+      "Raíces y linajes"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Capella de Santa Llúcia. Se sube por un camino empedrado desde el Carrer de sa Costa.",
+    "lugar": [
+      39.7509,
+      2.8662
+    ],
+    "antes": "Es una cuesta corta, pero empinada.",
+    "fuentes": [
+      [
+        "Rutes amagades de Mallorca, 72, Jesús Garcia Pastor (UIB)",
+        "https://ibdigital.uib.es/greenstone/sites/localsite/collect/rutesAmagadesMallorca/mobil/Rutes_Amagades_n072.pdf"
+      ],
+      [
+        "Caminos de Santa Llúcia y Biniarroi, Serra de Tramuntana",
+        "https://www.serradetramuntana.net/-/mancorcaminos"
+      ],
+      [
+        "Mancor, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/mancor"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "el-pueblo-que-se-movio",
+    "titulo": "El pueblo que se movió",
+    "dato": "El 24 de marzo de 1721, después de mucha lluvia, la ladera de Biniarroi se hundió y empezó a salir agua del suelo.",
+    "historia": "Volvió a pasar en 1815 y en 1857. Había sido una alquería islámica y llegó a tener ocho casas y 43 vecinos. Se fueron marchando, y en 1960 solo quedaba una mujer. Ahora se están arreglando algunas casas.",
+    "temas": [
+      "Naturaleza escondida",
+      "Raíces y linajes"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Biniarroi, por el camino que sigue desde Santa Llúcia.",
+    "lugar": [
+      39.7519,
+      2.857
+    ],
+    "antes": "Hay casas y caminos privados: no salgas de la ruta señalizada.",
+    "fuentes": [
+      [
+        "Rutes amagades de Mallorca, 72, Jesús Garcia Pastor (UIB)",
+        "https://ibdigital.uib.es/greenstone/sites/localsite/collect/rutesAmagadesMallorca/mobil/Rutes_Amagades_n072.pdf"
+      ],
+      [
+        "Caminos de Santa Llúcia y Biniarroi, Serra de Tramuntana",
+        "https://www.serradetramuntana.net/-/mancorcaminos"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "la-primera-luz-del-gorg-blau",
+    "titulo": "La primera luz del Gorg Blau",
+    "dato": "Una guía de los años setenta cuenta que Mancor fue el primer pueblo con luz de la central hidroeléctrica del Gorg Blau.",
+    "historia": "Se vivía del aceite y del bosque, y después de los zapatos. Hasta 1925 no se separó de Selva. En otoño le dedica una feria al esclata-sang, una seta anaranjada.",
+    "temas": [
+      "Oficios y piedra",
+      "Mercado y mesa"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Centro de Mancor de la Vall, junto a la iglesia.",
+    "lugar": [
+      39.7501,
+      2.8707
+    ],
+    "antes": "La feria depende de la temporada de setas. Confirma la fecha con el ayuntamiento.",
+    "fuentes": [
+      [
+        "Rutes amagades de Mallorca, 72, Jesús Garcia Pastor (UIB)",
+        "https://ibdigital.uib.es/greenstone/sites/localsite/collect/rutesAmagadesMallorca/mobil/Rutes_Amagades_n072.pdf"
+      ],
+      [
+        "Mancor de la Vall, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/mancor-de-la-vall"
+      ],
+      [
+        "Mancor, Serra de Tramuntana",
+        "https://serradetramuntana.net/-/mancor"
+      ],
+      [
+        "Mancor, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/mancor"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  }
+]

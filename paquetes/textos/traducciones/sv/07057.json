@@ -1,0 +1,45 @@
+{
+  "huella": "56097654031a",
+  "lema": "Kanske Sankta Agnes",
+  "parrafos": [
+    "Coromines lämnade namnet öppet, med ett preliminärt förslag: ”Sancta Agnes”, Sankta Agnes. Det skulle vara ett minne av de kristna som bodde på ön före erövringen.",
+    "Det var en islamisk gård, och Jaume II gjorde den till köping år 1300. I flera hundra år förde havet hit korsarer, och byn stängde in sig bakom en mur som blev klar 1571. En port står kvar, Porta Murada.",
+    "Härifrån for många till Algeriet, Argentina och Kuba."
+  ],
+  "figuras": "Lammet på boken med de sju inseglen, och de fyra ränderna",
+  "visitas": {
+    "la-puerta-que-fue-carcel": {
+      "titulo": "Porten som var fängelse",
+      "dato": "Porta Murada är det som finns kvar av Santanyís mur, som blev klar 1571 som skydd mot piraterna. Den var också fängelse, och cellen användes till 1980.",
+      "historia": "Rädslan varade länge: faran för pirater fanns kvar till 1800-talet. I närheten ligger den första kyrkan, Roser, gotisk, från 1300-talet.",
+      "donde": "Porta Murada, ett par steg från Plaça Major i Santanyí."
+    },
+    "la-piedra-dorada": {
+      "titulo": "Den gyllene stenen",
+      "dato": "Stenen från Santanyí finns i katedralen i Palma och i borgen Bellver. Den skeppades ut från Cala Figuera och nådde ända till Neapel.",
+      "historia": "Det är en gyllene sandsten, och den ger hela byn samma färg. Titta på fasaderna, portarna och hörnen.",
+      "donde": "Gatorna i centrala Santanyí, runt kyrkan Sant Andreu."
+    },
+    "estanques-para-pajaros-de-paso": {
+      "titulo": "Dammar för flyttfåglar",
+      "dato": "I de två dammarna i Mondragó vilar fåglarna som flyttar mellan Europa och Afrika.",
+      "historia": "Parken har vikar, dyner, enar och odlingar med mandel- och fikonträd. Mellan kallmurarna finns kolarkojor, kalkugnar och smugglargömmor. Det finns fem korta skyltade rundor.",
+      "donde": "Parc Natural de Mondragó, från ses Fonts de n’Alis.",
+      "antes": "Det finns inga papperskorgar: ta med ditt skräp hem. Hundar ska vara kopplade och får inte gå på stranden."
+    },
+    "una-puerta-en-el-mar": {
+      "titulo": "En port i havet",
+      "dato": "Es Pontàs är en klippbåge som reser sig ur vattnet, mellan Cala Santanyí och Cala Llombards.",
+      "historia": "Den syns bra från kusten, efter en kort promenad.",
+      "donde": "Mirador des Pontàs, nära Cala Santanyí.",
+      "antes": "Titta på den uppifrån, utan att gå nära kanten."
+    },
+    "dos-mananas-de-mercado": {
+      "titulo": "Två marknadsmorgnar",
+      "dato": "På onsdagen och lördagen fyller marknaden torget och gatorna runt om. Där finns oliver, ost och salt från öns södra del.",
+      "historia": "Många kommer utifrån. Tycker du inte om trängsel, kom tidigt.",
+      "donde": "Plaça Major i Santanyí.",
+      "antes": "Marknaden hålls på förmiddagen. Infaller den på en helgdag, kolla med kommunen."
+    }
+  }
+}

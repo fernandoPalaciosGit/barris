@@ -1,0 +1,186 @@
+[
+  {
+    "id": "una-ermita-de-seis-lados",
+    "titulo": "Una ermita de seis lados",
+    "dato": "La ermita del Sant Crist del Remei es hexagonal. Está en alto y desde ella se ve todo el llano.",
+    "historia": "Es del siglo XIX. Alrededor hay almendros, campos de cereal y un área recreativa para sentarse a comer.",
+    "temas": [
+      "Naturaleza escondida",
+      "Oficios y piedra"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Ermita del Sant Crist del Remei, a las afueras de Llubí.",
+    "lugar": [
+      39.7064,
+      2.9964
+    ],
+    "fuentes": [
+      [
+        "Llubí, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/Llubi/"
+      ],
+      [
+        "Llubí, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/llubi"
+      ],
+      [
+        "Llubí, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/llubi"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "el-pueblo-de-las-alcaparras",
+    "titulo": "El pueblo de las alcaparras",
+    "dato": "Llubí es el mayor productor de alcaparras de Mallorca. La alcaparra es un capullo: hay que recogerla antes de que se abra la flor.",
+    "historia": "Junto con la almendra, fue la gran fuente de ingresos del pueblo en el siglo XIX. Se guarda en vinagre. En junio los bares hacen tapas con ella.",
+    "temas": [
+      "Mercado y mesa",
+      "Oficios y piedra"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "meses": [
+      6
+    ],
+    "donde": "Bares y tiendas del centro de Llubí.",
+    "lugar": [
+      39.7008,
+      3.0048
+    ],
+    "antes": "La ruta de tapas cambia cada año. Confirma la fecha con el Ajuntament de Llubí.",
+    "fuentes": [
+      [
+        "Llubí, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/Llubi/"
+      ],
+      [
+        "Llubí, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/llubi"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "noviembre-es-dulce",
+    "titulo": "Noviembre es dulce",
+    "dato": "Llubí celebra en noviembre la Fira de la Mel. Vienen apicultores de todas las islas.",
+    "historia": "En un antiguo molino, el d’en Suau, hay además un museo particular de la apicultura con más de 150 piezas.",
+    "temas": [
+      "Fiesta y tradición",
+      "Mercado y mesa"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "meses": [
+      11
+    ],
+    "donde": "Centro de Llubí.",
+    "lugar": [
+      39.7008,
+      3.0048
+    ],
+    "antes": "El museo es privado: pregunta antes de ir. Confirma la fecha de la feria.",
+    "fuentes": [
+      [
+        "Llubí, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/Llubi/"
+      ],
+      [
+        "Llubí, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/llubi"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "cuatro-cruces-en-los-limites",
+    "titulo": "Cuatro cruces en los límites",
+    "dato": "En el siglo XVII, cuatro cruces de piedra marcaban hasta dónde llegaba Llubí. Son las de Son Rafal, Son Ramis, Son Setrill y sa Creu.",
+    "historia": "Fue el siglo en que el pueblo creció. De entonces es también la iglesia de Sant Feliu, que se llama así porque estas tierras fueron del abad de Sant Feliu de Guíxols tras la conquista. Llubí no se separó de Muro hasta 1836.",
+    "temas": [
+      "Raíces y linajes",
+      "Oficios y piedra"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Las cruces están repartidas por el término. La iglesia de Sant Feliu es buen punto de partida.",
+    "lugar": [
+      39.7008,
+      3.0048
+    ],
+    "fuentes": [
+      [
+        "Llubí, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/Llubi/"
+      ],
+      [
+        "Llubí, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/llubi"
+      ],
+      [
+        "Llubí, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/llubi"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "martes-en-la-plaza",
+    "titulo": "Martes en la plaza",
+    "dato": "Un mercado corto, de fruta, queso, embutido y frutos secos, para la gente del pueblo.",
+    "historia": "Una guía lo pone en viernes, pero la lista oficial del Govern dice martes.",
+    "temas": [
+      "Mercado y mesa"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "dias": [
+      2
+    ],
+    "donde": "Plaça de Llubí.",
+    "lugar": [
+      39.7008,
+      3.0048
+    ],
+    "antes": "El mercado es de mañana. Si cae en festivo, confírmalo con el ayuntamiento.",
+    "fuentes": [
+      [
+        "Mercados de Mallorca 2027, Govern de les Illes Balears",
+        "https://www.caib.es/webgoib/documents/81190/4488494/1.+Mercats+Mallorca+2027_v1.pdf/b44812b3-b98d-6455-bf1c-6b7c066bd991?t=1797497143343"
+      ],
+      [
+        "Llubí, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/Llubi/"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  }
+]

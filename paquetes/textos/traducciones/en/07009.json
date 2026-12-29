@@ -1,0 +1,33 @@
+{
+  "huella": "257590265c8f",
+  "lema": "The village of the candle",
+  "parrafos": [
+    "The coat of arms of Búger is a play on words: a candle, “bugia” in Mallorcan, for a village that sounds almost the same. It is not the origin of the name, but its echo.",
+    "Coats of arms that you read aloud are called canting arms, and Mallorca has many.",
+    "Before the candle there was a tiara of Saint Peter, the patron. The change must have come with independence from Campanet, which became final in 1821."
+  ],
+  "figuras": "A lit candle on black",
+  "visitas": {
+    "la-iglesia-que-ahorro-cinco-kilometros": {
+      "titulo": "The church that saved five kilometres",
+      "dato": "Before they had a church, the people of Búger walked about 5 km to Campanet for Mass. And to bury their dead.",
+      "historia": "The first building permit is from 1563. The present church was finished in 1718. The villagers built part of it themselves, and the bishop let them work on Sundays and feast days. Búger depended on Campanet until 1822.",
+      "donde": "Carrer Major, 45, in the centre of the village.",
+      "antes": "If you want to see inside, ask the parish when it opens."
+    },
+    "ocho-molinos-para-un-pueblo-pequeno": {
+      "titulo": "Eight mills for a small village",
+      "dato": "Búger has around a thousand people and still has eight windmills. You can see them from the paths that lead out of the village.",
+      "historia": "The village stands on a hill, with the Serra de Tramuntana along the western horizon. It is a good place for wind, and for looking. One of the mills, the Cas Pubil, is south of the centre.",
+      "donde": "From the church towards the south. The best light is early and late in the day.",
+      "antes": "The mills are private, and not every path is public. Look at them from the public road."
+    },
+    "un-mercado-en-menos-de-una-hora": {
+      "titulo": "A market in under an hour",
+      "dato": "The Saturday market is for locals: vegetables, nuts and dried fruit, cheese, oil and a pottery stall or two.",
+      "historia": "You can see all of it in under an hour. In the Plaça de la Constitució there is a fountain dedicated to the candle, the figure on the village’s coat of arms.",
+      "donde": "Carrer Mascaró and Plaça de la Constitució, beside the town hall.",
+      "antes": "The market is in the morning. If it falls on a public holiday, check with the town hall."
+    }
+  }
+}

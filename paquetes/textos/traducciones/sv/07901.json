@@ -1,0 +1,39 @@
+{
+  "huella": "970204a6a135",
+  "lema": "Öns yngsta by",
+  "parrafos": [
+    "Ariany skildes från Petra 1982. Det är Mallorcas yngsta kommun, och vapnet berättar om delningen.",
+    "Nycklarna är aposteln Petrus nycklar, som redan fanns i Petras vapen. Här är en större än de andra: den står för självständigheten.",
+    "Bomullsplantan kommer från släkten Cotoner, markiser av Ariany. M står för Maria, efter bilden av Virgen de Atocha som en av dem tog med sig från Madrid 1717."
+  ],
+  "figuras": "Bomullen, de tre nycklarna, Marias M och de fyra ränderna",
+  "visitas": {
+    "el-agua-buena-y-la-mala": {
+      "titulo": "Det goda vattnet och det dåliga",
+      "dato": "Strax utanför Ariany finns två gamla brunnar tätt intill varandra: Pou Bo, med gott vatten, och Pou Jurà, med dåligt.",
+      "historia": "De ligger vid vägen till Petra, mindre än en kilometer från byn. Det sägs att båda namnen kommer därifrån. Det första förstår man direkt; för Jurà har vi inte hittat någon bättre förklaring.",
+      "donde": "Från byn mot Petra. Först kommer Pou Bo och längre söderut Pou Jurà.",
+      "antes": "Brunnarna ligger intill vägen: se upp för bilarna. Drick inte vattnet."
+    },
+    "un-mirador-entre-rosales": {
+      "titulo": "En utsikt bland rosor",
+      "dato": "Kyrkan i Ariany står på byns högsta punkt. Framför den finns en trädgård med rosor och i fjärran berget Randa.",
+      "historia": "Den är helgad åt Mare de Déu d’Atotxa, en Mariagestalt med starka band till Madrid. Om åldern är man inte överens: vissa källor säger 1570 och andra början av 1800-talet. Kanske talar de om två olika byggnader. Som kommun är byn yngre, för den skildes från Petra först 1982.",
+      "donde": "Utsiktsplatsen Mirador de sa Creu, framför kyrkan."
+    },
+    "siete-molinos-parados": {
+      "titulo": "Sju stilla kvarnar",
+      "dato": "Runt Ariany finns sju väderkvarnar kvar. De har inte malt på över hundra år.",
+      "historia": "Den närmaste, d’en Marinero, står i utkanten av byn. Norrut och österut finns fler.",
+      "donde": "Från kyrkan norrut, genom byns gator. Kvarnarna ser man utifrån.",
+      "antes": "De är privata. Gå inte in på tomterna."
+    },
+    "jueves-el-mercado": {
+      "titulo": "Torsdag är marknadsdag",
+      "dato": "På torsdagar finns frukt, grönsaker, växter och kläder i centrala Ariany.",
+      "historia": "Stånden kommer upp tidigt och plockas ner redan mitt på dagen. En kuriositet: under torget finns en vattentank på 800 000 liter.",
+      "donde": "Plaça Major.",
+      "antes": "Marknaden hålls på förmiddagen. Infaller den på en helgdag, kolla med kommunen."
+    }
+  }
+}

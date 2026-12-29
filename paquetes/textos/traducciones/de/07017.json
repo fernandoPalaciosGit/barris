@@ -1,0 +1,39 @@
+{
+  "huella": "93bc42ec4191",
+  "lema": "Das Dorf am Hang",
+  "parrafos": [
+    "Costitx kommt vom lateinischen „costa“, Hang, mit einer Endung, die die Araber auf ihre Weise aussprachen. Der Weiler entstand an einem Hang, und daher der Name.",
+    "Das Wappen zeichnet es: ein grüner Berg mit goldenem Kreuz vor blauem Himmel. Der Berg ist nicht hoch, aber das Wappen folgt dem Namen, nicht der Landschaft.",
+    "Es stammt wahrscheinlich aus der Zeit, als sich das Dorf von Sencelles trennte, Mitte des 19. Jahrhunderts."
+  ],
+  "figuras": "Ein grüner Hang mit goldenem Kreuz, auf Blau",
+  "visitas": {
+    "los-toros-que-se-fueron-a-madrid": {
+      "titulo": "Die Stiere, die nach Madrid gingen",
+      "dato": "1895, als man eine Mauer versetzte, um Feld zu gewinnen, kamen drei Stierköpfe aus Bronze zum Vorschein. Verlangt wurden 3.500 Peseten, und der Louvre wollte sie, doch der spanische Staat kaufte sie.",
+      "historia": "Sie lagen bei einem Heiligtum der Talayot-Kultur. Niemand weiß sicher, ob sie Götter waren, und auch nicht, ob sie hier entstanden oder von außen kamen. Costitx fordert sie seit Jahrzehnten zurück. Am Ort stehen noch sechs Steinsäulen; die Restaurierung von 1995 war sehr umstritten, also vertrau nicht ganz dem, was du siehst.",
+      "donde": "Santuari de Son Corró, Kilometer 2,8 der Straße von Sencelles nach Costitx. Etwa 100 Meter vom Asphalt."
+    },
+    "la-virgen-de-los-ninos-del-coro": {
+      "titulo": "Die Madonna der Chorknaben",
+      "dato": "Die Legende sagt, Chorknaben hätten die Mare de Déu de Costitx Ende des 14. Jahrhunderts gefunden.",
+      "historia": "Die Figur ist wirklich alt: Historiker setzen sie in die erste Zeit nach der Eroberung. Die Kirche ist vor allem aus dem 18. Jahrhundert. Costitx gehörte bis 1858 zu Sencelles.",
+      "donde": "Kirche der Mare de Déu de Costitx, im Zentrum.",
+      "antes": "Außerhalb der Messe kann sie geschlossen sein."
+    },
+    "el-pueblo-en-flor": {
+      "titulo": "Das Dorf in Blüte",
+      "dato": "Im Frühling schmücken die Einwohner Straßen, Portale und Plätze von Costitx mit Blumen.",
+      "historia": "Das ist das Fest Costitx en Flor. Einwohner, Floristen und Künstler machen es gemeinsam, und es geht auch um Gemüsegarten und Gärtnern. Es fällt meist zwischen Ende April und Mai.",
+      "donde": "Straßen und Plätze im Zentrum von Costitx.",
+      "antes": "Das Datum ändert sich jedes Jahr. Erfrage es beim Ajuntament de Costitx."
+    },
+    "sabado-junto-a-la-iglesia": {
+      "titulo": "Samstag bei der Kirche",
+      "dato": "Ein kleiner Dorfmarkt: Gemüse, Nüsse und Trockenfrüchte, Käse, Blumen und etwas Kunsthandwerk.",
+      "historia": "Er steht samstagvormittags auf dem Kirchplatz. Ringsum wachsen Mandelbäume, und Mandeln sind bis heute das wichtigste Anbauprodukt.",
+      "donde": "Plaça del Jardí, neben der Kirche.",
+      "antes": "Der Markt ist vormittags. Fällt er auf einen Feiertag, frag im Rathaus nach."
+    }
+  }
+}

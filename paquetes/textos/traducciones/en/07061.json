@@ -1,0 +1,46 @@
+{
+  "huella": "130028f0d0b0",
+  "lema": "The sun between two lions",
+  "parrafos": [
+    "On the coat of arms two lions hold up a sun, and “sol”, sun, is also how the name begins. It is usually explained by the Arabic Suliar. Some think of a Latin “solarium”, a sunny place, but it is only a hypothesis.",
+    "On 11 May 1561 the Algerian corsairs landed. They sacked the town and were finally chased to the cliffs. It is remembered every year at the Firó.",
+    "During the 19th century oranges linked the valley to France, and many people from Sóller went after them."
+  ],
+  "figuras": "Two gold lions holding up a sun, and a lozenge with the bars",
+  "visitas": {
+    "el-camino-de-piedra": {
+      "titulo": "The stone path",
+      "dato": "A stone-paved path climbs the Barranc de Biniaraix gorge into the mountains.",
+      "historia": "Below, the valley is full of orange and lemon trees. You need not do all of it: just climb for a while and come back.",
+      "donde": "Barranc de Biniaraix, from the village of Biniaraix.",
+      "antes": "Wear good shoes."
+    },
+    "hablar-frances-en-soller": {
+      "titulo": "Speaking French in Sóller",
+      "dato": "Many people from Sóller went to work in France and America. When they came back some built themselves big houses, and in many families French is still spoken.",
+      "historia": "In the square are the church of Sant Bartomeu and the Banc de Sóller, both with work by Joan Rubió, who worked with Gaudí.",
+      "donde": "Plaça de la Constitució and the streets around it."
+    },
+    "un-tren-de-1912": {
+      "titulo": "A train from 1912",
+      "dato": "The wooden train that joins Palma and Sóller is from 1912. A year later came the tram, which goes down to the port.",
+      "historia": "The journey takes about an hour. The tram crosses the town square.",
+      "donde": "Sóller station.",
+      "antes": "It fills up in high season. Check the timetable."
+    },
+    "la-batalla-de-mayo": {
+      "titulo": "The battle of May",
+      "dato": "In 1561, the peasants of Sóller drove out the corsairs. Every second Monday of May, the whole town does it again.",
+      "historia": "It is called es Firó, and more than 1,500 people take part. There are landings on the beaches, and in the end the peasants win, armed with pitchforks and sticks. It has been performed since 1855.",
+      "donde": "Beaches at the port and centre of Sóller.",
+      "antes": "It draws huge crowds. Check the programme with the town hall."
+    },
+    "sabado-de-naranjas": {
+      "titulo": "Orange Saturday",
+      "dato": "On Saturday there is a market in Sóller. The valley’s oranges are sold as fruit, as juice and in sweets.",
+      "historia": "The orchards surround the town.",
+      "donde": "Centre of Sóller.",
+      "antes": "The market is in the morning. If it falls on a public holiday, check with the town hall."
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "huella": "268ecedca7c9",
+  "lema": "Sant Joan, el de Sineu",
+  "parrafos": [
+    "Es digué Sant Joan de Sineu. El 1298 l’ermita de Consolació es convertí en parròquia, i dos anys després Jaume II creà la vila.",
+    "L’anyell de l’escut és el de sant Joan Baptista. Va damunt un llibre, amb corona i amb un estendard, en camp blau."
+  ],
+  "figuras": "L’anyell de sant Joan sobre el llibre, amb corona i estendard",
+  "visitas": {
+    "el-sol-que-baila": {
+      "titulo": "El sol que balla",
+      "dato": "El 24 de juny, la gent de Sant Joan puja a Consolació abans de l’alba. Diuen que aquell dia el sol surt ballant.",
+      "historia": "Mentre surt, toquen les campanes. L’horabaixa surt Sant Joan Pelós, un personatge pelut que balla acompanyat d’un corb.",
+      "donde": "Santuari de Consolació, en un turó devora el poble.",
+      "antes": "S’ha de matinar. Confirma el programa amb l’ajuntament."
+    },
+    "pan-y-pescado": {
+      "titulo": "Pa i peix",
+      "dato": "El quart diumenge de Quaresma, Sant Joan puja a Consolació a menjar pa i peix, en record del miracle dels pans i els peixos.",
+      "historia": "Fins i tot les galetes duen dibuixats cinc pans i dos peixos. Un diari conta la festa des del 1662, i una guia la fa arribar al segle XVI. El santuari tingué la primera capella al segle XIII. Quan es feu la parròquia nova, el 1541, quedà gairebé abandonat, i no es restaurà del tot fins als anys seixanta del segle XX. Fixa’t en els dos rellotges de sol, de 1986.",
+      "donde": "Santuari de Consolació, en un turó devora el poble.",
+      "antes": "La data depèn de la Pasqua. Confirma-la amb l’ajuntament."
+    },
+    "la-casa-del-trigo": {
+      "titulo": "La casa del blat",
+      "dato": "Els Calderers és una casa senyorial de camp que mostra com s’hi treballava la terra: eines, màquines i animals.",
+      "historia": "Hi ha ases i porcs negres. El blat i els alls són el més típic de la zona.",
+      "donde": "Els Calderers, entre Sant Joan i Vilafranca.",
+      "antes": "Es paga entrada. Confirma l’horari."
+    },
+    "jueves-junto-a-la-iglesia": {
+      "titulo": "Dijous devora l’església",
+      "dato": "El dijous, les parades es col·loquen devora l’església: fruita, verdura i poca cosa més. És un mercat per als del poble.",
+      "historia": "Abans que Sant Joan, aquest lloc es deia Alahamar. És vila des del 1300.",
+      "donde": "Plaça de la Constitució de Sant Joan.",
+      "antes": "El mercat és de matí. Si cau en festiu, confirma-ho amb l’ajuntament."
+    }
+  }
+}

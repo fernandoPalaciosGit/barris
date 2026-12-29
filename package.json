@@ -1,0 +1,51 @@
+{
+  "name": "barris",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "api": "wrangler d1 migrations apply DB --local && wrangler dev --port 8787",
+    "publicar": "wrangler d1 migrations apply DB --remote && wrangler deploy",
+    "publicar:rama": "wrangler d1 migrations apply PREVIEW_DB --remote --config wrangler.preview-migrations.jsonc && wrangler preview",
+    "geo": "node scripts/generar-mapa.mjs",
+    "icono": "node scripts/generar-icono.mjs",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "packageManager": "pnpm@10.28.0",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
+    "@base-ui/react": "^1.10.0",
+    "@fontsource-variable/figtree": "^6.0.0",
+    "@fontsource-variable/gabarito": "^6.0.0",
+    "@fontsource-variable/literata": "^6.0.1",
+    "@pobles/textos": "workspace:*",
+    "@react-three/fiber": "^9.8.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261223.1",
+    "@testing-library/react": "^16.3.3",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.188.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "cdt2d": "^1.0.0",
+    "jsdom": "^31.3.0",
+    "oxlint": "^1.99.0",
+    "sharp": "^0.35.6",
+    "topojson-client": "^3.1.0",
+    "topojson-server": "^3.0.1",
+    "topojson-simplify": "^3.0.3",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.177.0"
+  }
+}

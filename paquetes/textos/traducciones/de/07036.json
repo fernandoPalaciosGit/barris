@@ -1,0 +1,39 @@
+{
+  "huella": "05fb6f8af423",
+  "lema": "Vielleicht die Leute aus Marrakesch",
+  "parrafos": [
+    "Alcover und Moll lasen in Marratxí den Namen für die Leute aus Marrakesch. Coromines sah das nicht so und dachte an eine „barraca“, eine Hütte. Guillem Rosselló Bordoy zweifelt an beidem und lässt die Frage offen.",
+    "Die Pfarrei gab es schon 1248. Das Dorf dagegen war nie nur eines: Pòrtol, sa Cabaneta, der Pla de na Tesa und der Pont d’Inca wuchsen jedes für sich, und das Rathaus zog 1864 nach sa Cabaneta."
+  ],
+  "figuras": "Fünf goldene Münzen und zwei silberne Fische, auf Blau",
+  "visitas": {
+    "un-molino-lleno-de-barro": {
+      "titulo": "Eine Mühle voller Ton",
+      "dato": "Das Museu del Fang, das Tonmuseum, ist in einer Getreidemühle. Im Turm ist eine leere Nische, in der einst die heilige Barbara stand, die Patronin der Mühle, und darunter eine Jahreszahl: 1809.",
+      "historia": "Es bewahrt mehr als 900 Stücke: Töpfe, Krüge, Ziegel und Siurells, die Tonpfeifen. Die Gemeinde kaufte die Mühle 1977 und eröffnete das Museum 2002.",
+      "donde": "Museu del Fang, in sa Cabaneta.",
+      "antes": "Erfrage die Öffnungszeiten beim Museum."
+    },
+    "nueve-alfareros": {
+      "titulo": "Neun Töpfer",
+      "dato": "In Pòrtol gab es einmal bis zu zwanzig Tonwerkstätten. Heute sind neun Töpfer geblieben und zwei weitere in sa Cabaneta, dem Dorf nebenan.",
+      "historia": "Der Ton kommt von den Feldern ringsum. Von hier sind die Töpfe und Tonschalen vieler mallorquinischer Küchen. Man kauft direkt bei denen, die sie machen.",
+      "donde": "Werkstätten, über Pòrtol verteilt.",
+      "antes": "Jede Werkstatt hat ihre eigenen Zeiten. Ruf vorher an, wenn du zu einer bestimmten möchtest."
+    },
+    "el-silbato-blanco": {
+      "titulo": "Die weiße Pfeife",
+      "dato": "Der Siurell ist eine weiß bemalte Tonpfeife mit roten und grünen Pinselstrichen. Er kann ein Mann sein, ein Reiter, ein Tier oder ein Teufel.",
+      "historia": "Die Leute auf dem Land machten sie. Joan Miró gefielen sie so sehr, dass sie sein Werk beeinflussten. Im März versammelt die Fira del Fang, der Tonmarkt, eine Woche lang die Töpfer.",
+      "donde": "Fira del Fang, in Marratxí.",
+      "antes": "Erfrage Datum und Ort beim Ajuntament de Marratxí."
+    },
+    "la-parroquia-y-su-santo": {
+      "titulo": "Die Pfarrei und ihr Heiliger",
+      "dato": "Marratxí war schon 1248 Pfarrei, und ihr Heiliger ist Sant Marçal. Ende Juni feiert ihn das Dorf.",
+      "historia": "Die Gemeinde hat keinen einzelnen Mittelpunkt: Sie besteht aus mehreren Orten. Sa Cabaneta ist seit 1864 der Hauptort.",
+      "donde": "Kirche Sant Marçal, in sa Cabaneta.",
+      "antes": "Erfrage das Programm beim Ajuntament de Marratxí."
+    }
+  }
+}

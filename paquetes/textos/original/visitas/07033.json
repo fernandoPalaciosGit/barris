@@ -1,0 +1,140 @@
+[
+  {
+    "id": "la-torre-del-rey-y-las-perlas",
+    "titulo": "La torre del rey y las perlas",
+    "dato": "Del palacio que tenían los reyes de Mallorca en Manacor solo queda una torre. Acabó dentro de una fábrica de perlas.",
+    "historia": "El palacio era de principios del siglo XIV y servía para descansar de camino. En 1480 pasó a manos privadas. Las perlas de imitación llegaron hacia 1900, y en 1931 la fábrica daba trabajo a un millar de personas, casi todas mujeres.",
+    "temas": [
+      "Raíces y linajes",
+      "Oficios y piedra"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Torre del Palau, en la Plaça del Rector Rubí.",
+    "lugar": [
+      39.5686,
+      3.2106
+    ],
+    "antes": "Se ve desde fuera.",
+    "fuentes": [
+      [
+        "Patrimonio y cultura, Visit Manacor",
+        "https://visitmanacor.com/en/manacor/patrimonio-y-cultura/"
+      ],
+      [
+        "Manacor, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/manacor"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "una-basilica-en-medio-del-campo",
+    "titulo": "Una basílica en medio del campo",
+    "dato": "Son Peretó fue una basílica cristiana antes de que llegaran los musulmanes. Es de entre los siglos V y VII.",
+    "historia": "Tenía mosaicos en el suelo. Están en el museo de historia de Manacor, dentro de la Torre dels Enagistes, una casa fortificada del siglo XIV.",
+    "temas": [
+      "Raíces y linajes",
+      "Oficios y piedra"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Basílica de Son Peretó, kilómetro 7,5 de la carretera de Manacor a Sant Llorenç.",
+    "lugar": [
+      39.5964,
+      3.2653
+    ],
+    "antes": "Confirma con el museo si el recinto está abierto.",
+    "fuentes": [
+      [
+        "Patrimonio y cultura, Visit Manacor",
+        "https://visitmanacor.com/en/manacor/patrimonio-y-cultura/"
+      ],
+      [
+        "Manacor, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/manacor"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "cuatro-mil-anos-en-la-misma-finca",
+    "titulo": "Cuatro mil años en la misma finca",
+    "dato": "En s’Hospitalet Vell hay casas con forma de barco, una torre cuadrada y un muro de piedras enormes. Cada una es de una época.",
+    "historia": "Las casas, de hasta 16 metros, son de la Edad del Bronce. El talaiot vino después y aún conserva parte de las losas del techo. El recinto tiene un muro de unos 22 metros. Se siguió usando hasta la llegada de los romanos.",
+    "temas": [
+      "Raíces y linajes",
+      "Naturaleza escondida"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "S’Hospitalet Vell, junto a la carretera de Cales de Mallorca.",
+    "lugar": [
+      39.4816,
+      3.2615
+    ],
+    "antes": "Cierra la barrera al salir, porque hay animales. El suelo es irregular.",
+    "fuentes": [
+      [
+        "S’Hospitalet Vell, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares-de-interes/poblat-de-shospitalet-vell"
+      ],
+      [
+        "Patrimonio y cultura, Visit Manacor",
+        "https://visitmanacor.com/en/manacor/patrimonio-y-cultura/"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "los-demonios-salen-a-la-calle",
+    "titulo": "Los demonios salen a la calle",
+    "dato": "El 16 de enero, a primera hora de la tarde, los dimonis de Sant Antoni salen a bailar por Manacor mientras tocan las campanas.",
+    "historia": "Por la noche se encienden las hogueras y se cantan las completes en la iglesia. El 17 se bendicen los animales en las Beneïdes y se baila el último baile. También hay fiesta en Porto Cristo y Son Macià.",
+    "temas": [
+      "Fiesta y tradición"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "meses": [
+      1
+    ],
+    "donde": "Centro de Manacor, delante del ayuntamiento y de la iglesia.",
+    "lugar": [
+      39.5686,
+      3.2106
+    ],
+    "antes": "Hay fuego y mucha gente. Confirma el programa con el Ajuntament de Manacor.",
+    "fuentes": [
+      [
+        "Manacor es crema per Sant Antoni, Última Hora",
+        "https://www.ultimahora.es/monograficos/sant-antoni-2025/festes-sant-antoni-2024/2024/01/12/9335/manacor-crema-per-sant-antoni.html"
+      ],
+      [
+        "Ferias y fiestas, Visit Manacor",
+        "https://visitmanacor.com/en/manacor/ferias-fiestas-y-mercados/"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  }
+]

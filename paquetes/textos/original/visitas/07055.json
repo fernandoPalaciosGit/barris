@@ -1,0 +1,110 @@
+[
+  {
+    "id": "tumbas-con-forma-de-casa",
+    "titulo": "Tumbas con forma de casa",
+    "dato": "Junto al mar, en Son Real, hay más de cien tumbas de piedra. Son redondas, cuadradas o con forma de barco: copian en pequeño las torres y las casas de entonces.",
+    "historia": "Las más antiguas son del siglo VII antes de Cristo. Los huesos muestran pocas señales de trabajo duro, y por eso se piensa que aquí se enterraba la gente que mandaba.",
+    "temas": [
+      "Raíces y linajes",
+      "Naturaleza escondida"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Necròpolis de Son Real. Unos veinte minutos andando por la costa desde Son Bauló.",
+    "lugar": [
+      39.755,
+      3.1823
+    ],
+    "antes": "No te subas a las tumbas: son frágiles.",
+    "fuentes": [
+      [
+        "Necròpolis de Son Real, Illes Balears",
+        "https://www.illesbalears.travel/en/mallorca/necropolis-punta-dels-fenicis-son-real"
+      ],
+      [
+        "Necròpolis de Son Real, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/EC-GEC-0054516"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "una-finca-entera-para-andar",
+    "titulo": "Una finca entera para andar",
+    "dato": "Son Real es una finca pública de casi cuatrocientas hectáreas. En un solo paseo hay pinar, encinas, dunas y campos de cultivo.",
+    "historia": "El Govern la compró en 2002. Hay cuatro rutas señalizadas. En las casas se crían ovejas mallorquinas y cerdos negros, y se guardan variedades antiguas de almendro, algarrobo e higuera.",
+    "temas": [
+      "Naturaleza escondida",
+      "Oficios y piedra"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Casas de Son Real, junto a la carretera de Alcúdia a Artà.",
+    "lugar": [
+      39.7368,
+      3.1824
+    ],
+    "antes": "Lleva agua y gorra.",
+    "fuentes": [
+      [
+        "Finca pública de Son Real, Govern de les Illes Balears",
+        "https://www.caib.es/sites/espaisnaturalsprotegits/ca/finca_pablica_de_son_real"
+      ],
+      [
+        "Necròpolis de Son Real, Illes Balears",
+        "https://www.illesbalears.travel/en/mallorca/necropolis-punta-dels-fenicis-son-real"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "los-cantaros-rotos",
+    "titulo": "Los cántaros rotos",
+    "dato": "El primer domingo de septiembre, los demonios de Santa Margalida quitan los cántaros a los vecinos y los rompen delante de la Beata.",
+    "historia": "La Beata es Santa Catalina Tomàs. Por la mañana los demonios despiertan al pueblo con cencerros. La procesión sale cuando se pone el sol, con gente vestida de campesinos y carrozas que cuentan la vida de la santa.",
+    "temas": [
+      "Fiesta y tradición",
+      "Leyendas y lugares con nombre"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "meses": [
+      9
+    ],
+    "dias": [
+      0
+    ],
+    "donde": "Centro de Santa Margalida. Acaba en la plaza de la iglesia.",
+    "lugar": [
+      39.7032,
+      3.1013
+    ],
+    "antes": "Ve pronto y aparca fuera del centro.",
+    "fuentes": [
+      [
+        "Santa Margalida, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/santa-margalida"
+      ],
+      [
+        "Santa Margalida, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/santa-margalida"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  }
+]

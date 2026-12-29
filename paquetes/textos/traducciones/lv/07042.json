@@ -1,0 +1,44 @@
+{
+  "huella": "a71285e8db58",
+  "lema": "Pollentia mantiniece",
+  "parrafos": [
+    "Pollentia bija romiešu pilsēta, un tā bija tur, kur tagad ir Alcúdia. Vārds pārdzīvoja pilsētu: tas pārgāja uz visu apkaimi un pēc katalāņu iekarojuma palika šim ciemam.",
+    "Draudze ir no 1236. gada, un drīz pēc tam tā nonāca templiešu rokās.",
+    "1550. gadā te krastā izcēlās korsārs Dragut. Ciems to atceras katru 2. augustu ar Moros i Cristians."
+  ],
+  "figuras": "Trīs koki, zvaigzne un gailis, ar zilu apmali",
+  "visitas": {
+    "365-escalones": {
+      "titulo": "365 pakāpieni",
+      "dato": "Calvari kāpnēm ir 365 pakāpieni, pa vienam katrai gada dienai.",
+      "historia": "Agrāk kalnu sauca par Puig del Temple. Tas piederēja templiešiem, kas valdīja Pollença no 1240. gada līdz 14. gadsimta sākumam.",
+      "donde": "El Calvari, no Pollença centra."
+    },
+    "un-monasterio-en-la-cumbre": {
+      "titulo": "Klosteris virsotnē",
+      "dato": "Puig de Maria galā, 333 metru augstumā, 15. gadsimtā bija klosteris. Augšup iet kājām no Pollença.",
+      "historia": "Tas ir viens no diviem ciema kalniem; otrs ir Calvari.",
+      "donde": "Puig de Maria, uz dienvidiem no Pollença."
+    },
+    "donde-acaba-la-sierra": {
+      "titulo": "Kur beidzas kalni",
+      "dato": "Formentor pussalā Serra de Tramuntana ieiet jūrā ar milzīgām klintīm.",
+      "historia": "Viesnīcu atvēra 1928. gadā. Te bija Čērčils, Odrija Hepberna un Greisa Kellija, un te pulcējās arī rakstnieki. Pavisam tuvu, Pollença, dzimis dzejnieks Miquel Costa i Llobera.",
+      "donde": "Formentor pussala. Ceļš beidzas pie bākas.",
+      "antes": "Vispirms noskaidro, vai ceļš ir atvērts automašīnām."
+    },
+    "un-puente-con-dudas": {
+      "titulo": "Tilts ar šaubām",
+      "dato": "To sauc par Pont Romà, romiešu tiltu, bet neviens nav drošs par tā vecumu.",
+      "historia": "Romieši gan te tuvumā bija: vall de Bóquer ir pilsētas Bocchorum paliekas.",
+      "donde": "Pont Romà, uz ziemeļiem no Pollença centra."
+    },
+    "domingo-de-mercado": {
+      "titulo": "Svētdien ir tirgus",
+      "dato": "Svētdien Pollença laukums Plaça Major pildās ar tirgus galdiem.",
+      "historia": "Mākslinieki uz Pollença sāka braukt 20. gadsimta sākumā, ainavas dēļ.",
+      "donde": "Plaça Major, Pollença.",
+      "antes": "Tirgus ir no rīta. Ja diena iekrīt svētkos, noskaidro pašvaldībā."
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "huella": "694ce50622b6",
+  "lema": "Lluc, el major",
+  "parrafos": [
+    "Jeroni de Berard escrivia el 1789 que el nom antic era «Luch maior».",
+    "En dir-ho de pressa sona «llum major», i d’aquí la mà amb la torxa que aixeca l’escut damunt les quatre barres. És una llegenda bella: el lingüista Joan Veny la qualificà de «simplement fantàstica», en el sentit de fantasia.",
+    "L’escut més antic que es conserva és de 1626."
+  ],
+  "figuras": "Una mà que aixeca una torxa, sobre les quatre barres",
+  "visitas": {
+    "un-hijo-con-su-padre-en-brazos": {
+      "titulo": "Un fill amb son pare als braços",
+      "dato": "El monument de Llucmajor no mostra una victòria. És un fill que sosté el cos de son pare, el darrer rei de Mallorca.",
+      "historia": "Jaume III morí aquí el 25 d’octubre de 1349, a la batalla contra Pere el Cerimoniós. S’acabà el regne. El fill, Jaume IV, passà anys pres, fins al 1362. Intentà recuperar la corona, no pogué, i morí a Sòria.",
+      "donde": "Monument a Jaume III, a Llucmajor. El Camp de sa Batalla queda als afores."
+    },
+    "torres-sin-una-gota-de-mortero": {
+      "titulo": "Torres sense una gota de morter",
+      "dato": "A Capocorb Vell hi ha cinc talaiots, tres de rodons i dos de quadrats, aixecats només amb pedres encaixades.",
+      "historia": "Podien tenir dos o tres pisos, amb una columna enmig per aguantar el sostre. Les cases es construïen aferrades a les torres. L’excavà Josep Colominas a partir de 1910 i està protegit des del 1931.",
+      "donde": "Capocorb Vell, a la carretera de Cala Pi.",
+      "antes": "Es paga entrada i sol tancar un dia entre setmana."
+    },
+    "un-arrecife-fuera-del-agua": {
+      "titulo": "Un escull fora de l’aigua",
+      "dato": "Els penya-segats de Cap Blanc són un escull de corall de fa uns sis milions d’anys.",
+      "historia": "Cresqué en aigües tropicals i morí quan la Mediterrània s’assecà. En aquestes parets hi cria el corb marí i a prop hi vola el virot petit, que només cria en aquestes illes i està en perill crític.",
+      "donde": "Cap Blanc, a l’extrem sud de la costa de Llucmajor.",
+      "antes": "Són penya-segats alts: no t’acostis a la vora. Confirma per on es pot passar."
+    },
+    "el-santuario-debajo-de-la-roca": {
+      "titulo": "El santuari davall la roca",
+      "dato": "Gràcia està ficat davall un penya-segat de més de quaranta metres. Mira també en terra: a les lloses de la terrassa es veuen les ones d’una mar antiga.",
+      "historia": "El santuari és de 1497, un dels tres del Puig de Randa. Les roques de la base es formaren en una mar profunda, amb allaus de fang; les de dalt, en aigua poc fonda. La paret està subjecta amb malles d’acer perquè no caiguin pedres.",
+      "donde": "Santuari de Gràcia, pujant al Puig de Randa."
+    },
+    "una-feria-desde-1546": {
+      "titulo": "Una fira des del 1546",
+      "dato": "Llucmajor té permís per fer fira per Sant Miquel des del 1546, i per fer mercat el diumenge des del mateix any.",
+      "historia": "La data era el 29 de setembre, i les fires encara són la gran cita de la tardor. El mercat setmanal també continua, i ara són uns quants dies. La plaça conserva l’antiga peixateria, restaurada.",
+      "donde": "Plaça d’Espanya de Llucmajor.",
+      "antes": "El mercat és de matí. Si cau en festiu, confirma-ho amb l’ajuntament."
+    }
+  }
+}

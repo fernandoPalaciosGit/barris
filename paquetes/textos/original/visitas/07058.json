@@ -1,0 +1,150 @@
+[
+  {
+    "id": "cuarenta-y-dos-escalones",
+    "titulo": "Cuarenta y dos escalones",
+    "dato": "A la iglesia de Selva se llega subiendo 42 escalones. Arriba hay una terraza con vistas a los tejados, el campo y la sierra.",
+    "historia": "Es de Sant Llorenç, con fachada gótica. Dentro hay un retablo del Calvario del siglo XV, de Gabriel Mòger.",
+    "temas": [
+      "Raíces y linajes",
+      "Oficios y piedra"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Iglesia de Sant Llorenç, en lo alto de Selva.",
+    "lugar": [
+      39.7551,
+      2.9012
+    ],
+    "antes": "Fuera de misa puede estar cerrada.",
+    "fuentes": [
+      [
+        "Selva, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/selva"
+      ],
+      [
+        "Selva, Serra de Tramuntana",
+        "https://www.serradetramuntana.net/-/selva"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "oficios-que-ya-no-estan",
+    "titulo": "Oficios que ya no están",
+    "dato": "En Caimari han reconstruido al aire libre lo que había en el bosque: una choza de carbonero, un horno de cal, una casa de nieve y trampas para cazar.",
+    "historia": "Una sitja es el círculo de piedras donde se hacía el carbón. El parque se abrió en 2002, durante la feria de la aceituna.",
+    "temas": [
+      "Oficios y piedra",
+      "Naturaleza escondida"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Parc Etnològic de Caimari, a la entrada del pueblo, junto a la piscina.",
+    "lugar": [
+      39.7711,
+      2.9025
+    ],
+    "fuentes": [
+      [
+        "Parc Etnològic de Caimari, MallorcaWeb",
+        "https://mallorcaweb.com/news/2003/12/ethnological-park-in-caimari"
+      ],
+      [
+        "Parc Etnològic de Caimari, Illes Balears",
+        "https://www.illesbalears.travel/en/mallorca/interpretation-center-parc-etnologic-de-caimari"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "la-feria-de-las-hierbas",
+    "titulo": "La feria de las hierbas",
+    "dato": "En junio, Selva dedica una feria a las hierbas que curan, huelen y dan sabor. Se destila agua de mirto en un alambique de cobre.",
+    "historia": "Suele ser el segundo domingo del mes. Hay talleres, música y baile, y una noche de tapas.",
+    "temas": [
+      "Fiesta y tradición",
+      "Mercado y mesa"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "meses": [
+      6
+    ],
+    "donde": "Centro de Selva.",
+    "lugar": [
+      39.7551,
+      2.9012
+    ],
+    "antes": "Confirma la fecha con el ayuntamiento.",
+    "fuentes": [
+      [
+        "Selva, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/selva"
+      ],
+      [
+        "Selva, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/selva"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "miercoles-en-selva",
+    "titulo": "Miércoles en Selva",
+    "dato": "El miércoles hay mercado en la plaza: fruta, pan, aceite, queso y embutido.",
+    "historia": "Una guía dice sábado, pero la lista del Govern y otras dos dicen miércoles. El municipio tiene tres pueblos más, Caimari, Moscari y Biniamar.",
+    "temas": [
+      "Mercado y mesa"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "dias": [
+      3
+    ],
+    "donde": "Plaça Major de Selva.",
+    "lugar": [
+      39.7551,
+      2.9012
+    ],
+    "antes": "El mercado es de mañana. Si cae en festivo, confírmalo con el ayuntamiento.",
+    "fuentes": [
+      [
+        "Mercados de Mallorca 2027, Govern de les Illes Balears",
+        "https://www.caib.es/webgoib/documents/81190/4488494/1.+Mercats+Mallorca+2027_v1.pdf/b44812b3-b98d-6455-bf1c-6b7c066bd991?t=1797497143343"
+      ],
+      [
+        "Selva, Serra de Tramuntana",
+        "https://www.serradetramuntana.net/-/selva"
+      ],
+      [
+        "Selva, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/selva"
+      ],
+      [
+        "Selva, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/selva"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  }
+]

@@ -1,0 +1,274 @@
+import { Drawer } from '@base-ui/react/drawer'
+import { useRef, useState } from 'react'
+import type { Gustos } from '../consulta/protocolo.ts'
+import { useIdioma, useTextos } from '../idiomas/idioma.ts'
+import { pueblo } from '../pueblos/pueblos.ts'
+import { Escudo } from '../pueblos/Escudo.tsx'
+import { repartir } from '../visitas/visitas.ts'
+import { juntar } from '../visitas/hallados.ts'
+import { useFicha, type Ficha } from '../visitas/useFicha.ts'
+import { useGuardados } from '../visitas/useGuardados.ts'
+import { Visitas } from '../visitas/Visitas.tsx'
+import { Brujula } from './Brujula.tsx'
+import { Buscando } from './Buscando.tsx'
+import { mismaBusqueda, resumir } from './formulario.ts'
+import { Hallazgos } from './Hallazgos.tsx'
+import { Preguntas } from './Preguntas.tsx'
+import { Secreto } from './Secreto.tsx'
+import { useConsultas, type Consulta } from './useConsultas.ts'
+import { useFrase } from './useFrase.ts'
+
+/** Fracción de la pantalla que ocupa el panel a medio abrir. */
+export const MEDIO = 0.5
+const ENTERO = 0.9
+
+type Vista = 'hallazgos' | 'siempre' | 'secreto'
+type Props = {
+  id: string | null
+  lateral: boolean
+  onCerrar: () => void
+  onPueblo: (id: string) => void
+  onLanzar: () => void
+}
+
+export function Panel({ id, lateral, onCerrar, onPueblo, onLanzar }: Props) {
+  const idioma = useIdioma()
+  // Al cerrar, el panel se va con el último pueblo puesto.
+  const [ultimo, setUltimo] = useState(id)
+  if (id && id !== ultimo) setUltimo(id)
+  const [alto, setAlto] = useState<Drawer.Root.SnapPoint | null>(MEDIO)
+  const { hoy, gustos, ajustada, cambiar, quitar } = useFrase()
+  const { consultas, buscandoEn, lanzar, conocida } = useConsultas()
+
+  return (
+    <Drawer.Root
+      open={id !== null}
+      onOpenChange={(abierto) => {
+        if (abierto) return
+        onCerrar()
+        setAlto(MEDIO)
+      }}
+      modal={false}
+      disablePointerDismissal
+      swipeDirection={lateral ? 'left' : 'down'}
+      snapPoints={lateral ? undefined : [MEDIO, ENTERO]}
+      snapPoint={lateral ? undefined : alto}
+      onSnapPointChange={(punto) => setAlto(punto)}
+    >
+      <Drawer.Portal>
+        <Drawer.Viewport className="sitio suelto">
+          <Drawer.Popup className={lateral ? 'panel lateral' : 'panel'} initialFocus={false}>
+            {ultimo && (
+              <Contenido
+                key={`${idioma} ${ultimo}`}
+                id={ultimo}
+                lateral={lateral}
+                hoy={hoy}
+                gustos={gustos}
+                ajustada={ajustada}
+                consulta={consultas[ultimo]}
+                buscandoEn={buscandoEn}
+                conocida={conocida}
+                onGustos={cambiar}
+                onQuitar={quitar}
+                onDesplegar={() => setAlto(ENTERO)}
+                onLanzar={(codigo) => {
+                  onLanzar()
+                  void lanzar(ultimo, { pueblo: pueblo(ultimo).nombre, ...gustos, idioma }, codigo)
+                }}
+                onPueblo={(otro) => {
+                  setAlto(MEDIO)
+                  onPueblo(otro)
+                }}
+              />
+            )}
+          </Drawer.Popup>
+        </Drawer.Viewport>
+      </Drawer.Portal>
+    </Drawer.Root>
+  )
+}
+
+type ContenidoProps = {
+  id: string
+  lateral: boolean
+  hoy: string
+  gustos: Gustos
+  /** Alguien ha dicho cómo es su salida en este móvil. */
+  ajustada: boolean
+  consulta: Consulta | undefined
+  /** Hay una búsqueda en marcha, en este pueblo o en otro. */
+  buscandoEn: string | undefined
+  conocida: boolean
+  onGustos: (cambio: Partial<Gustos>) => void
+  onQuitar: () => void
+  onDesplegar: () => void
+  onLanzar: (codigo?: string) => void
+  onPueblo: (id: string) => void
+}
+
+function Contenido({ id, lateral, hoy, gustos, ajustada, consulta, buscandoEn, conocida, onGustos, onQuitar, onDesplegar, onLanzar, onPueblo }: ContenidoProps) {
+  const idioma = useIdioma()
+  const t = useTextos()
+  const fallida = consulta?.error === 'codigo'
+  const encontrado = consulta !== undefined && !consulta.error && (consulta.respuesta.texto !== '' || consulta.respuesta.estado === 'en-curso')
+  const [vista, setVista] = useState<Vista>(consulta && !fallida && consulta.respuesta.estado !== 'lista' ? 'hallazgos' : 'siempre')
+  const [ajustando, setAjustando] = useState(false)
+  const cuerpo = useRef<HTMLDivElement>(null)
+  const { presentacion, visitas, recargar } = useFicha(id)
+  const filtrando = ajustada || ajustando
+  const { nombre } = pueblo(id)
+  const { guardados, alDia } = useGuardados(nombre, consulta?.cerrada)
+  const enCurso = consulta?.respuesta.estado === 'en-curso' && !consulta.error
+  // En otra lengua se queda aparte: la lista va entera en la elegida.
+  const terminada = encontrado && consulta.respuesta.estado === 'lista' && consulta.busqueda.idioma === idioma ? consulta : null
+  const { recientes, previos } = juntar(terminada, guardados, alDia && consulta?.cerrada === true)
+  const lista = Array.isArray(visitas) ? [...recientes, ...visitas, ...previos] : visitas
+  const encajan = Array.isArray(lista) ? repartir(lista, gustos, t).encajan.length : 0
+  const aparte = encontrado && !enCurso && recientes.length === 0
+  const ver = (nueva: Vista) => {
+    setVista(nueva)
+    setAjustando(false)
+    cuerpo.current?.scrollTo({ top: 0 })
+    onDesplegar()
+  }
+  const aceptar = () => {
+    // Dar por buenas las respuestas que ya venían puestas también es ajustar.
+    onGustos({})
+    ver('siempre')
+  }
+  const buscar = (codigo?: string) => {
+    ver('hallazgos')
+    // Lo que ya se encontró con esta misma frase se enseña, no se vuelve a pagar.
+    const repetida = encontrado && consulta.respuesta.estado !== 'cortada' && mismaBusqueda(consulta.busqueda, { pueblo: nombre, ...gustos, idioma })
+    // Otra búsqueda cortaría la que está en marcha, que ya se está pagando.
+    if (!repetida && !buscandoEn) onLanzar(codigo)
+  }
+  const secreto = (abierto: boolean) => (
+    <Secreto key={`${vista}${fallida}`} pueblo={nombre} silueta={pueblo(id).silueta} peticion={resumir(gustos, hoy, t)} conocida={conocida} abierto={abierto} fallida={fallida && vista === 'hallazgos'} onBuscar={buscar} />
+  )
+
+  return (
+    <>
+      <div className="asa" />
+      <header className="cabecera">
+        <Escudo id={id} />
+        <div>
+          <Drawer.Title>{nombre}</Drawer.Title>
+          {presentacion && (
+            <>
+              <p className="lema" lang={presentacion.idioma}>
+                {presentacion.lema}
+              </p>
+              <Lectura nombre={nombre} id={id} lateral={lateral} {...presentacion} />
+            </>
+          )}
+        </div>
+        <Drawer.Close className="cerrar" aria-label={t.cerrar}>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </Drawer.Close>
+      </header>
+      <Drawer.Content className="cuerpo" ref={cuerpo}>
+        <div className="caminos">
+          {(vista === 'hallazgos' || vista === 'secreto') && (
+            <button type="button" className="volver" onClick={() => ver('siempre')}>
+              {t.panel.queHacer(nombre)}
+            </button>
+          )}
+          {vista !== 'hallazgos' && !ajustando && aparte && (
+            <button type="button" className="volver" onClick={() => ver('hallazgos')}>
+              {t.panel.verEncontrado}
+            </button>
+          )}
+          {vista === 'siempre' && !ajustando && conocida && !aparte && !buscandoEn && (
+            <button type="button" className="volver" onClick={() => ver('secreto')}>
+              {t.panel.buscarEscondido}
+            </button>
+          )}
+        </div>
+        {vista === 'hallazgos' && consulta && !fallida && <Hallazgos pueblo={nombre} consulta={consulta} onPueblo={onPueblo} />}
+        {(vista === 'secreto' || (vista === 'hallazgos' && fallida)) && secreto(true)}
+        {vista === 'siempre' && (
+          <>
+            {enCurso && !ajustando && <Buscando pueblo={nombre} paso={consulta.respuesta.busquedas.at(-1)} onVer={() => ver('hallazgos')} />}
+            {filtrando && (
+              <Preguntas
+                hoy={hoy}
+                gustos={gustos}
+                onGustos={onGustos}
+                recogidas={!ajustando}
+                onHecha={aceptar}
+                onQuitar={() => {
+                  onQuitar()
+                  ver('siempre')
+                }}
+              />
+            )}
+            {/* A la vista lo cuenta la lista: lo que coincide va primero y el resto dice en qué se aparta. */}
+            {ajustada && !ajustando && (
+              <p role="status" className="solo-lectores">
+                {Array.isArray(lista) && lista.length > 0 && t.panel.paraTuSalida(encajan, lista.length)}
+              </p>
+            )}
+            <Visitas onReintentar={recargar} onPueblo={onPueblo} visitas={lista} idioma={presentacion?.idioma ?? idioma} pueblo={nombre} gustos={filtrando ? gustos : null}>
+              {buscandoEn ? buscandoEn !== nombre && <Buscando pueblo={buscandoEn} /> : secreto(false)}
+            </Visitas>
+          </>
+        )}
+      </Drawer.Content>
+      {/* Con los filtros a la vista no queda nada que pulsar: la lista ya está cambiada. */}
+      {(vista !== 'siempre' || ajustando || !ajustada) && (
+        <footer className="pie">
+          <Brujula
+            etiqueta={ajustando && encajan > 0 ? t.panel.verTantas(encajan) : ajustando || ajustada || vista !== 'siempre' ? (enCurso && !ajustando ? t.panel.verMientras : t.panel.ver) : t.panel.filtrar}
+            buscando={enCurso}
+            onToque={() => {
+              if (ajustando) return aceptar()
+              if (vista !== 'siempre') return ver('siempre')
+              ver('siempre')
+              setAjustando(!ajustada)
+            }}
+          />
+        </footer>
+      )}
+    </>
+  )
+}
+
+type LecturaProps = NonNullable<Ficha['presentacion']> & { id: string; nombre: string; lateral: boolean }
+
+/** Segundo panel, para leer con calma. */
+function Lectura({ id, nombre, lema, parrafos, figuras, idioma, lateral }: LecturaProps) {
+  const t = useTextos()
+  return (
+    <Drawer.Root swipeDirection={lateral ? 'left' : 'down'}>
+      <Drawer.Trigger className="leer">{t.panel.leer}</Drawer.Trigger>
+      <Drawer.Portal>
+        <Drawer.Backdrop className="velo" forceRender />
+        <Drawer.Viewport className="sitio">
+          <Drawer.Popup className={lateral ? 'panel lateral lectura' : 'panel lectura'}>
+            <div className="asa" />
+            <Drawer.Close className="cerrar" aria-label={t.panel.cerrarHistoria}>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M6 6l12 12M18 6L6 18" />
+              </svg>
+            </Drawer.Close>
+            <Drawer.Content className="cuerpo" lang={idioma}>
+              <figure className="blason">
+                <Escudo id={id} />
+                <figcaption>{figuras}.</figcaption>
+              </figure>
+              <p className="lugar">{nombre}</p>
+              <Drawer.Title>{lema}</Drawer.Title>
+              {parrafos.map((p) => (
+                <p key={p}>{p}</p>
+              ))}
+            </Drawer.Content>
+          </Drawer.Popup>
+        </Drawer.Viewport>
+      </Drawer.Portal>
+    </Drawer.Root>
+  )
+}

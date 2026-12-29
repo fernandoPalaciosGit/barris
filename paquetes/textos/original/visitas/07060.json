@@ -1,0 +1,150 @@
+[
+  {
+    "id": "un-palacio-para-monjas",
+    "titulo": "Un palacio para monjas",
+    "dato": "El rey Jaume II mandó hacer un palacio en Sineu en 1309. En el siglo XVI estaba casi en ruinas, y en 1583 se lo dieron a unas monjas.",
+    "historia": "Las concepcionistas lo arreglaron y lo ampliaron, y sigue en pie. Sineu ya era importante antes: en época islámica fue capital de uno de los doce distritos de la isla.",
+    "temas": [
+      "Raíces y linajes",
+      "Oficios y piedra"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Convent de les Concepcionistes, en el centro de Sineu.",
+    "lugar": [
+      39.6417,
+      3.0095
+    ],
+    "antes": "Es un convento: se mira desde fuera.",
+    "fuentes": [
+      [
+        "Sineu, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/sineu"
+      ],
+      [
+        "Sineu, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/sineu"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "el-mercado-con-animales",
+    "titulo": "El mercado con animales",
+    "dato": "Los miércoles, en Sineu todavía se venden animales. Es uno de los mercados con más historia de la isla.",
+    "historia": "Se conserva una medida para el grano, una barcella, de 1334. Durante siglos solo le ganaban los de Palma e Inca. Hoy viene muchísima gente.",
+    "temas": [
+      "Mercado y mesa",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "dias": [
+      3
+    ],
+    "donde": "Plazas y calles del centro de Sineu.",
+    "lugar": [
+      39.6431,
+      3.0107
+    ],
+    "antes": "Llega pronto. El mercado es de mañana. Si cae en festivo, confírmalo con el ayuntamiento.",
+    "fuentes": [
+      [
+        "Mercados de Mallorca 2027, Govern de les Illes Balears",
+        "https://www.caib.es/webgoib/documents/81190/4488494/1.+Mercats+Mallorca+2027_v1.pdf/b44812b3-b98d-6455-bf1c-6b7c066bd991?t=1797497143343"
+      ],
+      [
+        "Sineu, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/sineu"
+      ],
+      [
+        "Sineu, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/sineu"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "una-feria-con-mas-de-siete-siglos",
+    "titulo": "Una feria con más de siete siglos",
+    "dato": "La feria del primer domingo de mayo la concedió el rey Sanç en 1318. Dicen que es la más antigua de Mallorca.",
+    "historia": "El mercado crece, y hay bailes, juegos, deporte y exposiciones del campo.",
+    "temas": [
+      "Fiesta y tradición",
+      "Mercado y mesa"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "meses": [
+      5
+    ],
+    "dias": [
+      0
+    ],
+    "donde": "Centro de Sineu.",
+    "lugar": [
+      39.6431,
+      3.0107
+    ],
+    "antes": "Confirma el programa con el ayuntamiento.",
+    "fuentes": [
+      [
+        "Sineu, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/sineu"
+      ],
+      [
+        "Sineu, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/sineu"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "el-leon-de-la-plaza",
+    "titulo": "El león de la plaza",
+    "dato": "Delante de la iglesia de Sineu está el monumento a Sant Marc, el patrón. En esta plaza, los campesinos pedían lluvia y buenas cosechas.",
+    "historia": "La iglesia se empezó en 1505, porque la anterior se había quemado. La torre es de 1565.",
+    "temas": [
+      "Leyendas y lugares con nombre",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Plaza de la iglesia de Santa Maria de Sineu.",
+    "lugar": [
+      39.6431,
+      3.0107
+    ],
+    "fuentes": [
+      [
+        "Sineu, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/sineu"
+      ],
+      [
+        "Sineu, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/sineu"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  }
+]

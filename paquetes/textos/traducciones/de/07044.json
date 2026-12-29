@@ -1,0 +1,33 @@
+{
+  "huella": "94fc305a6bbc",
+  "lema": "Früher hieß es Huialfàs",
+  "parrafos": [
+    "Sa Pobla hatte einen anderen Namen, Huialfàs. Was er bedeutete, hat niemand geklärt.",
+    "Das Wappen trägt einen goldenen Greif auf rotem Grund. Eine Studie von 1953 las ihn so: Wachsamkeit, denn Greife hüten Goldminen; Reichtum und Mut.",
+    "Ein Vikar schrieb 1918, es sei mehr als zweitausend Jahre alt. Das, was man berühren kann, ist von 1596: Es ist am Portal des Glockenturms."
+  ],
+  "figuras": "Ein goldener Greif auf Rot",
+  "visitas": {
+    "de-la-rueda-al-viento": {
+      "titulo": "Vom Rad zum Wind",
+      "dato": "Die Felder der Marjal von sa Pobla wurden mit rund zweitausend Schöpfrädern bewässert. 1916 standen an ihrer Stelle schon 340 Windmühlen.",
+      "historia": "1722 wurde ein Teil der Marjal in 442 Parzellen aufgeteilt. Ab 1927 verkaufte man ihre Kartoffeln in England. Anfang Juni gibt es einen Nachtmarkt für die Kartoffel.",
+      "donde": "Wege der Marjal, zwischen sa Pobla und s’Albufera.",
+      "antes": "Die Felder sind privat: Bleib auf den Wegen."
+    },
+    "el-pueblo-de-antes-del-pueblo": {
+      "titulo": "Das Dorf vor dem Dorf",
+      "dato": "Sa Pobla begann in Crestatx. Geblieben ist ein Oratorium, das als einer der ältesten christlichen Orte der Insel gilt.",
+      "historia": "Das erste war aus dem 13. Jahrhundert, und in der Sakristei ist etwas davon erhalten. Das heutige wurde 1820 begonnen. Am Dienstag nach Ostern kommen die Leute zu Fuß aus dem Ort und essen im Freien.",
+      "donde": "Oratori de Crestatx, etwa vier Kilometer von sa Pobla.",
+      "antes": "Der Innenraum kann geschlossen sein."
+    },
+    "una-torre-mas-vieja-que-su-iglesia": {
+      "titulo": "Ein Turm, älter als seine Kirche",
+      "dato": "Der Kirchturm von sa Pobla ist von 1595. Die Kirche daneben wurde ein Jahrhundert später begonnen, 1697.",
+      "historia": "Sonntags ist Markt, laut der Liste der Balearenregierung. Ein anderer Führer sagt Samstag.",
+      "donde": "Plaça Major in sa Pobla.",
+      "antes": "Der Markt ist vormittags. Fällt er auf einen Feiertag, frag im Rathaus nach."
+    }
+  }
+}

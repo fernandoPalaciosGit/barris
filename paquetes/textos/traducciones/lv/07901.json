@@ -1,0 +1,39 @@
+{
+  "huella": "970204a6a135",
+  "lema": "Salas jaunākais ciems",
+  "parrafos": [
+    "Ariany no Petra atdalījās 1982. gadā. Tā ir jaunākā Maljorkas pašvaldība, un ģerbonis stāsta par šo šķiršanos.",
+    "Atslēgas ir svētā Pētera atslēgas, kas jau bija Petra ģerbonī. Šeit viena ir lielāka par pārējām: tā ir neatkarības atslēga.",
+    "Kokvilnas augs ir no Cotoner dzimtas, Ariany marķīziem. M ir Marija, Atočas Dievmātes dēļ, kuru viens no viņiem 1717. gadā atveda no Madrides."
+  ],
+  "figuras": "Kokvilna, trīs atslēgas, Marijas M un četras svītras",
+  "visitas": {
+    "el-agua-buena-y-la-mala": {
+      "titulo": "Labais ūdens un sliktais",
+      "dato": "Ariany nomalē ir divas vecas akas, pavisam tuvu viena otrai: Pou Bo ar labu ūdeni un Pou Jurà ar sliktu.",
+      "historia": "Tās ir pie ceļa uz Petra, mazāk nekā kilometru no ciema. Saka, ka no tā radušies abi vārdi. Pirmais ir saprotams uzreiz; vārdam Jurà labāku skaidrojumu neesam atraduši.",
+      "donde": "No ciema uz Petra pusi. Vispirms ir Pou Bo un tālāk uz dienvidiem Pou Jurà.",
+      "antes": "Akas ir pašā ceļmalā: uzmanies no mašīnām. Ūdeni nedzer."
+    },
+    "un-mirador-entre-rosales": {
+      "titulo": "Skatu laukums starp rozēm",
+      "dato": "Ariany baznīca stāv ciema augstākajā vietā. Tās priekšā ir rožu dārzs, un tālumā redzams Randa kalns.",
+      "historia": "Tā veltīta Mare de Déu d’Atotxa, Dievmātei, kas cieši saistīta ar Madridi. Par vecumu vienprātības nav: vieni avoti min 1570. gadu, citi 19. gadsimta sākumu. Varbūt tie runā par divām dažādām ēkām. Kā pašvaldība ciems ir jaunāks, jo no Petra tas atdalījās tikai 1982. gadā.",
+      "donde": "Skatu laukums Mirador de sa Creu, baznīcas priekšā."
+    },
+    "siete-molinos-parados": {
+      "titulo": "Septiņas klusas dzirnavas",
+      "dato": "Ap Ariany palikušas septiņas vējdzirnavas. Tās nav malušas vairāk nekā simt gadu.",
+      "historia": "Tuvākās, d’en Marinero, ir ciema malā. Uz ziemeļiem un austrumiem ir vēl citas.",
+      "donde": "No baznīcas uz ziemeļiem, pa ciema ielām. Dzirnavas aplūko no ārpuses.",
+      "antes": "Tās ir privātīpašums. Neej iekšā zemesgabalos."
+    },
+    "jueves-el-mercado": {
+      "titulo": "Ceturtdien ir tirgus",
+      "dato": "Ceturtdienās Ariany centrā ir augļi, dārzeņi, augi un apģērbs.",
+      "historia": "Tirgu iekārto agri un ap pusdienlaiku jau novāc. Interesanti: laukums slēpj ūdens tvertni ar 800 000 litriem.",
+      "donde": "Plaça Major.",
+      "antes": "Tirgus ir no rīta. Ja diena iekrīt svētkos, noskaidro pašvaldībā."
+    }
+  }
+}

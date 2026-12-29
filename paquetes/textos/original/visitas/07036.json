@@ -1,0 +1,148 @@
+[
+  {
+    "id": "un-molino-lleno-de-barro",
+    "titulo": "Un molino lleno de barro",
+    "dato": "El Museu del Fang está dentro de un molino de harina. En la torre hay un hueco vacío donde estuvo Santa Bárbara, patrona del molino, y debajo una fecha: 1809.",
+    "historia": "Guarda más de 900 piezas: ollas, tinajas, tejas y siurells, los silbatos de barro. El ayuntamiento compró el molino en 1977 y abrió el museo en 2002.",
+    "temas": [
+      "Oficios y piedra",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Museu del Fang, en sa Cabaneta.",
+    "lugar": [
+      39.6212,
+      2.7468
+    ],
+    "antes": "Confirma el horario con el museo.",
+    "fuentes": [
+      [
+        "Museu del Fang, Mallorca.com",
+        "https://www.mallorca.com/es/guia/lugares-de-interes/museu-del-fang"
+      ],
+      [
+        "Fira del Fang, Illes Balears",
+        "https://illesbalears.travel/en/mallorca/events-fira-del-fang-de-marratxi"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "nueve-alfareros",
+    "titulo": "Nueve alfareros",
+    "dato": "En Pòrtol llegó a haber veinte talleres de barro. Hoy quedan nueve alfareros, y dos más en sa Cabaneta, el pueblo de al lado.",
+    "historia": "La arcilla sale de los campos de alrededor. De aquí son las ollas y las cazuelas de barro de muchas cocinas mallorquinas. Se compra directamente a quien las hace.",
+    "temas": [
+      "Oficios y piedra",
+      "Mercado y mesa"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Talleres repartidos por Pòrtol.",
+    "lugar": [
+      39.616,
+      2.7721
+    ],
+    "antes": "Cada taller tiene su horario. Llama antes si vas a uno concreto.",
+    "fuentes": [
+      [
+        "Cerámica y alfarería, Illes Balears",
+        "https://www.illesbalears.travel/en/mallorca/ceramics-and-pottery"
+      ],
+      [
+        "Marratxí, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/marratxi"
+      ],
+      [
+        "Marratxí, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/marratxi"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "el-silbato-blanco",
+    "titulo": "El silbato blanco",
+    "dato": "El siurell es un silbato de barro pintado de blanco, con pinceladas rojas y verdes. Puede ser un hombre, un jinete, un animal o un demonio.",
+    "historia": "Los hacía la gente del campo. A Joan Miró le gustaron tanto que influyeron en su obra. En marzo, la Fira del Fang reúne a los alfareros durante una semana.",
+    "temas": [
+      "Oficios y piedra",
+      "Fiesta y tradición"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "meses": [
+      3
+    ],
+    "donde": "Fira del Fang, en Marratxí.",
+    "lugar": [
+      39.6212,
+      2.7468
+    ],
+    "antes": "Confirma las fechas y el recinto con el Ajuntament de Marratxí.",
+    "fuentes": [
+      [
+        "Fira del Fang, Illes Balears",
+        "https://illesbalears.travel/en/mallorca/events-fira-del-fang-de-marratxi"
+      ],
+      [
+        "Cerámica y alfarería, Illes Balears",
+        "https://www.illesbalears.travel/en/mallorca/ceramics-and-pottery"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "la-parroquia-y-su-santo",
+    "titulo": "La parroquia y su santo",
+    "dato": "Marratxí ya era parroquia en 1248, y su santo es Sant Marçal. A finales de junio, el pueblo le hace la fiesta.",
+    "historia": "El municipio no tiene un solo centro: son varios núcleos. Sa Cabaneta es la capital desde 1864.",
+    "temas": [
+      "Raíces y linajes",
+      "Fiesta y tradición"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "meses": [
+      6
+    ],
+    "donde": "Iglesia de Sant Marçal, en sa Cabaneta.",
+    "lugar": [
+      39.6238,
+      2.7427
+    ],
+    "antes": "Confirma el programa con el Ajuntament de Marratxí.",
+    "fuentes": [
+      [
+        "Marratxí, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/marratxi"
+      ],
+      [
+        "Marratxí, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/marratxi"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "huella": "dfa3040e200e",
+  "lema": "Potser, el fill del llop",
+  "parrafos": [
+    "Al repartiment de 1232 el lloc surt com a Aben-Lubi, que vindria a dir fill de Llop. Era el nom d’una persona.",
+    "L’escut ajunta les dues lectures del poble: un castell vermell sobre or i, als seus peus, un llop. Això del castell és manco segur. La tradició parla d’una fortalesa musulmana que ningú no ha trobat.",
+    "Llubí s’independitzà de Muro el 1836."
+  ],
+  "figuras": "Un castell vermell amb banderoles i un llop, sobre or",
+  "visitas": {
+    "una-ermita-de-seis-lados": {
+      "titulo": "Una ermita de sis costats",
+      "dato": "L’ermita del Sant Crist del Remei és hexagonal. És dalt d’un turó i des d’allà es veu tot el pla.",
+      "historia": "És del segle XIX. Al voltant hi ha ametlers, camps de cereal i una àrea recreativa per seure a menjar.",
+      "donde": "Ermita del Sant Crist del Remei, als afores de Llubí."
+    },
+    "el-pueblo-de-las-alcaparras": {
+      "titulo": "El poble de les tàperes",
+      "dato": "Llubí és el productor de tàperes més gros de Mallorca. La tàpera és una poncella: s’ha de collir abans que s’obri la flor.",
+      "historia": "Juntament amb l’ametla, fou la gran font d’ingressos del poble al segle XIX. Es guarda en vinagre. Al juny els bars en fan tapes.",
+      "donde": "Bars i botigues del centre de Llubí.",
+      "antes": "La ruta de tapes canvia cada any. Confirma la data amb l’Ajuntament de Llubí."
+    },
+    "noviembre-es-dulce": {
+      "titulo": "El novembre és dolç",
+      "dato": "Llubí celebra al novembre la Fira de la Mel. Hi venen apicultors de totes les illes.",
+      "historia": "En un antic molí, el d’en Suau, hi ha a més un museu particular de l’apicultura amb més de 150 peces.",
+      "donde": "Centre de Llubí.",
+      "antes": "El museu és privat: demana-ho abans d’anar-hi. Confirma la data de la fira."
+    },
+    "cuatro-cruces-en-los-limites": {
+      "titulo": "Quatre creus als límits",
+      "dato": "Al segle XVII, quatre creus de pedra marcaven fins on arribava Llubí. Són les de Son Rafal, Son Ramis, Son Setrill i sa Creu.",
+      "historia": "Fou el segle en què el poble cresqué. D’aleshores és també l’església de Sant Feliu, que es diu així perquè aquestes terres foren de l’abat de Sant Feliu de Guíxols després de la conquesta. Llubí no se separà de Muro fins al 1836.",
+      "donde": "Les creus estan repartides pel terme. L’església de Sant Feliu és un bon punt de partida."
+    },
+    "martes-en-la-plaza": {
+      "titulo": "Dimarts a la plaça",
+      "dato": "Un mercat curt, de fruita, formatge, embotit i fruita seca, per a la gent del poble.",
+      "historia": "Una guia el posa en divendres, però la llista oficial del Govern diu dimarts.",
+      "donde": "Plaça de Llubí.",
+      "antes": "El mercat és de matí. Si cau en festiu, confirma-ho amb l’ajuntament."
+    }
+  }
+}

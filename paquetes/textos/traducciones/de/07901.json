@@ -1,0 +1,39 @@
+{
+  "huella": "970204a6a135",
+  "lema": "Das jüngste Dorf der Insel",
+  "parrafos": [
+    "Ariany trennte sich 1982 von Petra. Es ist die jüngste Gemeinde Mallorcas, und das Wappen erzählt von dieser Trennung.",
+    "Die Schlüssel sind die des heiligen Petrus, die schon im Wappen von Petra waren. Hier ist einer größer als die anderen: Es ist der Schlüssel der Unabhängigkeit.",
+    "Die Baumwollpflanze steht für die Cotoner, die Markgrafen von Ariany. Das M ist für Maria, für die Madonna von Atocha, die einer von ihnen 1717 aus Madrid mitbrachte."
+  ],
+  "figuras": "Die Baumwolle, die drei Schlüssel, das M für Maria und die vier Balken",
+  "visitas": {
+    "el-agua-buena-y-la-mala": {
+      "titulo": "Das gute und das schlechte Wasser",
+      "dato": "Am Rand von Ariany gibt es zwei alte Brunnen ganz nah beieinander: den Pou Bo mit gutem Wasser und den Pou Jurà mit schlechtem.",
+      "historia": "Sie liegen an der Straße nach Petra, weniger als einen Kilometer vom Dorf. Es heißt, beide Namen kämen daher. Der erste erklärt sich selbst, „bo“ heißt gut; für Jurà haben wir keine bessere Erklärung gefunden.",
+      "donde": "Vom Dorf Richtung Petra. Zuerst kommt der Pou Bo und weiter südlich der Pou Jurà.",
+      "antes": "Die Brunnen liegen an der Straße: Achte auf die Autos. Trink das Wasser nicht."
+    },
+    "un-mirador-entre-rosales": {
+      "titulo": "Ein Aussichtspunkt zwischen Rosen",
+      "dato": "Die Kirche von Ariany steht am höchsten Punkt des Dorfes. Davor liegt ein Rosengarten und in der Ferne der Berg von Randa.",
+      "historia": "Sie ist der Madonna von Atocha geweiht, die eng mit Madrid verbunden ist. Über ihr Alter ist man sich nicht einig: Manche Quellen datieren sie auf 1570, andere auf den Anfang des 19. Jahrhunderts. Vielleicht sprechen sie von zwei verschiedenen Gebäuden. Als Gemeinde ist das Dorf jünger, denn es trennte sich erst 1982 von Petra.",
+      "donde": "Mirador de sa Creu, vor der Kirche."
+    },
+    "siete-molinos-parados": {
+      "titulo": "Sieben stille Mühlen",
+      "dato": "Rund um Ariany stehen noch sieben Windmühlen. Seit mehr als hundert Jahren mahlen sie nicht mehr.",
+      "historia": "Die nächste, der Molí d’en Marinero, steht am Rand des Dorfes. Im Norden und Osten gibt es weitere.",
+      "donde": "Von der Kirche nach Norden, durch die Straßen des Dorfes. Die Mühlen schaut man von außen an.",
+      "antes": "Sie sind Privatbesitz. Geh nicht auf die Grundstücke."
+    },
+    "jueves-el-mercado": {
+      "titulo": "Donnerstag ist Markt",
+      "dato": "Donnerstags gibt es im Zentrum von Ariany Obst, Gemüse, Pflanzen und Kleidung.",
+      "historia": "Er wird früh aufgebaut, und mittags wird schon abgebaut. Eine Kuriosität: Der Platz birgt einen Wassertank mit 800.000 Litern.",
+      "donde": "Plaça Major.",
+      "antes": "Der Markt ist vormittags. Fällt er auf einen Feiertag, frag im Rathaus nach."
+    }
+  }
+}

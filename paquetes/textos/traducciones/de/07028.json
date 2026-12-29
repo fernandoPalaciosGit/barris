@@ -1,0 +1,38 @@
+{
+  "huella": "c8aa6c8b8bc1",
+  "lema": "Das Dorf der Madonna von Loreto",
+  "parrafos": [
+    "Bevor es Lloret hieß, war es das Gehöft Benigalip und dann Manresa. Der heutige Name kommt vom Kloster der Madonna von Loreto, gegründet 1545, das die Leute Llorito nannten.",
+    "Sein Wappen zeigt das Heilige Haus zwischen Wolken. Die Legende erzählt, dass Engel das Haus von Nazareth durch die Luft bis nach Loreto in Italien trugen.",
+    "Es trennte sich 1925 von Sineu."
+  ],
+  "figuras": "Das Heilige Haus von Loreto zwischen Wolken und die vier Balken",
+  "visitas": {
+    "el-bosque-del-centro-de-mallorca": {
+      "titulo": "Der Wald in der Mitte Mallorcas",
+      "dato": "Zwischen den Kiefern von sa Comuna steht ein Stein, der, so heißt es, die Mitte der Insel markiert.",
+      "historia": "Es ist ein öffentlicher Wald von 133 Hektar, selten in einer Gegend voller Felder. Es gibt Höhlen, die um 1700 v. Chr. bewohnt waren, und alte Unterstände der Jäger. Hier leben Hasen, Kaninchen und Igel.",
+      "donde": "Sa Comuna, am Rand von Lloret. Es gibt einen Picknickplatz."
+    },
+    "el-convento-que-cambio-el-nombre": {
+      "titulo": "Das Kloster, das den Namen änderte",
+      "dato": "Das Dorf hieß Manresa. 1551 brachten Mönche die Verehrung der Madonna von Loreto mit, und daraus wurde Llorito und dann Lloret.",
+      "historia": "Zuerst waren es Franziskaner. Die Dominikaner kamen 1579, blieben bis 1835 und bauten im 18. Jahrhundert die Kirche und den Kreuzgang. Heute ist das Kloster das Rathaus. Der Name Manresa kam von den Rittern, die dieses Land nach der Eroberung erhielten.",
+      "donde": "Kloster und Kirche der Mare de Déu de Loreto, im Zentrum."
+    },
+    "la-fiesta-de-los-higos-secos": {
+      "titulo": "Das Fest der getrockneten Feigen",
+      "dato": "Ein Sequer ist der Platz, an dem man Feigen trocknet. Lloret widmet ihm ein Fest, mit einer Sortenschau im Kreuzgang und Gerichten aus Feigen.",
+      "historia": "Jedes Jahr werden die Figueralers ernannt, die sich um Feigenbäume kümmern. Es gibt Kurse zum Feigentrocknen, einen Markt und Tanz auf dem Platz. Das Programm von 2026 ging vom 24. August bis zum 5. September; andere Führer nennen andere Daten.",
+      "donde": "Kreuzgang des Klosters und Plaça Jaume I.",
+      "antes": "Erfrage das Datum beim Ajuntament de Lloret."
+    },
+    "lunes-de-mercado": {
+      "titulo": "Markttag am Montag",
+      "dato": "Ein kleiner Markt in einem Dorf, das erst in den zwanziger Jahren Gemeinde wurde.",
+      "historia": "Es gibt Obst, Gemüse, Pflanzen und Kleidung. Lloret gehörte zu Sineu und versuchte zweimal, sich zu trennen, 1812 und 1821, bevor es gelang. Je nach Quelle war das 1922 oder 1924.",
+      "donde": "Zentrum von Lloret de Vistalegre.",
+      "antes": "Der Markt ist vormittags. Fällt er auf einen Feiertag, frag im Rathaus nach."
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "huella": "dde0a767d0e7",
+  "lema": "Der Hügel, auf Arabisch",
+  "parrafos": [
+    "Alcúdia heißt auf Arabisch so viel wie „auf dem Hügel“. Es war ein Gehöft neben den Ruinen von Pollentia, der römischen Stadt.",
+    "Jaume II. kaufte das Gehöft 1298 und gründete dort die Stadt. Die Mauern wurden 1362 fertig.",
+    "Während des Aufstands der Germanies hielt die Stadt der Belagerung stand, und Karl V. ernannte sie zur „allertreuesten Stadt“. Deshalb steht in ihrem Wappen das Wappen des Kaisers über dem Tor der Mauer."
+  ],
+  "figuras": "Das Stadttor am Meer, mit dem Adler Karls V. und zwei Greifen",
+  "visitas": {
+    "un-teatro-que-acabo-en-cementerio": {
+      "titulo": "Ein Theater, das zum Friedhof wurde",
+      "dato": "Das römische Theater von Pol·lèntia ist in den Fels gehauen. Als es nicht mehr genutzt wurde, grub man Gräber in die Sitzreihen.",
+      "historia": "Es stammt aus dem 1. Jahrhundert und lag am Rand der römischen Stadt. Man schätzt, dass 1.500 bis 2.000 Menschen Platz fanden. In der Spätantike, schon verlassen, diente es als Begräbnisstätte: Die trapezförmigen Gräber sind in den Rängen und auf der Bühne zu sehen. Ende des 19. Jahrhunderts schrieb Costa i Llobera darüber.",
+      "donde": "Camí des Teatre Romà, südlich des Zentrums, in der archäologischen Zone. Der Boden ist felsig und uneben.",
+      "antes": "Der Eintritt ist kostenpflichtig. Erfrage die Öffnungszeiten beim Museum von Pol·lèntia."
+    },
+    "una-plaza-de-toros-dentro-de-la-muralla": {
+      "titulo": "Eine Stierkampfarena in der Stadtmauer",
+      "dato": "Alcúdia hatte zwei Mauern. Von der zweiten ist nur eine Bastion ganz erhalten, und in sie baute man eine Stierkampfarena.",
+      "historia": "Die erste ließ Jaume II. bauen: anderthalb Kilometer lang, sechs Meter hoch und mit 26 Türmen. Ende des 16. Jahrhunderts, unter Philipp II., entstand eine weitere im Stil der Renaissance, die im 19. Jahrhundert abgerissen wurde. Die Bastion, die überlebte, heißt Sant Ferran. Von der mittelalterlichen Mauer stehen noch zwei Tore, Moll und Sant Sebastià.",
+      "donde": "Beginne an der Porta del Moll und folge der Mauer. Die ganze Runde ist etwa anderthalb Kilometer lang und eben."
+    },
+    "surcos-romanos-bajo-una-iglesia": {
+      "titulo": "Römische Furchen unter einer Kirche",
+      "dato": "Unter der kleinen Kirche Santa Anna kamen fünf römische Pflanzgräben zum Vorschein. Die Ausgräber kannten auf Mallorca keine vergleichbaren.",
+      "historia": "Die Kirche stammt aus dem 13. Jahrhundert, eine der ersten nach der Eroberung, und vielleicht leitete Diego Español den Bau. Die ältesten Dokumente nennen sie Santa Maria de la Torre. Bei der Grabung von 2014 fanden sich drei Epochen übereinander: die römischen Felder, eine islamische Schicht und die erste Kirche.",
+      "donde": "Gegenüber dem Friedhof, auf halbem Weg zwischen Alcúdia und dem Hafen. Die Gräben sind nicht zu sehen.",
+      "antes": "Wenn du hineinmöchtest, frag bei der Pfarrei, wann geöffnet ist."
+    },
+    "la-iglesia-que-era-muralla": {
+      "titulo": "Die Kirche, die Mauer war",
+      "dato": "Die erste Kirche Sant Jaume war Teil der Stadtmauer, und von ihrem Dach aus wurde Wache gehalten.",
+      "historia": "1870 stürzte ein Teil des Daches ein, und man musste sie im neugotischen Stil neu errichten. Die Arbeiten endeten 1893. Innen ist eine ältere Barockkapelle erhalten, gebaut für den Sant Crist, eine Schnitzfigur aus dem 15. Jahrhundert. Die Überlieferung erzählt, dass die Figur 1507, mitten in einer Dürre, Wasser und Blut schwitzte.",
+      "donde": "An der Stadtmauer, in der Altstadt.",
+      "antes": "Wenn du hineinmöchtest, frag bei der Pfarrei, wann geöffnet ist."
+    },
+    "dos-mercados-junto-a-la-muralla": {
+      "titulo": "Zwei Märkte an der Mauer",
+      "dato": "Alcúdia hat zweimal pro Woche Markt, dienstags und sonntags, am Fuß der mittelalterlichen Mauer.",
+      "historia": "Die Mauer, die heute den Hintergrund der Stände bildet, wurde zur Verteidigung der Stadt gebaut. Wenn du Zeit hast, geh durch die Porta del Moll hinein, einst der Ausgang zum Hafen.",
+      "donde": "An der mittelalterlichen Mauer. Der Punkt auf der Karte ist die Porta del Moll.",
+      "antes": "Der Markt ist vormittags. Fällt er auf einen Feiertag, frag im Rathaus nach."
+    }
+  }
+}

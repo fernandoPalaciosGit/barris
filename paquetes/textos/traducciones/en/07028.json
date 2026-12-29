@@ -1,0 +1,38 @@
+{
+  "huella": "c8aa6c8b8bc1",
+  "lema": "The village of Our Lady of Loreto",
+  "parrafos": [
+    "Before it was called Lloret it was the farmstead of Benigalip, and then Manresa. Today’s name comes from the convent of Our Lady of Loreto, founded in 1545, which people called Llorito.",
+    "Its coat of arms shows the Holy House among clouds. Legend tells that angels carried the house of Nazareth through the air to Loreto, in Italy.",
+    "It separated from Sineu in 1925."
+  ],
+  "figuras": "The Holy House of Loreto among clouds, and the four bars",
+  "visitas": {
+    "el-bosque-del-centro-de-mallorca": {
+      "titulo": "The wood at the centre of Mallorca",
+      "dato": "Among the pines of sa Comuna there is a stone that, they say, marks the centre of the island.",
+      "historia": "It is a public wood of 133 hectares, something rare in an area of farmland. It has caves that were lived in around 1700 BC, and old hunters’ shelters. It is a place for hares, rabbits and hedgehogs.",
+      "donde": "Sa Comuna, on the edge of Lloret. There is a picnic area."
+    },
+    "el-convento-que-cambio-el-nombre": {
+      "titulo": "The convent that changed the name",
+      "dato": "The village was called Manresa. In 1551 some friars brought the devotion to Our Lady of Loreto, and from that came Llorito, and then Lloret.",
+      "historia": "First they were Franciscans. The Dominicans came in 1579, stayed until 1835 and built the church and the cloister in the 18th century. Today the convent is the town hall. The name Manresa came from the knights who received these lands after the conquest.",
+      "donde": "Convent and church of the Mare de Déu de Loreto, in the centre."
+    },
+    "la-fiesta-de-los-higos-secos": {
+      "titulo": "The dried fig festival",
+      "dato": "A sequer is the place where figs are dried. Lloret holds a festival for it, with a show of varieties in the cloister and dishes made with figs.",
+      "historia": "Every year the figueralers are named, the people who look after fig trees. There are workshops on drying figs, a market and dancing in the square. The 2026 programme ran from 24 August to 5 September; other guides give other dates.",
+      "donde": "Convent cloister and Plaça Jaume I.",
+      "antes": "Check the date with the Ajuntament de Lloret."
+    },
+    "lunes-de-mercado": {
+      "titulo": "Market Monday",
+      "dato": "A small market in a village that did not become a municipality until the twenties.",
+      "historia": "There is fruit, vegetables, plants and clothes. Lloret depended on Sineu and tried to separate twice, in 1812 and in 1821, before it managed. Depending on the source, that was in 1922 or 1924.",
+      "donde": "Centre of Lloret de Vistalegre.",
+      "antes": "The market is in the morning. If it falls on a public holiday, check with the town hall."
+    }
+  }
+}

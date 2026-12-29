@@ -1,0 +1,33 @@
+{
+  "huella": "257590265c8f",
+  "lema": "Sveces ciems",
+  "parrafos": [
+    "Búger ģerbonis ir vārdu spēle: svece, maljorkiešu valodā „bugia”, ciemam, kura vārds skan gandrīz tāpat. Tā nav vārda izcelsme, bet gan tā atbalss.",
+    "Ģerboņus, ko var izlasīt skaļi, sauc par runājošiem, un Maljorkā tādu ir daudz.",
+    "Pirms sveces tur bija aizbildņa svētā Pētera tiāra. Maiņa droši vien notika līdz ar atdalīšanos no Campanet, kas kļuva galīga 1821. gadā."
+  ],
+  "figuras": "Degoša svece uz melna",
+  "visitas": {
+    "la-iglesia-que-ahorro-cinco-kilometros": {
+      "titulo": "Baznīca, kas aiztaupīja piecus kilometrus",
+      "dato": "Kamēr nebija savas baznīcas, Búger ļaudis uz misi gāja ap 5 km līdz Campanet. Arī lai apglabātu savus mirušos.",
+      "historia": "Pirmā būvatļauja ir no 1563. gada. Tagadējo baznīcu pabeidza 1718. gadā. Daļu uzcēla paši ciema ļaudis, un bīskaps viņiem ļāva strādāt svētdienās un svētku dienās. Búger bija pakļauts Campanet līdz 1822. gadam.",
+      "donde": "Carrer Major, 45, ciema centrā.",
+      "antes": "Ja gribi redzēt iekšpusi, noskaidro draudzē, kad ir atvērts."
+    },
+    "ocho-molinos-para-un-pueblo-pequeno": {
+      "titulo": "Astoņas dzirnavas mazam ciemam",
+      "dato": "Búger dzīvo ap tūkstoš cilvēku, un ciemā ir saglabājušās astoņas vējdzirnavas. Tās redzamas no ceļiem, kas ved ārā no ciema.",
+      "historia": "Ciems ir pakalnā, un rietumos apvārsni noslēdz Serra de Tramuntana. Tā ir laba vieta vējam un arī skatam. Vienas no dzirnavām, Cas Pubil, ir uz dienvidiem no ciema.",
+      "donde": "No baznīcas uz dienvidiem. Labākā gaisma ir agri no rīta un vēlu vakarā.",
+      "antes": "Dzirnavas ir privātas, un ne visi ceļi ir publiski. Aplūko tās no publiskā ceļa."
+    },
+    "un-mercado-en-menos-de-una-hora": {
+      "titulo": "Tirgus nepilnā stundā",
+      "dato": "Sestdienas tirgus ir pašiem ciema ļaudīm: dārzeņi, rieksti, siers, eļļa un kāds keramikas galds.",
+      "historia": "Visu var apskatīt nepilnā stundā. Plaça de la Constitució ir strūklaka, kas veltīta svecei no ciema ģerboņa.",
+      "donde": "Carrer Mascaró un Plaça de la Constitució, pie rātsnama.",
+      "antes": "Tirgus ir no rīta. Ja diena iekrīt svētkos, noskaidro pašvaldībā."
+    }
+  }
+}

@@ -1,0 +1,147 @@
+[
+  {
+    "id": "el-bosque-que-se-pone-a-manar",
+    "titulo": "El bosque que se pone a manar",
+    "dato": "Casi todo el año es un encinar tranquilo. Cuando llueve mucho y seguido, el agua brota del suelo y en minutos corre un río entre los árboles.",
+    "historia": "La lluvia que cae hacia el Puig Tomir llena un acuífero que no tiene otra salida, y rebosa por aquí. Suele pasar dos o tres veces al año. Lo normal son hasta 3 metros cúbicos por segundo, pero en episodios excepcionales se ha llegado a unos 100. El agua acaba en s’Albufera. En seco también vale la pena: hay un talaiot, círculos de carboneros y madroños.",
+    "temas": [
+      "Naturaleza escondida"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Finca pública Gabellí Petit, junto al oratorio de Sant Miquel. El circuito es fácil y dura cerca de una hora.",
+    "lugar": [
+      39.8039,
+      2.9623
+    ],
+    "antes": "Para verlas manar hay que ir justo después de lluvias fuertes. Lleva calzado impermeable, perros atados y haz caso del personal.",
+    "fuentes": [
+      [
+        "Fonts Ufanes, espais naturals protegits, Govern de les Illes Balears",
+        "https://caib.es/sites/espaisnaturalsprotegits/es/monumento_natural_de_ses_fonts_ufanes/"
+      ],
+      [
+        "Rutes amagades de Mallorca, 82, Jesús Garcia Pastor (UIB)",
+        "https://ibdigital.uib.es/greenstone/sites/localsite/collect/rutesAmagadesMallorca/mobil/Rutes_Amagades_n082.pdf"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "la-iglesia-que-se-quedo-sin-pueblo",
+    "titulo": "La iglesia que se quedó sin pueblo",
+    "dato": "Sant Miquel fue la parroquia de Campanet hasta que, en 1425, la parroquia se trasladó al pueblo nuevo, en lo alto de la colina. La iglesia se quedó sola en el valle.",
+    "historia": "La parroquia ya aparece en la bula de 1248. El edificio es gótico rural, muy sencillo, y una inscripción en el arco del presbiterio da por acabada la obra el 23 de julio de 1480. Al lado sigue el cementerio viejo. Dentro hay un retablo de San Miguel.",
+    "temas": [
+      "Raíces y linajes",
+      "Oficios y piedra"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Oratori de Sant Miquel, en el valle, cerca de las cuevas.",
+    "lugar": [
+      39.7933,
+      2.9636
+    ],
+    "antes": "Por fuera se ve siempre. Para entrar, pregunta en el pueblo.",
+    "fuentes": [
+      [
+        "Rutes amagades de Mallorca, 82, Jesús Garcia Pastor (UIB)",
+        "https://ibdigital.uib.es/greenstone/sites/localsite/collect/rutesAmagadesMallorca/mobil/Rutes_Amagades_n082.pdf"
+      ],
+      [
+        "Fonts Ufanes y Sant Miquel, Serra de Tramuntana",
+        "https://serradetramuntana.net/en/-/fuentesufanas"
+      ],
+      [
+        "Campanet, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/campanet"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "buscaban-agua-y-encontraron-una-cueva",
+    "titulo": "Buscaban agua y encontraron una cueva",
+    "dato": "En junio de 1945 buscaban agua en la finca de So na Pacs. Bartomeu Palou, «Xineta», ensanchó un agujero y detrás estaban las cuevas.",
+    "historia": "Se abrieron al público el 10 de noviembre de 1948. El arquitecto Josep Ferragut diseñó los edificios, las terrazas, los jardines y el recorrido. Están en una colina de unos 190 metros, cerca del oratorio.",
+    "temas": [
+      "Naturaleza escondida",
+      "Oficios y piedra"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Coves de Campanet, junto al valle de Sant Miquel.",
+    "lugar": [
+      39.797,
+      2.9703
+    ],
+    "antes": "La visita es de pago y tiene escaleras. Confirma con las cuevas que están abiertas.",
+    "fuentes": [
+      [
+        "Campanet, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/campanet"
+      ],
+      [
+        "Rutes amagades de Mallorca, 82, Jesús Garcia Pastor (UIB)",
+        "https://ibdigital.uib.es/greenstone/sites/localsite/collect/rutesAmagadesMallorca/mobil/Rutes_Amagades_n082.pdf"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "martes-en-la-placa-major",
+    "titulo": "Martes en la Plaça Major",
+    "dato": "Un mercado pequeño, de los que se montan para la gente del pueblo, delante de la iglesia.",
+    "historia": "Se monta temprano y al mediodía se recoge. La iglesia que domina la plaza es la parroquia nueva, rehecha en el siglo XVIII. La vieja sigue en el valle.",
+    "temas": [
+      "Mercado y mesa"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "dias": [
+      2
+    ],
+    "donde": "Plaça Major de Campanet.",
+    "lugar": [
+      39.7747,
+      2.966
+    ],
+    "antes": "El mercado es de mañana. Si cae en festivo, confírmalo con el ayuntamiento.",
+    "fuentes": [
+      [
+        "Mercados de Mallorca 2027, Govern de les Illes Balears",
+        "https://www.caib.es/webgoib/documents/81190/4488494/1.+Mercats+Mallorca+2027_v1.pdf/b44812b3-b98d-6455-bf1c-6b7c066bd991?t=1797497143343"
+      ],
+      [
+        "Campanet, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/campanet"
+      ],
+      [
+        "Rutes amagades de Mallorca, 82, Jesús Garcia Pastor (UIB)",
+        "https://ibdigital.uib.es/greenstone/sites/localsite/collect/rutesAmagadesMallorca/mobil/Rutes_Amagades_n082.pdf"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "huella": "83fc275c6501",
+  "lema": "Dienvidu sālslauki",
+  "parrafos": [
+    "Vārds neko neslēpj: te iegūst sāli.",
+    "Ciems ir jauns. 1840. gadā te dzīvoja ap 290 cilvēku, gandrīz visi bija „roters”, zemnieki, kas par daļu ražas uzplēsa svešu zemi. Ap 1900. gadu sadalīja lielu muižu, un ieradās vēl citi.",
+    "No Santanyí tas atdalījās 1925. gadā."
+  ],
+  "figuras": "Sāls kaudze sālslauku vidū, zem zilām debesīm",
+  "visitas": {
+    "sal-desde-los-punicos": {
+      "titulo": "Sāls kopš pūniešu laikiem",
+      "dato": "Domā, ka Colònia de Sant Jordi sālslaukos sāli ieguva jau 4. gadsimtā pirms mūsu ēras. Tie darbojas joprojām.",
+      "historia": "Tie ir sekli baseini, ko šķir dambji. No tiem nāk ciema vārds. Aprīļa beigās ir sāls gadatirgus.",
+      "donde": "Salines de sa Vall, netālu no Colònia de Sant Jordi.",
+      "antes": "Sālslauki ir strādājošs īpašums: skaties no ceļa."
+    },
+    "la-torre-joana": {
+      "titulo": "Tornis Joana",
+      "dato": "Lielākajam es Antigors talajotam ir cilvēka vārds: sa Talaia Joana. Vēl redzama ieeja, gaitenis un daļa no iekšējās kolonnas.",
+      "historia": "Apmetnei ir mūris, trīs torņi un svētnīca. Divdesmitajos gados to izraka Colominas.",
+      "donde": "Els Antigors, kilometru no ses Salines.",
+      "antes": "Tas ir klajš lauks, bez ēnas."
+    },
+    "jueves-en-ses-salines": {
+      "titulo": "Ceturtdiena ciemā ses Salines",
+      "dato": "Ceturtdien rātsnama priekšā ir mazs tirgus ar dārzeņiem, konserviem, ziediem un apģērbu.",
+      "historia": "Baznīcai, kas veltīta Sant Bartomeu, ir fasāde no gaišā Santanyí akmens.",
+      "donde": "Plaça Major, ses Salines.",
+      "antes": "Tirgus ir no rīta. Ja diena iekrīt svētkos, noskaidro pašvaldībā."
+    }
+  }
+}

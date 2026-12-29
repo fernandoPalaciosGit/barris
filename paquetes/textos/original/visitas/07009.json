@@ -1,0 +1,110 @@
+[
+  {
+    "id": "la-iglesia-que-ahorro-cinco-kilometros",
+    "titulo": "La iglesia que ahorró cinco kilómetros",
+    "dato": "Antes de tener iglesia, la gente de Búger andaba unos 5 km hasta Campanet para ir a misa. También para enterrar a sus muertos.",
+    "historia": "El primer permiso para construir es de 1563. El templo actual se terminó en 1718. Lo levantaron en parte los vecinos, y el obispo les dejó trabajar domingos y festivos. Búger dependió de Campanet hasta 1822.",
+    "temas": [
+      "Raíces y linajes",
+      "Oficios y piedra"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Carrer Major, 45, en el centro del pueblo.",
+    "lugar": [
+      39.7591,
+      2.9852
+    ],
+    "antes": "Si quieres ver el interior, confirma con la parroquia cuándo abre.",
+    "fuentes": [
+      [
+        "Sant Pere de Búger, Accés Mallorca",
+        "https://accesmallorca.com/attractions/sant-pere-buger/"
+      ],
+      [
+        "Búger, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/buger"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "ocho-molinos-para-un-pueblo-pequeno",
+    "titulo": "Ocho molinos para un pueblo pequeño",
+    "dato": "Búger ronda los mil habitantes y conserva ocho molinos de viento. Se ven desde los caminos que salen del pueblo.",
+    "historia": "El pueblo está sobre una colina, con la Serra de Tramuntana cerrando el horizonte al oeste. Es buen sitio para el viento y también para mirar. Uno de los molinos, el de Cas Pubil, queda al sur del núcleo.",
+    "temas": [
+      "Oficios y piedra",
+      "Naturaleza escondida"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Desde la iglesia hacia el sur. La mejor luz es a primera y a última hora.",
+    "lugar": [
+      39.7513,
+      2.9861
+    ],
+    "antes": "Los molinos son privados y no todos los caminos son públicos. Míralos desde la vía pública.",
+    "fuentes": [
+      [
+        "Búger, Mallorca Magazin",
+        "https://www.mallorcamagazin.com/nachrichten/lokales/2017/05/21/55022/vom-schuss-und-doch-mittendrin.html"
+      ],
+      [
+        "Búger, Mallorca.com",
+        "https://www.mallorca.com/es/guia/lugares/buger"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "un-mercado-en-menos-de-una-hora",
+    "titulo": "Un mercado en menos de una hora",
+    "dato": "El mercado del sábado es de vecinos: verdura, frutos secos, queso, aceite y algún puesto de cerámica.",
+    "historia": "Se ve entero en menos de una hora. En la Plaça de la Constitució hay una fuente dedicada a la candela, la figura del escudo del pueblo.",
+    "temas": [
+      "Mercado y mesa"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "dias": [
+      6
+    ],
+    "donde": "Carrer Mascaró y Plaça de la Constitució, junto al ayuntamiento.",
+    "lugar": [
+      39.7591,
+      2.9852
+    ],
+    "antes": "El mercado es de mañana. Si cae en festivo, confírmalo con el ayuntamiento.",
+    "fuentes": [
+      [
+        "Mercados de Mallorca 2027, Govern de les Illes Balears",
+        "https://www.caib.es/webgoib/documents/81190/4488494/1.+Mercats+Mallorca+2027_v1.pdf/b44812b3-b98d-6455-bf1c-6b7c066bd991?t=1797497143343"
+      ],
+      [
+        "Mercado semanal de Búger, Mallorcard",
+        "https://mallorcard.es/es/markets/weekly-market-buger-mallorca/"
+      ],
+      [
+        "Búger, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/buger/"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  }
+]

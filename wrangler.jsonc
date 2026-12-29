@@ -1,0 +1,57 @@
+{
+  "name": "barris",
+  "main": "./worker/index.ts",
+  "compatibility_date": "2026-12-17",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    // Lo que no existe pasa por el Worker, que evita que se guarde (`noExiste`). Con "404-page" no pasaría.
+    "not_found_handling": "none",
+    "run_worker_first": ["/api/*"]
+  },
+  "routes": [{ "pattern": "barris.estoyenello.app", "custom_domain": true }],
+  // Dirección en workers.dev para la vista previa de cada rama. Se aplica al publicar main.
+  "preview_urls": true,
+  "vars": {
+    "MODELO": "claude-opus-5-6",
+    // Límites de gasto.
+    // Consultas a Claude al día, entre toda la familia.
+    "CONSULTAS_AL_DIA": 3,
+    // Consultas seguidas sin nada nuevo que agotan un pueblo y tema, y días que descansa. Se aplicarán al enseñar lo guardado.
+    "CONSULTAS_SIN_NOVEDAD": 2,
+    "DIAS_DE_DESCANSO": 30
+  },
+  // PENDIENTE: poner los identificadores de las bases barris y barris-pruebas antes de conectar Cloudflare.
+  // Hallazgos y consultas. El esquema está en migrations/ y `pnpm publicar` lo aplica antes de publicar.
+  "d1_databases": [{ "binding": "DB", "database_name": "barris", "database_id": "00000000-0000-0000-0000-000000000001" }],
+  // Tope de consultas por minuto y visitante: cada consulta gasta saldo de la API.
+  // Los otros son para los fallos que apuntan los navegadores y para leer lo ya encontrado.
+  "ratelimits": [
+    { "name": "LIMITE", "namespace_id": "4201", "simple": { "limit": 5, "period": 60 } },
+    { "name": "LIMITE_FALLOS", "namespace_id": "4203", "simple": { "limit": 20, "period": 60 } },
+    { "name": "LIMITE_LECTURA", "namespace_id": "4205", "simple": { "limit": 60, "period": 60 } }
+  ],
+  // Traduce los hallazgos nuevos a las demás lenguas. Sin nada pendiente, solo mira la base.
+  "triggers": { "crons": ["*/5 * * * *"] },
+  // Registro de fallos y de cada consulta, en Observability del panel. Se guarda 7 días.
+  "observability": { "enabled": true },
+  // Vista previa de cada rama. No hereda nada de lo anterior, y va sin secretos y con respuestas grabadas para que no pueda gastar saldo.
+  "previews": {
+    "vars": {
+      "MODELO": "claude-opus-5-6",
+      "CONSULTAS_AL_DIA": 3,
+      "CONSULTAS_SIN_NOVEDAD": 2,
+      "DIAS_DE_DESCANSO": 30,
+      "CLAUDE": "grabado"
+    },
+    // La misma base que en wrangler.preview-migrations.jsonc.
+    "d1_databases": [{ "binding": "DB", "database_name": "barris-pruebas", "database_id": "00000000-0000-0000-0000-000000000002" }],
+    "ratelimits": [
+      { "name": "LIMITE", "namespace_id": "4202", "simple": { "limit": 5, "period": 60 } },
+      { "name": "LIMITE_FALLOS", "namespace_id": "4204", "simple": { "limit": 20, "period": 60 } },
+      { "name": "LIMITE_LECTURA", "namespace_id": "4206", "simple": { "limit": 60, "period": 60 } }
+    ],
+    "observability": { "enabled": true }
+  }
+  // Secretos (npx wrangler secret put …): ANTHROPIC_API_KEY y CODIGO_FAMILIAR.
+}

@@ -1,0 +1,46 @@
+{
+  "huella": "130028f0d0b0",
+  "lema": "Die Sonne zwischen zwei Löwen",
+  "parrafos": [
+    "Im Wappen halten zwei Löwen eine Sonne, und mit „sol“, Sonne, beginnt auch der Name. Meist erklärt man ihn mit dem arabischen Suliar. Manche denken an ein lateinisches „solarium“, einen sonnigen Ort, aber das ist nur eine Vermutung.",
+    "Am 11. Mai 1561 landeten die algerischen Korsaren. Sie plünderten den Ort und wurden am Ende bis zu den Klippen verfolgt. Jedes Jahr erinnert man beim Firó daran.",
+    "Im 19. Jahrhundert verband die Orange das Tal mit Frankreich, und viele Leute aus Sóller zogen ihr nach."
+  ],
+  "figuras": "Zwei goldene Löwen, die eine Sonne halten, und eine Raute mit den Balken",
+  "visitas": {
+    "el-camino-de-piedra": {
+      "titulo": "Der Steinweg",
+      "dato": "Durch die Schlucht Barranc de Biniaraix führt ein gepflasterter Weg ins Gebirge hinauf.",
+      "historia": "Unten ist das Tal voller Orangen- und Zitronenbäume. Man muss nicht alles gehen: Es genügt, ein Stück hinaufzusteigen und umzukehren.",
+      "donde": "Barranc de Biniaraix, vom Dorf Biniaraix aus.",
+      "antes": "Trag gute Schuhe."
+    },
+    "hablar-frances-en-soller": {
+      "titulo": "Französisch in Sóller",
+      "dato": "Viele Leute aus Sóller gingen zum Arbeiten nach Frankreich und Amerika. Als sie zurückkamen, bauten sich manche große Häuser, und in vielen Familien spricht man noch Französisch.",
+      "historia": "Am Platz stehen die Kirche Sant Bartomeu und die Banc de Sóller, beide mit Arbeiten von Joan Rubió, der mit Gaudí arbeitete.",
+      "donde": "Plaça de la Constitució und die Straßen ringsum."
+    },
+    "un-tren-de-1912": {
+      "titulo": "Ein Zug von 1912",
+      "dato": "Der hölzerne Zug, der Palma mit Sóller verbindet, ist von 1912. Ein Jahr später kam die Straßenbahn, die bis zum Hafen hinunterfährt.",
+      "historia": "Die Fahrt dauert etwa eine Stunde. Die Straßenbahn fährt über den Platz im Ort.",
+      "donde": "Bahnhof von Sóller.",
+      "antes": "In der Hochsaison ist er voll. Prüfe den Fahrplan."
+    },
+    "la-batalla-de-mayo": {
+      "titulo": "Die Schlacht im Mai",
+      "dato": "1561 vertrieben die Bauern von Sóller die Korsaren. Jeden zweiten Montag im Mai tut es der ganze Ort noch einmal.",
+      "historia": "Es heißt es Firó, und mehr als 1.500 Menschen machen mit. An den Stränden wird gelandet, und am Ende siegen die Bauern, bewaffnet mit Heugabeln und Stöcken. Gespielt wird es seit 1855.",
+      "donde": "Strände am Hafen und Zentrum von Sóller.",
+      "antes": "Es kommen sehr viele Menschen. Erfrage das Programm im Rathaus."
+    },
+    "sabado-de-naranjas": {
+      "titulo": "Orangensamstag",
+      "dato": "Samstags ist Markt in Sóller. Die Orangen des Tals gibt es als Obst, als Saft und in Süßem.",
+      "historia": "Die Obstgärten umgeben den Ort.",
+      "donde": "Zentrum von Sóller.",
+      "antes": "Der Markt ist vormittags. Fällt er auf einen Feiertag, frag im Rathaus nach."
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "huella": "ede7e75707b3",
+  "lema": "Svētā, kas uzveica pūķi",
+  "parrafos": [
+    "Leģenda stāsta, ka pūķis aprija svēto Margarētu un viņa ar krustu pāršķēla tā vēderu. Ģerbonis to pasaka īsi: zaļš pūķis un aiz tā sarkans krusts uz sudraba. Tas dokumentēts kopš 1679. gada.",
+    "Ciems auga ap draudzes baznīcu, netālu no senās sētas Hero. 1320. gadā to nopostīja ugunsgrēks, un to uzcēla tajā pašā vietā.",
+    "Iedzīvotāji ciemu sauc par la Vila, un tāpēc paši ir vilers."
+  ],
+  "figuras": "Zaļš pūķis un sarkans krusts uz sudraba",
+  "visitas": {
+    "tumbas-con-forma-de-casa": {
+      "titulo": "Kapi māju veidā",
+      "dato": "Pie jūras, Son Real, ir vairāk nekā simt akmens kapu. Tie ir apaļi, kantaini vai laivas formas: mazas tā laika torņu un māju kopijas.",
+      "historia": "Senākie ir no 7. gadsimta pirms mūsu ēras. Kaulos ir maz smaga darba pēdu, un tāpēc domā, ka te apglabāja tos, kas valdīja.",
+      "donde": "Necròpolis de Son Real. Ap divdesmit minūtēm kājām gar krastu no Son Bauló.",
+      "antes": "Nekāp uz kapiem: tie ir trausli."
+    },
+    "una-finca-entera-para-andar": {
+      "titulo": "Vesela muiža pastaigai",
+      "dato": "Son Real ir publiska muiža, gandrīz četrsimt hektāru liela. Vienā pastaigā ir priedes, akmeņozoli, kāpas un tīrumi.",
+      "historia": "Reģiona valdība to nopirka 2002. gadā. Ir četri marķēti maršruti. Pie mājām audzē Maljorkas aitas un melnās cūkas un glabā senas mandeļkoku, ceratoniju un vīģes koku šķirnes.",
+      "donde": "Son Real mājas, pie ceļa no Alcúdia uz Artà.",
+      "antes": "Ņem līdzi ūdeni un cepuri."
+    },
+    "los-cantaros-rotos": {
+      "titulo": "Sasistās krūkas",
+      "dato": "Septembra pirmajā svētdienā Santa Margalida velni atņem iedzīvotājiem krūkas un sasit tās Svētīgās, la Beata, priekšā.",
+      "historia": "La Beata ir Santa Catalina Tomàs. No rīta velni ciemu modina ar govju zvaniem. Gājiens sākas, kad riet saule, ar zemnieku drēbēs tērptiem ļaudīm un ratiem, kas stāsta svētās dzīvi.",
+      "donde": "Santa Margalida centrs. Beidzas baznīcas laukumā.",
+      "antes": "Nāc agri un auto atstāj ārpus centra."
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "huella": "76cfc4693976",
+  "lema": "El bosc, en àrab",
+  "parrafos": [
+    "Algaida és una paraula àrab que vol dir bosc. És un nom que descriu un paisatge: qui anomena així un lloc té arbres al davant.",
+    "La vila la fundà Jaume II el 1300, damunt una antiga alqueria islàmica del terme de Montuïri. Abans hi hagué Castellitx, una de les primeres parròquies de després de la conquesta. Algaida no la rellevà fins al segle XV."
+  ],
+  "figuras": "Un castell de tres torres i, a sobre, les quatre barres entre dos lleons de plata",
+  "visitas": {
+    "la-parroquia-que-se-quedo-en-el-campo": {
+      "titulo": "La parròquia que quedà al camp",
+      "dato": "Abans que Algaida tingués parròquia, la gent de tot el terme anava a missa a una església sola entre camps: la Pau de Castellitx.",
+      "historia": "Ja surt en una butlla de 1248. A principis del segle XV la parròquia passà al poble i l’església quedà on era. La Mare de Déu, de fusta policromada, és de 1430. El dimarts de Pasqua encara s’hi celebra el pancaritat. El nom de Castellitx és anterior als catalans: Joan Coromines el fa venir del llatí «castellis», castells petits.",
+      "donde": "Des del cementeri d’Algaida, pel camí de sa Drecera de la Pau. Són uns 8 km entre anada i tornada, gairebé plans.",
+      "antes": "Hi ha cadenes i avisos de finca privada prop del camí: no en surtis. No hi ha horari publicat de l’església: confirma’l amb la parròquia."
+    },
+    "la-escuela-de-la-montana": {
+      "titulo": "L’escola de la muntanya",
+      "dato": "Dalt de Randa funcionà durant segles una escola de gramàtica, amb més de cent alumnes cada curs.",
+      "historia": "Ramon Llull es retirà a aquesta muntanya cap al 1274. El 1449 un seguidor seu hi fundà la primera escola, i des del 1501 n’hi hagué una altra que durà fins al segle XIX. L’aula es conserva, amb llibres i objectes del santuari. Al portal d’entrada, de 1682, hi ha una frase del Blanquerna de Llull, i davall la plaça hi ha aljubs del segle XVI.",
+      "donde": "Santuari de Cura, al cim del Puig de Randa. S’hi arriba en cotxe; el darrer tram són uns 5 km de pujada.",
+      "antes": "L’aula i el museu tenen horari propi. Confirma’l amb el santuari."
+    },
+    "vidrio-a-mas-de-mil-grados": {
+      "titulo": "Vidre a més de mil graus",
+      "dato": "A Gordiola el vidre encara es bufa a mà davant qui hi entra. L’edifici imita un castell.",
+      "historia": "L’origen és del 1719, quan Blas Rigal demanà permís per posar un forn a Palma. El pagava el comerciant Gabriel Gordiola, que es quedà amb el negoci el 1740. El taller estigué més de dos segles a la ciutat i es traslladà a Algaida el 1973. El blau surt del cobalt i el verd, del coure.",
+      "donde": "A la carretera de Palma a Manacor, abans d’arribar a Algaida. Hi ha aparcament a l’entrada.",
+      "antes": "Confirma amb el taller a quines hores els forns estan en marxa."
+    },
+    "viernes-en-la-plaza": {
+      "titulo": "Divendres a la plaça",
+      "dato": "Un poble que en àrab es diu bosc té el mercat els divendres, en una plaça que la resta de la setmana és tranquil·la.",
+      "historia": "Hi ha fruita i verdura, formatge, embotit i fruita seca, i algunes setmanes també roba, plantes i artesania. A una passa hi ha l’església de Sant Pere i Sant Pau, la que heretà la parròquia de Castellitx.",
+      "donde": "Plaça Major i carrers propers.",
+      "antes": "El mercat és de matí. Si cau en festiu, confirma-ho amb l’ajuntament."
+    }
+  }
+}

@@ -1,0 +1,186 @@
+[
+  {
+    "id": "el-camino-de-piedra",
+    "titulo": "El camino de piedra",
+    "dato": "Por el Barranc de Biniaraix sube un camino empedrado que se mete en la sierra.",
+    "historia": "Abajo, el valle está lleno de naranjos y limoneros. No hace falta hacerlo entero: basta con subir un rato y volver.",
+    "temas": [
+      "Naturaleza escondida",
+      "Oficios y piedra"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Barranc de Biniaraix, desde el pueblo de Biniaraix.",
+    "lugar": [
+      39.7657,
+      2.7508
+    ],
+    "antes": "Lleva buen calzado.",
+    "fuentes": [
+      [
+        "Sóller, Serra de Tramuntana",
+        "https://www.serradetramuntana.net/-/soller"
+      ],
+      [
+        "Sóller, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/soller"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "hablar-frances-en-soller",
+    "titulo": "Hablar francés en Sóller",
+    "dato": "Mucha gente de Sóller se fue a trabajar a Francia y a América. Al volver, algunos se hicieron grandes casas, y en muchas familias todavía se habla francés.",
+    "historia": "En la plaza están la iglesia de Sant Bartomeu y el Banc de Sóller, los dos con obra de Joan Rubió, que trabajó con Gaudí.",
+    "temas": [
+      "Raíces y linajes",
+      "Oficios y piedra"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Plaça de la Constitució y calles de alrededor.",
+    "lugar": [
+      39.7658,
+      2.7155
+    ],
+    "fuentes": [
+      [
+        "Sóller, Serra de Tramuntana",
+        "https://www.serradetramuntana.net/-/soller"
+      ],
+      [
+        "Sóller, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/soller"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "un-tren-de-1912",
+    "titulo": "Un tren de 1912",
+    "dato": "El tren de madera que une Palma con Sóller es de 1912. Un año después llegó el tranvía, que baja hasta el puerto.",
+    "historia": "El viaje dura cerca de una hora. El tranvía cruza la plaza del pueblo.",
+    "temas": [
+      "Oficios y piedra",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Estació de Sóller.",
+    "lugar": [
+      39.765,
+      2.7152
+    ],
+    "antes": "Se llena en temporada alta. Confirma los horarios.",
+    "fuentes": [
+      [
+        "Sóller, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/soller"
+      ],
+      [
+        "Sóller, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/soller"
+      ],
+      [
+        "Sóller, Serra de Tramuntana",
+        "https://www.serradetramuntana.net/-/soller"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "la-batalla-de-mayo",
+    "titulo": "La batalla de mayo",
+    "dato": "En 1561, los payeses de Sóller echaron a los corsarios. Cada segundo lunes de mayo, el pueblo entero lo vuelve a hacer.",
+    "historia": "Se llama es Firó, y participan más de 1.500 personas. Hay desembarcos en las playas, y al final ganan los campesinos, armados con horcas y palos. Se representa desde 1855.",
+    "temas": [
+      "Fiesta y tradición",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "meses": [
+      5
+    ],
+    "dias": [
+      1
+    ],
+    "donde": "Playas del puerto y centro de Sóller.",
+    "lugar": [
+      39.7658,
+      2.7155
+    ],
+    "antes": "Va muchísima gente. Confirma el programa con el ayuntamiento.",
+    "fuentes": [
+      [
+        "Es Firó, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/es-firo"
+      ],
+      [
+        "Es Firó, Diari Ara Balears",
+        "https://en.arabalears.cat/society/the-firo-of-soller-revives-with-emotion-the-victory-of-the-people-of-soller-against-the-corsairs_1_5733978.html"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "sabado-de-naranjas",
+    "titulo": "Sábado de naranjas",
+    "dato": "El sábado hay mercado en Sóller. Las naranjas del valle se venden en fruta, en zumo y en dulces.",
+    "historia": "Los huertos rodean el pueblo.",
+    "temas": [
+      "Mercado y mesa",
+      "Naturaleza escondida"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "dias": [
+      6
+    ],
+    "donde": "Centro de Sóller.",
+    "lugar": [
+      39.7658,
+      2.7155
+    ],
+    "antes": "El mercado es de mañana. Si cae en festivo, confírmalo con el ayuntamiento.",
+    "fuentes": [
+      [
+        "Mercados de Mallorca 2027, Govern de les Illes Balears",
+        "https://www.caib.es/webgoib/documents/81190/4488494/1.+Mercats+Mallorca+2027_v1.pdf/b44812b3-b98d-6455-bf1c-6b7c066bd991?t=1797497143343"
+      ],
+      [
+        "Sóller, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/soller"
+      ],
+      [
+        "Sóller, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/soller"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  }
+]

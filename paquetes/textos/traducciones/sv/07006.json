@@ -1,0 +1,45 @@
+{
+  "huella": "04a168a17c45",
+  "lema": "Kanske ekskogen",
+  "parrafos": [
+    "Ingen vet säkert vad Artà betyder. Någon tolkar det som grekiska, någon ser en berberklan som kallade sig ”utvald av Gud” och någon hittar en iberisk rot besläktad med baskiskans ”arte”, stenek.",
+    "Borgen med tre torn i vapnet påminner om Almudaina, den befästa anläggningen som kröner byn. Överst har den ett klot av guld med ett kors.",
+    "Jeroni de Berard, som kom förbi 1789, medgav redan då att ingen visste varifrån vapnet kom."
+  ],
+  "figuras": "En borg med tre torn, ett klot och ett kors, på rött",
+  "visitas": {
+    "el-poblado-y-sus-piedras-de-ocho-toneladas": {
+      "titulo": "Boplatsen och dess åttatonsstenar",
+      "dato": "Muren kring ses Païsses har block på upp till ungefär åtta ton, och huvudingången är två resta stenar med en tredje ovanpå.",
+      "historia": "Tornet i mitten restes omkring år 850 före Kristus. Muren kom flera hundra år senare och omger boplatsen med ungefär 350 meter sten. Den förste som grävde här var italienaren Giovanni Lilliu, som jämförde platsen med byggnaderna på Sardinien. Här fick Costa i Llobera idén till ”La deixa del geni grec”, från 1900.",
+      "donde": "Camí de sa Corballa, strax utanför Artà, bland stenekar. Marken är ojämn.",
+      "antes": "Kolla öppettiderna med turistbyrån i Artà. Man får inte gå in i det mittersta tornet."
+    },
+    "la-fortaleza-que-quemaron-para-curarla": {
+      "titulo": "Fästningen de brände för att bota",
+      "dato": "Under pesten 1820 var Sant Salvador sjukhus. Efteråt brände man allt utom Mariabilden.",
+      "historia": "Bilden klarade sig för att man hade burit ner den till församlingskyrkan. Den nuvarande helgedomen påbörjades 1825 och invigdes 1832. Murarna är mycket äldre: det här var den muslimska almudainan, med en moské som Jaume I gjorde till kyrka. De byggdes om på 1500-talet mot piraterna.",
+      "donde": "Från församlingskyrkan går man upp för en trappa med 180 steg."
+    },
+    "una-puerta-que-nadie-termino": {
+      "titulo": "En port som ingen gjorde klar",
+      "dato": "Församlingskyrkan i Artà påbörjades 1573 och tog flera hundra år. En av dess två portaler, Portal dels Homes, är fortfarande inte klar.",
+      "historia": "Den andra, Portal de ses Dones, blev klar på 1800-talet efter en ritning av Bartomeu Ferrà. Valven slöts först 1816. Leta också efter soluret från 1813.",
+      "donde": "Vid foten av trappan till Sant Salvador.",
+      "antes": "Vill du se kyrkan inifrån, kolla med församlingen när den är öppen."
+    },
+    "el-tren-que-duro-56-anos": {
+      "titulo": "Tåget som gick i 56 år",
+      "dato": "Tåget kom till Artà 1921 och slutade gå 1977. Stationen står kvar, och där spåren låg promenerar man i dag.",
+      "historia": "Det var företagaren Rafel Blanes som drev fram linjen. Huset är symmetriskt, med röd och vit keramik ovanför fönstren; intill ligger det gamla kolförrådet. Den gröna leden härifrån går till Manacor: 29 km på grus, men det räcker att gå en stund och vända.",
+      "donde": "Avinguda de Costa i Llobera, 6. Det finns parkering och en lekplats."
+    },
+    "martes-de-mercado": {
+      "titulo": "Tisdag är marknadsdag",
+      "dato": "På tisdagar sträcker sig marknaden från Plaça del Conqueridor till Carrer de Ciutat, genom gamla Artà.",
+      "historia": "Stånden kommer upp tidigt och plockas ner mitt på dagen. Marknaden hålls året om, med fler eller färre stånd beroende på säsong. Trakten har en tradition av keramik och korgflätning. Samma dag brukar det också finnas hantverksstånd i Na Batlessa.",
+      "donde": "Plaça del Conqueridor och Carrer de Ciutat, intill Na Batlessa.",
+      "antes": "Marknaden hålls på förmiddagen. Infaller den på en helgdag, kolla med kommunen."
+    }
+  }
+}

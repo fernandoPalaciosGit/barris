@@ -1,0 +1,45 @@
+{
+  "huella": "a50263341683",
+  "lema": "Das Tal mit dem ungeklärten Namen",
+  "parrafos": [
+    "Die grünen Berge im Wappen haben Namen: na Fàtima und sa Bombarda. Zwischen ihnen liegt das „vall“, das Tal, mit dem Valldemossa beginnt.",
+    "Die zweite Hälfte ist schwieriger. Die Überlieferung sagt, es sei Muça, der muslimische Herr der Burg, die später Palast der Könige von Mallorca wurde. Guillem Rosselló Bordoy glaubt es nicht und verbindet sie mit dem islamischen Bezirk Bunyula-Musu."
+  ],
+  "figuras": "Ein Tal zwischen zwei Bergen, auf den vier Balken",
+  "visitas": {
+    "antes-de-chopin-hubo-un-rey": {
+      "titulo": "Vor Chopin gab es einen König",
+      "dato": "Die Cartoixa, die Kartause, war zuerst ein Palast der Könige von Mallorca. 1399 gab König Martí sie den Mönchen.",
+      "historia": "Die Kartäuser blieben bis 1835. Drei Jahre später verbrachten Chopin und George Sand einen Winter in einer der Zellen.",
+      "donde": "Cartoixa de Valldemossa.",
+      "antes": "Der Eintritt ist kostenpflichtig. Prüfe die Öffnungszeiten."
+    },
+    "una-escuela-de-lenguas": {
+      "titulo": "Eine Sprachschule",
+      "dato": "Ramon Llull bat den König, Miramar zu bauen, um dort Sprachen zu lehren. Die Sprachen brauchte man, um denen zu predigen, die keine Christen waren.",
+      "historia": "Jahrhunderte später, 1872, ließ sich dort Erzherzog Ludwig Salvator nieder. Heute ist es ein Museum mit einem Garten, der auf die Küste blickt.",
+      "donde": "Miramar, an der Straße von Valldemossa nach Deià.",
+      "antes": "Der Eintritt ist kostenpflichtig. Prüfe die Öffnungszeiten."
+    },
+    "la-santa-del-pueblo": {
+      "titulo": "Die Heilige des Dorfes",
+      "dato": "Santa Catalina Tomàs wurde im 16. Jahrhundert in Valldemossa geboren. Man sagt, sie habe mit dem Teufel gesprochen.",
+      "historia": "Das Haus, in dem sie geboren sein soll, ist seit 1792 ein Oratorium. Ende Juli feiert das Dorf das Fest der Beata, mit Umzug, Musik und Tanz.",
+      "donde": "Geburtshaus von Santa Catalina Tomàs, nahe der Kirche.",
+      "antes": "Es ist ein kleines Oratorium: Geh leise hinein."
+    },
+    "bajar-al-mar": {
+      "titulo": "Hinunter ans Meer",
+      "dato": "Der Port de Valldemossa besteht aus wenigen Häusern und einer Felsbucht, fast drei Kilometer vom Dorf.",
+      "historia": "Es ist ruhig und zeigt Valldemossa von der anderen Seite: Es ist ein Bergdorf, reicht aber bis ans Meer.",
+      "donde": "Port de Valldemossa."
+    },
+    "domingo-temprano": {
+      "titulo": "Sonntag, früh am Morgen",
+      "dato": "Sonntags ist Markt in Valldemossa, nahe der Straße: Obst, Gemüse, Essen von der Insel und Handwerk.",
+      "historia": "Komm früh und park etwas weiter weg. Die Straßen sind steil, mit Steinhäusern und Balkonen voller Blumen.",
+      "donde": "Zentrum von Valldemossa, nahe der Straße.",
+      "antes": "Der Markt ist vormittags. Fällt er auf einen Feiertag, frag im Rathaus nach."
+    }
+  }
+}

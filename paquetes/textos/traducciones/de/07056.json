@@ -1,0 +1,39 @@
+{
+  "huella": "deb786718bc3",
+  "lema": "Santa Maria, das am Weg nach Inca",
+  "parrafos": [
+    "Der Name ist eine Adresse. Das Dorf war Haltepunkt am Camí Reial, dem Königsweg, der Palma mit Inca verband.",
+    "Die Plaça de la Vila und das Rathaus wirken noch wie im 17. Jahrhundert."
+  ],
+  "figuras": "Die Madonna mit Kind auf den vier Balken, mit blauem Rand",
+  "visitas": {
+    "el-valle-que-se-quedo-vacio": {
+      "titulo": "Das Tal, das leer wurde",
+      "dato": "Anfang des 14. Jahrhunderts lebten Menschen im Tal von Coanegra. Die Pest von 1348 löschte sie fast aus.",
+      "historia": "Geblieben sind Öl-, Mandel- und Johannisbrotbäume am Bach, Wald aus Kiefern und Steineichen und Wasserfälle, wenn es regnet. Ein Weg führt weiter ins Tal von Orient.",
+      "donde": "Vall de Coanegra, nördlich von Santa Maria.",
+      "antes": "Plane die Route vorher: Die ganze Wanderung ist lang."
+    },
+    "el-vino-recien-hecho": {
+      "titulo": "Der frische Wein",
+      "dato": "Am letzten Samstag im November feiert Santa Maria die Festa del Vi Novell, das Fest des neuen Weins.",
+      "historia": "Hier macht man seit mehr als dreihundert Jahren Wein. 1891 vernichtete die Reblaus, ein Schädling, die Reben, und man musste von vorn anfangen. Es gibt mehr als zehn Weingüter.",
+      "donde": "Zentrum von Santa Maria del Camí.",
+      "antes": "Es gibt viel zu sehen, auch wenn du nicht trinkst. Erfrage das Programm im Rathaus."
+    },
+    "el-convento-de-la-soledat": {
+      "titulo": "Das Kloster der Soledat",
+      "dato": "Die Minimen, ein Bettelorden, gründeten das Kloster 1682. Entworfen hat es Lluc Mesquida, der auch das Rathaus baute.",
+      "historia": "An den Mauern sieht man noch die Wappen. Beide Gebäude stehen im Zentrum, man kann sie also auf einem Spaziergang vergleichen.",
+      "donde": "Alter Convent dels Mínims, an der Plaça dels Hostals.",
+      "antes": "Der Innenraum kann geschlossen sein."
+    },
+    "domingo-en-la-placa-nova": {
+      "titulo": "Sonntag auf der Plaça Nova",
+      "dato": "Sonntags ist Markt in Santa Maria, mit einem Bio-Teil und einem anderen für Gebrauchtes.",
+      "historia": "Ein Führer sagt, er sei samstags, aber die Liste der Balearenregierung sagt Sonntag.",
+      "donde": "Plaça Nova in Santa Maria del Camí.",
+      "antes": "Der Markt ist vormittags. Fällt er auf einen Feiertag, frag im Rathaus nach."
+    }
+  }
+}

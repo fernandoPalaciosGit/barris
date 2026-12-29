@@ -1,0 +1,39 @@
+{
+  "huella": "deb786718bc3",
+  "lema": "Santa Maria vid vägen till Inca",
+  "parrafos": [
+    "Namnet är en adress. Byn var en anhalt på Camí Reial, vägen som band ihop Palma med Inca.",
+    "Torget Plaça de la Vila och rådhuset har kvar 1600-talets stämning."
+  ],
+  "figuras": "Jungfru Maria med barnet på de fyra ränderna, med blå bård",
+  "visitas": {
+    "el-valle-que-se-quedo-vacio": {
+      "titulo": "Dalen som blev tom",
+      "dato": "I början av 1300-talet bodde det folk i vall de Coanegra. Pesten 1348 gjorde nästan slut på dem.",
+      "historia": "Kvar finns oliv-, mandel- och johannesbrödträd längs bäcken, skog av tall och stenek och vattenfall när det regnar. En väg fortsätter mot dalen Orient.",
+      "donde": "Vall de Coanegra, norr om Santa Maria.",
+      "antes": "Planera vandringen i förväg: hela turen är lång."
+    },
+    "el-vino-recien-hecho": {
+      "titulo": "Det nya vinet",
+      "dato": "Sista lördagen i november firar Santa Maria Festa del Vi Novell, det nya vinets fest.",
+      "historia": "Här har man gjort vin i över trehundra år. År 1891 gjorde vinlusen, en skadeinsekt, slut på vingårdarna, och man fick börja om. Det finns över tio vingårdar.",
+      "donde": "Centrala Santa Maria del Camí.",
+      "antes": "Det finns mycket att se även om du inte dricker. Kolla programmet med kommunen."
+    },
+    "el-convento-de-la-soledat": {
+      "titulo": "Klostret la Soledat",
+      "dato": "Minimmunkarna grundade sitt kloster 1682. Det ritades av Lluc Mesquida, som också gjorde rådhuset.",
+      "historia": "Man ser fortfarande vapnen på murarna. Båda byggnaderna ligger i centrum, så man kan jämföra dem på en promenad.",
+      "donde": "Antic Convent dels Mínims, vid torget dels Hostals.",
+      "antes": "Det kan vara stängt för besök."
+    },
+    "domingo-en-la-placa-nova": {
+      "titulo": "Söndag på Plaça Nova",
+      "dato": "På söndagen är det marknad i Santa Maria, med en ekologisk del och en med begagnat.",
+      "historia": "En guide säger att den är på lördag, men regionens lista säger söndag.",
+      "donde": "Plaça Nova i Santa Maria del Camí.",
+      "antes": "Marknaden hålls på förmiddagen. Infaller den på en helgdag, kolla med kommunen."
+    }
+  }
+}

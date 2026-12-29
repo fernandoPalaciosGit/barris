@@ -1,0 +1,12 @@
+# Barris de Palma
+
+> Mapa en relieve de Mallorca que se recorre con el dedo: se toca un pueblo y se lee de dónde viene su nombre, qué cuenta su escudo y qué se puede hacer allí todo el año.
+
+- [Abrir el mapa](https://barris.estoyenello.app/): los 53 municipios de la isla, cada uno con su lectura y sus fuentes.
+- [Estoy en ello](https://estoyenello.app/): la portada, con el resto de herramientas.
+
+Cuando el origen de un nombre es dudoso, se dice. Las leyendas se cuentan como leyendas. Conviene confirmar horarios antes de una visita.
+
+Datos del mapa: Copernicus (EU-DEM) e icgib.org, CC BY.
+
+Uso: gratis, en castellano, catalán, inglés, alemán, sueco y letón, sin cuenta ni anuncios. Se puede instalar en el móvil.

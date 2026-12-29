@@ -1,0 +1,46 @@
+{
+  "huella": "dde0a767d0e7",
+  "lema": "The hill, in Arabic",
+  "parrafos": [
+    "Alcúdia means something like “on the hill” in Arabic. It was a farmstead built beside the ruins of Pollentia, the Roman city.",
+    "Jaume II bought the farmstead in 1298 and founded the town there. The walls were finished in 1362.",
+    "During the Germanies uprising the city withstood a siege, and Charles V named it “most faithful city”. That is why its coat of arms sets the emperor’s arms above the gate in the wall."
+  ],
+  "figuras": "The town gate beside the sea, with two griffins and the eagle of Charles V",
+  "visitas": {
+    "un-teatro-que-acabo-en-cementerio": {
+      "titulo": "A theatre that became a cemetery",
+      "dato": "The Roman theatre of Pol·lèntia is cut into the rock. When it fell out of use, graves were dug in the very same tiers of seats.",
+      "historia": "It dates from the 1st century and stood on the edge of the Roman city. It is thought to have held between 1,500 and 2,000 people. In late Antiquity, already abandoned, it served as a burial ground: the graves, shaped like trapeziums, can be seen in the seats and on the stage. At the end of the 19th century, Costa i Llobera wrote about it.",
+      "donde": "Camí des Teatre Romà, south of the centre, inside the archaeological site. The ground is bare rock and uneven.",
+      "antes": "There is an entrance fee. Check the opening hours with the Pol·lèntia museum."
+    },
+    "una-plaza-de-toros-dentro-de-la-muralla": {
+      "titulo": "A bullring inside the town wall",
+      "dato": "Alcúdia had two walls. Only one bastion of the second is still whole, and a bullring was built inside it.",
+      "historia": "Jaume II ordered the first one: a kilometre and a half round, six metres high, with 26 towers. At the end of the 16th century, under Philip II, another was built in Renaissance style, and it was pulled down in the 19th century. The bastion that survived is Sant Ferran. Two gates remain of the medieval wall, the Moll and the Sant Sebastià.",
+      "donde": "Start at the Porta del Moll and follow the wall. The full circuit is about a kilometre and a half, on the flat."
+    },
+    "surcos-romanos-bajo-una-iglesia": {
+      "titulo": "Roman furrows under a church",
+      "dato": "Five Roman planting trenches were found under the little church of Santa Anna. The people who dug them up knew of no others like them in Mallorca.",
+      "historia": "The church is from the 13th century, one of the first built after the conquest, and Diego Español may have directed the work. The oldest documents call it Santa Maria de la Torre. The 2014 dig found three periods, one above another: the Roman fields, an Islamic layer and the first church.",
+      "donde": "Opposite the cemetery, halfway between Alcúdia and the port. The trenches are not on view.",
+      "antes": "If you want to see inside, ask the parish when it opens."
+    },
+    "la-iglesia-que-era-muralla": {
+      "titulo": "The church that was a wall",
+      "dato": "The first church of Sant Jaume was part of the town wall, and a lookout was kept from its roof.",
+      "historia": "In 1870 part of the roof fell in, and it had to be rebuilt in neo-Gothic style. The work ended in 1893. Inside there is an earlier baroque chapel, made for the Sant Crist, a carving from the 15th century. Tradition says that in 1507, in the middle of a drought, the figure sweated water and blood.",
+      "donde": "Beside the wall, in the old town.",
+      "antes": "If you want to see inside, ask the parish when it opens."
+    },
+    "dos-mercados-junto-a-la-muralla": {
+      "titulo": "Two markets beside the wall",
+      "dato": "Alcúdia has a market twice a week, on Tuesday and Sunday, at the foot of the medieval wall.",
+      "historia": "The wall that is now a backdrop to the stalls was built to defend the town. If you have time, go in through the Porta del Moll, which was the way out to the port.",
+      "donde": "Beside the medieval wall. The point on the map is the Porta del Moll.",
+      "antes": "The market is in the morning. If it falls on a public holiday, check with the town hall."
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "huella": "ef0edbade141",
+  "lema": "La primera vila",
+  "parrafos": [
+    "Una dita antiga juga amb l’escut: «Sineu, vila la primera, té la prima per bandera». Diuen que la «prima» és un pa pla, la peça negra i rodona que ocupa mig escut sobre or. L’altra meitat són les quatre barres.",
+    "El 1789 Berard no s’ho cregué i qualificà la dita de vulgaritat. Per a ell era només un disc negre.",
+    "Tampoc no se sosté que el nom vengui d’una Sinium romana. El cert és que a Sineu es mesurava el gra amb una mesura pròpia, la barcella, que ja duia aquest escut."
+  ],
+  "figuras": "Un pa negre sobre or, i les quatre barres",
+  "visitas": {
+    "un-palacio-para-monjas": {
+      "titulo": "Un palau per a monges",
+      "dato": "El rei Jaume II va fer fer un palau a Sineu el 1309. Al segle XVI estava gairebé en ruïnes, i el 1583 el donaren a unes monges.",
+      "historia": "Les concepcionistes l’arreglaren i l’ampliaren, i encara està dret. Sineu ja era important abans: en època islàmica fou capital d’un dels dotze districtes de l’illa.",
+      "donde": "Convent de les Concepcionistes, al centre de Sineu.",
+      "antes": "És un convent: es mira des de fora."
+    },
+    "el-mercado-con-animales": {
+      "titulo": "El mercat amb animals",
+      "dato": "Els dimecres, a Sineu encara es venen animals. És un dels mercats amb més història de l’illa.",
+      "historia": "Es conserva una mesura per al gra, una barcella, de 1334. Durant segles només el guanyaven els de Palma i Inca. Avui hi ve moltíssima gent.",
+      "donde": "Places i carrers del centre de Sineu.",
+      "antes": "Arriba-hi prest. El mercat és de matí. Si cau en festiu, confirma-ho amb l’ajuntament."
+    },
+    "una-feria-con-mas-de-siete-siglos": {
+      "titulo": "Una fira amb més de set segles",
+      "dato": "La fira del primer diumenge de maig la concedí el rei Sanç el 1318. Diuen que és la més antiga de Mallorca.",
+      "historia": "El mercat creix, i hi ha balls, jocs, esport i exposicions del camp.",
+      "donde": "Centre de Sineu.",
+      "antes": "Confirma el programa amb l’ajuntament."
+    },
+    "el-leon-de-la-plaza": {
+      "titulo": "El lleó de la plaça",
+      "dato": "Davant l’església de Sineu hi ha el monument a Sant Marc, el patró. En aquesta plaça, els pagesos demanaven pluja i bones collites.",
+      "historia": "L’església es començà el 1505, perquè l’anterior s’havia cremat. La torre és de 1565.",
+      "donde": "Plaça de l’església de Santa Maria de Sineu."
+    }
+  }
+}

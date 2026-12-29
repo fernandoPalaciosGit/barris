@@ -1,0 +1,39 @@
+{
+  "huella": "5454f5bc9c79",
+  "lema": "Mežs, kas agrāk bija Xílvar",
+  "parrafos": [
+    "Katalāņu valodā selva ir mežs. Vietas senais vārds bija Xílvar.",
+    "Sant Llorenç draudze ir no 1248. gada, un Jaume II ciemu par pilsētiņu padarīja 1300. gadā. Baznīca 1855. gadā nodega, un to uzcēla lielāku.",
+    "Mancor tai piederēja līdz 1925. gadam."
+  ],
+  "figuras": "Zila pasaules lode ar sarkanu krustu starp lauru zariem",
+  "visitas": {
+    "cuarenta-y-dos-escalones": {
+      "titulo": "Četrdesmit divi pakāpieni",
+      "dato": "Līdz Selva baznīcai jākāpj pa 42 pakāpieniem. Augšā ir terase ar skatu uz jumtiem, laukiem un kalniem.",
+      "historia": "Tā ir Sant Llorenç baznīca, ar gotisku fasādi. Iekšā ir 15. gadsimta altārglezna ar Golgātu, ko veidoja Gabriel Mòger.",
+      "donde": "Sant Llorenç baznīca, Selva augšā.",
+      "antes": "Ārpus mises laika baznīca var būt slēgta."
+    },
+    "oficios-que-ya-no-estan": {
+      "titulo": "Amati, kuru vairs nav",
+      "dato": "Caimari ciemā zem klajas debess atjaunots tas, kas bija mežā: ogļdeģa būda, kaļķu ceplis, sniega krātuve un medību slazdi.",
+      "historia": "Sitja ir akmeņu aplis, kur gatavoja ogles. Parku atvēra 2002. gadā, olīvu gadatirgus laikā.",
+      "donde": "Parc Etnològic de Caimari, iebraucot ciemā, pie baseina."
+    },
+    "la-feria-de-las-hierbas": {
+      "titulo": "Ārstniecības augu gadatirgus",
+      "dato": "Jūnijā Selva rīko gadatirgu augiem, kas dziedina, smaržo un dod garšu. Vara destilatorā destilē miršu ūdeni.",
+      "historia": "Parasti tas ir mēneša otrajā svētdienā. Ir darbnīcas, mūzika un dejas un tapas vakars.",
+      "donde": "Selva centrs.",
+      "antes": "Datumu noskaidro pašvaldībā."
+    },
+    "miercoles-en-selva": {
+      "titulo": "Trešdiena ciemā Selva",
+      "dato": "Trešdien laukumā ir tirgus: augļi, maize, eļļa, siers un desas.",
+      "historia": "Viens ceļvedis min sestdienu, bet reģiona valdības sarakstā un vēl divos ir trešdiena. Pašvaldībā ir vēl trīs ciemi, Caimari, Moscari un Biniamar.",
+      "donde": "Plaça Major, Selva.",
+      "antes": "Tirgus ir no rīta. Ja diena iekrīt svētkos, noskaidro pašvaldībā."
+    }
+  }
+}

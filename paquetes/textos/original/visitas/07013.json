@@ -1,0 +1,187 @@
+[
+  {
+    "id": "el-jardin-que-fue-cementerio",
+    "titulo": "El jardín que fue cementerio",
+    "dato": "Junto al oratorio de Sant Blai hay un jardín botánico con plantas de la isla. Hasta 1845 fue el cementerio principal de Campos.",
+    "historia": "El oratorio es el primer templo que tuvo Campos y ya consta en 1248, recién hecha la conquista. Fue parroquia hasta que esta se trasladó al pueblo. Sobre la fecha del traslado no hay acuerdo: una fuente dice 1405 y otra, el siglo XIV.",
+    "temas": [
+      "Raíces y linajes",
+      "Naturaleza escondida"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Oratori de Sant Blai, en el campo, a unos tres kilómetros del centro.",
+    "lugar": [
+      39.4042,
+      3.0343
+    ],
+    "antes": "Por dentro puede estar cerrado.",
+    "fuentes": [
+      [
+        "Oratori de Sant Blai, Accés Mallorca",
+        "https://accesmallorca.com/attractions/sant-blai/"
+      ],
+      [
+        "Campos muestra su devoción por Sant Blai, Última Hora",
+        "https://www.ultimahora.es/noticias/part-forana/2024/02/04/2099461/tradicion-mallorca-campos-celebra-tradicional-sant-blai-sense-fum.html"
+      ],
+      [
+        "Campos, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/campos"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "el-aceite-para-la-garganta",
+    "titulo": "El aceite para la garganta",
+    "dato": "El 3 de febrero, en Sant Blai se bendice aceite. La gente se lo frota en el cuello para no tener dolor de garganta.",
+    "historia": "Se llega en romería desde la Plaça Major, a pie o en bicicleta, unos tres kilómetros con xeremiers. La llaman «Sant Blai sense fum», sin humo. Hay misa en el oratorio y también se bendice comida.",
+    "temas": [
+      "Fiesta y tradición",
+      "Raíces y linajes"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "meses": [
+      2
+    ],
+    "donde": "De la Plaça Major de Campos al oratorio de Sant Blai.",
+    "lugar": [
+      39.4042,
+      3.0343
+    ],
+    "antes": "Es el día 3, aunque los actos pueden moverse. Confirma el programa con el ayuntamiento.",
+    "fuentes": [
+      [
+        "Campos muestra su devoción por Sant Blai, Última Hora",
+        "https://www.ultimahora.es/noticias/part-forana/2024/02/04/2099461/tradicion-mallorca-campos-celebra-tradicional-sant-blai-sense-fum.html"
+      ],
+      [
+        "Oratori de Sant Blai, Accés Mallorca",
+        "https://accesmallorca.com/attractions/sant-blai/"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "versos-en-los-bunkeres",
+    "titulo": "Versos en los búnkeres",
+    "dato": "En la arena de es Trenc quedan nidos de ametralladora construidos a partir de 1939. En 2014 los pintaron de blanco y les escribieron versos de Miquel Costa i Llobera.",
+    "historia": "Fue el colectivo Boa Mistura, durante la ArtNit de Campos, y el poema es «Cala Gentil». Los nidos también sirven de regla: la erosión lleva más de cuarenta años haciendo retroceder la playa.",
+    "temas": [
+      "Naturaleza escondida",
+      "Raíces y linajes"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Playa de es Trenc. Se entra por ses Covetes y se camina junto al mar.",
+    "lugar": [
+      39.3409,
+      2.9878
+    ],
+    "antes": "No subas a los nidos ni pises las dunas. Los perros no pueden entrar de marzo a octubre.",
+    "fuentes": [
+      [
+        "Es Trenc-Salobrar de Campos, Govern de les Illes Balears",
+        "https://caib.es/sites/espaisnaturalsprotegits/es/parque_natural_maritimoterrestre_es_trenc-salobrar_de_campos/"
+      ],
+      [
+        "Es Trenc, Illes Balears",
+        "https://illesbalears.travel/en/ibiza/nature-park-es-trenc-salobrar-de-campos"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "sal-desde-los-fenicios",
+    "titulo": "Sal desde los fenicios",
+    "dato": "Detrás de las dunas hay lagunas donde el agua del mar se evapora sola y deja la sal. Se aprovecha desde el siglo IV antes de Cristo.",
+    "historia": "Al Salobrar vienen flamencos, avocetas y chorlitejos, sobre todo cuando hay paso de aves, en primavera y otoño. Es la segunda zona húmeda de la isla. La sal se sigue sacando, y ese trabajo ayuda a conservar el lugar.",
+    "temas": [
+      "Naturaleza escondida",
+      "Oficios y piedra"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Salobrar de Campos, junto a la carretera de la Colònia de Sant Jordi.",
+    "lugar": [
+      39.3572,
+      3.005
+    ],
+    "antes": "Las salinas son una propiedad en activo: se entra con visita guiada. Lleva prismáticos.",
+    "fuentes": [
+      [
+        "Es Trenc-Salobrar de Campos, Govern de les Illes Balears",
+        "https://caib.es/sites/espaisnaturalsprotegits/es/parque_natural_maritimoterrestre_es_trenc-salobrar_de_campos/"
+      ],
+      [
+        "Es Trenc, Illes Balears",
+        "https://illesbalears.travel/en/ibiza/nature-park-es-trenc-salobrar-de-campos"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "un-ayuntamiento-que-fue-escribania",
+    "titulo": "Un ayuntamiento que fue escribanía",
+    "dato": "La casa de la vila de Campos se construyó en 1549 como escribanía, el despacho del notario.",
+    "historia": "Campos lo fundó Jaume II en 1300, en un cruce de caminos. Del siglo XVI conserva cinco torres de defensa. La iglesia de Sant Julià también viene de entonces, pero la que ves se reformó entre 1858 y 1873. Los jueves y los sábados hay mercado por estas calles.",
+    "temas": [
+      "Raíces y linajes",
+      "Mercado y mesa"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "dias": [
+      4,
+      6
+    ],
+    "donde": "Plaça Major y calles del centro de Campos.",
+    "lugar": [
+      39.4305,
+      3.0181
+    ],
+    "antes": "El mercado es de mañana. Si cae en festivo, confírmalo con el ayuntamiento.",
+    "fuentes": [
+      [
+        "Campos, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/campos"
+      ],
+      [
+        "Campos, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/campos"
+      ],
+      [
+        "Mercados de Mallorca 2027, Govern de les Illes Balears",
+        "https://www.caib.es/webgoib/documents/81190/4488494/1.+Mercats+Mallorca+2027_v1.pdf/b44812b3-b98d-6455-bf1c-6b7c066bd991?t=1797497143343"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  }
+]

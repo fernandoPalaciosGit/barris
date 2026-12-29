@@ -1,0 +1,38 @@
+{
+  "huella": "4382f2a9167b",
+  "lema": "El nom de Guillem de Porreres",
+  "parrafos": [
+    "Després de la conquesta, Nunó Sanç cedí aquestes terres a Guillem de Porreres, i la vila en prengué el nom. Galmés de Fuentes prefereix una arrel anterior a Roma, la mateixa que veu en Esporles: terra de pastures.",
+    "L’escut és un arbre verd amb dos ocells negres sobre plata. La gent els anomena el «fasser» i els «passers», la palmera i els gorrions, que sonen gairebé igual.",
+    "El relleu més antic que es conserva és a la Casa de la Vila i és de 1672."
+  ],
+  "figuras": "Una palmera i dos ocells negres sobre plata",
+  "visitas": {
+    "una-escuela-en-la-cima": {
+      "titulo": "Una escola al cim",
+      "dato": "A Monti-sion s’ensenyava llatí. S’hi aprenia gramàtica per poder entrar després a la universitat.",
+      "historia": "L’escola funcionà des de principis del segle XVI fins al XIX. Pel camí hi ha creus antigues: marquen els set goigs i els set dolors de la Mare de Déu. El primer diumenge després de Pasqua, el poble hi puja a dinar.",
+      "donde": "Santuari de Monti-sion, a 245 metres, prop de Porreres."
+    },
+    "una-catedral-para-un-pueblo": {
+      "titulo": "Una catedral per a un poble",
+      "dato": "L’església de Porreres l’anomenen la catedral de la pagesia mallorquina, de grossa que és.",
+      "historia": "Es reformà al segle XVIII. Al davant hi ha la rectoria, amb una façana d’arcs rodons.",
+      "donde": "Església de la Mare de Déu de Consolació, a Porreres.",
+      "antes": "Fora de missa pot estar tancada."
+    },
+    "el-oratorio-de-la-memoria": {
+      "titulo": "L’oratori de la memòria",
+      "dato": "L’oratori de la Santa Creu guarda dos records. A l’edat mitjana se li atribuïen miracles. A la Guerra Civil hi afusellaren gent, i avui hi ha un memorial.",
+      "historia": "És una visita breu i seriosa, als afores del poble.",
+      "donde": "Oratori de la Santa Creu, als afores de Porreres."
+    },
+    "albaricoques-al-sol": {
+      "titulo": "Albercocs al sol",
+      "dato": "Porreres fou terra d’albercocs. S’obrien pel mig i s’assecaven al sol.",
+      "historia": "Al juny hi ha una fira que els està dedicada. El mercat és el dimarts: vi, fruita i formatge del poble.",
+      "donde": "Centre de Porreres.",
+      "antes": "El mercat és de matí. Si cau en festiu, confirma-ho amb l’ajuntament."
+    }
+  }
+}

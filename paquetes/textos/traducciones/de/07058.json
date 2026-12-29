@@ -1,0 +1,39 @@
+{
+  "huella": "5454f5bc9c79",
+  "lema": "Der Wald, der früher Xílvar hieß",
+  "parrafos": [
+    "Auf Katalanisch heißt „selva“ Wald. Der alte Name des Ortes war Xílvar.",
+    "Die Pfarrei Sant Llorenç ist von 1248, und Jaume II. machte das Dorf 1300 zur Stadt. Die Kirche brannte 1855 ab und wurde größer wieder aufgebaut.",
+    "Mancor gehörte bis 1925 dazu."
+  ],
+  "figuras": "Eine blaue Weltkugel mit rotem Kreuz, zwischen Lorbeerzweigen",
+  "visitas": {
+    "cuarenta-y-dos-escalones": {
+      "titulo": "Zweiundvierzig Stufen",
+      "dato": "Zur Kirche von Selva steigt man 42 Stufen hinauf. Oben ist eine Terrasse mit Blick auf die Dächer, das Land und das Gebirge.",
+      "historia": "Sie ist Sant Llorenç geweiht und hat eine gotische Fassade. Innen steht ein Altarbild der Kreuzigung aus dem 15. Jahrhundert, von Gabriel Mòger.",
+      "donde": "Kirche Sant Llorenç, oben in Selva.",
+      "antes": "Außerhalb der Messe kann sie geschlossen sein."
+    },
+    "oficios-que-ya-no-estan": {
+      "titulo": "Handwerke, die es nicht mehr gibt",
+      "dato": "In Caimari hat man im Freien nachgebaut, was es im Wald gab: eine Köhlerhütte, einen Kalkofen, ein Schneehaus und Fallen für die Jagd.",
+      "historia": "Eine Sitja ist der Steinkreis, in dem man Holzkohle machte. Der Park öffnete 2002 während des Olivenmarkts.",
+      "donde": "Parc Etnològic de Caimari, am Ortseingang, neben dem Schwimmbad."
+    },
+    "la-feria-de-las-hierbas": {
+      "titulo": "Der Kräutermarkt",
+      "dato": "Im Juni widmet Selva den Kräutern, die heilen, duften und würzen, einen Markt. Dort destilliert man Myrtenwasser in einem kupfernen Kessel.",
+      "historia": "Meist ist er am zweiten Sonntag des Monats. Es gibt Kurse, Musik und Tanz und einen Tapas-Abend.",
+      "donde": "Zentrum von Selva.",
+      "antes": "Erfrage das Datum im Rathaus."
+    },
+    "miercoles-en-selva": {
+      "titulo": "Mittwoch in Selva",
+      "dato": "Mittwochs ist Markt auf dem Platz: Obst, Brot, Öl, Käse und Wurst.",
+      "historia": "Ein Führer sagt Samstag, aber die Liste der Balearenregierung und zwei andere sagen Mittwoch. Zur Gemeinde gehören drei weitere Dörfer, Caimari, Moscari und Biniamar.",
+      "donde": "Plaça Major in Selva.",
+      "antes": "Der Markt ist vormittags. Fällt er auf einen Feiertag, frag im Rathaus nach."
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "huella": "83fc275c6501",
+  "lema": "Saltdammarna i söder",
+  "parrafos": [
+    "Namnet döljer ingenting: här utvinner man salt.",
+    "Byn är ung. År 1840 bodde här ungefär 290 personer, nästan alla ”roters”, bönder som röjde andras mark mot en del av skörden. Omkring 1900 styckades ett stort gods, och det kom fler.",
+    "Den skildes från Santanyí 1925."
+  ],
+  "figuras": "En salthög mitt bland saltdammarna, under en blå himmel",
+  "visitas": {
+    "sal-desde-los-punicos": {
+      "titulo": "Salt sedan punernas tid",
+      "dato": "Man tror att det utvanns salt i dammarna vid Colònia de Sant Jordi redan på 300-talet före Kristus. De är fortfarande i drift.",
+      "historia": "Det är grunda dammar, skilda åt av vallar. Byns namn kommer härifrån. I slutet av april är det en saltmässa.",
+      "donde": "Salines de sa Vall, nära Colònia de Sant Jordi.",
+      "antes": "Saltdammarna är en egendom i drift: titta från vägen."
+    },
+    "la-torre-joana": {
+      "titulo": "Tornet Joana",
+      "dato": "Den största talaioten i es Antigors har ett personnamn: sa Talaia Joana. Man ser fortfarande ingången, gången och en del av pelaren där inne.",
+      "historia": "Boplatsen har en mur, tre torn och en helgedom. Colominas grävde ut den på 1920-talet.",
+      "donde": "Els Antigors, en kilometer från ses Salines.",
+      "antes": "Det är öppna fält, utan skugga."
+    },
+    "jueves-en-ses-salines": {
+      "titulo": "Torsdag i ses Salines",
+      "dato": "På torsdagen är det en liten marknad framför rådhuset, med grönsaker, konserver, blommor och kläder.",
+      "historia": "Kyrkan, helgad åt Sant Bartomeu, har en fasad av ljus sten från Santanyí.",
+      "donde": "Plaça Major i ses Salines.",
+      "antes": "Marknaden hålls på förmiddagen. Infaller den på en helgdag, kolla med kommunen."
+    }
+  }
+}

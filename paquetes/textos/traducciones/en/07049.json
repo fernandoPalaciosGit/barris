@@ -1,0 +1,39 @@
+{
+  "huella": "268ecedca7c9",
+  "lema": "Sant Joan, the one from Sineu",
+  "parrafos": [
+    "It was called Sant Joan de Sineu. In 1298 the hermitage of Consolació became a parish, and two years later Jaume II created the town.",
+    "The lamb on the coat of arms is that of Saint John the Baptist. It stands on a book, with a crown and a banner, on a blue field."
+  ],
+  "figuras": "The lamb of Saint John on the book, with a crown and a banner",
+  "visitas": {
+    "el-sol-que-baila": {
+      "titulo": "The dancing sun",
+      "dato": "On 24 June, the people of Sant Joan go up to Consolació before dawn. They say that on that day the sun comes up dancing.",
+      "historia": "As it rises, the bells ring. In the afternoon Sant Joan Pelós comes out, a hairy figure who dances accompanied by a raven.",
+      "donde": "Santuari de Consolació, on a hill beside the village.",
+      "antes": "You have to get up early. Check the programme with the town hall."
+    },
+    "pan-y-pescado": {
+      "titulo": "Bread and fish",
+      "dato": "On the fourth Sunday of Lent, Sant Joan goes up to Consolació to eat bread and fish, in memory of the miracle of the loaves and fishes.",
+      "historia": "Even the biscuits have five loaves and two fish drawn on them. One newspaper dates the festival to 1662, and a guide takes it back to the 16th century. The sanctuary had its first chapel in the 13th century. When the new parish church was built, in 1541, it was almost abandoned, and it was not fully restored until the nineteen-sixties. Look for the two sundials, from 1986.",
+      "donde": "Santuari de Consolació, on a hill beside the village.",
+      "antes": "The date depends on Easter. Check it with the town hall."
+    },
+    "la-casa-del-trigo": {
+      "titulo": "The house of wheat",
+      "dato": "Els Calderers is a country manor house that shows how the land was worked there: tools, machines and animals.",
+      "historia": "There are donkeys and black pigs. Wheat and garlic are what the area is best known for.",
+      "donde": "Els Calderers, between Sant Joan and Vilafranca.",
+      "antes": "There is an entrance fee. Check the opening hours."
+    },
+    "jueves-junto-a-la-iglesia": {
+      "titulo": "Thursday beside the church",
+      "dato": "On Thursday the stalls are set up beside the church: fruit, vegetables and not much else. It is a market for the people of the village.",
+      "historia": "Before Sant Joan, this place was called Alahamar. It has been a town since 1300.",
+      "donde": "Plaça de la Constitució in Sant Joan.",
+      "antes": "The market is in the morning. If it falls on a public holiday, check with the town hall."
+    }
+  }
+}

@@ -1,0 +1,5 @@
+# Copia este archivo como .dev.vars. No lo subas nunca al repositorio.
+# Respuestas de muestra, sin gastar. Quita esta línea para preguntar a Claude con tu clave.
+CLAUDE=grabado
+ANTHROPIC_API_KEY=
+CODIGO_FAMILIAR=

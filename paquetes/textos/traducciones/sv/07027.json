@@ -1,0 +1,46 @@
+{
+  "huella": "5deabbdebb28",
+  "lema": "Hunden och de fyra ränderna",
+  "parrafos": [
+    "En silverhund springer över Incas vapen på ett mörkt band. Det är ännu en bild att läsa: hund heter ”ca”, och på den stavelsen slutar namnet.",
+    "Legenden säger att Benahabet, den muslimske herren som slöt förbund med Jaume I, fick ett standar av kungen och lade till hunden. Historikerna Llabrés och Rosselló Vaquer ser det som en saga.",
+    "Det som verkligen är gammalt är bilden. Den finns redan på en tavla som Joan Daurer målade 1373 för Santa Maria."
+  ],
+  "figuras": "En silverhund på ett mörkt band, med de fyra ränderna",
+  "visitas": {
+    "una-ermita-con-muchos-inquilinos": {
+      "titulo": "Ett kapell med många hyresgäster",
+      "dato": "På Puig de Santa Magdalena har det bott eremiter, klarissor, hieronymitnunnor och franciskaner. Här fanns också en latinskola.",
+      "historia": "Kapellet nämns redan 1240, strax efter erövringen. De sista eremiterna stannade till 1985. Det är gotiskt och enkelt, med tre bågar och trätak. Uppifrån ser man bukterna Alcúdia och Pollença, och en stenlagd väg går till korset på Puig de la Minyó. Söndagen efter påsk är det fullt av folk.",
+      "donde": "Puig de Santa Magdalena, ungefär 6 km från Inca. Där uppe finns källor och rastplats."
+    },
+    "de-bodegas-a-comedores": {
+      "titulo": "Från vinkällare till matsalar",
+      "dato": "Inca levde på vin tills vinlusen tog vingårdarna. Kvar blev cellers, stora vinkällare som i dag är matställen.",
+      "historia": "Efter vinet kom lädret och skorna. I cellers äter man klassisk mallorkinsk mat, under valven där man förr förvarade skörden.",
+      "donde": "Cellers i Incas gamla stadskärna.",
+      "antes": "Kolla öppettiderna innan du går dit."
+    },
+    "zapatos-en-un-cuartel": {
+      "titulo": "Skor i en kasern",
+      "dato": "Skomuseet i Inca ligger i en byggnad på den gamla kasernen General Luque, från början av 1900-talet.",
+      "historia": "Maskinerna, skorna och fotona har företag och bybor skänkt: det är minnet av folket som arbetade i fabrikerna. Det öppnade 2010 och gjordes om 2018, sedan man hade frågat allmänheten vilket museum den ville ha.",
+      "donde": "Avinguda General Luque, 223, i Inca.",
+      "antes": "Kolla öppettiderna med museet."
+    },
+    "los-oficios-sobre-el-altar": {
+      "titulo": "Yrkena ovanför altaret",
+      "dato": "I Santa Maria la Major, ovanför Sant Pere-altaret, sitter Incas skråmärken: smeder, skomakare, vävare, snickare och krukmakare.",
+      "historia": "Kyrkan är mest barock, från 1700-talet, men har en gotisk Mariabild målad av Joan Daurer 1373. På torsdagar fyller marknaden gatorna runt om.",
+      "donde": "Plaça de Santa Maria la Major, i centrum.",
+      "antes": "Kan vara stängd när det inte är mässa."
+    },
+    "el-jueves-bueno": {
+      "titulo": "Den goda torsdagen",
+      "dato": "Dijous Bo är Mallorcas stora höstmarknad. Den började som lantbruksmässa och har fortfarande kvar djurtävlingarna.",
+      "historia": "Den infaller i mitten av november: man räknar den fjärde torsdagen efter Sant Lluc. Före den är det flera helger med mindre marknader. Där finns utställningar, stånd, konserter och sport.",
+      "donde": "Hela centrala Inca.",
+      "antes": "Det kommer väldigt mycket folk. Kolla datumet med Ajuntament d’Inca."
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "huella": "9fec6d07739b",
+  "lema": "El cap de la pedra",
+  "parrafos": [
+    "Capdepera ve del llatí «caput petrae». En català antic de la pedra se’n deia «pera», així que el nom és exacte: el cap de la pedra. Aquí s’acaba l’illa, i s’acaba en roca.",
+    "La gent del poble s’anomena gabellina, i ningú no sap ben bé per què. Una explicació local mira cap als «garballons», les palmeres nanes amb què es fa la llata."
+  ],
+  "figuras": "Un castell d’or dalt d’un penyal, devora la mar",
+  "visitas": {
+    "la-niebla-que-salvo-el-pueblo": {
+      "titulo": "La boira que salvà el poble",
+      "dato": "Diuen que els pirates ja eren aquí quan els veïns resaren a la Mare de Déu de l’Esperança. Baixà una boira tan espessa que els atacants giraren cua.",
+      "historia": "La llegenda se sol situar cap al 1562, però la data no és segura. El castell és del segle XIV i servia per protegir la gent i vigilar la mar entre Mallorca i Menorca. La capella de la Mare de Déu és dins les murades.",
+      "donde": "Castell de Capdepera, dalt del poble. Els carrers fan molta costa.",
+      "antes": "Es paga entrada i l’horari canvia amb l’estació."
+    },
+    "la-noche-en-que-los-ninos-juegan-con-fuego": {
+      "titulo": "La nit en què els infants juguen amb foc",
+      "dato": "El 18 de desembre, quan es pon el sol, el poble encén torxes de flor de càrritx i canta l’Alei-alei pels carrers.",
+      "historia": "Abans era l’únic dia en què es deixava els infants jugar amb foc. Ningú no sap d’on ve. Es feia la nit de Nadal i s’havia perdut: només quedava en la memòria dels més vells. Tres associacions el recuperaren el 2018.",
+      "donde": "Del castell a la Plaça de l’Orient.",
+      "antes": "Qualque any hi ha hagut actes la vigília. Confirma dia i hora amb l’Ajuntament de Capdepera."
+    },
+    "las-mujeres-de-la-llata": {
+      "titulo": "Les dones de la llata",
+      "dato": "Fins que arribà el turisme, als anys seixanta, trenar palma era una de les feines principals de Capdepera. Encara es reuneixen dones de setanta i vuitanta anys per no perdre-ho.",
+      "historia": "La matèria primera és el garballó, la palmera nana de l’illa. Es cull, s’asseca, s’emblanqueix i es trena fins a fer senalles, cordes i graneres. Tot el procés s’explica a la casa del governador, dins el castell.",
+      "donde": "Museu de la Llata, dins el castell de Capdepera.",
+      "antes": "Es visita amb l’entrada del castell. Confirma l’horari."
+    },
+    "donde-se-acaba-mallorca": {
+      "titulo": "On s’acaba Mallorca",
+      "dato": "La Punta de Capdepera és el punt més oriental de l’illa. Els dies clars es veu Menorca a l’altra banda del canal.",
+      "historia": "El far és de 1861 i és un dels cinc de Mallorca que continuen en actiu. Es conta que el 1231 Jaume I esperà aquí els missatgers que havia enviat a Menorca. Millor a trenc d’alba: el sol surt de la mar.",
+      "donde": "Far de Capdepera. A peu, uns 40 minuts de pujada des del port de Cala Rajada.",
+      "antes": "La torre no es visita. La carretera és estreta i a dalt hi ha poc lloc per aparcar."
+    },
+    "dunas-con-pinos-detras": {
+      "titulo": "Dunes amb pins al darrere",
+      "dato": "Cala Agulla conserva el que moltes platges de l’illa han perdut: arena, dunes i pinar, un darrere l’altre.",
+      "historia": "Està protegida des del 1991, juntament amb Cala Moltó i Cala Mesquida. A l’arena hi creixen el borró i el lliri de mar; al darrere, savines, mata, bruc, arbocera i garballó. Un camí pel pinar du fins a Cala Mesquida.",
+      "donde": "Cala Agulla, al nord de Cala Rajada.",
+      "antes": "No trepitgis les dunes. A l’estiu s’omple; fora de temporada és un altre lloc."
+    }
+  }
+}

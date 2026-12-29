@@ -1,0 +1,138 @@
+[
+  {
+    "id": "el-dragon-era-un-cocodrilo",
+    "titulo": "El dragón era un cocodrilo",
+    "dato": "Dicen que en el siglo XVII un dragón salía de noche de las alcantarillas de Palma y se llevaba a los niños. Lo mató el capitán Bartomeu Coch.",
+    "historia": "El bicho existe: es un cocodrilo disecado, y está en el museo de la diócesis, junto a la catedral. Pudo llegar en un barco desde África. La historia cuenta que Coch lo encontró cuando iba a ver a su amada, y le llevó el cuerpo como regalo.",
+    "temas": [
+      "Leyendas y lugares con nombre",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Museu Diocesà, detrás de la catedral.",
+    "lugar": [
+      39.5676,
+      2.6479
+    ],
+    "antes": "Confirma el horario del museo y pregunta si el Drac de na Coca está expuesto.",
+    "fuentes": [
+      [
+        "El cocodrilo de Palma, Diari Ara Balears",
+        "https://en.arabalears.cat/society/crocodile-in-palma-surprises-tourists_1_5453712.html"
+      ],
+      [
+        "Cinco secretos de Palma, Forbes",
+        "https://forbes.es/en/balearic/909205/discover-five-secrets-hidden-in-the-streets-of-palma-de-mallorca/"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "el-castillo-redondo",
+    "titulo": "El castillo redondo",
+    "dato": "La cárcel de Bellver se llamaba l’Olla, la olla. Estaba en el sótano de la torre grande, separada del castillo por un puente.",
+    "historia": "El castillo se empezó hacia 1300 como casa del rey Jaume II. Es redondo, y una guía dice que no hay otro así en España. Después fue prisión: Jovellanos pasó aquí seis años, hasta 1808. En la terraza de arriba quedan dibujos y letras de los presos. Todo alrededor es un bosque de pinos.",
+    "temas": [
+      "Raíces y linajes",
+      "Naturaleza escondida"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Castell de Bellver, en medio del Bosc de Bellver.",
+    "lugar": [
+      39.5638,
+      2.6193
+    ],
+    "antes": "El bosque es libre. Para entrar en el castillo hace falta entrada.",
+    "fuentes": [
+      [
+        "Castell de Bellver, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/castell-de-bellver"
+      ],
+      [
+        "Castell de Bellver, Illes Balears",
+        "https://www.illesbalears.travel/en/mallorca/castle-bellver"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "doce-columnas-de-segunda-mano",
+    "titulo": "Doce columnas de segunda mano",
+    "dato": "Los Banys Àrabs son unos baños de la Palma musulmana, de hace unos mil años. La cúpula se apoya en doce columnas, y no hay dos iguales.",
+    "historia": "Se cree que las sacaron de edificios más antiguos, quizá romanos. La luz entra por los agujeros redondos de la cúpula. Fuera hay un jardín, que era el huerto de la casa de Can Fontirroig.",
+    "temas": [
+      "Raíces y linajes",
+      "Oficios y piedra"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Banys Àrabs, en el barrio antiguo de Palma.",
+    "lugar": [
+      39.5666,
+      2.6509
+    ],
+    "antes": "Se paga entrada. Confirma el horario.",
+    "fuentes": [
+      [
+        "Banys Àrabs, Mallorca.com",
+        "https://www.mallorca.com/es/guia/lugares-de-interes/banys-arabs"
+      ],
+      [
+        "Banys Àrabs, See Mallorca",
+        "https://seemallorca.com/sights/religious/banys-arabs-arab-baths"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "el-faro-que-cambio-de-sitio",
+    "titulo": "El faro que cambió de sitio",
+    "dato": "El faro de Portopí ya aparece en un papel del año 1300, el testamento del rey Jaume II. Es uno de los más antiguos del mundo que siguen encendidos.",
+    "historia": "Antes estaba donde ahora está el castillo de Sant Carles. Los cañonazos del castillo le rompían los cristales, y lo pasaron a la torre de señales. Desde allí, unos vigías avisaban con bolas y banderas de los barcos que llegaban. Lo hicieron hasta 1971.",
+    "temas": [
+      "Oficios y piedra",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Faro de Portopí, en el puerto de Palma.",
+    "lugar": [
+      39.5486,
+      2.6235
+    ],
+    "antes": "Está en zona portuaria: confirma antes cómo se visita.",
+    "fuentes": [
+      [
+        "Faro de Portopí, Fars de Balears",
+        "https://farsdebalears.com/en/node/146"
+      ],
+      [
+        "Cinco secretos de Palma, Forbes",
+        "https://forbes.es/en/balearic/909205/discover-five-secrets-hidden-in-the-streets-of-palma-de-mallorca/"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  }
+]

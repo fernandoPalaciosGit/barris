@@ -1,0 +1,40 @@
+{
+  "huella": "28564bae9298",
+  "lema": "The estate of the Servera family",
+  "parrafos": [
+    "“Son” means “what belongs to”. Son Servera was the estate of the Servera family, and tradition traces them to a captain of Jaume I.",
+    "In 1988 there was an attempt to make the official name Son Cervera, with a C. The town opposed it, and the old papers proved it right.",
+    "The plague of 1820 left 768 people out of 1,808. The town took a generation to become a municipality again."
+  ],
+  "figuras": "A green tree on the earth, against the sky",
+  "visitas": {
+    "una-iglesia-sin-techo": {
+      "titulo": "A church with no roof",
+      "dato": "The Església Nova, the New Church, was begun in 1905 and never finished. The money ran out, and it has been open to the sky since the thirties.",
+      "historia": "Joan Rubió, who worked with Gaudí, designed it. Today it is used for concerts and weddings.",
+      "donde": "Església Nova de Son Servera.",
+      "antes": "Check whether it is open."
+    },
+    "por-donde-pasaba-el-tren": {
+      "titulo": "Where the train used to run",
+      "dato": "The railway line between Manacor and Artà is now a path for walking or cycling. It passes the old station of Son Servera.",
+      "historia": "It is 29 kilometres in all, fairly easy, and you can do just a stretch.",
+      "donde": "Via Verda, from the old station of Son Servera.",
+      "antes": "Carry water."
+    },
+    "una-semana-de-sant-joan": {
+      "titulo": "A week of Sant Joan",
+      "dato": "In June, Son Servera celebrates its patron, Sant Joan, for a week.",
+      "historia": "The square in the centre is called Sant Joan too.",
+      "donde": "Plaça de Sant Joan, in Son Servera.",
+      "antes": "Check the programme with the town hall."
+    },
+    "viernes-en-la-plaza": {
+      "titulo": "Friday in the square",
+      "dato": "On Friday, the market starts in the Plaça de Sant Joan and spreads through the streets. Look for the figs, the almonds and the cured meats.",
+      "historia": "Almond and olive trees fed this town long before the beaches did.",
+      "donde": "Plaça de Sant Joan, in Son Servera.",
+      "antes": "The market is in the morning. If it falls on a public holiday, check with the town hall."
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "huella": "84e20ffa79a1",
+  "lema": "L’anyell de sant Joan",
+  "parrafos": [
+    "Un anyell de plata sosté un estendard amb una creu vermella, sobre fons blau. És el de sant Joan Baptista, a qui ja estava dedicada la parròquia el 1248, quan el lloc s’escrivia Caviano.",
+    "Jaume II la feu vila el 1285. De quan nasqué l’escut no en queda cap paper, i la relació amb el sant se suposa."
+  ],
+  "figuras": "L’anyell de sant Joan amb el seu estendard, sobre blau",
+  "visitas": {
+    "el-conde-que-no-descansa": {
+      "titulo": "El comte que no descansa",
+      "dato": "A Galatzó conten que el Comte Mal encara cavalca de nit. Ni tan sols hi ha acord sobre el cavall: uns diuen que és negre i d’altres que és verd i treu foc.",
+      "historia": "El comte existí: era Ramon Safortesa, senyor de la finca al segle XVIII. Avui Galatzó és pública. S’hi veuen la tafona, la capella, molins d’aigua, rentadors, forns de calç i restes de la feina dels carboners, amb el Puig de Galatzó al darrere.",
+      "donde": "Finca pública Galatzó, prop des Capdellà. Hi ha itineraris des de mitja hora fins a un dia sencer.",
+      "antes": "Consulta amb l’Ajuntament de Calvià quins itineraris i quines parts de les cases estan oberts."
+    },
+    "el-monte-desde-donde-se-hizo-la-senal": {
+      "titulo": "El puig des d’on es feu el senyal",
+      "dato": "Un soldat d’Argentona, Bernat de Riudemeia, fou el primer a saltar a terra el 1229. Pujà a aquest puig amb una bandera per avisar la flota.",
+      "historia": "Ho conta la crònica de Desclot. El Llibre dels Feits parla del desembarcament, però no en dona el nom. El puig ja tenia aleshores una història molt llarga: hi ha restes talaiòtiques i d’època islàmica. Avui és un parc de 45 hectàrees amb uns 8 km de senders i vistes damunt Santa Ponça.",
+      "donde": "Parc Arqueològic Puig de sa Morisca, a Santa Ponça.",
+      "antes": "Du calçat tancat i aigua."
+    },
+    "una-conquista-en-siete-relieves": {
+      "titulo": "Una conquesta en set relleus",
+      "dato": "La creu de Santa Ponça es llegeix com una historieta: set relleus de pedra que van de la tempesta en alta mar a la batalla de Portopí.",
+      "historia": "La feu l’escultor Tomàs Vila i s’inaugurà el 1929, als set-cents anys del desembarcament de Jaume I. Cerca l’home que puja un puig amb una bandera i la primera missa, que digué el bisbe de Barcelona.",
+      "donde": "Creu del Rei en Jaume, devora la mar, a Santa Ponça."
+    },
+    "el-desembarco-otra-vez": {
+      "titulo": "El desembarcament, una altra vegada",
+      "dato": "Cada setembre, Santa Ponça torna a representar l’arribada de Jaume I: desembarquen les tropes, negocien els dos reis i es lliura la batalla.",
+      "historia": "El desembarcament fou el 10 de setembre de 1229. Les Festes del Rei en Jaume el recorden amb una desfilada, un mercat medieval al passeig i les batalles representades. Solen començar a finals d’agost.",
+      "donde": "Platja i passeig de Santa Ponça.",
+      "antes": "El programa canvia cada any. Mira’l al web de l’Ajuntament de Calvià."
+    },
+    "lunes-en-calvia-vila": {
+      "titulo": "Dilluns a Calvià vila",
+      "dato": "El poble que dona nom al municipi de Magaluf i Santa Ponça és terra endins, és petit i els dilluns té mercat.",
+      "historia": "L’església de Sant Joan Baptista sembla medieval, però és de finals del segle XIX. S’aixecà on ja n’hi havia una altra al segle XIII. A prop, un mural de ceràmica devora una font conta la història del poble.",
+      "donde": "Centre de Calvià vila, al voltant de l’església.",
+      "antes": "El mercat és de matí. Si cau en festiu, confirma-ho amb l’ajuntament."
+    }
+  }
+}

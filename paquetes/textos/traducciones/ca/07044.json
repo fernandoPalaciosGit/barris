@@ -1,0 +1,33 @@
+{
+  "huella": "94fc305a6bbc",
+  "lema": "Abans es digué Huialfàs",
+  "parrafos": [
+    "Sa Pobla tingué un altre nom, Huialfàs. Què volia dir, ningú no ho ha resolt.",
+    "L’escut duu un griu d’or sobre fons vermell. Un estudi de 1953 el llegí així: vigilància, perquè els grius guarden mines d’or; riquesa i valor.",
+    "Un vicari escrigué el 1918 que tenia més de dos mil anys. El que es pot tocar és de 1596: és a la portalada del campanar."
+  ],
+  "figuras": "Un griu d’or sobre vermell",
+  "visitas": {
+    "de-la-rueda-al-viento": {
+      "titulo": "De la roda al vent",
+      "dato": "Els camps de la Marjal de sa Pobla es regaven amb unes dues mil sínies. El 1916 ja hi havia 340 molins de vent al seu lloc.",
+      "historia": "El 1722, part de la Marjal es repartí en 442 parcel·les. Des del 1927, les seves patates es varen vendre a Anglaterra. A principis de juny hi ha una fira de nit dedicada a la patata.",
+      "donde": "Camins de la Marjal, entre sa Pobla i s’Albufera.",
+      "antes": "Els camps són privats: no surtis dels camins."
+    },
+    "el-pueblo-de-antes-del-pueblo": {
+      "titulo": "El poble d’abans del poble",
+      "dato": "Sa Pobla començà a Crestatx. En queda un oratori que passa per ser un dels llocs cristians més antics de l’illa.",
+      "historia": "El primer era del segle XIII, i la sagristia en conserva alguna cosa. El d’ara es començà el 1820. El dimarts després de Pasqua, la gent hi ve a peu des del poble i dina al camp.",
+      "donde": "Oratori de Crestatx, a uns quatre quilòmetres de sa Pobla.",
+      "antes": "Per dins pot estar tancat."
+    },
+    "una-torre-mas-vieja-que-su-iglesia": {
+      "titulo": "Una torre més vella que la seva església",
+      "dato": "La torre de l’església de sa Pobla és de 1595. L’església que té al costat es començà un segle després, el 1697.",
+      "historia": "El diumenge hi ha mercat, segons la llista del Govern. Una altra guia diu dissabte.",
+      "donde": "Plaça Major de sa Pobla.",
+      "antes": "El mercat és de matí. Si cau en festiu, confirma-ho amb l’ajuntament."
+    }
+  }
+}

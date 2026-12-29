@@ -1,0 +1,39 @@
+{
+  "huella": "970204a6a135",
+  "lema": "El poble més jove de l’illa",
+  "parrafos": [
+    "Ariany se separà de Petra el 1982. És el municipi més jove de Mallorca, i l’escut conta aquesta separació.",
+    "Les claus són les de sant Pere, que ja eren a l’escut de Petra. Aquí n’hi ha una de més grossa que les altres: és la de la independència.",
+    "La planta de cotó és dels Cotoner, marquesos d’Ariany. La M és de Maria, per la Mare de Déu d’Atotxa que un d’ells dugué de Madrid el 1717."
+  ],
+  "figuras": "El cotó, les tres claus, la M de Maria i les quatre barres",
+  "visitas": {
+    "el-agua-buena-y-la-mala": {
+      "titulo": "L’aigua bona i la dolenta",
+      "dato": "Als afores d’Ariany hi ha dos pous vells molt a prop l’un de l’altre: el Pou Bo, d’aigua bona, i el Pou Jurà, d’aigua dolenta.",
+      "historia": "Són devora la carretera de Petra, a menys d’un quilòmetre del poble. Es diu que els dos noms venen d’aquí. El del primer s’entén tot sol; per a Jurà no hem trobat una explicació millor.",
+      "donde": "Des del poble cap a Petra. Primer hi ha el Pou Bo i, més al sud, el Pou Jurà.",
+      "antes": "Els pous queden devora la carretera: alerta amb els cotxes. No en beguis l’aigua."
+    },
+    "un-mirador-entre-rosales": {
+      "titulo": "Un mirador entre rosers",
+      "dato": "L’església d’Ariany és al punt més alt del poble. Al davant té un jardí de rosers i, al fons, la muntanya de Randa.",
+      "historia": "Està dedicada a la Mare de Déu d’Atotxa, una advocació molt lligada a Madrid. Sobre la seva edat no hi ha acord: unes fonts la daten el 1570 i d’altres a principis del segle XIX. Potser parlen de dos edificis diferents. El poble és més jove com a municipi, perquè no se separà de Petra fins al 1982.",
+      "donde": "Mirador de sa Creu, davant l’església."
+    },
+    "siete-molinos-parados": {
+      "titulo": "Set molins aturats",
+      "dato": "Al voltant d’Ariany queden set molins de vent. Fa més de cent anys que no molen.",
+      "historia": "El més proper, el d’en Marinero, és a la vora del poble. Al nord i a l’est n’hi ha d’altres.",
+      "donde": "Des de l’església cap al nord, pels carrers del poble. Els molins es miren des de fora.",
+      "antes": "Són propietats privades. No entris a les parcel·les."
+    },
+    "jueves-el-mercado": {
+      "titulo": "Dijous, el mercat",
+      "dato": "Els dijous hi ha fruita, verdura, plantes i roba al centre d’Ariany.",
+      "historia": "Es munta prest i a migdia ja es recull. Una dada curiosa: la plaça guarda un dipòsit d’aigua de 800.000 litres.",
+      "donde": "Plaça Major.",
+      "antes": "El mercat és de matí. Si cau en festiu, confirma-ho amb l’ajuntament."
+    }
+  }
+}

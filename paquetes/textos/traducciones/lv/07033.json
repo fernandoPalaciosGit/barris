@@ -1,0 +1,40 @@
+{
+  "huella": "59df629e42b8",
+  "lema": "Vārds ar trim izcelsmēm",
+  "parrafos": [
+    "Ģerbonis ir roka, kas tur sirdi: „mà” un „cor”. Alcover un Moll vārdnīca šo skaidrojumu sauc par „fantastisku un absurdu”.",
+    "Arī tie, kas meklējuši nopietni, nav vienisprātis. Coromines domā par mūku kopienu; Galmés de Fuentes – par celtni pakalnā, arābu valodā; Miquel Barceló – par berberu klanu Mankur.",
+    "Pilsētiņu 1300. gadā radīja Jaume II, un pilsēta tā ir kopš 1912. gada."
+  ],
+  "figuras": "Roka, kas tur sirdi",
+  "visitas": {
+    "la-torre-del-rey-y-las-perlas": {
+      "titulo": "Karaļa tornis un pērles",
+      "dato": "No pils, kas Maljorkas karaļiem bija Manacor, palicis tikai tornis. Beigās tas nonāca pērļu fabrikas iekšpusē.",
+      "historia": "Pils bija no 14. gadsimta sākuma, un tajā atpūtās ceļā. 1480. gadā tā nonāca privātās rokās. Mākslīgās pērles ieradās ap 1900. gadu, un 1931. gadā fabrika deva darbu ap tūkstoš cilvēkiem, gandrīz visas bija sievietes.",
+      "donde": "Torre del Palau, laukumā Plaça del Rector Rubí.",
+      "antes": "To aplūko no ārpuses."
+    },
+    "una-basilica-en-medio-del-campo": {
+      "titulo": "Bazilika lauku vidū",
+      "dato": "Son Peretó bija kristiešu bazilika, pirms ieradās musulmaņi. Tā ir no 5. līdz 7. gadsimta.",
+      "historia": "Uz grīdas tai bija mozaīkas. Tās ir Manacor vēstures muzejā, Torre dels Enagistes, 14. gadsimta nocietinātā mājā.",
+      "donde": "Basílica de Son Peretó, ceļa no Manacor uz Sant Llorenç 7,5 km.",
+      "antes": "Noskaidro muzejā, vai vieta ir atvērta."
+    },
+    "cuatro-mil-anos-en-la-misma-finca": {
+      "titulo": "Četri tūkstoši gadu vienā sētā",
+      "dato": "S’Hospitalet Vell ir laivas formas mājas, kantains tornis un milzīgu akmeņu mūris. Katrs ir no sava laikmeta.",
+      "historia": "Mājas, līdz 16 metriem garas, ir no bronzas laikmeta. Talajots tapa vēlāk, un tam vēl ir daļa griestu plākšņu. Vietai ir ap 22 metru garš mūris. To izmantoja līdz romiešu ienākšanai.",
+      "donde": "S’Hospitalet Vell, pie ceļa uz Cales de Mallorca.",
+      "antes": "Izejot aizver vārtus, jo te ir dzīvnieki. Pamats ir nelīdzens."
+    },
+    "los-demonios-salen-a-la-calle": {
+      "titulo": "Velni iziet ielās",
+      "dato": "16. janvārī, agrā pēcpusdienā, Sant Antoni dimonis iziet dejot pa Manacor, kamēr skan zvani.",
+      "historia": "Vakarā iededz ugunskurus un baznīcā dzied completes. 17. janvārī svētkos Beneïdes svētī dzīvniekus un nodejo pēdējo deju. Svētki ir arī Porto Cristo un Son Macià.",
+      "donde": "Manacor centrs, rātsnama un baznīcas priekšā.",
+      "antes": "Ir uguns un daudz ļaužu. Programmu noskaidro Ajuntament de Manacor."
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "huella": "80a083cd53d4",
+  "lema": "Die Gemeinde von Lluc",
+  "parrafos": [
+    "Jahrhundertelang hieß dieser Ort Lluc, wie das Kloster. So steht er auf der Karte des Kardinals Despuig von 1785.",
+    "Das Wappen legt ein silbernes Kreuz über die Balken des Königs. Es erinnert an die Ritterorden: Diese Berge gehörten den Templern, und als der Orden 1312 aufgelöst wurde, gingen sie an die Johanniter.",
+    "Zwischen zwei Wappen gab es eine stille Rivalität, dem der Pfarrei und dem des Klosters, das ein Zimmermannswinkel ziert."
+  ],
+  "figuras": "Ein silbernes Kreuz auf den vier Balken",
+  "visitas": {
+    "la-parroquia-mas-sola": {
+      "titulo": "Die einsamste Pfarrkirche",
+      "dato": "Sant Pere d’Escorca war eine der ersten Kirchen, die nach der Eroberung entstanden. Sie ist klein, aus unbehauenem Stein, und hat kein Dorf um sich.",
+      "historia": "Schon 1246 hatte sie einen Pfarrer, der auch Lluc und Almallutx betreute. Mitte des 15. Jahrhunderts zog die Pfarrei nach Lluc, und diese Kirche blieb, wie sie ist. Deshalb hat sie fast noch ihre ganze ursprüngliche Form: ein Bogen, zwei Joche und ein Satteldach.",
+      "donde": "Oratori de Sant Pere, in Escorca, an der Straße Ma-10.",
+      "antes": "Wenn du sie von innen sehen möchtest, frag vorher in Lluc."
+    },
+    "la-carretera-que-se-anuda": {
+      "titulo": "Die Straße, die sich verknotet",
+      "dato": "Um einen Höhenunterschied zu überwinden, ließ der Ingenieur Antoni Parietti die Straße unter sich selbst hindurchführen. Man nennt es Nus de sa Corbata, den Krawattenknoten.",
+      "historia": "Die Kurve dreht sich um 270 Grad. Die Mauern wurden von Hand gebaut, und rund 31.000 Kubikmeter Fels wurden bewegt. Der Bau begann 1928; manche Quellen lassen ihn 1933 enden, andere sprechen von sechs Jahren Arbeit. Merkwürdig ist der Grund: Man baute sie, damit die Leute den Ort sehen konnten.",
+      "donde": "Straße Ma-2141 nach sa Calobra, kurz nach dem Coll de Cal Reis.",
+      "antes": "Es gibt viele Kurven, Radfahrer und Reisebusse. Am besten früh am Tag."
+    },
+    "donde-el-canon-llega-al-mar": {
+      "titulo": "Wo die Schlucht das Meer erreicht",
+      "dato": "Der Torrent de Pareis zieht sich rund 3.300 Meter hinab, zwischen bis zu 200 Meter hohen Wänden. Von sa Calobra aus kann man das Ende sehen, ohne die Schlucht zu durchwandern.",
+      "historia": "Wasser und ein großer Bruch im Fels haben ihn geöffnet. Darin lebt der Ferreret, eine winzige Kröte, die es nur auf Mallorca gibt. Ein Seitenarm, sa Fosca, ist so eng, dass fast kein Licht hineinfällt. Einen anderen, den Bach von Lluc, nutzten die Piraten, um hinaufzusteigen und die Güter im Inneren zu plündern.",
+      "donde": "Mündung des Sturzbachs, zu Fuß vom Hafen von sa Calobra.",
+      "antes": "Bleib an der Mündung: Die Durchquerung ist schwierig und gefährlich. Halte dich vom Bachbett fern, wenn es geregnet hat oder regnen wird."
+    },
+    "buitres-sobre-el-agua": {
+      "titulo": "Geier über dem Wasser",
+      "dato": "Der Stausee Cúber liegt auf etwa 750 Metern, umgeben von den höchsten Gipfeln der Insel. Mit Glück zieht ein Mönchsgeier vorüber, der größte Greifvogel Europas.",
+      "historia": "Er misst von Flügel zu Flügel etwa 250 Zentimeter und kann vierzig Jahre alt werden. Hier brütet er nicht, aber er kommt zu Besuch. Der Stausee entstand zwischen 1970 und 1971 und versorgt Palma mit Wasser. Vorher gab es Weizen und Schafe. Der Name Cúber ist älter als die Araber.",
+      "donde": "Öffentliches Landgut Cúber, etwa bei Kilometer 34 der Straße Ma-10.",
+      "antes": "Oben ist es kälter und windiger als in der Ebene. Nimm ein Fernglas mit."
+    },
+    "la-virgen-que-volvia-a-las-rocas": {
+      "titulo": "Die Madonna, die zu den Felsen zurückkehrte",
+      "dato": "Ein Hirte und ein Mönch fanden eine dunkle Madonna zwischen den Steinen. Sie brachten sie in die Kirche, doch sie kehrte immer an ihren Platz zurück, also baute man ihr dort das Haus.",
+      "historia": "So erzählt es die Legende von Lluc. Die Figur ist 61 Zentimeter groß, stammt aus dem 14. oder 15. Jahrhundert und war schon immer schwarz. Seit 1531 singen für sie die Blauets, der Kinderchor. Dahinter gibt es einen gepflasterten Weg mit den Geheimnissen des Rosenkranzes und einen botanischen Garten mit etwa 200 Arten der Insel.",
+      "donde": "Santuari de Lluc. Der Weg der Geheimnisse führt in etwa einer halben Stunde auf den Pujol.",
+      "antes": "Wenn du die Blauets hören möchtest, erfrage vorher Tag und Uhrzeit beim Kloster."
+    },
+    "columnas-bajo-el-pantano": {
+      "titulo": "Säulen unter dem Stausee",
+      "dato": "Wenn das Wasser des Gorg Blau sinkt, tauchen die Reste von Heiligtümern aus dem 7. Jahrhundert v. Chr. auf. Eines hatte eine Mittelsäule von 3,7 Metern.",
+      "historia": "Es ist Almallutx. 1969 und 1970 wurde hier in Eile gegraben, bevor der Stausee es überflutete. Auf Mallorca kennt man keine andere Gruppe mit so großen Mittelsäulen, und man weiß nicht, ob sie nur das Dach trugen. Der Stausee versorgt die Insel mit Wasser.",
+      "donde": "Man schaut von der Straße aus über den Stausee Gorg Blau.",
+      "antes": "Nimm ein Fernglas mit. Die Reste liegen auf Privatbesitz, und bei vollem Stausee sieht man sie nicht."
+    }
+  }
+}

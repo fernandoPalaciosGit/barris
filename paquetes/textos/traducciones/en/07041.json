@@ -1,0 +1,39 @@
+{
+  "huella": "48488bcadd55",
+  "lema": "Stone, like Saint Peter",
+  "parrafos": [
+    "Saint Peter’s tiara and crossed keys fill the coat of arms of Petra, on a red field.",
+    "The village’s name means stone, and Peter comes from the same word. With two keys, the coat of arms says both things.",
+    "In the church there is a font from 1588 with the saint’s emblems set around its eight sides."
+  ],
+  "figuras": "The tiara and keys of Saint Peter, on red",
+  "visitas": {
+    "el-monte-del-buen-ano": {
+      "titulo": "The hill of the good year",
+      "dato": "Bonany means “good year”. In 1609 the people of Petra went up to ask the Virgin for rain, it rained, and the name stayed.",
+      "historia": "Another legend says a shepherd found the figure in a cave, where Christians had hidden it in Muslim times. The present church is from 1925, because the baroque one was pulled down in 1919. Juníper Serra gave his last sermon on the island here before leaving for America. From the terrace you can see almost the whole plain.",
+      "donde": "Ermita de Bonany, at 313 metres, near Petra."
+    },
+    "el-fraile-de-california": {
+      "titulo": "The friar of California",
+      "dato": "Juníper Serra, the friar who founded the missions of California, was born in Petra. There is a museum about him in the village.",
+      "historia": "Not all the guides agree on the year: one says 1713 and another 1714. The convent of Sant Bernadí is from 1607.",
+      "donde": "Convent de Sant Bernadí and the streets around it, in Petra.",
+      "antes": "Check whether the museum is open."
+    },
+    "cascaras-y-agua": {
+      "titulo": "Shells and water",
+      "dato": "In July, Petra celebrates ses Clovelles, a festival with almond shells and a great deal of water.",
+      "historia": "It is for Santa Pràxedis, the patron, whose day is 21 July.",
+      "donde": "Centre of Petra.",
+      "antes": "Wear old clothes. Check the day with the town hall."
+    },
+    "miercoles-por-la-manana": {
+      "titulo": "Wednesday morning",
+      "dato": "On Wednesdays there is a market in Petra.",
+      "historia": "A few steps away is the Gothic church of Sant Pere, from the 16th century.",
+      "donde": "Centre of Petra, near the church of Sant Pere.",
+      "antes": "The market is in the morning. If it falls on a public holiday, check with the town hall."
+    }
+  }
+}

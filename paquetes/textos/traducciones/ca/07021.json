@@ -1,0 +1,30 @@
+{
+  "huella": "2a66d292efa8",
+  "lema": "Als peus del Galatzó",
+  "parrafos": [
+    "L’escut d’Estellencs és gairebé una vista des del poble: una muntanya, el Galatzó, i un arbre verd sobre plata.",
+    "Gaspar Valero creu que l’arbre, a més, es llegeix. Una «estella» és un tros petit de llenya, i amb aquesta paraula comença el nom."
+  ],
+  "figuras": "El Galatzó i un arbre verd sobre plata",
+  "visitas": {
+    "un-campanario-contra-piratas": {
+      "titulo": "Un campanar contra pirates",
+      "dato": "El campanar d’Estellencs no nasqué per a les campanes. Era una torre de defensa contra els pirates i l’església l’aprofità.",
+      "historia": "L’església de Sant Joan Baptista és de finals del segle XVII i es reformà a principis del XX. Les cases més velles s’hi ajunten al voltant. No és l’única torre: prop de la Plaça des Triquet hi ha la d’en Telm Alemany, del segle XVI.",
+      "donde": "Plaça de la Constitució, al centre d’Estellencs."
+    },
+    "dos-torrentes-y-un-puerto-diminuto": {
+      "titulo": "Dos torrents i un port diminut",
+      "dato": "El port d’Estellencs és un racó de roques on s’ajunten dos torrents just abans de la mar.",
+      "historia": "Són el de s’Aigua i el d’en Miquelet. S’hi baixa pel Camí de la Mar i es pot tornar pel Camí des Port, que passa devora el cementeri. No és una platja d’arena: és una cala de pedra, amb escar per a les barques i l’aigua molt clara.",
+      "donde": "Cala d’Estellencs, a peu des del poble.",
+      "antes": "La tornada és de pujada i costeruda. Amb mala mar, no t’acostis a l’aigua."
+    },
+    "una-ladera-regada-a-mano": {
+      "titulo": "Un coster regat a mà",
+      "dato": "La muntanya d’Estellencs està feta a escalons: parets de pedra en sec que baixen fins a la costa, amb canals que reparteixen l’aigua.",
+      "historia": "El sistema de síquies és herència àrab. A les marjades hi havia oliveres, vinya, tomàtigues, ametlers i albercocs. A l’entrada del poble, venint de Banyalbufar, queden els rentadors; la mateixa font que els omplia movia dos molins de farina.",
+      "donde": "Rentadors a l’entrada d’Estellencs, venint de Banyalbufar."
+    }
+  }
+}

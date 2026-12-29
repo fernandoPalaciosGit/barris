@@ -1,0 +1,39 @@
+{
+  "huella": "48488bcadd55",
+  "lema": "Sten, som Petrus",
+  "parrafos": [
+    "Petrus påvekrona och korslagda nycklar fyller Petras vapen, på röd botten.",
+    "Byns namn betyder sten, och ur samma ord kommer Petrus. Med två nycklar säger vapnet båda sakerna.",
+    "I kyrkan finns en dopfunt från 1588 med helgonets kännetecken fördelade på de åtta sidorna."
+  ],
+  "figuras": "Petrus påvekrona och nycklar, på rött",
+  "visitas": {
+    "el-monte-del-buen-ano": {
+      "titulo": "Det goda årets berg",
+      "dato": "Bonany betyder ”gott år”. År 1609 gick folket i Petra upp för att be Jungfru Maria om regn, det regnade, och namnet blev kvar.",
+      "historia": "En annan legend säger att en herde hittade bilden i en grotta, där de kristna hade gömt den under den muslimska tiden. Dagens kyrka är från 1925, för den barocka revs 1919. Här höll Juníper Serra sin sista predikan på ön innan han for till Amerika. Från terrassen ser man nästan hela slätten.",
+      "donde": "Ermita de Bonany, på 313 meter, nära Petra."
+    },
+    "el-fraile-de-california": {
+      "titulo": "Munken från Kalifornien",
+      "dato": "Juníper Serra, munken som grundade missionerna i Kalifornien, föddes i Petra. I byn finns ett museum om honom.",
+      "historia": "Alla guider är inte överens om året: en säger 1713 och en annan 1714. Klostret Sant Bernadí är från 1607.",
+      "donde": "Convent de Sant Bernadí och gatorna runt om, i Petra.",
+      "antes": "Kolla om museet är öppet."
+    },
+    "cascaras-y-agua": {
+      "titulo": "Skal och vatten",
+      "dato": "I juli firar Petra ses Clovelles, en fest med mandelskal och mycket vatten.",
+      "historia": "Det är till Santa Pràxedis, skyddshelgonet, vars dag är den 21 juli.",
+      "donde": "Centrala Petra.",
+      "antes": "Ta på dig gamla kläder. Kolla dagen med kommunen."
+    },
+    "miercoles-por-la-manana": {
+      "titulo": "Onsdag morgon",
+      "dato": "På onsdagar är det marknad i Petra.",
+      "historia": "Några steg bort ligger den gotiska kyrkan Sant Pere, från 1500-talet.",
+      "donde": "Centrala Petra, nära kyrkan Sant Pere.",
+      "antes": "Marknaden hålls på förmiddagen. Infaller den på en helgdag, kolla med kommunen."
+    }
+  }
+}

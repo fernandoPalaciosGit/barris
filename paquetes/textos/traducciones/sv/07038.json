@@ -1,0 +1,39 @@
+{
+  "huella": "19b0abec737c",
+  "lema": "Den framskjutande höjden",
+  "parrafos": [
+    "Coromines förklarade namnet med latinets ”montorium”, en kort form av ”promontorium”. Det beskriver platsen väl: byn ligger uppe på en kulle.",
+    "Innan Jaume I kom var Mallorca indelat i distrikt, och Montuïri var huvudort i ett av dem.",
+    "Den första kyrkan, från 1248, byggdes i Molinar, den äldsta och högst belägna stadsdelen. På 1300-talet byggdes en ny i centrum."
+  ],
+  "figuras": "En röd lilja på ett berg",
+  "visitas": {
+    "la-dama-gana-al-demonio": {
+      "titulo": "Damen vinner över demonen",
+      "dato": "I augusti dansar cossiers genom Montuïri. I dansen finns en dam och en demon, och det är hon som vinner.",
+      "historia": "Det är till Sant Bartomeu. De är omnämnda sedan 1821 och är den enda gruppen på ön som aldrig har slutat dansa.",
+      "donde": "Gatorna i centrala Montuïri.",
+      "antes": "Kolla dagar och tider i kommunens program."
+    },
+    "dos-mil-toneladas-en-una-torre": {
+      "titulo": "Tvåtusen ton i ett torn",
+      "dato": "Den största talaioten i Son Fornés är 17 meter från sida till sida. Det är den största man känner till på Mallorca.",
+      "historia": "Det behövdes ungefär 2 000 ton sten. Inne står fortfarande mittpelarens fyra block. Ett annat av tornen gick man in i uppifrån, och ner kom man via en spiraltrappa. Universitat Autònoma de Barcelona har grävt här i femtio år.",
+      "donde": "Son Fornés, vid vägen till Pina, strax utanför Montuïri. Sista biten är grusväg."
+    },
+    "el-barrio-de-los-molinos": {
+      "titulo": "Kvarnarnas stadsdel",
+      "dato": "Es Molinar är Montuïris högsta och äldsta del. Väderkvarnarnas torn står kvar, och därifrån ser man slätten.",
+      "historia": "Byns första kyrka låg i den här stadsdelen redan 1248.",
+      "donde": "Stadsdelen es Molinar, i Montuïri.",
+      "antes": "Kvarnarna ser man utifrån."
+    },
+    "lunes-en-la-plaza": {
+      "titulo": "Måndag på torget",
+      "dato": "Montuïri är en av få byar med marknad på måndagar. Den hålls på Plaça Major.",
+      "historia": "Intill ligger kyrkan Sant Bartomeu. Inne finns en altartavla av Mateu Llopis, från 1500-talet.",
+      "donde": "Plaça Major i Montuïri.",
+      "antes": "Marknaden hålls på förmiddagen. Infaller den på en helgdag, kolla med kommunen."
+    }
+  }
+}

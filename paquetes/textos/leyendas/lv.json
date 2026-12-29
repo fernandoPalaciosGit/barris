@@ -1,0 +1,43 @@
+{
+  "leyendas": {
+    "vapor": {
+      "titulo": "Citi pasažieri",
+      "texto": "Šopēns un Žorža Sanda salu atstāja 1839. gada februārī ar tvaikoni „El Mallorquín”, kas bija piekrauts ar cūkām. Viņa rakstīja, ka pret „tiem kungiem” izturējās labāk nekā pret pasažieriem."
+    },
+    "capa": {
+      "titulo": "Apmetnis, kas vēl kuģo",
+      "texto": "Sadusmojies uz karali un bez kuģa, kas viņu aizvestu no Maljorkas, svētais Raimunds no Penjafortas uzmeta apmetni uz ūdens, spieķi uzslēja par mastu un pusdienā sasniedza Barselonu. Stāsta, ka apmetnis pats atgriezies jūrā un joprojām kuģo."
+    },
+    "avion": {
+      "titulo": "Pārāk laba uzņemšana",
+      "texto": "Salvador Hedilla 1916. gada 2. jūlijā veica pirmo lidojumu no Barselonas uz Palmu. Klajumā pie Can Pere Antoni viņu gaidīja tik daudz ļaužu, ka viņš neuzdrošinājās nolaisties. Viņš aizlidoja tālāk un nosēdās laukos, Son Sunyer."
+    },
+    "invisible": {
+      "titulo": "Sala, kurai ir tikai ēna",
+      "texto": "Saka, ka pusceļā uz Maljorku ir neredzama sala. To var redzēt tikai pavisam tuvu, kad saule ir augstu, un to atrod pēc ēnas. Pirāti tur apraka savus dārgumus."
+    },
+    "hondero": {
+      "titulo": "Maize par trāpījumu",
+      "texto": "Strabons stāsta, ka šajās salās bērni maizi nedabūja, kamēr nebija tai trāpījuši ar lingu. Kad Roma nāca tās iekarot, Metells lika virs klājiem izstiept ādas, lai pasargātos no akmeņiem."
+    },
+    "rosa": {
+      "titulo": "Cresques vēju roze",
+      "texto": "Cresques Abraham Palmā darināja kompasus. Kopā ar dēlu Jafudà viņš uzzīmēja 1375. gada Katalāņu atlantu, vienu no lielajām viduslaiku kartēm. Tev vēju roze ir parādījusi {viento}."
+    },
+    "dragon": {
+      "titulo": "Sa Dragonera pūķis",
+      "texto": "Vieni saka, ka salu tā sauc tās apveida dēļ, kas atgādina jūrā guļošu pūķi. Citi – ka ķirzaku dēļ, kuru tur ir bez skaita."
+    }
+  },
+  "vientos": [
+    "tramuntana, ziemeļu vēju",
+    "gregal, ziemeļaustrumu vēju",
+    "llevant, austrumu vēju",
+    "xaloc, dienvidaustrumu vēju",
+    "migjorn, dienvidu vēju",
+    "llebeig, dienvidrietumu vēju",
+    "ponent, rietumu vēju",
+    "mestral, ziemeļrietumu vēju"
+  ],
+  "roqueta": "Klintiņa: tā maljorkieši sauc savu salu. „Nekas nav tāds kā viņa,” viņi saka, kad atgriežas."
+}

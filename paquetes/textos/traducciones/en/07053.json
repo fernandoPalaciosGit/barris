@@ -1,0 +1,30 @@
+{
+  "huella": "4b308eea722d",
+  "lema": "The village of Bernat de Santa Eugènia",
+  "parrafos": [
+    "It is not a saint’s village but a lord’s. Bernat de Santa Eugènia was the king’s first lieutenant on the island after the conquest, and in 1232 he received this farmstead, which was called Benibazari.",
+    "The tower on the coat of arms is his too. Bernat came from the Torrella family, of Torroella de Montgrí, and that town’s coat of arms is almost the same."
+  ],
+  "figuras": "A silver tower on the four bars",
+  "visitas": {
+    "mil-anos-de-agua": {
+      "titulo": "A thousand years of water",
+      "dato": "S’Aljub is a cistern from Islamic times. It supplied the village with water until the fifties.",
+      "historia": "It dates from between the 10th and 13th centuries. In the es Puget quarter, very near, there are three mills from the 18th and 19th centuries, with a viewpoint.",
+      "donde": "S’Aljub, in Santa Eugènia."
+    },
+    "la-ermita-del-buen-viaje": {
+      "titulo": "The chapel of the good journey",
+      "dato": "On the Puig de Son Seguí, a protected area, there is a chapel with a travellers’ name: the Mare de Déu de la Pau i del Bon Viatge, Our Lady of Peace and of the Good Journey.",
+      "historia": "Beside it there is a monument to the Sacred Heart, from which you can see the plain.",
+      "donde": "Puig de Son Seguí, on the edge of Santa Eugènia."
+    },
+    "sabado-tranquilo": {
+      "titulo": "Quiet Saturday",
+      "dato": "On Saturday there is a small market, with fruit, vegetables and plants.",
+      "historia": "One guide hesitates between Friday and Saturday; the official Government list says Saturday. Beside the church, think how long it took to build: from the 17th to the 20th century.",
+      "donde": "Centre of Santa Eugènia.",
+      "antes": "The market is in the morning. If it falls on a public holiday, check with the town hall."
+    }
+  }
+}

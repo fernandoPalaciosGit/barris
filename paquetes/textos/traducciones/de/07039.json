@@ -1,0 +1,40 @@
+{
+  "huella": "29f573eceee8",
+  "lema": "Das alte Algebelí",
+  "parrafos": [
+    "In islamischer Zeit war es Algebelí, Hauptort eines der zwölf Bezirke der Insel. Jaume II. machte es 1300 zur Stadt.",
+    "Hier siegten die Bauern. Beim Aufstand der Forans, der Leute vom Land, schlugen sie bei Muro das Heer des Statthalters.",
+    "Aus seinem Gebiet gingen zwei Dörfer hervor: Santa Margalida im Jahr 1300 und Llubí 1836."
+  ],
+  "figuras": "Der heilige Johannes mit dem Lamm auf einer goldenen Mauer",
+  "visitas": {
+    "la-maquina-que-no-pudo-con-el-agua": {
+      "titulo": "Die Maschine, die das Wasser nicht besiegte",
+      "dato": "Zwischen 1863 und 1871 ließ eine englische Gesellschaft mehr als 1.500 Menschen s’Albufera trockenlegen. Es gelang nicht: Das Salzwasser drang immer wieder ein.",
+      "historia": "Die Gesellschaft schloss 1896. Danach gab es eine Fabrik, die aus Schilf Papier machte. Seit 1988 ist es ein Naturpark, und das alte Pumpenhaus ist jetzt das Besucherzentrum. Mehr als dreihundert Vogelarten wurden hier gesehen, und im Winter kommen manchmal mehr als zehntausend Vögel zusammen.",
+      "donde": "Parc Natural de s’Albufera. Hinein geht es zu Fuß oder mit dem Rad am Pont dels Anglesos.",
+      "antes": "Man braucht eine kostenlose Genehmigung. Hunde und Picknick sind nicht erlaubt. Nimm ein Fernglas mit."
+    },
+    "un-pueblo-que-se-llama-muro": {
+      "titulo": "Ein Dorf, das Mauer heißt",
+      "dato": "Muro hat seit Jahrhunderten Steinbrüche. Eine Erklärung des Namens ist genau diese: vom lateinischen murus, Mauer.",
+      "historia": "Die Stierkampfarena, die Monumental, ist von 1910, mit einem weißen Eingang im andalusischen Stil. Stierkämpfe gibt es nicht mehr; manchmal nutzt man sie für Kulturveranstaltungen.",
+      "donde": "Stierkampfarena La Monumental, in Muro.",
+      "antes": "Meist ist sie geschlossen: Man schaut sie von der Straße an."
+    },
+    "la-torre-que-va-por-su-cuenta": {
+      "titulo": "Der Turm, der für sich steht",
+      "dato": "Der Glockenturm von Muro ist eckig und steht getrennt von der Kirche. Er kam erst später dazu.",
+      "historia": "Die Kirche Sant Joan Baptista ist gotisch. Sonntags ist Markt im Dorf.",
+      "donde": "Kirche Sant Joan Baptista, in Muro.",
+      "antes": "Der Markt ist vormittags. Fällt er auf einen Feiertag, frag im Rathaus nach."
+    },
+    "dos-semanas-de-sant-joan": {
+      "titulo": "Zwei Wochen Sant Joan",
+      "dato": "Ende Juni feiert Muro zwei Wochen lang seinen Patron Sant Joan.",
+      "historia": "In der ersten Augusthälfte gibt es ein weiteres Fest, in ses Casetes des Capellans, mit Musik und gemeinsamen Abendessen.",
+      "donde": "Zentrum von Muro.",
+      "antes": "Erfrage das Programm im Rathaus."
+    }
+  }
+}

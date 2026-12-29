@@ -1,0 +1,46 @@
+{
+  "huella": "2a42c427850b",
+  "lema": "Fünf Krapfen und ein arabischer Name",
+  "parrafos": [
+    "Das Wappen von Bunyola zeigt fünf Krapfen im Kreuz, weil der Name nach „bunyol“ klingt, Krapfen.",
+    "Das Wort erzählt eine andere Geschichte. Am wahrscheinlichsten kommt es vom arabischen „bunia“, einem Bau aus Kalk und Stein.",
+    "Lange Zeit zeichnete man die Krapfen auf einem Teller gehäuft. 1972 brachte die Gemeinde sie wieder ins Kreuz, so wie auf den ältesten Darstellungen."
+  ],
+  "figuras": "Fünf Krapfen im Kreuz auf Rot",
+  "visitas": {
+    "mira-arriba-al-entrar": {
+      "titulo": "Schau beim Eintreten nach oben",
+      "dato": "Eines der ältesten Stücke von Alfàbia ist an der Decke des Eingangs: eine Kassettendecke in islamischer Tradition.",
+      "historia": "Das Landgut war ein muslimisches Gehöft. Beim Alter der Decke sind sich die Quellen nicht einig: Manche setzen sie ins 12. Jahrhundert, andere ins 14. Jahrhundert. Im Garten verbirgt eine Pergola Wasserspiele, eine Mode aus dem Italien der Renaissance. Im Haus steht ein geschnitzter Holzsessel, wahrscheinlich aus dem 14. Jahrhundert.",
+      "donde": "Straße nach Sóller, km 17, am Fuß des Gebirges.",
+      "antes": "Der Eintritt ist kostenpflichtig. Prüfe auf jardinesdealfabia.com, ob zu deiner Reisezeit geöffnet ist."
+    },
+    "el-jardin-de-un-cardenal": {
+      "titulo": "Der Garten eines Kardinals",
+      "dato": "Die Gärten von Raixa begann ein Kardinal, Antoni Despuig, und sie waren schon im Kino zu sehen: Hier wurde „Bearn“ gedreht.",
+      "historia": "Sie entstanden zwischen dem 18. und dem 19. Jahrhundert rund um das Haus der Grafen von Montenegro. Sie waren auch Schauplatz von „Das Böse unter der Sonne“ von 1982. Heute ist das Landgut öffentlich, mit Audioguide für die Säle und den Garten.",
+      "donde": "Straße von Palma nach Sóller, km 12,2. Das letzte Stück ist unbefestigt. Es gibt Parkplätze.",
+      "antes": "Nur am Wochenende geöffnet. Prüfe es auf raixa.conselldemallorca.cat."
+    },
+    "donde-se-cruzan-los-trenes": {
+      "titulo": "Wo sich die Züge begegnen",
+      "dato": "Im Bahnhof von Bunyola begegnen sich der Zug hinauf nach Sóller und der Zug hinab. Es ist ungefähr die Hälfte der Fahrt.",
+      "historia": "Die Arbeiten an der Strecke begannen 1907, und der Bahnhof ist fast noch wie damals, mit Gärten und Zitronenbäumen. Das Gebäude daneben ist das Umspannwerk von 1929, dem Jahr, in dem der Zug elektrisch wurde. Kurz danach beginnt der längste Tunnel mit 2.856 Metern.",
+      "donde": "Am Ortseingang, wenige Minuten vom Platz.",
+      "antes": "Schau in den Fahrplan auf trendesoller.com, um eine Begegnung zu erwischen. Der Betrieb ändert sich je nach Saison."
+    },
+    "orient-una-colina-con-iglesia": {
+      "titulo": "Orient, ein Hügel mit Kirche",
+      "dato": "Orient besteht aus wenigen steilen Straßen über einem Tal. Oben, auf 450 Metern, steht die Kirche Sant Jordi; unten der alte Waschplatz.",
+      "historia": "Der Ort erscheint in Dokumenten des 13. und 14. Jahrhunderts und hieß früher Aurient. Die Kirche ist aus dem 18. Jahrhundert und steht dort, wo eine mittelalterliche Kapelle war. Das Dorf leerte sich zum Teil und bekam später wieder Bewohner. Am Ortseingang, von Alaró kommend, steht das Haus Cals Reis.",
+      "donde": "Straße MA-2100 zwischen Bunyola und Alaró. Die Straße zur Kirche ist steil."
+    },
+    "sabado-en-sa-placa": {
+      "titulo": "Samstag auf sa Plaça",
+      "dato": "Der Samstagsmarkt steht vor der Kirche Sant Mateu, zwischen Straßen, die durch Treppen verbunden sind.",
+      "historia": "Es gibt Obst und Gemüse der Saison, Pflanzen und zubereitetes Essen. Die Kirche wurde 1740 begonnen und bewahrt eine Alabastermadonna aus dem 14. Jahrhundert. Die Balearenregierung führt auch einen Markt am Mittwoch auf.",
+      "donde": "Sa Plaça, im Zentrum.",
+      "antes": "Der Markt ist vormittags. Fällt er auf einen Feiertag, frag im Rathaus nach."
+    }
+  }
+}

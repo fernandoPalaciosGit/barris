@@ -1,0 +1,39 @@
+{
+  "huella": "ef0edbade141",
+  "lema": "Den första köpingen",
+  "parrafos": [
+    "Ett gammalt talesätt leker med vapnet: ”Sineu, första köpingen, har prima i sin fana”. ”Prima” ska vara ett platt bröd, den svarta runda figuren som fyller halva vapnet på guld. Den andra halvan är de fyra ränderna.",
+    "År 1789 trodde Berard inte på det och kallade talesättet en vulgaritet. För honom var det bara en svart skiva.",
+    "Att namnet skulle komma från ett romerskt Sinium håller inte heller. Säkert är att man i Sineu mätte säden med ett eget mått, barcella, som redan bar det här vapnet."
+  ],
+  "figuras": "Ett svart bröd på guld, och de fyra ränderna",
+  "visitas": {
+    "un-palacio-para-monjas": {
+      "titulo": "Ett palats för nunnor",
+      "dato": "Kung Jaume II lät bygga ett palats i Sineu 1309. På 1500-talet var det nästan en ruin, och 1583 gavs det till några nunnor.",
+      "historia": "Konceptionistnunnorna rustade upp och byggde ut det, och det står kvar. Sineu var viktigt redan före det: under den islamiska tiden var det huvudort i ett av öns tolv distrikt.",
+      "donde": "Convent de les Concepcionistes, i centrala Sineu.",
+      "antes": "Det är ett kloster: titta utifrån."
+    },
+    "el-mercado-con-animales": {
+      "titulo": "Marknaden med djur",
+      "dato": "På onsdagar säljs det fortfarande djur i Sineu. Det är en av öns marknader med längst historia.",
+      "historia": "Ett sädesmått finns bevarat, en barcella från 1334. I flera hundra år var bara marknaderna i Palma och Inca större. I dag kommer det väldigt mycket folk.",
+      "donde": "Torg och gator i centrala Sineu.",
+      "antes": "Kom tidigt. Marknaden hålls på förmiddagen. Infaller den på en helgdag, kolla med kommunen."
+    },
+    "una-feria-con-mas-de-siete-siglos": {
+      "titulo": "En marknad med över sjuhundra år på nacken",
+      "dato": "Marknaden den första söndagen i maj beviljades av kung Sanç 1318. Det sägs att den är Mallorcas äldsta.",
+      "historia": "Den vanliga marknaden växer, och det är dans, lekar, sport och lantbruksutställningar.",
+      "donde": "Centrala Sineu.",
+      "antes": "Kolla programmet med kommunen."
+    },
+    "el-leon-de-la-plaza": {
+      "titulo": "Lejonet på torget",
+      "dato": "Framför kyrkan i Sineu står monumentet över Sant Marc, skyddshelgonet. På det här torget bad bönderna om regn och goda skördar.",
+      "historia": "Kyrkan påbörjades 1505, för den förra hade brunnit. Tornet är från 1565.",
+      "donde": "Torget vid kyrkan Santa Maria de Sineu."
+    }
+  }
+}

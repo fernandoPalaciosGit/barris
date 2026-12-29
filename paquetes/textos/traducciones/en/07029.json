@@ -1,0 +1,45 @@
+{
+  "huella": "b0073a3cb8b4",
+  "lema": "The griffin of the counts",
+  "parrafos": [
+    "The griffin has the head and legs of an eagle and the body of a lion. Lloseta’s is silver on red and wears a count’s coronet.",
+    "It belongs to the Togores, Counts of Aiamans. The new town hall adopted it in 1848 and added two ribbons with the words AVE and MARIA, which were lost over time."
+  ],
+  "figuras": "A crowned silver griffin, on red",
+  "visitas": {
+    "el-dedo-en-la-roca": {
+      "titulo": "The finger in the rock",
+      "dato": "Beside the oratory of the Cocó there is a hole in the stone that they call es Didalet, the little thimble. They say putting your fingers in it cures you.",
+      "historia": "Legend tells that a Muslim shepherd found the figure of the Virgin here, in an opening in the rock. A cocó is just that: a hollow where water collects. The oratory is from 1878, and the original figure has been in the parish church since 1974.",
+      "donde": "Oratori del Cocó, beside the Almadrà stream, a kilometre from Lloseta.",
+      "antes": "The inside may be closed."
+    },
+    "un-jardin-visto-desde-la-calle": {
+      "titulo": "A garden seen from the street",
+      "dato": "The Palau d’Aiamans was the house of the lords of Lloseta. In 1927 the March family bought it and altered it so much that little of the original is left.",
+      "historia": "The descendants of Arnau de Togores, who received these lands in 1232, were Counts of Aiamans and Barons of Lloseta from 1634. The gardens can be seen from the street. Next door, the neoclassical church was made by joining two earlier ones.",
+      "donde": "Palau d’Aiamans, beside the Plaça d’Espanya.",
+      "antes": "The inside opens only for events. Look at it from outside."
+    },
+    "carbon-debajo-del-pueblo": {
+      "titulo": "Coal under the village",
+      "dato": "Lloseta was a mining village. Beside the station is the loading bay where coal and cement left by train for Palma.",
+      "historia": "It was lignite, and at its peak some 25,000 tonnes a year were dug out. There were also limestone and clay quarries, a cement works and, above all, shoes. The shoe and craft fair is in early June.",
+      "donde": "Around Lloseta station."
+    },
+    "sabado-con-cardenal": {
+      "titulo": "Saturday, with a cardenal",
+      "dato": "On Saturday there is a market in front of the church. Ask for the cardenal, the village cake: sponge, meringue and cream.",
+      "historia": "It is a small market, with fruit, vegetables, cheese, flowers and clothes.",
+      "donde": "Plaça d’Espanya in Lloseta.",
+      "antes": "The market is in the morning. If it falls on a public holiday, check with the town hall."
+    },
+    "el-miercoles-de-pascua": {
+      "titulo": "The Wednesday after Easter",
+      "dato": "On the first Wednesday after Easter, the village walks up to the Cocó to eat together.",
+      "historia": "It is the Pancaritat, the pilgrimage to the Cocó, and people from Binissalem and Inca come too. There is Mass and a meal in the open air. It usually falls in March or April.",
+      "donde": "From Lloseta to the oratory of the Cocó, a kilometre on foot.",
+      "antes": "It depends on the date of Easter. Check with the town hall."
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "huella": "b0073a3cb8b4",
+  "lema": "Grāfu grifs",
+  "parrafos": [
+    "Grifam ir ērgļa galva un kājas un lauvas ķermenis. Lloseta grifs ir sudraba uz sarkana, un tam ir grāfa kronis.",
+    "Tas nāk no Togores dzimtas, Aiamans grāfiem. Jaunā pašvaldība to pieņēma 1848. gadā un pievienoja divas lentes ar vārdiem AVE un MARIA, kas ar laiku pazuda."
+  ],
+  "figuras": "Sudraba grifs ar kroni, uz sarkana",
+  "visitas": {
+    "el-dedo-en-la-roca": {
+      "titulo": "Pirksts klintī",
+      "dato": "Pie Cocó kapelas akmenī ir caurums, ko sauc par es Didalet, uzpirksteni. Saka, ka pirkstu iebāšana tajā dziedina.",
+      "historia": "Leģenda stāsta, ka musulmaņu gans te, plaisā klintī, atrada Dievmātes tēlu. Cocó ir tieši tas: bedre, kur sakrājas ūdens. Kapela ir no 1878. gada, un īstais tēls kopš 1974. gada ir draudzes baznīcā.",
+      "donde": "Oratori del Cocó, pie Almadrà strauta, kilometru no Lloseta.",
+      "antes": "Ēka var būt slēgta."
+    },
+    "un-jardin-visto-desde-la-calle": {
+      "titulo": "Dārzs, redzams no ielas",
+      "dato": "Palau d’Aiamans bija Lloseta kungu māja. 1927. gadā to nopirka March ģimene un tik ļoti pārbūvēja, ka no senās maz kas palicis.",
+      "historia": "Arnau de Togores šīs zemes saņēma 1232. gadā, un viņa pēcnācēji kopš 1634. gada bija Aiamans grāfi un Lloseta baroni. Dārzi redzami no ielas. Blakus ir neoklasicisma baznīca, ko izveidoja, savienojot divas agrākas.",
+      "donde": "Palau d’Aiamans, pie Plaça d’Espanya.",
+      "antes": "Iekšā laiž tikai pasākumos. Skaties no ārpuses."
+    },
+    "carbon-debajo-del-pueblo": {
+      "titulo": "Ogles zem ciema",
+      "dato": "Lloseta bija ogļraču ciems. Pie stacijas palikusi iekraušanas vieta, no kuras ogles un cementu ar vilcienu veda uz Palmu.",
+      "historia": "Tās bija brūnogles, un gadā ieguva līdz ap 25 000 tonnu. Bija arī kaļķakmens un māla karjeri, cementa fabrika un, galvenais, apavi. Apavu un amatniecības gadatirgus ir jūnija sākumā.",
+      "donde": "Lloseta stacijas apkaime."
+    },
+    "sabado-con-cardenal": {
+      "titulo": "Sestdiena ar cardenal",
+      "dato": "Sestdien baznīcas priekšā ir tirgus. Pajautā pēc cardenal, ciema kūkas: biskvīts, bezē un krēms.",
+      "historia": "Tas ir mazs tirgus ar augļiem, dārzeņiem, sieru, ziediem un apģērbu.",
+      "donde": "Plaça d’Espanya, Lloseta.",
+      "antes": "Tirgus ir no rīta. Ja diena iekrīt svētkos, noskaidro pašvaldībā."
+    },
+    "el-miercoles-de-pascua": {
+      "titulo": "Trešdiena pēc Lieldienām",
+      "dato": "Pirmajā trešdienā pēc Lieldienām ciems kājām dodas uz Cocó, lai ēstu kopā.",
+      "historia": "Tas ir Pancaritat, svētceļojums uz Cocó, un atnāk ļaudis arī no Binissalem un Inca. Ir mise un maltīte brīvā dabā. Parasti tas ir martā vai aprīlī.",
+      "donde": "No Lloseta līdz Cocó kapelai, kilometrs kājām.",
+      "antes": "Atkarīgs no Lieldienu datuma. Noskaidro to pašvaldībā."
+    }
+  }
+}

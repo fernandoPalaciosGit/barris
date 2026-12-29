@@ -1,0 +1,39 @@
+{
+  "huella": "ef0edbade141",
+  "lema": "Pirmā pilsētiņa",
+  "parrafos": [
+    "Sena paruna spēlējas ar ģerboni: „Sineu, pirmā pilsētiņa, prima ir tās karogā”. „Prima” esot plakana maize, melnā, apaļā figūra, kas aizņem pusi ģerboņa uz zelta. Otrā puse ir četras svītras.",
+    "1789. gadā Berard tam neticēja un parunu nosauca par rupju. Viņam tas bija tikai melns disks.",
+    "Nav pamata arī domāt, ka vārds nāk no romiešu Sinium. Skaidrs ir tas, ka Sineu graudus mērīja ar savu mēru, barcella, uz kura jau bija šis ģerbonis."
+  ],
+  "figuras": "Melna maize uz zelta un četras svītras",
+  "visitas": {
+    "un-palacio-para-monjas": {
+      "titulo": "Pils mūķenēm",
+      "dato": "Karalis Jaume II 1309. gadā lika Sineu uzcelt pili. 16. gadsimtā tā bija gandrīz drupās, un 1583. gadā to atdeva mūķenēm.",
+      "historia": "Concepcionistes mūķenes to salaboja un paplašināja, un tā joprojām stāv. Sineu bija svarīgs jau agrāk: islāma laikā tas bija centrs vienam no divpadsmit salas apgabaliem.",
+      "donde": "Convent de les Concepcionistes, Sineu centrā.",
+      "antes": "Tas ir klosteris: skaties no ārpuses."
+    },
+    "el-mercado-con-animales": {
+      "titulo": "Tirgus ar dzīvniekiem",
+      "dato": "Trešdienās Sineu joprojām pārdod dzīvniekus. Tas ir viens no salas tirgiem ar garāko vēsturi.",
+      "historia": "Saglabājies graudu mērs, barcella, no 1334. gada. Gadsimtiem ilgi lielāki bija tikai tirgi Palmā un Inca. Tagad atbrauc ļoti daudz ļaužu.",
+      "donde": "Sineu centra laukumi un ielas.",
+      "antes": "Nāc agri. Tirgus ir no rīta. Ja diena iekrīt svētkos, noskaidro pašvaldībā."
+    },
+    "una-feria-con-mas-de-siete-siglos": {
+      "titulo": "Gadatirgus, vecāks par septiņiem gadsimtiem",
+      "dato": "Gadatirgu maija pirmajā svētdienā 1318. gadā atļāva karalis Sanç. Saka, ka tas ir senākais Maljorkā.",
+      "historia": "Tirgus kļūst lielāks, un ir dejas, spēles, sports un lauksaimniecības izstādes.",
+      "donde": "Sineu centrs.",
+      "antes": "Programmu noskaidro pašvaldībā."
+    },
+    "el-leon-de-la-plaza": {
+      "titulo": "Lauva laukumā",
+      "dato": "Sineu baznīcas priekšā ir piemineklis Sant Marc, aizbildnim. Šajā laukumā zemnieki lūdza lietu un labu ražu.",
+      "historia": "Baznīcu sāka celt 1505. gadā, jo iepriekšējā bija nodegusi. Tornis ir no 1565. gada.",
+      "donde": "Santa Maria de Sineu baznīcas laukums."
+    }
+  }
+}

@@ -1,0 +1,177 @@
+[
+  {
+    "id": "una-ermita-con-muchos-inquilinos",
+    "titulo": "Una ermita con muchos inquilinos",
+    "dato": "En el Puig de Santa Magdalena han vivido ermitaños, clarisas, jerónimas y franciscanos. También hubo una escuela de gramática.",
+    "historia": "La ermita ya consta en 1240, apenas hecha la conquista. Los últimos ermitaños estuvieron hasta 1985. Es gótica y sencilla, con tres arcos y techo de madera. Desde arriba se ven las bahías de Alcúdia y Pollença, y sale un camino empedrado hasta la cruz del Puig de la Minyó. El domingo después de Pascua se llena de gente.",
+    "temas": [
+      "Naturaleza escondida",
+      "Raíces y linajes"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Puig de Santa Magdalena, a unos 6 km de Inca. Arriba hay fuentes y zona de recreo.",
+    "lugar": [
+      39.7286,
+      2.9572
+    ],
+    "fuentes": [
+      [
+        "Ermita de Santa Magdalena, Hispanopedia",
+        "https://es.hispanopedia.com/wiki/Ermita_de_Santa_Magdalena_(Inca)"
+      ],
+      [
+        "Ermita de Santa Magdalena, Illes Balears",
+        "https://illesbalears.travel/en/mallorca/hermitage-santa-magdalena"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "de-bodegas-a-comedores",
+    "titulo": "De bodegas a comedores",
+    "dato": "Inca vivió del vino hasta que la filoxera acabó con las viñas. Quedaron los cellers, grandes bodegas que hoy son casas de comidas.",
+    "historia": "Después del vino vinieron la piel y los zapatos. En los cellers se come cocina mallorquina de siempre, bajo las bóvedas donde antes se guardaba la cosecha.",
+    "temas": [
+      "Mercado y mesa",
+      "Oficios y piedra"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Cellers del centro histórico de Inca.",
+    "lugar": [
+      39.7216,
+      2.9119
+    ],
+    "antes": "Confirma el horario antes de ir.",
+    "fuentes": [
+      [
+        "Inca, See Mallorca",
+        "https://seemallorca.com/inca"
+      ],
+      [
+        "Inca, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/inca"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "zapatos-en-un-cuartel",
+    "titulo": "Zapatos en un cuartel",
+    "dato": "El museo del calzado de Inca está en un pabellón del antiguo cuartel General Luque, de principios del siglo XX.",
+    "historia": "Las máquinas, los zapatos y las fotos los dieron empresas y vecinos: es la memoria de la gente que trabajó en las fábricas. Abrió en 2010 y se renovó en 2018, después de preguntar al público qué museo quería.",
+    "temas": [
+      "Oficios y piedra",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Avinguda General Luque, 223, en Inca.",
+    "lugar": [
+      39.7156,
+      2.9073
+    ],
+    "antes": "Confirma el horario con el museo.",
+    "fuentes": [
+      [
+        "Museu del Calçat, historia y misión",
+        "https://museu.incaciutat.com/en/history-and-mission/"
+      ],
+      [
+        "Museo del Calzado, Illes Balears",
+        "https://illesbalears.travel/en/mallorca/museum-calzado-y-piel"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "los-oficios-sobre-el-altar",
+    "titulo": "Los oficios sobre el altar",
+    "dato": "En Santa Maria la Major, sobre el altar de Sant Pere, están los emblemas de los gremios de Inca: herreros, zapateros, tejedores, carpinteros y alfareros.",
+    "historia": "La iglesia es sobre todo barroca, del siglo XVIII, pero guarda una Virgen gótica pintada por Joan Daurer en 1373. Los jueves, el mercado llena las calles de alrededor.",
+    "temas": [
+      "Oficios y piedra",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Plaça de Santa Maria la Major, en el centro.",
+    "lugar": [
+      39.7216,
+      2.9119
+    ],
+    "antes": "Fuera de misa puede estar cerrada.",
+    "fuentes": [
+      [
+        "Inca, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/inca"
+      ],
+      [
+        "Inca, See Mallorca",
+        "https://seemallorca.com/inca"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "el-jueves-bueno",
+    "titulo": "El jueves bueno",
+    "dato": "El Dijous Bo es la gran feria de otoño de Mallorca. Nació como feria del campo y aún conserva los concursos de ganado.",
+    "historia": "Cae a mediados de noviembre: se cuenta el cuarto jueves después de Sant Lluc. Antes hay varios fines de semana de ferias más pequeñas. Hay exposiciones, puestos, conciertos y deporte.",
+    "temas": [
+      "Fiesta y tradición",
+      "Mercado y mesa"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "meses": [
+      11
+    ],
+    "dias": [
+      4
+    ],
+    "donde": "Todo el centro de Inca.",
+    "lugar": [
+      39.7216,
+      2.9119
+    ],
+    "antes": "Va muchísima gente. Confirma la fecha con el Ajuntament d’Inca.",
+    "fuentes": [
+      [
+        "Inca, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/inca"
+      ],
+      [
+        "Inca, See Mallorca",
+        "https://seemallorca.com/inca"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  }
+]

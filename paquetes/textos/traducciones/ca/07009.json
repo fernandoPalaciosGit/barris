@@ -1,0 +1,33 @@
+{
+  "huella": "257590265c8f",
+  "lema": "El poble de la candela",
+  "parrafos": [
+    "L’escut de Búger és un joc de paraules: una candela, «bugia» en mallorquí, per a un poble que sona gairebé igual. No és l’origen del nom, sinó el seu eco.",
+    "Els escuts que es llegeixen en veu alta s’anomenen parlants, i a Mallorca n’hi ha molts.",
+    "Abans de la candela hi hagué una tiara de sant Pere, el patró. El canvi degué arribar amb la independència de Campanet, que fou definitiva el 1821."
+  ],
+  "figuras": "Una candela encesa sobre negre",
+  "visitas": {
+    "la-iglesia-que-ahorro-cinco-kilometros": {
+      "titulo": "L’església que estalvià cinc quilòmetres",
+      "dato": "Abans de tenir església, la gent de Búger caminava uns 5 km fins a Campanet per anar a missa. També per enterrar els seus morts.",
+      "historia": "El primer permís per construir és de 1563. El temple actual s’acabà el 1718. L’aixecaren en part els veïns, i el bisbe els deixà fer feina diumenges i festius. Búger depengué de Campanet fins al 1822.",
+      "donde": "Carrer Major, 45, al centre del poble.",
+      "antes": "Si vols veure l’interior, confirma amb la parròquia quan obre."
+    },
+    "ocho-molinos-para-un-pueblo-pequeno": {
+      "titulo": "Vuit molins per a un poble petit",
+      "dato": "Búger té devers mil habitants i conserva vuit molins de vent. Es veuen des dels camins que surten del poble.",
+      "historia": "El poble és damunt un turó, amb la Serra de Tramuntana tancant l’horitzó a l’oest. És bon lloc per al vent i també per mirar. Un dels molins, el de Cas Pubil, queda al sud del nucli.",
+      "donde": "Des de l’església cap al sud. La millor llum és a primera i a darrera hora.",
+      "antes": "Els molins són privats i no tots els camins són públics. Mira’ls des de la via pública."
+    },
+    "un-mercado-en-menos-de-una-hora": {
+      "titulo": "Un mercat en menys d’una hora",
+      "dato": "El mercat del dissabte és de veïns: verdura, fruita seca, formatge, oli i alguna parada de ceràmica.",
+      "historia": "Es veu sencer en menys d’una hora. A la Plaça de la Constitució hi ha una font dedicada a la candela, la figura de l’escut del poble.",
+      "donde": "Carrer Mascaró i Plaça de la Constitució, devora l’ajuntament.",
+      "antes": "El mercat és de matí. Si cau en festiu, confirma-ho amb l’ajuntament."
+    }
+  }
+}

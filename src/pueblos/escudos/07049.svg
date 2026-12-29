@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="4 2 232 284">
+ <defs>
+  <linearGradient id="marco" x1="0" x2="1" y1="0" y2="1">
+   <stop stop-color="#ffe9a3"/>
+   <stop offset=".35" stop-color="#dca02c"/>
+   <stop offset=".6" stop-color="#f6cf62"/>
+   <stop offset="1" stop-color="#a86a12"/>
+  </linearGradient>
+  <linearGradient id="brillo" x1="0" x2="0" y1="0" y2="1">
+   <stop stop-color="#fff" stop-opacity=".34"/>
+   <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient>
+ </defs>
+ <defs>
+  <linearGradient id="oro" x1="0" x2=".35" y1="0" y2="1">
+   <stop stop-color="#fbdc6c"/>
+   <stop offset="1" stop-color="#d8961a"/>
+  </linearGradient>
+  <linearGradient id="gules" x1="0" x2=".35" y1="0" y2="1">
+   <stop stop-color="#e0453b"/>
+   <stop offset="1" stop-color="#a51a22"/>
+  </linearGradient>
+  <linearGradient id="plata" x1="0" x2=".35" y1="0" y2="1">
+   <stop stop-color="#fff"/>
+   <stop offset="1" stop-color="#d3dbe0"/>
+  </linearGradient>
+  <linearGradient id="cieloF" x1="60" x2="180" y1="10" y2="280" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#8fcbea"/>
+   <stop offset="1" stop-color="#4f9ccb"/>
+  </linearGradient>
+  <clipPath id="c">
+   <path d="M16 20q52 10 104-6 52 16 104 6v130c0 64-46 96-104 124-58-28-104-60-104-124Z"/>
+  </clipPath>
+  <pattern id="damasco" width="30" height="30" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+   <path fill="none" stroke="#fff" d="M15 6q3 6 9 9-6 3-9 9-3-6-9-9 6-3 9-9Z" opacity=".16"/>
+  </pattern>
+ </defs>
+ <g clip-path="url(#c)">
+  <path fill="url(#cieloF)" d="M0 0h240v280H0z"/>
+  <path fill="url(#damasco)" d="M0 0h240v280H0z"/>
+  <path fill="none" stroke="#6b4308" stroke-linecap="round" stroke-linejoin="round" stroke-width="8" d="M142 38v160"/>
+  <path fill="none" stroke="#f0b92d" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.5" d="M142 38v160"/>
+  <path fill="none" stroke="#6b4308" stroke-linecap="round" stroke-linejoin="round" stroke-width="7" d="M142 18v22m-9-12h18"/>
+  <path fill="none" stroke="#fbdc6c" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" d="M142 18v22m-9-12h18"/>
+  <path fill="url(#plata)" stroke="#46555f" stroke-linejoin="round" stroke-width="2.5" d="M4 0c22-10 42 10 74-2L66 22l14 24C48 56 28 36 4 46Z" transform="translate(142 48)"/>
+  <path fill="none" stroke="#6a3a8c" stroke-width="8" d="M176 49v43m-28-21c22-9 38 9 64-1"/>
+  <g stroke-linejoin="round">
+   <path fill="url(#gules)" stroke="#4c0a10" stroke-width="2.5" d="M-80-10H76q8 0 8 8v22q0 8-8 8H-80Z" transform="matrix(.86 0 0 .86 120 226)"/>
+   <path fill="url(#plata)" stroke="#46555f" stroke-width="2" d="M-80-4H80v24H-80q-8-12 0-24Z" transform="matrix(.86 0 0 .86 120 226)"/>
+   <path fill="none" stroke="#9fb0b8" stroke-linecap="round" stroke-width="1.38" d="M52.92 227.72h134.16M51.2 232.88h135.88m-134.16 5.16h134.16"/>
+  </g>
+  <g transform="matrix(.95 0 0 .95 128 160)">
+   <path fill="none" stroke="#46555f" stroke-linecap="round" stroke-linejoin="round" stroke-width="13" d="M60-6c16 0 14 18 8 26"/>
+   <path fill="none" stroke="#eef2f4" stroke-linecap="round" stroke-linejoin="round" stroke-width="8" d="M60-6c16 0 14 18 8 26"/>
+   <path fill="url(#plata)" stroke="#46555f" stroke-linejoin="round" stroke-width="2.5" d="m-52 14-4 50h12l6-38Zm18 8v44h12l2-40Zm68-2 4 44h12l2-50Zm-12 4 2 42h12V24Z"/>
+   <path fill="url(#plata)" stroke="#46555f" stroke-linejoin="round" stroke-width="2.5" d="M-58-14c-4-16 14-26 24-18 8-10 26-10 32-1 10-9 28-7 34 2 14-5 30 5 26 19 10 10 4 28-8 30-6 12-24 14-32 7-10 9-28 8-34 0-12 8-30 3-32-9-14-2-20-18-10-30Z"/>
+   <path fill="none" stroke="#8c9ba5" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" d="M-42-14q5-9 11-2 3 7-5 8m14-14q5-9 11-2 3 7-5 8m16-4q5-9 11-2 3 7-5 8m16-6q5-9 11-2 3 7-5 8m12 4q5-9 11-2 3 7-5 8m-90 8q5-9 11-2 3 7-5 8m14-12q5-9 11-2 3 7-5 8m14-4Q1-9 7-2q3 7-5 8m16-8q5-9 11-2 3 7-5 8m14 4q5-9 11-2 3 7-5 8m-74 0q5-9 11-2 3 7-5 8m16-4q5-9 11-2 3 7-5 8m16-6q5-9 11-2 3 7-5 8"/>
+   <circle cx="-68" cy="-42" r="27" fill="url(#oro)" stroke="#6b4308" stroke-width="2.5"/>
+   <path fill="none" stroke="#c9332b" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" d="M-68-67v50m-25-25h50"/>
+   <path fill="url(#plata)" stroke="#46555f" stroke-linejoin="round" stroke-width="2" d="M-52-60c10-2 18 6 12 14-4 4-10 2-12-2Z"/>
+   <path fill="url(#plata)" stroke="#46555f" stroke-linejoin="round" stroke-width="2.5" d="M-60-62c14 0 18 16 14 30-4 12-14 14-20 10-6 6-18 4-22-2-2-6 4-12 10-18 2-12 8-20 18-20Z"/>
+   <path fill="none" stroke="#8c9ba5" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" d="M-56-58q5-8 9 0m-19-2q4-8 9-1"/>
+   <circle cx="-68" cy="-42" r="3" fill="#1c2a33"/>
+   <path fill="none" stroke="#46555f" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M-87-27q5 5 11 2"/>
+  </g>
+  <path fill="url(#oro)" stroke="#6b4308" stroke-linejoin="round" stroke-width="2.2" d="m-20 8-4-18 12 8L0-14 12-2l12-8-4 18Z" transform="translate(62 86)"/>
+ </g>
+ <path fill="none" stroke="#000" stroke-width="8" d="M22 28q48 8 98-6 50 14 98 6v124c0 56-42 86-98 113-56-27-98-57-98-113Z" opacity=".14"/>
+ <path fill="url(#brillo)" d="M16 20q52 10 104-6 52 16 104 6v76c-64 20-144 20-208 0Z"/>
+ <path fill="none" stroke="#2a1a05" stroke-linejoin="round" stroke-width="17" d="M16 20q52 10 104-6 52 16 104 6v130c0 64-46 96-104 124-58-28-104-60-104-124Z"/>
+ <path fill="none" stroke="url(#marco)" stroke-linejoin="round" stroke-width="12.5" d="M16 20q52 10 104-6 52 16 104 6v130c0 64-46 96-104 124-58-28-104-60-104-124Z"/>
+ <path fill="none" stroke="#fff3c4" stroke-linejoin="round" stroke-width="2" d="M16 20q52 10 104-6 52 16 104 6v130c0 64-46 96-104 124-58-28-104-60-104-124Z" opacity=".85"/>
+</svg>

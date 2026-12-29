@@ -1,0 +1,32 @@
+{
+  "huella": "95fe46d2cce4",
+  "lema": "En klocka och en sadel",
+  "parrafos": [
+    "Sencelles vapen läses i två steg: en silverklocka, ”seny”, och en sadel, ”sella”. Det säger hur namnet låter, inte var det kommer ifrån.",
+    "Var det kommer ifrån är omtvistat. Kanske tog nybyggare från Centcelles i Tarragona med sig det, eller en Pere de Centelles som fick mark efter erövringen. Andra tänker sig ett mozarabiskt ursprung, äldre än allt det där.",
+    "Det om de hundra sadlarna eller de hundra cellerna är en saga."
+  ],
+  "figuras": "En silverklocka och en sadel",
+  "visitas": {
+    "la-beata-del-pueblo": {
+      "titulo": "Byns saliga",
+      "dato": "Francinaina Cirer gjorde sin fars hus till en plats för bön, och 1851 grundade hon ett kloster i Sencelles.",
+      "historia": "Johannes Paulus II saligförklarade henne 1989. Klostret har ett litet museum om henne, och intill kyrkan står ett stenmonument.",
+      "donde": "Convent de la Caritat och kyrkan Sant Pere, i Sencelles.",
+      "antes": "Kolla om museet är öppet."
+    },
+    "aldeas-de-cincuenta-vecinos": {
+      "titulo": "Småbyar med femtio invånare",
+      "dato": "Jornets hade som mest över trehundra invånare, när vinet planterades. I dag är det knappt femtio kvar.",
+      "historia": "Ruberts, en annan av kommunens småbyar, är ett tjugotal hus och en kyrka från 1770. Det sägs att den bär namnet på en riddare från Tarragona som var med vid erövringen.",
+      "donde": "Ruberts och Jornets, två småbyar i Sencelles."
+    },
+    "miercoles-y-sabado": {
+      "titulo": "Onsdag och lördag",
+      "dato": "Sencelles har marknad två dagar. Leta efter de torkade fikonen, mandeln och vinet, som är härifrån.",
+      "historia": "Kyrkan vid torget tog nästan tvåhundra år att bygga: från 1691 till 1864.",
+      "donde": "Plaça de la Vila i Sencelles.",
+      "antes": "Marknaden hålls på förmiddagen. Infaller den på en helgdag, kolla med kommunen."
+    }
+  }
+}

@@ -1,0 +1,149 @@
+[
+  {
+    "id": "un-pueblo-hecho-aposta",
+    "titulo": "Un pueblo hecho aposta",
+    "dato": "Vilafranca no creció poco a poco. En 1620, Pau Sureda, el dueño de las tierras, la fundó para sus trabajadores y no les cobraba impuestos. De ahí el nombre: villa libre.",
+    "historia": "Lo de Bonany se añadió en 1916, para no confundirla con otras Vilafrancas. En la iglesia, fíjate en la figura de Cristo que hay encima de la cúpula.",
+    "temas": [
+      "Raíces y linajes",
+      "Leyendas y lugares con nombre"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Iglesia de Santa Bàrbara, en Vilafranca.",
+    "lugar": [
+      39.5679,
+      3.087
+    ],
+    "fuentes": [
+      [
+        "Vilafranca de Bonany, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/vilafranca-bonany"
+      ],
+      [
+        "Vilafranca de Bonany, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/vilafranca-de-bonany"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "la-feria-del-melon",
+    "titulo": "La feria del melón",
+    "dato": "En septiembre, Vilafranca hace una feria del melón. Es lo que más se cultiva aquí.",
+    "historia": "Hay concursos de melones y hasta una subasta de cerdos negros. Antes se sembraba sobre todo cereal; el melón vino después.",
+    "temas": [
+      "Mercado y mesa",
+      "Fiesta y tradición"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "meses": [
+      9
+    ],
+    "donde": "Centro de Vilafranca.",
+    "lugar": [
+      39.5679,
+      3.087
+    ],
+    "antes": "Confirma la fecha con el ayuntamiento.",
+    "fuentes": [
+      [
+        "Vilafranca de Bonany, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/vilafranca-bonany"
+      ],
+      [
+        "Vilafranca de Bonany, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/vilafranca-de-bonany"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "demonios-en-julio",
+    "titulo": "Demonios en julio",
+    "dato": "La última semana de julio son las fiestas de la Beata, Santa Catalina Tomàs. Los demonios salen a bailar por las calles.",
+    "historia": "También hay conciertos, teatro y cenas entre vecinos.",
+    "temas": [
+      "Fiesta y tradición"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "meses": [
+      7
+    ],
+    "donde": "Centro de Vilafranca.",
+    "lugar": [
+      39.5679,
+      3.087
+    ],
+    "antes": "Confirma el programa con el ayuntamiento.",
+    "fuentes": [
+      [
+        "Vilafranca de Bonany, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/vilafranca-bonany"
+      ],
+      [
+        "Vilafranca de Bonany, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/vilafranca-de-bonany"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "miercoles-de-melones",
+    "titulo": "Miércoles de melones",
+    "dato": "El miércoles hay mercado en la plaza de Vilafranca. En verano, los melones son de aquí mismo.",
+    "historia": "También hay cerámica pintada, bordados, plantas y ropa.",
+    "temas": [
+      "Mercado y mesa",
+      "Oficios y piedra"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "dias": [
+      3
+    ],
+    "donde": "Plaça Major de Vilafranca.",
+    "lugar": [
+      39.5679,
+      3.087
+    ],
+    "antes": "El mercado es de mañana. Si cae en festivo, confírmalo con el ayuntamiento.",
+    "fuentes": [
+      [
+        "Mercados de Mallorca 2027, Govern de les Illes Balears",
+        "https://www.caib.es/webgoib/documents/81190/4488494/1.+Mercats+Mallorca+2027_v1.pdf/b44812b3-b98d-6455-bf1c-6b7c066bd991?t=1797497143343"
+      ],
+      [
+        "Vilafranca de Bonany, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/vilafranca-de-bonany"
+      ],
+      [
+        "Vilafranca de Bonany, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/vilafranca-bonany"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  }
+]

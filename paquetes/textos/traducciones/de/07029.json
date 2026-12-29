@@ -1,0 +1,45 @@
+{
+  "huella": "b0073a3cb8b4",
+  "lema": "Der Greif der Grafen",
+  "parrafos": [
+    "Der Greif hat Kopf und Beine eines Adlers und den Körper eines Löwen. Der von Lloseta ist silbern auf Rot und trägt eine Grafenkrone.",
+    "Er gehört den Togores, den Grafen von Aiamans. Die neue Gemeinde übernahm ihn 1848 und fügte zwei Bänder mit den Worten AVE und MARIA hinzu, die mit der Zeit verloren gingen."
+  ],
+  "figuras": "Ein silberner Greif mit Krone, auf Rot",
+  "visitas": {
+    "el-dedo-en-la-roca": {
+      "titulo": "Der Finger im Fels",
+      "dato": "Beim Oratorium des Cocó ist ein Loch im Stein, das man es Didalet nennt, den Fingerhut. Es heißt, wer die Finger hineinsteckt, wird gesund.",
+      "historia": "Die Legende erzählt, dass ein muslimischer Hirte hier in einer Felsöffnung das Marienbild fand. Ein Cocó ist genau das: eine Mulde, in der das Wasser stehen bleibt. Das Oratorium ist von 1878, und die ursprüngliche Figur ist seit 1974 in der Pfarrkirche.",
+      "donde": "Oratori del Cocó, am Sturzbach von Almadrà, einen Kilometer von Lloseta.",
+      "antes": "Der Innenraum kann geschlossen sein."
+    },
+    "un-jardin-visto-desde-la-calle": {
+      "titulo": "Ein Garten, von der Straße gesehen",
+      "dato": "Der Palau d’Aiamans war das Haus der Herren von Lloseta. 1927 kaufte ihn die Familie March und baute ihn so sehr um, dass wenig vom Original blieb.",
+      "historia": "Die Nachkommen von Arnau de Togores, der dieses Land 1232 erhielt, waren seit 1634 Grafen von Aiamans und Barone von Lloseta. Die Gärten sieht man von der Straße. Nebenan entstand die klassizistische Kirche aus zwei älteren.",
+      "donde": "Palau d’Aiamans, an der Plaça d’Espanya.",
+      "antes": "Innen ist nur bei Veranstaltungen geöffnet. Man schaut ihn von außen an."
+    },
+    "carbon-debajo-del-pueblo": {
+      "titulo": "Kohle unter dem Dorf",
+      "dato": "Lloseta war ein Bergarbeiterdorf. Beim Bahnhof steht noch die Verladestelle, von der Kohle und Zement mit dem Zug nach Palma gingen.",
+      "historia": "Es war Braunkohle, und zeitweise förderte man rund 25.000 Tonnen im Jahr. Es gab auch Steinbrüche für Kalk und Ton, eine Zementfabrik und vor allem Schuhe. Der Schuh- und Handwerksmarkt ist Anfang Juni.",
+      "donde": "Rund um den Bahnhof von Lloseta."
+    },
+    "sabado-con-cardenal": {
+      "titulo": "Samstag, mit Cardenal",
+      "dato": "Samstags ist Markt vor der Kirche. Frag nach dem Cardenal, dem Kuchen des Dorfes: Biskuit, Baiser und Creme.",
+      "historia": "Es ist ein kleiner Markt mit Obst, Gemüse, Käse, Blumen und Kleidung.",
+      "donde": "Plaça d’Espanya in Lloseta.",
+      "antes": "Der Markt ist vormittags. Fällt er auf einen Feiertag, frag im Rathaus nach."
+    },
+    "el-miercoles-de-pascua": {
+      "titulo": "Der Mittwoch nach Ostern",
+      "dato": "Am ersten Mittwoch nach Ostern geht das Dorf zu Fuß zum Cocó hinauf, um gemeinsam zu essen.",
+      "historia": "Das ist der Pancaritat, die Wallfahrt zum Cocó, und auch Leute aus Binissalem und Inca kommen. Es gibt eine Messe und ein Essen im Freien. Meist fällt er in den März oder April.",
+      "donde": "Von Lloseta zum Oratorium des Cocó, ein Kilometer zu Fuß.",
+      "antes": "Es hängt vom Osterdatum ab. Frag im Rathaus nach."
+    }
+  }
+}

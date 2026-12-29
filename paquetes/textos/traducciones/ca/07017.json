@@ -1,0 +1,39 @@
+{
+  "huella": "93bc42ec4191",
+  "lema": "El poble de la costa",
+  "parrafos": [
+    "Costitx ve del llatí «costa», pendent, amb una terminació que els àrabs pronunciaren a la seva manera. El llogaret nasqué arrambat a un coster, i d’aquí el nom.",
+    "L’escut ho dibuixa: un puig verd amb una creu d’or sobre cel blau. El puig no és alt, però l’escut segueix el nom, no el paisatge.",
+    "Segurament és de quan el poble se separà de Sencelles, a mitjan segle XIX."
+  ],
+  "figuras": "Una costa verda amb una creu d’or, sobre blau",
+  "visitas": {
+    "los-toros-que-se-fueron-a-madrid": {
+      "titulo": "Els bous que se n’anaren a Madrid",
+      "dato": "El 1895, en refer una paret per guanyar camp, aparegueren tres caps de bou de bronze. En demanaven 3.500 pessetes i el Louvre els volia, però els comprà l’Estat.",
+      "historia": "Eren devora un santuari de la cultura talaiòtica. Ningú no sap del cert si eren déus, ni si es feren aquí o vingueren de fora. Costitx fa dècades que demana que tornin. Al lloc hi queden sis columnes de pedra; la restauració de 1995 es discutí molt, així que no et fiïs del tot del que veus.",
+      "donde": "Santuari de Son Corró, quilòmetre 2,8 de la carretera de Sencelles a Costitx. A uns 100 metres de l’asfalt."
+    },
+    "la-virgen-de-los-ninos-del-coro": {
+      "titulo": "La Mare de Déu dels nins del cor",
+      "dato": "La llegenda diu que la Mare de Déu de Costitx la trobaren uns nins del cor a finals del segle XIV.",
+      "historia": "La imatge és antiga de veritat: els historiadors la situen en els primers temps després de la conquesta. L’església és sobretot del segle XVIII. Costitx depengué de Sencelles fins al 1858.",
+      "donde": "Església de la Mare de Déu de Costitx, al centre.",
+      "antes": "Fora de missa pot estar tancada."
+    },
+    "el-pueblo-en-flor": {
+      "titulo": "El poble en flor",
+      "dato": "A la primavera, els veïns adornen amb flors els carrers, els portals i les places de Costitx.",
+      "historia": "És la fira Costitx en Flor. La fan entre veïns, floristes i artistes, i també s’hi parla d’hort i jardí. Sol caure entre finals d’abril i maig.",
+      "donde": "Carrers i places del centre de Costitx.",
+      "antes": "La data canvia cada any. Confirma-la amb l’Ajuntament de Costitx."
+    },
+    "sabado-junto-a-la-iglesia": {
+      "titulo": "Dissabte devora l’església",
+      "dato": "Un mercat de poble petit: verdura, fruita seca, formatge, flors i una mica d’artesania.",
+      "historia": "Es munta els dissabtes de matí a la plaça de l’església. Al voltant, el paisatge és d’ametlers, i l’ametla encara és el conreu principal.",
+      "donde": "Plaça del Jardí, devora l’església.",
+      "antes": "El mercat és de matí. Si cau en festiu, confirma-ho amb l’ajuntament."
+    }
+  }
+}

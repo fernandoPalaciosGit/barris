@@ -1,0 +1,147 @@
+[
+  {
+    "id": "la-dama-gana-al-demonio",
+    "titulo": "La dama gana al demonio",
+    "dato": "En agosto, los cossiers bailan por Montuïri. En el baile hay una dama y un demonio, y gana ella.",
+    "historia": "Es por Sant Bartomeu. Hay noticia de ellos desde 1821, y son el único grupo de la isla que nunca ha dejado de bailar.",
+    "temas": [
+      "Fiesta y tradición",
+      "Leyendas y lugares con nombre"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "meses": [
+      8
+    ],
+    "donde": "Calles del centro de Montuïri.",
+    "lugar": [
+      39.5676,
+      2.9817
+    ],
+    "antes": "Confirma los días y las horas en el programa del ayuntamiento.",
+    "fuentes": [
+      [
+        "Los cossiers de Montuïri, Illes Balears",
+        "https://www.illesbalears.travel/en/mallorca/the-montuiri-cossiers-the-soul-of-the-festival-of-sant-bartomeu"
+      ],
+      [
+        "Montuïri, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/montuiri"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "dos-mil-toneladas-en-una-torre",
+    "titulo": "Dos mil toneladas en una torre",
+    "dato": "El talaiot mayor de Son Fornés mide 17 metros de lado a lado. Es el más grande que se conoce en Mallorca.",
+    "historia": "Hicieron falta unas 2.000 toneladas de piedra. Dentro siguen los cuatro bloques de la columna central. En otra de las torres se entraba por arriba, y se bajaba por una escalera de caracol. La Universitat Autònoma de Barcelona lleva cincuenta años excavando aquí.",
+    "temas": [
+      "Raíces y linajes",
+      "Oficios y piedra"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Son Fornés, en la carretera de Pina, a las afueras de Montuïri. El último tramo es de tierra.",
+    "lugar": [
+      39.585,
+      2.967
+    ],
+    "fuentes": [
+      [
+        "Son Fornés, Mallorca.com",
+        "https://www.mallorca.com/es/guia/lugares-de-interes/poblat-talaiotic-de-son-fornes"
+      ],
+      [
+        "Son Fornés, Illes Balears",
+        "https://www.illesbalears.travel/en/mallorca/archaeological-site-son-fornes"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "el-barrio-de-los-molinos",
+    "titulo": "El barrio de los molinos",
+    "dato": "Es Molinar es la parte más alta y más vieja de Montuïri. Las torres de los molinos de viento siguen en pie, y desde allí se ve el llano.",
+    "historia": "La primera iglesia del pueblo ya estaba en este barrio en 1248.",
+    "temas": [
+      "Oficios y piedra",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Barrio des Molinar, en Montuïri.",
+    "lugar": [
+      39.5642,
+      2.9822
+    ],
+    "antes": "Los molinos se miran desde fuera.",
+    "fuentes": [
+      [
+        "Montuïri, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/montuiri"
+      ],
+      [
+        "Montuïri, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/montuiri"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "lunes-en-la-plaza",
+    "titulo": "Lunes en la plaza",
+    "dato": "Montuïri es de los pocos pueblos con mercado en lunes. Se pone en la Plaça Major.",
+    "historia": "Al lado está la iglesia de Sant Bartomeu. Dentro hay un retablo de Mateu Llopis, del siglo XVI.",
+    "temas": [
+      "Mercado y mesa",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "dias": [
+      1
+    ],
+    "donde": "Plaça Major de Montuïri.",
+    "lugar": [
+      39.5676,
+      2.9817
+    ],
+    "antes": "El mercado es de mañana. Si cae en festivo, confírmalo con el ayuntamiento.",
+    "fuentes": [
+      [
+        "Mercados de Mallorca 2027, Govern de les Illes Balears",
+        "https://www.caib.es/webgoib/documents/81190/4488494/1.+Mercats+Mallorca+2027_v1.pdf/b44812b3-b98d-6455-bf1c-6b7c066bd991?t=1797497143343"
+      ],
+      [
+        "Montuïri, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/montuiri"
+      ],
+      [
+        "Montuïri, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/montuiri"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  }
+]

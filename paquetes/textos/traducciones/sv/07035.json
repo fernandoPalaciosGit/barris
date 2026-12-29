@@ -1,0 +1,39 @@
+{
+  "huella": "1f08946494a2",
+  "lema": "Byn vid Hälsans Madonna",
+  "parrafos": [
+    "Först kom helgedomen och sedan byn. I slutet av 1500-talet byggdes ett kapell åt Mare de Déu de la Salut på allmän mark, Comunes de Maria, och husen växte upp runt det.",
+    "Flera gånger under 1700-talet bad byn om att få skiljas från Santa Margalida. Det lyckades 1836."
+  ],
+  "figuras": "Marias monogram under en krona, på blått",
+  "visitas": {
+    "el-conde-malo": {
+      "titulo": "Den onde greven",
+      "dato": "På 1600-talet lade greven av Formiguera tunga skatter på Maria. Det blev uppror, och Joan Font Roig och Antoni Quetgles dödades av hans män.",
+      "historia": "Byn växte upp runt helgedomen Mare de Déu de la Salut, från slutet av 1500-talet. Dagens byggnad blev klar 1786. Maria blev kommun först 1836, efter flera försök.",
+      "donde": "Kyrkan Mare de Déu de la Salut, allra högst upp i byn.",
+      "antes": "Kan vara stängd när det inte är mässa."
+    },
+    "tomates-para-todo-el-invierno": {
+      "titulo": "Tomater för hela vintern",
+      "dato": "Ramellet-tomaten hängs upp i klasar inomhus och håller i månader. I augusti håller Maria en kvällsmarknad för den.",
+      "historia": "Där finns stånd med hantverk och varor från trakten. I augusti är det också fest för glosadors, de som improviserar verser i sång och svarar varandra.",
+      "donde": "Centrala Maria de la Salut.",
+      "antes": "Datumet ändras varje år. Kolla med kommunen."
+    },
+    "la-tierra-del-trigo": {
+      "titulo": "Vetets land",
+      "dato": "Fälten runt Maria hör till öns bästa sädesmarker. De byter färg med varje årstid.",
+      "historia": "Under dem finns märgel från ett hav för miljoner år sedan. Mellan åkrarna står mandelträd, johannesbrödträd och vinstockar. Det finns lugna vägar att cykla eller gå på.",
+      "donde": "Småvägarna runt Maria, till exempel mot Roqueta.",
+      "antes": "Det finns mycket lite skugga. På sommaren är det bäst tidigt på morgonen."
+    },
+    "viernes-delante-del-ayuntamiento": {
+      "titulo": "Fredag framför rådhuset",
+      "dato": "På fredagar är det marknad på Plaça des Pou: frukt, grönsaker, växter, kläder och skor.",
+      "historia": "Titta efter melonerna, vitlöken och mandeln, som är härifrån.",
+      "donde": "Plaça des Pou, framför rådhuset.",
+      "antes": "Marknaden hålls på förmiddagen. Infaller den på en helgdag, kolla med kommunen."
+    }
+  }
+}

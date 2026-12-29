@@ -1,0 +1,150 @@
+[
+  {
+    "id": "el-ayuntamiento-es-un-castillo",
+    "titulo": "El ayuntamiento es un castillo",
+    "dato": "El ayuntamiento de Andratx es una casa fortificada, sobre una colina habitada desde hace unos 2.600 años.",
+    "historia": "Antes de la conquista catalana fue una finca musulmana. Después pasó a los Pomar y más tarde a Guillem Desmàs, de quien le viene el nombre: Son Mas. La torre se añadió para defenderse. El aire neogótico es muy posterior, de una gran reforma hecha entre los siglos XIX y XX. El ayuntamiento la compró en los años noventa, y en las obras y excavaciones salieron restos talayóticos.",
+    "temas": [
+      "Raíces y linajes",
+      "Oficios y piedra"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "dias": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "donde": "Avinguda de la Cúria, 1, en lo alto del pueblo. Desde la terraza se ve Andratx entero.",
+    "lugar": [
+      39.5799,
+      2.4231
+    ],
+    "antes": "Es un edificio municipal en uso y cierra el fin de semana.",
+    "fuentes": [
+      [
+        "Son Mas, Accés Mallorca",
+        "https://accesmallorca.com/attractions/son-mas/"
+      ],
+      [
+        "Estructuras talayóticas en Son Mas, Última Hora",
+        "https://www.ultimahora.es/noticias/cultura/2015/08/05/158459/arqueologia-confirma-hay-estructuras-talayoticas-castell-son-mas.html"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "la-iglesia-donde-se-refugiaban",
+    "titulo": "La iglesia donde se refugiaban",
+    "dato": "Junto a la iglesia de Santa Maria se construyó una torre por miedo a los piratas. La iglesia también era el refugio.",
+    "historia": "Una bula de 1248 ya nombra una iglesia en Andratx. La torre de defensa se levantó después, en el siglo XV o en el XVI según la fuente. La iglesia se amplió a finales del XVIII, y de entonces es su aspecto de ahora.",
+    "temas": [
+      "Raíces y linajes",
+      "Oficios y piedra"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "En la parte alta del centro, sobre las plazas.",
+    "lugar": [
+      39.5772,
+      2.4219
+    ],
+    "antes": "Si quieres ver el interior, confirma con la parroquia cuándo abre.",
+    "fuentes": [
+      [
+        "Santa Maria d’Andratx, Accés Mallorca",
+        "https://accesmallorca.com/attractions/santa-maria-andratx/"
+      ],
+      [
+        "Santa Maria, XMallorca",
+        "https://xmallorca.com/?p=2184"
+      ],
+      [
+        "Andratx, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/andratx"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "el-islote-de-la-tormenta-y-la-isla-que-se-salvo",
+    "titulo": "El islote de la tormenta y la isla que se salvó",
+    "dato": "Desde la orilla de Sant Elm se ven dos islas con historia: es Pantaleu, donde Jaume I resguardó sus barcos, y sa Dragonera, que estuvo a punto de urbanizarse.",
+    "historia": "En septiembre de 1229 la flota se protegió de una tormenta junto al islote, a unos 300 metros de la playa. Desde allí se buscó el sitio para desembarcar. En 1977 un grupo de jóvenes ocupó sa Dragonera para frenar una urbanización. Ganaron: el Consell la compró en 1987 y es parque natural desde 1995.",
+    "temas": [
+      "Raíces y linajes",
+      "Naturaleza escondida"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Paseo de Sant Elm, frente al mar. A es Pantaleu no se puede entrar: es reserva.",
+    "lugar": [
+      39.5797,
+      2.3522
+    ],
+    "antes": "La vista vale todo el año. El barco a sa Dragonera suele salir de marzo a octubre.",
+    "fuentes": [
+      [
+        "Parc natural de sa Dragonera, Govern de les Illes Balears",
+        "https://caib.es/sites/espaisnaturalsprotegits/es/parc_natural_de_sa_dragonera/"
+      ],
+      [
+        "Pantaleu, Wikipedia",
+        "https://en.wikipedia.org/wiki/Pantaleu"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "miercoles-en-la-vila",
+    "titulo": "Miércoles en «la Vila»",
+    "dato": "Los vecinos llaman a Andratx «la Vila», y los miércoles las plazas de debajo de la iglesia se llenan de puestos.",
+    "historia": "Hay fruta, verdura y pescado, y también ropa y cosas para la casa. Conviene ir por la mañana. Los sábados hay otro mercado en s’Arracó.",
+    "temas": [
+      "Mercado y mesa"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "dias": [
+      3
+    ],
+    "donde": "Plazas del centro, bajo la iglesia.",
+    "lugar": [
+      39.5772,
+      2.4219
+    ],
+    "antes": "El mercado es de mañana. Si cae en festivo, confírmalo con el ayuntamiento.",
+    "fuentes": [
+      [
+        "Mercados de Mallorca 2027, Govern de les Illes Balears",
+        "https://www.caib.es/webgoib/documents/81190/4488494/1.+Mercats+Mallorca+2027_v1.pdf/b44812b3-b98d-6455-bf1c-6b7c066bd991?t=1797497143343"
+      ],
+      [
+        "Andratx, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/andratx"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  }
+]

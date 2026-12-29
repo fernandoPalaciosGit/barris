@@ -1,0 +1,39 @@
+{
+  "huella": "05fb6f8af423",
+  "lema": "Kanske folket från Marrakech",
+  "parrafos": [
+    "Alcover och Moll läste i Marratxí namnet på folk från Marrakech. Coromines såg det inte så och tänkte på en hydda. Guillem Rosselló Bordoy tvivlar på båda och lämnar frågan öppen.",
+    "Församlingen fanns redan 1248. Byn har däremot aldrig varit en enda: Pòrtol, sa Cabaneta, Pla de na Tesa och Pont d’Inca växte var för sig, och rådhuset flyttade till sa Cabaneta 1864."
+  ],
+  "figuras": "Fem guldbitar och två silverfiskar, på blått",
+  "visitas": {
+    "un-molino-lleno-de-barro": {
+      "titulo": "En kvarn full av lera",
+      "dato": "Museu del Fang ligger i en mjölkvarn. I tornet finns en tom nisch där Santa Bàrbara stod, kvarnens skyddshelgon, och under den ett årtal: 1809.",
+      "historia": "Här finns över 900 föremål: grytor, krus, tegelpannor och siurells, visselpiporna av lera. Kommunen köpte kvarnen 1977 och öppnade museet 2002.",
+      "donde": "Museu del Fang, i sa Cabaneta.",
+      "antes": "Kolla öppettiderna med museet."
+    },
+    "nueve-alfareros": {
+      "titulo": "Nio krukmakare",
+      "dato": "I Pòrtol fanns som mest tjugo lerverkstäder. I dag finns nio krukmakare kvar, och två till i sa Cabaneta, grannbyn.",
+      "historia": "Leran kommer från fälten runt om. Härifrån kommer lergrytorna och lerformarna i många mallorkinska kök. Man köper direkt av den som gör dem.",
+      "donde": "Verkstäder runt om i Pòrtol.",
+      "antes": "Varje verkstad har sina tider. Ring först om du ska till en viss."
+    },
+    "el-silbato-blanco": {
+      "titulo": "Den vita visselpipan",
+      "dato": "En siurell är en visselpipa av lera, målad vit med röda och gröna penseldrag. Den kan vara en man, en ryttare, ett djur eller en demon.",
+      "historia": "Det var bönderna som gjorde dem. Joan Miró tyckte så mycket om dem att de påverkade hans konst. I mars samlar Fira del Fang krukmakarna i en vecka.",
+      "donde": "Fira del Fang, i Marratxí.",
+      "antes": "Kolla datum och plats med Ajuntament de Marratxí."
+    },
+    "la-parroquia-y-su-santo": {
+      "titulo": "Församlingen och dess helgon",
+      "dato": "Marratxí var församling redan 1248, och dess helgon är Sant Marçal. I slutet av juni firar byn honom.",
+      "historia": "Kommunen har inte ett enda centrum utan flera byar. Sa Cabaneta är huvudort sedan 1864.",
+      "donde": "Kyrkan Sant Marçal, i sa Cabaneta.",
+      "antes": "Kolla programmet med Ajuntament de Marratxí."
+    }
+  }
+}

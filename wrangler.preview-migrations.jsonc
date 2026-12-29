@@ -1,0 +1,6 @@
+{
+  // Solo para aplicar las migraciones a la base de las vistas previas: Wrangler no lee `previews` al migrar.
+  "name": "barris",
+  "compatibility_date": "2026-12-17",
+  "d1_databases": [{ "binding": "PREVIEW_DB", "database_name": "barris-pruebas", "database_id": "00000000-0000-0000-0000-000000000002", "migrations_dir": "migrations" }]
+}

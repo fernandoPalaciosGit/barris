@@ -1,0 +1,43 @@
+{
+  "leyendas": {
+    "vapor": {
+      "titulo": "De andra passagerarna",
+      "texto": "I februari 1839 lämnade Chopin och George Sand ön med ångaren ”El Mallorquín”, som var lastad med grisar. Hon skrev att ”de där herrarna” behandlades bättre än passagerarna."
+    },
+    "capa": {
+      "titulo": "Manteln som ännu seglar",
+      "texto": "Arg på kungen och utan båt som kunde ta honom från Mallorca kastade Sankt Raimund av Penyafort sin mantel på vattnet, reste staven som mast och kom fram till Barcelona på en halv dag. Det sägs att manteln for ut till havs igen av sig själv och att den ännu seglar."
+    },
+    "avion": {
+      "titulo": "Alltför väl mottagen",
+      "texto": "Den 2 juli 1916 gjorde Salvador Hedilla den första flygningen från Barcelona till Palma. På den öppna platsen vid Can Pere Antoni väntade så mycket folk att han inte vågade gå ner. Han flög vidare och landade ute på fälten, i Son Sunyer."
+    },
+    "invisible": {
+      "titulo": "Ön som bara har skugga",
+      "texto": "Halvvägs till Mallorca sägs det finnas en osynlig ö. Man ser den bara på mycket nära håll, när solen står högt, och man hittar den tack vare dess skugga. Piraterna grävde ner sina skatter där."
+    },
+    "hondero": {
+      "titulo": "Bröd för en träff",
+      "texto": "Strabon berättar att barnen på de här öarna inte fick sitt bröd förrän de hade träffat det med slungan. När Rom kom för att erövra dem lät Metellus spänna hudar över däcken som skydd mot stenarna."
+    },
+    "rosa": {
+      "titulo": "Cresques kompassros",
+      "texto": "Cresques Abraham gjorde kompasser i Palma. Med sin son Jafudà ritade han den katalanska atlasen 1375, en av medeltidens stora kartor. För dig har kompassrosen pekat ut {viento}."
+    },
+    "dragon": {
+      "titulo": "Draken på sa Dragonera",
+      "texto": "Några säger att ön heter så på grund av sin siluett, som liknar en drake som ligger i havet. Andra säger att det är på grund av ödlorna, som det finns massor av där."
+    }
+  },
+  "vientos": [
+    "tramuntana, nordanvinden",
+    "gregal, nordostvinden",
+    "llevant, östanvinden",
+    "xaloc, sydostvinden",
+    "migjorn, sunnanvinden",
+    "llebeig, sydvästvinden",
+    "ponent, västanvinden",
+    "mestral, nordvästvinden"
+  ],
+  "roqueta": "Den lilla klippan: så kallar mallorkinerna sin ö. ”Det finns inget som den”, säger de när de kommer hem."
+}

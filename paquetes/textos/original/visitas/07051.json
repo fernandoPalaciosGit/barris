@@ -1,0 +1,149 @@
+[
+  {
+    "id": "un-castillo-con-foso-entre-dunas",
+    "titulo": "Un castillo con foso entre dunas",
+    "dato": "El castillo de la Punta de n’Amer es una torre cuadrada con un foso cortado en la roca y un puente levadizo. Tres guardas vigilaban desde allí a los corsarios.",
+    "historia": "Se construyó entre 1693 y 1696, después de que un ataque se llevara a varios pescadores. La piedra salió de una cantera de la misma punta. El camino pasa entre dunas, pinos, romero y sabinas. Es una zona protegida desde 1991.",
+    "temas": [
+      "Naturaleza escondida",
+      "Oficios y piedra"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Punta de n’Amer, andando desde sa Coma.",
+    "lugar": [
+      39.5819,
+      3.4005
+    ],
+    "antes": "Hay unos seis kilómetros ida y vuelta, casi sin cuestas. Lleva agua.",
+    "fuentes": [
+      [
+        "Castell de sa Punta de n’Amer, Ancient History Sites",
+        "https://www.ancient-history-sites.com/sites/castell-de-sa-punta-de-n-amer/"
+      ],
+      [
+        "Paseo por la Punta de n’Amer, Ich geh wandern",
+        "https://www.ich-geh-wandern.de/duenen-waelder-und-es-castell-wandertour-auf-der-halbinsel-punta-de-namer"
+      ],
+      [
+        "Sant Llorenç, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/sant-llorenc"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "un-poblado-junto-a-la-playa",
+    "titulo": "Un poblado junto a la playa",
+    "dato": "En s’Illot, cerca del mar, hay un poblado de hace casi tres mil años, con su muralla de piedras enormes.",
+    "historia": "Lo dio a conocer un cura en 1955, y diez años después vinieron a excavarlo de la universidad alemana de Marburgo. Hay quien piensa que pudo ser el primer pueblo de pescadores de Mallorca.",
+    "temas": [
+      "Raíces y linajes",
+      "Naturaleza escondida"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Poblat talaiòtic de s’Illot.",
+    "lugar": [
+      39.5684,
+      3.3723
+    ],
+    "antes": "Se paga una entrada pequeña. Confirma el horario.",
+    "fuentes": [
+      [
+        "Poblat talaiòtic de s’Illot, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares-de-interes/poblat-talaiotic-de-sillot"
+      ],
+      [
+        "Sant Llorenç, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/sant-llorenc"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "el-pueblo-de-los-cardos",
+    "titulo": "El pueblo de los cardos",
+    "dato": "Cardassar viene de cardos. Antes, el pueblo se llamaba Sant Llorenç de Bellver.",
+    "historia": "La iglesia estaba dedicada a Santa Maria de Bellver, y ya existía en 1236. El nombre de ahora consta en 1519. El pueblo dependía de Manacor, intentó separarse dos veces y lo consiguió en 1892.",
+    "temas": [
+      "Raíces y linajes",
+      "Leyendas y lugares con nombre"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Iglesia de Sant Llorenç.",
+    "lugar": [
+      39.6113,
+      3.2859
+    ],
+    "antes": "Fuera de misa puede estar cerrada.",
+    "fuentes": [
+      [
+        "Sant Llorenç, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/sant-llorenc"
+      ],
+      [
+        "Sant Llorenç des Cardassar, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/sant-llorenc-des-cardassar"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "jueves-en-la-calle-mayor",
+    "titulo": "Jueves en la calle Mayor",
+    "dato": "El jueves, el mercado ocupa la calle Mayor y la plaza de la iglesia: queso, sobrasada, miel, plantas y ropa.",
+    "historia": "De camino, busca el Pou Vell, el pozo que daba agua al pueblo.",
+    "temas": [
+      "Mercado y mesa",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "dias": [
+      4
+    ],
+    "donde": "Carrer Major y plaza de la iglesia.",
+    "lugar": [
+      39.6113,
+      3.2859
+    ],
+    "antes": "El mercado es de mañana. Si cae en festivo, confírmalo con el ayuntamiento.",
+    "fuentes": [
+      [
+        "Mercados de Mallorca 2027, Govern de les Illes Balears",
+        "https://www.caib.es/webgoib/documents/81190/4488494/1.+Mercats+Mallorca+2027_v1.pdf/b44812b3-b98d-6455-bf1c-6b7c066bd991?t=1797497143343"
+      ],
+      [
+        "Sant Llorenç des Cardassar, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/sant-llorenc-des-cardassar"
+      ],
+      [
+        "Sant Llorenç, Accés Mallorca",
+        "https://accesmallorca.com/mallorca-guides/sant-llorenc"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  }
+]

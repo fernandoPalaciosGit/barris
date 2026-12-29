@@ -1,0 +1,40 @@
+{
+  "huella": "adade408886d",
+  "lema": "El consell, en llatí",
+  "parrafos": [
+    "Pancracio Celdrán fa venir el nom del llatí «concilium», la reunió dels qui decideixen junts.",
+    "Consell tardà a decidir pel seu compte. Fou d’Alaró fins ben entrat el segle XX, i al cens de 1930 surt per primera vegada com a municipi.",
+    "L’edifici de l’ajuntament el projectà Guillem Forteza el 1932, però no per a l’ajuntament: havia de ser una escola."
+  ],
+  "figuras": "Un feix de vares amb la seva destral sobre or, i una torre de plata sobre blau",
+  "visitas": {
+    "cuchillos-del-mismo-yunque": {
+      "titulo": "Ganivets de la mateixa enclusa",
+      "dato": "La ferreria Campins obrí el 1890 i encara fa ganivets a mà. Va per la quarta generació.",
+      "historia": "Joan Campins començà als 17 anys amb son pare, que n’havia après del seu. Diuen que l’enclusa és la del primer dia. Consell és terra de trinxets, les navalles mallorquines de fulla corba. Els mànecs són d’olivera.",
+      "donde": "Carrer d’Alcúdia, 75, el carrer principal de Consell.",
+      "antes": "És un taller en marxa i sol obrir només de dilluns a divendres de matí."
+    },
+    "domingo-de-trastos": {
+      "titulo": "Diumenge de trastos",
+      "dato": "El mercat de segona mà més conegut de l’illa es munta cada diumenge de matí entre les naus d’un polígon.",
+      "historia": "Hi ha mobles, llibres, discos, eines i antiguitats. Segons una revista local el posà en marxa un britànic, i des d’aleshores els bars del poble obren els diumenges.",
+      "donde": "Polígon industrial de Consell, a l’entrada del poble.",
+      "antes": "És de matí i a migdia ja es recull."
+    },
+    "el-puente-entre-dos-pueblos": {
+      "titulo": "El pont entre dos pobles",
+      "dato": "Es Pont Trencat creua el torrent de Solleric entre Consell i Alaró. És medieval i de pedra de la zona.",
+      "historia": "Per aquí passa el Camí del Raiguer, que segueix la direcció de la via romana entre Palma i Pollentia. Hi ha una ruta circular a peu entre Consell, Alaró i Binissalem que el creua. Al costat hi ha una àrea recreativa amb taules.",
+      "donde": "Àrea recreativa es Pont Trencat, ja en terme d’Alaró.",
+      "antes": "Hi ha molt poc lloc per aparcar."
+    },
+    "agosto-en-consell": {
+      "titulo": "Agost a Consell",
+      "dato": "Les festes de Sant Bartomeu omplen el poble cap al 24 d’agost.",
+      "historia": "Hi ha concerts, jocs, balls i música popular durant dies. La plaça on es reuneix tothom és en un dels punts més alts del poble, al costat de l’església. A l’església es mesclen estils i materials molt diferents: es feu amb el que hi havia, perquè no sobraven els doblers.",
+      "donde": "Plaça Major de Consell.",
+      "antes": "El programa canvia cada any. Mira’l al web de l’ajuntament."
+    }
+  }
+}

@@ -1,0 +1,150 @@
+[
+  {
+    "id": "la-mula-sabia-el-camino",
+    "titulo": "La mula sabía el camino",
+    "dato": "Hasta el siglo XIX, el Camí des Correu era la única comunicación entre Banyalbufar y Esporles. Se llevaban tantos tomates que la mula iba sola.",
+    "historia": "Era camino real: por aquí pasaban la comida y los carros hacia Palma. Los dos pueblos fueron un solo municipio hasta 1836. Son 7,7 km fáciles, unas dos horas y media. Hoy está señalizado como sendero de gran recorrido.",
+    "temas": [
+      "Naturaleza escondida",
+      "Oficios y piedra"
+    ],
+    "andar": "Media jornada",
+    "companias": [
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Sale de Esporles, por la carretera de Banyalbufar.",
+    "lugar": [
+      39.6688,
+      2.5699
+    ],
+    "antes": "La distancia es solo de ida. Mira antes el autobús de vuelta desde Banyalbufar.",
+    "fuentes": [
+      [
+        "Camí des Correu, Govern de les Illes Balears",
+        "https://www.caib.es/sites/espaisnaturalsprotegits/ca/10_15_cami_des_correu"
+      ],
+      [
+        "Esporles, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/esporles"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "mira-bajo-los-aleros",
+    "titulo": "Mira bajo los aleros",
+    "dato": "En la Vila Vella, algunas casas sencillas tienen pintadas las tejas del alero. Son de mediados del siglo XIX.",
+    "historia": "Están en las calles de Darrere sa Paret y des Gorg, junto al torrente. Más arriba, la fuente de Son Tries todavía abastece al pueblo por una galería subterránea y tiene un lavadero. Las primeras casas de Esporles son del siglo XIII.",
+    "temas": [
+      "Oficios y piedra",
+      "Leyendas y lugares con nombre"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Vila Vella, en la orilla este del torrente, desde el Passeig del Rei.",
+    "lugar": [
+      39.6713,
+      2.5791
+    ],
+    "fuentes": [
+      [
+        "Esporles, el pueblo, Serra de Tramuntana",
+        "https://serradetramuntana.net/en/-/esporleselpueblo"
+      ],
+      [
+        "Esporles, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/esporles"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "de-telares-a-libros",
+    "titulo": "De telares a libros",
+    "dato": "Esporles tuvo fábricas de papel y de tejidos hasta 1959. Las atrajo la abundancia de agua. Una de las más grandes es ahora la biblioteca.",
+    "historia": "Se llama Sa Fàbrica y abrió en 2010. Las demás son viviendas o están vacías, pero si paseas junto al agua se reconocen. La iglesia de Sant Pere se rehízo en esa misma época, a principios del siglo XX.",
+    "temas": [
+      "Oficios y piedra",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Centro de Esporles, siguiendo el torrente.",
+    "lugar": [
+      39.6705,
+      2.577
+    ],
+    "antes": "Para entrar en la biblioteca, mira antes el horario.",
+    "fuentes": [
+      [
+        "Esporles, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/esporles"
+      ],
+      [
+        "Esporles, Wikipedia",
+        "https://en.wikipedia.org/wiki/Esporles"
+      ],
+      [
+        "Esporles, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares/esporles"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "el-domingo-mas-dulce",
+    "titulo": "El domingo más dulce",
+    "dato": "El primer domingo de octubre, el Passeig del Rei se llena de ensaimadas, crespells, cocas y chocolate.",
+    "historia": "Es la Fira Dolça, que se hace desde 2005. Los crespells, unas galletas con forma de estrella o de flor, son de origen judío. Hay talleres para niños y concurso de repostería.",
+    "temas": [
+      "Fiesta y tradición",
+      "Mercado y mesa"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "meses": [
+      10
+    ],
+    "dias": [
+      0
+    ],
+    "donde": "Passeig del Rei, en Esporles.",
+    "lugar": [
+      39.6688,
+      2.5771
+    ],
+    "antes": "Va mucha gente. Confirma la fecha con el Ajuntament d’Esporles.",
+    "fuentes": [
+      [
+        "Esporles, Wikipedia",
+        "https://en.wikipedia.org/wiki/Esporles"
+      ],
+      [
+        "Fira Dolça, Última Hora",
+        "https://www.ultimahora.es/noticias/part-forana/2025/10/05/2484491/esporles-saborea-dia-mas-dulce.html"
+      ],
+      [
+        "Fira Dolça, Illes Balears",
+        "https://illesbalears.travel/en/mallorca/events-fira-dolca-de-esporles-feria-dulce-de-esporles"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  }
+]

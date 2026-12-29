@@ -1,0 +1,45 @@
+{
+  "huella": "04a168a17c45",
+  "lema": "Varbūt akmeņozolu mežs",
+  "parrafos": [
+    "Neviens droši nezina, ko nozīmē Artà. Cits to lasa grieķiski, cits saskata berberu klanu, kas sevi sauca par „Dieva izredzēto”, un vēl cits atrod ibēru sakni, radniecīgu basku vārdam „arte”, akmeņozols.",
+    "Trīstorņu pils ģerbonī atgādina par nocietinājumu Almudaina, kas vainago ciemu. Virs tās ir zelta lode ar krustu.",
+    "Jeroni de Berard, kurš te bija 1789. gadā, jau tad atzina, ka neviens nezina, no kurienes ģerbonis nācis."
+  ],
+  "figuras": "Pils ar trim torņiem, lodi un krustu, uz sarkana",
+  "visitas": {
+    "el-poblado-y-sus-piedras-de-ocho-toneladas": {
+      "titulo": "Apmetne un tās astoņu tonnu akmeņi",
+      "dato": "Ses Païsses mūrī ir bluķi, kas sver līdz apmēram astoņām tonnām, un galvenā ieeja ir divas stāvus klintis ar trešo virsū.",
+      "historia": "Vidējo torni uzcēla ap 850. gadu pirms mūsu ēras. Mūris tapa gadsimtiem vēlāk un apjož apmetni ar ap 350 metriem akmens. Pirmais te raka itālis Giovanni Lilliu, kurš to salīdzināja ar Sardīnijas celtnēm. Šī vieta iedvesmoja Costa i Llobera uzrakstīt „La deixa del geni grec”, 1900. gadā.",
+      "donde": "Camí de sa Corballa, Artà nomalē, starp akmeņozoliem. Pamats ir nelīdzens.",
+      "antes": "Darba laiku noskaidro Artà tūrisma birojā. Vidējā tornī ieiet nedrīkst."
+    },
+    "la-fortaleza-que-quemaron-para-curarla": {
+      "titulo": "Cietoksnis, ko nodedzināja, lai dziedinātu",
+      "dato": "1820. gadā, mēra laikā, Sant Salvador bija slimnīca. Pēc tam visu sadedzināja, izņemot Dievmātes tēlu.",
+      "historia": "Tēls izglābās, jo bija aiznests uz draudzes baznīcu. Tagadējo svētnīcu sāka celt 1825. gadā un iesvētīja 1832. gadā. Mūri ir daudz senāki: tas bija musulmaņu nocietinājums ar mošeju, ko Jaume I pārvērta par baznīcu. 16. gadsimtā tos pārbūvēja aizsardzībai pret pirātiem.",
+      "donde": "No draudzes baznīcas augšup ved kāpnes ar 180 pakāpieniem."
+    },
+    "una-puerta-que-nadie-termino": {
+      "titulo": "Portāls, ko neviens nepabeidza",
+      "dato": "Artà draudzes baznīcu sāka celt 1573. gadā, un tas prasīja gadsimtus. Viens no abiem portāliem, Portal dels Homes, joprojām nav pabeigts.",
+      "historia": "Otru, Portal de ses Dones, pabeidza 19. gadsimtā pēc Bartomeu Ferrà zīmējuma. Velves noslēdza tikai 1816. gadā. Pameklē arī 1813. gada saules pulksteni.",
+      "donde": "Sant Salvador kāpņu lejā.",
+      "antes": "Ja gribi redzēt iekšpusi, noskaidro draudzē, kad ir atvērts."
+    },
+    "el-tren-que-duro-56-anos": {
+      "titulo": "Vilciens, kas gāja 56 gadus",
+      "dato": "Vilciens Artà sasniedza 1921. gadā un pārstāja iet 1977. gadā. Stacija vēl stāv, un tur, kur bija sliedes, tagad pastaigājas.",
+      "historia": "Līnijas būvi panāca uzņēmējs Rafel Blanes. Ēka ir simetriska, ar sarkanu un baltu keramiku virs logiem; blakus ir vecā ogļu noliktava. Zaļais ceļš, kas sākas šeit, ved līdz Manacor: tie ir 29 km pa granti, bet pietiek paiet gabaliņu un griezties atpakaļ.",
+      "donde": "Avinguda de Costa i Llobera, 6. Ir stāvvieta un bērnu laukums."
+    },
+    "martes-de-mercado": {
+      "titulo": "Otrdien ir tirgus",
+      "dato": "Otrdienās tirgus stiepjas no Plaça del Conqueridor līdz Carrer de Ciutat, pa Artà vecpilsētu.",
+      "historia": "Tirgu iekārto agri un ap pusdienlaiku novāc. Tas notiek visu gadu, ar vairāk vai mazāk galdiem atkarībā no sezonas. Apkaimē ir senas keramikas un pinumu tradīcijas. Tajā pašā dienā amatnieku galdi parasti ir arī Na Batlessa.",
+      "donde": "Plaça del Conqueridor un Carrer de Ciutat, pie Na Batlessa.",
+      "antes": "Tirgus ir no rīta. Ja diena iekrīt svētkos, noskaidro pašvaldībā."
+    }
+  }
+}

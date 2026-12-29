@@ -1,0 +1,172 @@
+[
+  {
+    "id": "un-teatro-que-acabo-en-cementerio",
+    "titulo": "Un teatro que acabó en cementerio",
+    "dato": "El teatro romano de Pol·lèntia está tallado en la roca. Cuando dejó de usarse, abrieron tumbas en las mismas gradas.",
+    "historia": "Es del siglo I y quedaba a las afueras de la ciudad romana. Se calcula que cabían entre 1.500 y 2.000 personas. En la Antigüedad tardía, ya abandonado, sirvió de necrópolis: las tumbas, en forma de trapecio, se ven en las gradas y en la escena. A finales del siglo XIX, Costa i Llobera escribió sobre él.",
+    "temas": [
+      "Raíces y linajes",
+      "Oficios y piedra"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Camí des Teatre Romà, al sur del centro, dentro de la zona arqueológica. El suelo es de roca y desigual.",
+    "lugar": [
+      39.8476,
+      3.1264
+    ],
+    "antes": "Es un recinto de pago. Confirma el horario con el museo de Pol·lèntia.",
+    "fuentes": [
+      [
+        "Teatre romà de Pol·lèntia, Mallorca.com",
+        "https://www.mallorca.com/ca/guia/lugares-de-interes/teatre-roma-de-pollentia"
+      ],
+      [
+        "Theater Pollentia, Illes Balears",
+        "https://illesbalears.travel/tourist-resource/en/mallorca/theater-pollentia"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "una-plaza-de-toros-dentro-de-la-muralla",
+    "titulo": "Una plaza de toros dentro de la muralla",
+    "dato": "Alcúdia tuvo dos murallas. De la segunda solo queda entero un baluarte, y dentro le construyeron una plaza de toros.",
+    "historia": "La primera la mandó hacer Jaume II: kilómetro y medio de recorrido, seis metros de alto y 26 torres. A finales del siglo XVI, con Felipe II, se levantó otra de estilo renacentista, que se derribó en el XIX. El baluarte que sobrevivió es el de Sant Ferran. De la medieval quedan dos puertas, la del Moll y la de Sant Sebastià.",
+    "temas": [
+      "Oficios y piedra",
+      "Raíces y linajes"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Empieza en la Porta del Moll y sigue la muralla. El recorrido completo ronda el kilómetro y medio, llano.",
+    "lugar": [
+      39.8532,
+      3.1236
+    ],
+    "fuentes": [
+      [
+        "Muralles d’Alcúdia, Illes Balears",
+        "https://www.illesbalears.travel/en/mallorca/walls-muralles-dalcudia"
+      ],
+      [
+        "Walls and gates of Alcúdia, Accés Mallorca",
+        "https://accesmallorca.com/attractions/walls-gates-alcudia/"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "surcos-romanos-bajo-una-iglesia",
+    "titulo": "Surcos romanos bajo una iglesia",
+    "dato": "Bajo la pequeña iglesia de Santa Anna aparecieron cinco zanjas de cultivo romanas. Quienes las excavaron no conocían otras iguales en Mallorca.",
+    "historia": "La iglesia es del siglo XIII, de las primeras que se hicieron tras la conquista, y quizá la dirigió Diego Español. Los documentos más antiguos la llaman Santa Maria de la Torre. En la excavación de 2014 salieron tres épocas, una sobre otra: los campos romanos, un nivel islámico y el primer templo.",
+    "temas": [
+      "Raíces y linajes",
+      "Oficios y piedra"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Frente al cementerio, a medio camino entre Alcúdia y el puerto. Las zanjas no están a la vista.",
+    "lugar": [
+      39.8476,
+      3.1224
+    ],
+    "antes": "Si quieres ver el interior, confirma con la parroquia cuándo abre.",
+    "fuentes": [
+      [
+        "Iglesia de Santa Ana, Los Pueblos Más Bonitos de España",
+        "https://lospueblosmasbonitosdeespana.org/en/pueblos/alcudia/pois/iglesia-de-santa-ana"
+      ],
+      [
+        "Oratory of Santa Anna, Illes Balears",
+        "https://www.illesbalears.travel/en/mallorca/oratory-santa-anna"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "la-iglesia-que-era-muralla",
+    "titulo": "La iglesia que era muralla",
+    "dato": "La primera iglesia de Sant Jaume formaba parte de la muralla, y desde su tejado se vigilaba.",
+    "historia": "En 1870 se hundió parte del techo y hubo que rehacerla en estilo neogótico. Las obras acabaron en 1893. Dentro se conserva una capilla barroca anterior, hecha para el Sant Crist, una talla del siglo XV. La tradición cuenta que en 1507, en plena sequía, la imagen sudó agua y sangre.",
+    "temas": [
+      "Leyendas y lugares con nombre",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Junto a la muralla, en el centro histórico.",
+    "lugar": [
+      39.8513,
+      3.1205
+    ],
+    "antes": "Si quieres ver el interior, confirma con la parroquia cuándo abre.",
+    "fuentes": [
+      [
+        "Iglesia de Sant Jaume, Los Pueblos Más Bonitos de España",
+        "https://lospueblosmasbonitosdeespana.org/en/pueblos/alcudia/pois/iglesia-de-sant-jaume-capilla-del-sant-crist"
+      ],
+      [
+        "Church of St. Jaume, Wikipedia",
+        "https://en.wikipedia.org/wiki/Church_of_St._Jaume"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  },
+  {
+    "id": "dos-mercados-junto-a-la-muralla",
+    "titulo": "Dos mercados junto a la muralla",
+    "dato": "Alcúdia tiene mercado dos veces por semana, martes y domingo, al pie de la muralla medieval.",
+    "historia": "La muralla que hoy hace de fondo a los puestos se levantó para defender la villa. Si vas con tiempo, entra por la Porta del Moll, que era la salida hacia el puerto.",
+    "temas": [
+      "Mercado y mesa"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "dias": [
+      0,
+      2
+    ],
+    "donde": "Junto a la muralla medieval. El punto del mapa es la Porta del Moll.",
+    "lugar": [
+      39.8532,
+      3.1236
+    ],
+    "antes": "El mercado es de mañana. Si cae en festivo, confírmalo con el ayuntamiento.",
+    "fuentes": [
+      [
+        "Mercados de Mallorca 2027, Govern de les Illes Balears",
+        "https://www.caib.es/webgoib/documents/81190/4488494/1.+Mercats+Mallorca+2027_v1.pdf/b44812b3-b98d-6455-bf1c-6b7c066bd991?t=1797497143343"
+      ],
+      [
+        "Qué ver en Alcúdia, Barceló",
+        "https://www.barcelo.com/guia-turismo/es/espana/mallorca/que-ver/alcudia/"
+      ]
+    ],
+    "comprobado": "2026-12-27"
+  }
+]

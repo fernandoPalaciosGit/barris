@@ -1,0 +1,40 @@
+{
+  "huella": "59df629e42b8",
+  "lema": "Ett namn med tre ursprung",
+  "parrafos": [
+    "Vapnet är en hand som håller ett hjärta: ”mà” och ”cor”. Alcover och Molls ordbok kallar den förklaringen ”fantasifull och absurd”.",
+    "De som har letat på allvar är inte heller överens. Coromines tänker på en gemenskap av munkar; Galmés de Fuentes på en byggnad på en kulle, på arabiska; Miquel Barceló på en berberklan, Mankur.",
+    "Jaume II grundade orten år 1300, och den är stad sedan 1912."
+  ],
+  "figuras": "En hand som håller ett hjärta",
+  "visitas": {
+    "la-torre-del-rey-y-las-perlas": {
+      "titulo": "Kungens torn och pärlorna",
+      "dato": "Av palatset som Mallorcas kungar hade i Manacor finns bara ett torn kvar. Det hamnade till slut inne i en pärlfabrik.",
+      "historia": "Palatset var från början av 1300-talet och användes för vila på resan. År 1480 gick det över i privat ägo. De konstgjorda pärlorna kom omkring 1900, och 1931 gav fabriken arbete åt ett tusental personer, nästan alla kvinnor.",
+      "donde": "Torre del Palau, på Plaça del Rector Rubí.",
+      "antes": "Man ser det utifrån."
+    },
+    "una-basilica-en-medio-del-campo": {
+      "titulo": "En basilika mitt på fälten",
+      "dato": "Son Peretó var en kristen basilika innan muslimerna kom. Den är från någon gång mellan 400- och 600-talet.",
+      "historia": "Den hade mosaikgolv. De finns i Manacors historiska museum, i Torre dels Enagistes, ett befäst hus från 1300-talet.",
+      "donde": "Basílica de Son Peretó, kilometer 7,5 på vägen mellan Manacor och Sant Llorenç.",
+      "antes": "Kolla med museet om området är öppet."
+    },
+    "cuatro-mil-anos-en-la-misma-finca": {
+      "titulo": "Fyratusen år på samma gård",
+      "dato": "På s’Hospitalet Vell finns hus formade som båtar, ett fyrkantigt torn och en mur av enorma stenar. De är alla från olika tider.",
+      "historia": "Husen, upp till 16 meter långa, är från bronsåldern. Talaioten kom senare och har fortfarande kvar en del av takstenarna. Anläggningen har en mur på ungefär 22 meter. Platsen användes ända tills romarna kom.",
+      "donde": "S’Hospitalet Vell, vid vägen till Cales de Mallorca.",
+      "antes": "Stäng grinden efter dig, för det finns djur. Marken är ojämn."
+    },
+    "los-demonios-salen-a-la-calle": {
+      "titulo": "Demonerna går ut på gatan",
+      "dato": "Den 16 januari, tidigt på eftermiddagen, dansar Sant Antonis dimonis genom Manacor medan klockorna ringer.",
+      "historia": "På kvällen tänds eldarna, och completes sjungs i kyrkan. Den 17 välsignas djuren vid Beneïdes, och den sista dansen dansas. Det är fest även i Porto Cristo och Son Macià.",
+      "donde": "Centrala Manacor, framför rådhuset och kyrkan.",
+      "antes": "Det är eld och mycket folk. Kolla programmet med Ajuntament de Manacor."
+    }
+  }
+}

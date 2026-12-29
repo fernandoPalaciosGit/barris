@@ -1,12 +1,14 @@
 import { ANDARES, COMPANIAS, IDIOMAS, TEMAS, type Idioma } from '@pobles/textos'
-import mapa from '../src/pueblos/pueblos.json' with { type: 'json' }
+import catalogo from '../src/pueblos/pueblos.json' with { type: 'json' }
 import { HONDURAS, MAX_DIAS, MAX_TEMAS, type Busqueda } from '../src/consulta/protocolo.ts'
 import { diasEntre, esFecha } from '../src/consulta/fechas.ts'
 
 export const esIdioma = (valor: unknown): valor is Idioma => IDIOMAS.includes(valor as Idioma)
 const MAX_ANTELACION = 365
-const PUEBLOS = new Set(mapa.pueblos.map((p) => p.nombre))
+const PUEBLOS = new Map(catalogo.pueblos.map((p) => [p.nombre, p.id]))
 export const esPueblo = (valor: unknown): valor is string => typeof valor === 'string' && PUEBLOS.has(valor)
+/** Lo que se guarda en la base: el nombre puede cambiar de grafía, y el identificador no. */
+export const idDe = (pueblo: string) => PUEBLOS.get(pueblo)!
 const esta = <T extends string>(lista: readonly T[], valor: unknown): valor is T => lista.includes(valor as T)
 
 /** Solo valores conocidos: nadie puede usar la clave para preguntar otra cosa. */

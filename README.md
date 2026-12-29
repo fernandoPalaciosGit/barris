@@ -42,7 +42,7 @@ Para probar las consultas, copia `.dev.vars.example` como `.dev.vars`. Viene con
 - `src/fallos/`: qué pasa cuando algo falla. `Cortafuegos.tsx` aísla cada parte de la pantalla, `reintentar.ts` repite descargas y `registro.ts` manda los fallos al Worker (`worker/fallos.ts`).
 - `src/memoria.ts`: único acceso a `localStorage`, que el navegador puede negar.
 - `worker/prompt.ts`: el prompt. Si cambia el formato, cambia también `enPropuestas` y `trocear`.
-- `worker/almacen.ts`: todo el SQL. `migrations/` tiene el esquema; una migración ya aplicada no se edita, se añade otra.
+- `worker/almacen.ts`: todo el SQL. `migrations/` tiene el esquema; una migración ya aplicada no se edita, se añade otra. La base guarda el identificador de la barriada (`idDe`), no su nombre. En `consultas`, `motivo` dice por qué se cortó una y `dudosos`, cuántos hallazgos se guardaron sin enseñarse.
 - `worker/comprobar.ts`: separa los hallazgos de la respuesta y pide a Haiku que los clasifique y compruebe antes de guardarlos.
 - `worker/traducir.ts`: traduce los hallazgos firmes a las demás lenguas. Corre cada 5 minutos (`triggers` en `wrangler.jsonc`), hasta dos hallazgos por pasada, y no guarda una traducción que haya tocado etiquetas, citas, pueblos o coordenadas.
 - `src/visitas/hallados.ts`: junta en la lista de un pueblo las visitas fijas y los hallazgos.

@@ -1,6 +1,6 @@
 import Anthropic from '@anthropic-ai/sdk'
 import type { Aviso, Busqueda, MotivoCorte, MotivoHttp } from '../src/consulta/protocolo.ts'
-import { conocidos, cortar, guardar, publicados, reservar, vigente, type Gasto, type Uso } from './almacen.ts'
+import { conocidos, cortar, guardar, publicados, reservar, vigente, type Gasto, type MotivoSinGuardar, type Uso } from './almacen.ts'
 import { leerCodigo, normalizar } from './codigo.ts'
 import { comprobar, resumir, separar } from './comprobar.ts'
 import { consultar } from './consultar.ts'
@@ -8,7 +8,7 @@ import { anotarFallo } from './fallos.ts'
 import { hoyEnMallorca } from '../src/consulta/fechas.ts'
 import { grabado, grabadoLento } from './grabado.ts'
 import { traducirPendientes } from './traducir.ts'
-import { esIdioma, esPueblo, validar } from './validar.ts'
+import { esIdioma, esPueblo, idDe, validar } from './validar.ts'
 import visitas from './visitas.json' with { type: 'json' }
 
 export type Entorno = {
@@ -59,17 +59,18 @@ const noExiste = async (request: Request, web: Fetcher) => {
 const enLinea = (aviso: Aviso) => `${JSON.stringify(aviso)}\n`
 
 /** Comprueba y guarda lo encontrado, o anota que la consulta se cortó. Nunca lanza: la persona ya tiene su respuesta. */
-async function anotar(db: D1Database, cliente: Anthropic, consulta: number, peticion: Busqueda, hoy: string, avisos: Aviso[] | null, gasto: Gasto) {
+async function anotar(db: D1Database, cliente: Anthropic, consulta: number, peticion: Busqueda, hoy: string, avisos: Aviso[] | MotivoSinGuardar, gasto: Gasto) {
   const uso: Uso = { respuesta: gasto }
+  const barriada = idDe(peticion.pueblo)
   try {
-    if (!avisos) return void (await cortar(db, consulta, uso))
+    if (typeof avisos === 'string') return void (await cortar(db, consulta, uso, avisos))
     const borradores = separar(avisos)
-    if (!borradores.length) return await guardar(db, consulta, peticion.pueblo, hoy, [], uso)
-    const { hallazgos, gasto: comprobacion } = await comprobar(cliente, borradores, peticion, hoy, await conocidos(db, peticion.pueblo))
-    await guardar(db, consulta, peticion.pueblo, hoy, hallazgos, { ...uso, comprobacion })
+    if (!borradores.length) return await guardar(db, consulta, barriada, hoy, [], uso)
+    const { hallazgos, gasto: comprobacion } = await comprobar(cliente, borradores, peticion, hoy, await conocidos(db, barriada))
+    await guardar(db, consulta, barriada, hoy, hallazgos, { ...uso, comprobacion })
   } catch (error) {
     console.error('guardar', error)
-    await cortar(db, consulta, uso).catch((otro) => console.error('cortar', otro))
+    await cortar(db, consulta, uso, 'comprobacion').catch((otro) => console.error('cortar', otro))
   }
 }
 
@@ -94,10 +95,11 @@ async function responder(request: Request, env: Entorno, ctx: ExecutionContext):
   let consulta: number | null
   let sabido: string[]
   try {
-    const guardados = await conocidos(env.DB, peticion.pueblo)
-    sabido = [...visitas[peticion.pueblo as keyof typeof visitas], ...guardados.filter((g) => vigente(g, hoy)).map(resumir)]
+    const { pueblo, ...resto } = peticion
+    const guardados = await conocidos(env.DB, idDe(pueblo))
+    sabido = [...visitas[pueblo as keyof typeof visitas], ...guardados.filter((g) => vigente(g, hoy)).map(resumir)]
     // Puede llegar como texto desde .dev.vars o el panel, y para SQLite cualquier número es menor que un texto.
-    consulta = await reservar(env.DB, hoy, peticion, Number(env.CONSULTAS_AL_DIA))
+    consulta = await reservar(env.DB, hoy, idDe(pueblo), resto, Number(env.CONSULTAS_AL_DIA))
   } catch (error) {
     // Sin base no hay tope, así que no se gasta.
     console.error('base', error)
@@ -136,10 +138,10 @@ async function responder(request: Request, env: Entorno, ctx: ExecutionContext):
     }
     const ultimo = avisos.at(-1)
     const completa = ultimo?.tipo === 'fin'
-    const final = completa ? 'completa' : corte.signal.aborted ? 'abandonada' : ultimo?.tipo === 'error' ? ultimo.motivo : 'corte'
-    console.log(JSON.stringify({ tipo: 'consulta', consulta: reserva, final, segundos: Math.round((Date.now() - inicio) / 1000), ...gasto }))
+    const motivo: MotivoSinGuardar = corte.signal.aborted ? 'abandonada' : ultimo?.tipo === 'error' ? ultimo.motivo : 'corte'
+    console.log(JSON.stringify({ tipo: 'consulta', consulta: reserva, final: completa ? 'completa' : motivo, segundos: Math.round((Date.now() - inicio) / 1000), ...gasto }))
     // La respuesta ya está entera en la web. Se guarda antes de cerrar, porque al cerrar Cloudflare solo deja 30 segundos.
-    await anotar(env.DB, cliente, reserva, peticion, hoy, completa ? avisos : null, gasto)
+    await anotar(env.DB, cliente, reserva, peticion, hoy, completa ? avisos : motivo, gasto)
     clearInterval(latido)
     await salida.close().catch(() => {})
     if (completa) {
@@ -160,7 +162,7 @@ async function leer(request: Request, env: Entorno): Promise<Response> {
   // Si alguien agota las lecturas gratuitas de D1, la búsqueda también se para.
   const { success } = await env.LIMITE_LECTURA.limit({ key: request.headers.get('cf-connecting-ip') ?? 'local' })
   if (!success) return fallo(429, 'limite')
-  return Response.json(await publicados(env.DB, pueblo, idioma, hoyEnMallorca()), { headers: { 'cache-control': 'no-store' } })
+  return Response.json(await publicados(env.DB, idDe(pueblo), idioma, hoyEnMallorca()), { headers: { 'cache-control': 'no-store' } })
 }
 
 export default {

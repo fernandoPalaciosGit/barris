@@ -38,6 +38,19 @@ export const lv: Textos = {
   cerrar: 'Aizvērt',
   fuente: (titulo) => `Avots: ${titulo}`,
 
+  /** La pegatina de la esquina. */
+  compartir: {
+    compartir: 'Kopīgot lietotni',
+    volver: 'Pielīmēt lietotni atpakaļ',
+    cerrar: 'Aizvērt',
+    titulo: 'Parādi to',
+    guia: 'Lai pavērš kameru pret kodu',
+    enviar: 'Nosūtīt kādam',
+    copiada: 'Saite nokopēta',
+    fallo: 'Neizdevās nosūtīt. Parādi kodu.',
+  },
+  mensaje: 'Izpēti Mallorca reljefā un uzzini, ko glabā katrs ciems.',
+
   buscarPueblo: 'Meklēt ciemu',
   ningunPueblo: 'Neviena ciema tā nesauc.',
   creditos:

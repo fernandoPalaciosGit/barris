@@ -42,6 +42,19 @@ export const es = {
   cerrar: 'Cerrar',
   fuente: (titulo: string) => `Fuente: ${titulo}`,
 
+  /** La pegatina de la esquina. */
+  compartir: {
+    compartir: 'Compartir la app',
+    volver: 'Volver a pegar la app',
+    cerrar: 'Cerrar',
+    titulo: 'Enséñala',
+    guia: 'Que apunten con la cámara',
+    enviar: 'Enviarla a alguien',
+    copiada: 'Enlace copiado',
+    fallo: 'No se ha podido enviar. Enseña el código.',
+  },
+  mensaje: 'Recorre Mallorca en relieve y descubre qué guarda cada pueblo.',
+
   buscarPueblo: 'Buscar un pueblo',
   ningunPueblo: 'Ningún pueblo se llama así.',
   creditos:

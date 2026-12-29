@@ -31,6 +31,19 @@ export const de: Textos = {
   cerrar: 'Schließen',
   fuente: (titulo) => `Quelle: ${titulo}`,
 
+  /** La pegatina de la esquina. */
+  compartir: {
+    compartir: 'App teilen',
+    volver: 'App wieder ankleben',
+    cerrar: 'Schließen',
+    titulo: 'Zeig sie her',
+    guia: 'Einfach die Kamera daraufhalten',
+    enviar: 'An jemanden senden',
+    copiada: 'Link kopiert',
+    fallo: 'Senden hat nicht geklappt. Zeig den Code.',
+  },
+  mensaje: 'Entdecke Mallorca im Relief und was jedes Dorf verbirgt.',
+
   buscarPueblo: 'Dorf suchen',
   ningunPueblo: 'Kein Dorf heißt so.',
   creditos:

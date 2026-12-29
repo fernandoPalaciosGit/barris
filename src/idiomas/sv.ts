@@ -29,6 +29,19 @@ export const sv: Textos = {
   cerrar: 'Stäng',
   fuente: (titulo) => `Källa: ${titulo}`,
 
+  /** La pegatina de la esquina. */
+  compartir: {
+    compartir: 'Dela appen',
+    volver: 'Klistra fast appen igen',
+    cerrar: 'Stäng',
+    titulo: 'Visa den',
+    guia: 'Rikta kameran mot koden',
+    enviar: 'Skicka till någon',
+    copiada: 'Länken är kopierad',
+    fallo: 'Det gick inte att skicka. Visa koden.',
+  },
+  mensaje: 'Utforska Mallorca i relief och upptäck vad varje by gömmer.',
+
   buscarPueblo: 'Sök en by',
   ningunPueblo: 'Ingen by heter så.',
   creditos:

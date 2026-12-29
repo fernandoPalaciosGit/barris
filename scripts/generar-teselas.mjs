@@ -1,17 +1,23 @@
-// Corta en teselas los dibujos de generar-detalle.mjs, para que el mapa solo cargue lo que se ve.
+// Dibuja las teselas del mapa con los datos de public/mapa/celdas, para que solo se cargue lo que se ve.
 //
 //   node scripts/generar-teselas.mjs
 //
-// - public/mapa/hoja.webp: la isla entera, siempre puesta debajo.
+// - public/mapa/hoja.webp: el municipio entero, siempre puesto debajo.
 // - public/mapa/teselas/{media,fina}/<columna>-<fila>.webp: dos niveles, el segundo al doble de tamaño.
 // - src/mapa/teselas.json: cuáles hay; las que son solo mar no se guardan.
+// - public/mapa/ladera.webp: sombras del terreno (LIDAR de IDEIB); 128 deja el color como está.
 //
+// El dibujo es el de src/mapa/dibujo.ts, el mismo que de cerca se hace en el navegador.
 // Cada tesela mide 512×768: arriba el dibujo, y debajo el mismo a 256, 128 y 64 píxeles, ya reducido para verlo de
 // lejos sin que centellee. Lleva un margen repetido de las vecinas para que no se note la junta.
-import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+import { createCanvas, Path2D } from '@napi-rs/canvas'
+import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { gunzipSync } from 'node:zlib'
 import sharp from 'sharp'
-import { ALTO, ANCHO } from './marco.mjs'
+import { dibujar } from '../src/mapa/dibujo.ts'
+import { ALTO, ANCHO, ESCALA, LON0, MER0 } from './marco.mjs'
+
+globalThis.Path2D = Path2D
 
 const ruta = (r) => new URL(`../${r}`, import.meta.url)
 const { pueblos } = JSON.parse(readFileSync(ruta('src/pueblos/pueblos.json')))
@@ -44,30 +50,21 @@ const POR_UNIDAD = UTIL / FINA
 const [W, H] = [Math.ceil(ANCHO * POR_UNIDAD), Math.ceil(ALTO * POR_UNIDAD)]
 const isla = Buffer.alloc(W * H * 3, Buffer.from([207, 210, 151]))
 
-const encaje = ({ id, caja }, porUnidad) => {
-  const [x0, y0, x1, y1] = caja.map((n) => Math.round(n * porUnidad))
-  return { x0, y0, ancho: x1 - x0, alto: y1 - y0, imagen: sharp(ruta(`node_modules/.cache/detalle/dibujo/${id}.webp`).pathname) }
-}
-const pintar = async (pueblo, i, soloSuyo) => {
-  const { x0, y0, ancho, alto, imagen } = encaje(pueblo, POR_UNIDAD)
-  const dibujo = await imagen.resize(ancho, alto, { fit: 'fill' }).removeAlpha().raw().toBuffer()
-  let suyo
-  if (soloSuyo) {
-    const punto = ([x, z]) => `${(x * POR_UNIDAD - x0).toFixed(1)} ${(z * POR_UNIDAD - y0).toFixed(1)}`
-    const forma = triangulos[i].map((t) => `M${t.map(punto).join('L')}Z`).join('')
-    const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${ancho}" height="${alto}"><rect width="100%" height="100%"/><path d="${forma}" fill="#fff" stroke="#fff" stroke-width="2"/></svg>`
-    suyo = await sharp(Buffer.from(svg), { unlimited: true }).extractChannel(0).raw().toBuffer()
+// Cada celda se dibuja al doble y se reduce: las calles finas quedan suaves.
+const CELDA = 24
+const DOBLE = UTIL * 2
+for (let f = 0; f * CELDA < ALTO; f++)
+  for (let c = 0; c * CELDA < ANCHO; c++) {
+    const archivo = ruta(`public/mapa/celdas/${c}-${f}.bin`)
+    if (!existsSync(archivo)) continue
+    const lienzo = createCanvas(DOBLE, DOBLE)
+    const g = lienzo.getContext('2d')
+    g.scale(DOBLE / CELDA, DOBLE / CELDA)
+    dibujar(g, JSON.parse(gunzipSync(readFileSync(archivo))), UTIL / CELDA / 25, [c * CELDA, f * CELDA], [0, 0, CELDA, CELDA])
+    const dibujo = await sharp(lienzo.data(), { raw: { width: DOBLE, height: DOBLE, channels: 4 } }).removeAlpha().resize(UTIL, UTIL).raw().toBuffer()
+    const ancho = Math.min(UTIL, W - c * UTIL)
+    for (let y = 0; y < UTIL && f * UTIL + y < H; y++) dibujo.copy(isla, ((f * UTIL + y) * W + c * UTIL) * 3, y * UTIL * 3, (y * UTIL + ancho) * 3)
   }
-  for (let y = Math.max(0, -y0); y < alto && y0 + y < H; y++) {
-    const [a, b] = [Math.max(0, -x0), Math.min(ancho, W - x0)]
-    const [de, en] = [y * ancho, (y0 + y) * W + x0]
-    if (!suyo) dibujo.copy(isla, (en + a) * 3, (de + a) * 3, (de + b) * 3)
-    else for (let x = a; x < b; x++) if (suyo[de + x] > 127) dibujo.copy(isla, (en + x) * 3, (de + x) * 3, (de + x + 1) * 3)
-  }
-}
-// Primero las cajas enteras, que llenan los márgenes; después cada término con su propio dibujo.
-for (const [i, p] of pueblos.entries()) await pintar(p, i, false)
-for (const [i, p] of pueblos.entries()) await pintar(p, i, true)
 
 // ---------- niveles ----------
 const mitad = (origen, w, h) => {
@@ -134,3 +131,14 @@ const { size } = await sharp(media.datos, { raw: { width: media.w, height: media
   .webp({ quality: 80 })
   .toFile(ruta('public/mapa/hoja.webp').pathname)
 console.log(`hoja: ${Math.round(size / 1024)} KB`)
+
+// ---------- sombras del terreno ----------
+const RADIO = 6378137 * (Math.PI / 180)
+const alto = Math.round((2048 * ALTO) / ANCHO)
+const caja = [LON0, -(ALTO / ESCALA + MER0), ANCHO / ESCALA + LON0, -MER0].map((g) => g * RADIO).join(',')
+const consulta = new URLSearchParams({ bbox: caja, bboxSR: 3857, imageSR: 3857, size: `2048,${alto}`, f: 'image', layers: 'show:15', format: 'png24' })
+const r = await fetch(`https://ideib.caib.es/geoserveis/rest/services/public/GOIB_Altimetria_IB/MapServer/export?${consulta}`)
+if (!r.ok) throw new Error(`Sombras: ${r.status}`)
+const luz = await sharp(Buffer.from(await r.arrayBuffer())).removeAlpha().greyscale().raw().toBuffer()
+// El llano da un gris de 160.
+await sharp(Buffer.from(luz.map((v) => Math.min(255, (v / 160) * 128))), { raw: { width: 2048, height: alto, channels: 1 } }).webp({ quality: 78 }).toFile(ruta('public/mapa/ladera.webp').pathname)

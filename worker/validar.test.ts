@@ -7,7 +7,7 @@ import { validar } from './validar.ts'
 
 const HOY = '2026-12-27' // domingo
 const buena = {
-  pueblo: 'Petra',
+  pueblo: 'Pere Garau',
   desde: '2027-01-02',
   hasta: '2027-01-03',
   compania: 'Con mis padres',

@@ -53,18 +53,18 @@ export const es = {
     copiada: 'Enlace copiado',
     fallo: 'No se ha podido enviar. Enseña el código.',
   },
-  mensaje: 'Recorre Mallorca en relieve y descubre qué guarda cada pueblo.',
+  mensaje: 'Recorre Palma en relieve, barrio a barrio.',
 
-  buscarPueblo: 'Buscar un pueblo',
-  ningunPueblo: 'Ningún pueblo se llama así.',
+  buscarPueblo: 'Buscar un barrio',
+  ningunPueblo: 'Ningún barrio se llama así.',
   creditos:
-    'Relieve EU-DEM: datos de Copernicus financiados por la Unión Europea. Límites y detalle: obra derivada de BTIB 2021 y del modelo LIDAR, CC BY icgib.org. Pueblos y barrios: contornos aproximados de IBESTAT e IDEIB, CC BY. Figuras de algunos escudos: Lorc, Delapouite y otros, game-icons.net, CC BY 3.0.',
+    'Barriadas: elaboración propia con las zonas estadísticas del Ajuntament de Palma (IMI, 2018). Calles, manzanas y sombras: obra derivada de BTIB 2021 y del modelo LIDAR, CC BY icgib.org. Edificios, caminos y parques: © colaboradores de OpenStreetMap y otros, a través de Overture Maps, ODbL. Árboles y color de los tejados: medidos en la ortofoto PNOA 2024, CC BY 4.0 scne.es. Relieve EU-DEM: datos de Copernicus financiados por la Unión Europea. Ventanas y colores de fachada, inventados.',
 
   mapa: {
-    pueblos: 'Pueblos de Mallorca',
-    nucleos: (pueblo: string) => `Pueblos y barrios de ${pueblo}`,
-    sinRelieve: 'El mapa no ha llegado. Mientras, aquí están los pueblos.',
-    sinGrafica: 'Este navegador no puede dibujar el mapa. Aquí están los pueblos.',
+    pueblos: 'Barrios de Palma',
+    nucleos: (pueblo: string) => `Zonas de ${pueblo}`,
+    sinRelieve: 'El mapa no ha llegado. Mientras, aquí están los barrios.',
+    sinGrafica: 'Este navegador no puede dibujar el mapa. Aquí están los barrios.',
   },
 
   leyendas: {
@@ -191,7 +191,7 @@ export const es = {
     guardando: (porciento: number) => `Guardando, ${porciento} %`,
     porciento: (n: number) => `${n} %`,
     notas: {
-      'sin-copia': 'Guarda el mapa y todos los pueblos para abrirlos sin red. Mejor con wifi.',
+      'sin-copia': 'Guarda el mapa y todos los barrios para abrirlos sin red. Mejor con wifi.',
       bajando: 'Guardando. Deja barris abierto hasta que termine.',
       lista: 'El mapa, las lecturas y las visitas se abren sin red. La búsqueda sí la necesita.',
       'hay-nueva': 'Hay una versión nueva del mapa, mejor con wifi. Mientras, vale la guardada.',

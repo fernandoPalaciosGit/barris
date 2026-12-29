@@ -68,7 +68,7 @@ export function Buscador({ oculto, onElegir }: Props) {
               ))}
             </ul>
             <p role="status">{pueblos.length ? '' : t.ningunPueblo}</p>
-            {/* Las licencias de los datos y de las figuras de los escudos piden citarlos. */}
+            {/* Las licencias de los datos piden citarlos. */}
             {!texto && <small>{t.creditos}</small>}
           </div>
         )}

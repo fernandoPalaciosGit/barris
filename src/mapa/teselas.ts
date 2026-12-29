@@ -8,7 +8,7 @@ import datos from './teselas.json'
 export const LADO = 512
 export const MARGEN = 8
 /** La isla entera, que se pasa a la gráfica por franjas. */
-export const HOJA = { ruta: '/mapa/hoja.webp', ancho: 2048, alto: 1890, franja: 270 }
+export const HOJA = { ruta: '/mapa/hoja.webp', ancho: 2048, alto: 1466, franja: 733 }
 /** El dibujo viene a cuatro tamaños en la misma imagen. */
 export const CORTES: Corte[] = [
   { x: 0, y: 0, ancho: 512, alto: 512 },
@@ -16,6 +16,8 @@ export const CORTES: Corte[] = [
   { x: 256, y: 512, ancho: 128, alto: 128 },
   { x: 384, y: 512, ancho: 64, alto: 64 },
 ]
+/** El mismo mapa de tierra, con cada casilla partida en `n` por lado. */
+const partir = (hay: string[], n: number) => hay.flatMap((fila) => Array<string>(n).fill([...fila].map((x) => x.repeat(n)).join('')))
 /**
  * `mide` son unidades del mapa por lado; `hay`, una cadena por fila con un 1 donde hay tierra; `alcanza`, la distancia
  * al ojo desde la que ya no se distingue del nivel anterior.
@@ -23,7 +25,11 @@ export const CORTES: Corte[] = [
 export const NIVELES = {
   media: { mide: 48, hay: datos.media, alcanza: 860 },
   fina: { mide: 24, hay: datos.fina, alcanza: 280 },
+  /** Estas dos no se descargan: las dibuja suelo.worker.ts con los datos de la celda, a 40 y 20 cm por píxel. */
+  calle: { mide: 8, hay: partir(datos.fina, 3), alcanza: 100 },
+  acera: { mide: 4, hay: partir(datos.fina, 6), alcanza: 46 },
 }
+export const DIBUJADAS: ReadonlySet<string> = new Set(['calle', 'acera'])
 export type Nivel = keyof typeof NIVELES
 export type Tesela = { nivel: Nivel; c: number; f: number; ruta: string }
 
@@ -72,7 +78,7 @@ export const quererTeselas = (camara: Camara, lienzo: Lienzo, elegido: Caja | nu
   if (camara.d >= ASOMA) return elegido ? enPantalla(camara, lienzo, 'media').filter((t) => toca(t, elegido)).slice(0, caben) : []
   const orden = new Map<string, Tesela>()
   for (const aire of [0, ALREDEDOR])
-    for (const nivel of ['media', 'fina'] as const)
+    for (const nivel of ['media', 'fina', 'calle', 'acera'] as const)
       for (const t of enPantalla(camara, lienzo, nivel, aire)) if (!orden.has(t.ruta)) orden.set(t.ruta, t)
   return [...orden.values()].slice(0, caben)
 }

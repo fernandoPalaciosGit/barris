@@ -1,10 +1,8 @@
 # barris
 
-La app de los barrios de Palma. Nace de una copia de [pobles](https://github.com/fernandoPalaciosGit/pobles) (f2acb08): el mapa, los textos y la consulta todavía son los de los pueblos de Mallorca y se irán cambiando. Hasta entonces no se indexa (`noindex` en `index.html`).
+La app de los barrios de Palma. Nace de una copia de [pobles](https://github.com/fernandoPalaciosGit/pobles) (f2acb08). El mapa ya es el de las 36 barriadas; los textos están por escribir y la consulta todavía habla de pueblos. Hasta entonces no se indexa (`noindex` en `index.html`).
 
-Del detalle del mapa solo están las teselas de Palma.
-
-Mapa en relieve de Mallorca que se recorre pueblo a pueblo. React, TypeScript, three.js y Vite, con un Worker de Cloudflare que pregunta a Claude.
+Mapa en relieve de Palma que se recorre barrio a barrio, hasta sus calles. React, TypeScript, three.js y Vite, con un Worker de Cloudflare que pregunta a Claude.
 
 ## Desarrollo
 
@@ -26,9 +24,9 @@ Para probar las consultas, copia `.dev.vars.example` como `.dev.vars`. Viene con
 - `src/mapa/relieve.ts`: lee `piezas.bin` en un hilo aparte (`relieve.worker.ts`); `piezas.ts` monta con eso las piezas de three.
 - `src/mapa/Sombra.ts`: la sombra del pueblo levantado, que además flota unos segundos y se para (`VAIVEN` en `Maqueta.ts`).
 - `paquetes/textos/`: lo que se cuenta de cada pueblo, en todos los idiomas. Es un paquete aparte (`@pobles/textos`) que no sabe nada de la app; tiene su propio README.
-- `src/pueblos/`: catálogo de los 53 municipios (`pueblos.ts` y `pueblos.json`) y sus escudos, un SVG por municipio en `escudos/<código>.svg`.
+- `src/pueblos/`: catálogo de las 36 barriadas, el aeropuerto y el puerto (`pueblos.ts` y `pueblos.json`). Estos dos también se eligen, pero no son barrios.
 - `src/mapa/Oleaje.ts`: el paso del oleaje, que pinta `materialMar`. Va a 20 fotogramas por segundo, se calma si nadie toca el mapa y se apaga en los móviles que no pueden con él.
-- `src/nucleos/`: los pueblos, pedanías y barrios de cada municipio, en `datos/<código>.json`. Se bajan al elegirlo y los pinta `src/mapa/Nucleos.ts` en lugar del escudo; si no llegan, queda el escudo.
+- `src/nucleos/`: las zonas estadísticas de cada barriada, en `datos/<código>.json`. Se bajan al elegirla y las pinta `src/mapa/Nucleos.ts`.
 - `src/visitas/`: junta los textos de un pueblo en el idioma elegido (`useFicha.ts`) y ordena sus visitas según la salida.
 - `src/panel/`: panel del pueblo, que se abre con las visitas; las preguntas sobre la salida, que las ordenan y se recogen en etiquetas (`Preguntas.tsx`); brújula y resultados.
 - `src/idiomas/`: el idioma elegido y las frases de la app. `es.ts` es el original y `ca.ts` y las demás, sus traducciones: si falta una, no compila. Las palabras que cambian con un número pasan por `enPlural`.
@@ -49,11 +47,12 @@ Para probar las consultas, copia `.dev.vars.example` como `.dev.vars`. Viene con
 - `worker/visitas.json`: títulos de las visitas fijas, para que Claude no las repita. Lo escribe `pnpm test -u`.
 - `worker/pistas.ts`: herramientas de topónimos (NGIB, Govern de les Illes Balears, CC BY) y especies (GBIF) que Claude puede consultar.
 - `src/mapa/teselas.ts` y `Detalle.ts`: el dibujo que aparece al acercarse. El primero elige qué teselas hacen falta y el segundo las pasa a la gráfica. Todo lo que se ve tiene que caber en los huecos: si no, el mapa parpadea al arrastrar, y hay una prueba que lo vigila.
-- `scripts/traer-limites.mjs`: descarga la costa y los límites municipales.
-- `scripts/generar-detalle.mjs`: dibuja cada municipio con datos de IDEIB.
-- `scripts/generar-teselas.mjs`: corta esos dibujos en teselas y hace la hoja de fondo. Va después del anterior.
+- `scripts/palma/`: contornos de las barriadas y las zonas, y `celdas.py`, que junta calles, edificios y árboles en `public/mapa/celdas/` (los datos de origen se bajan con `datos/`).
+- `src/mapa/Ciudad.ts`: carga las celdas cercanas y levanta edificios y árboles (`levantar.ts`). `dibujo.ts` pinta el suelo: lo usan las teselas al generarse y el móvil de cerca, en `suelo.worker.ts`.
+- `scripts/traer-limites.mjs`: aligera los límites de las barriadas.
+- `scripts/generar-teselas.mjs`: dibuja las teselas y la hoja de fondo. Va después de `celdas.py`.
 - `scripts/generar-mapa.mjs`: genera el relieve, la costa, la distancia a los lindes (`lindes.webp`, para la sombra de las juntas) y `pueblos.json` (`pnpm geo`). Solo hace falta si cambian los datos de origen.
-- `scripts/traer-nucleos.mjs`: descarga los núcleos de población y los apoya en el relieve. Va después de `generar-mapa.mjs`.
+- `scripts/traer-nucleos.mjs`: apoya las zonas en el relieve. Va después de `generar-mapa.mjs`.
 - `scripts/generar-icono.mjs`: dibuja el icono de la app, que también sale al compartir (`pnpm icono`).
 - `scripts/generar-figuras.mjs`: dibuja las figuras del mar (`src/leyendas/dibujos/`).
 - `src/entrada.ts`: texto que va en el HTML para buscadores. Lo que ven buscadores y WhatsApp está en `index.html`, `robots.txt`, `sitemap.xml` y `llms.txt`; nada de eso menciona la búsqueda.

@@ -42,18 +42,18 @@ export const de: Textos = {
     copiada: 'Link kopiert',
     fallo: 'Senden hat nicht geklappt. Zeig den Code.',
   },
-  mensaje: 'Entdecke Mallorca im Relief und was jedes Dorf verbirgt.',
+  mensaje: 'Entdecke Palma im Relief, Viertel für Viertel.',
 
-  buscarPueblo: 'Dorf suchen',
-  ningunPueblo: 'Kein Dorf heißt so.',
+  buscarPueblo: 'Viertel suchen',
+  ningunPueblo: 'Kein Viertel heißt so.',
   creditos:
-    'Relief EU-DEM: Copernicus-Daten, finanziert von der Europäischen Union. Grenzen und Details: abgeleitet von BTIB 2021 und dem LIDAR-Modell, CC BY icgib.org. Dörfer und Ortsteile: ungefähre Umrisse von IBESTAT und IDEIB, CC BY. Figuren einiger Wappen: Lorc, Delapouite und andere, game-icons.net, CC BY 3.0.',
+    'Viertel: eigene Zusammenstellung der statistischen Zonen des Ajuntament de Palma (IMI, 2018). Straßen, Häuserblocks und Schatten: abgeleitet von BTIB 2021 und dem LIDAR-Modell, CC BY icgib.org. Gebäude, Wege und Parks: © OpenStreetMap-Mitwirkende und andere, über Overture Maps, ODbL. Bäume und Dachfarben: gemessen im Orthofoto PNOA 2024, CC BY 4.0 scne.es. Relief EU-DEM: Copernicus-Daten, finanziert von der Europäischen Union. Fenster und Fassadenfarben sind erfunden.',
 
   mapa: {
-    pueblos: 'Dörfer auf Mallorca',
-    nucleos: (pueblo) => `Dörfer und Ortsteile von ${pueblo}`,
-    sinRelieve: 'Die Karte wurde nicht geladen. Hier sind solange die Dörfer.',
-    sinGrafica: 'Dieser Browser kann die Karte nicht zeichnen. Hier sind die Dörfer.',
+    pueblos: 'Viertel von Palma',
+    nucleos: (pueblo) => `Zonen von ${pueblo}`,
+    sinRelieve: 'Die Karte wurde nicht geladen. Hier sind solange die Viertel.',
+    sinGrafica: 'Dieser Browser kann die Karte nicht zeichnen. Hier sind die Viertel.',
   },
 
   leyendas: {
@@ -184,7 +184,7 @@ export const de: Textos = {
     guardando: (porciento) => `Wird gespeichert, ${porciento} %`,
     porciento: (n) => `${n} %`,
     notas: {
-      'sin-copia': 'Speichere die Karte und alle Dörfer, um sie ohne Netz zu öffnen. Am besten mit WLAN.',
+      'sin-copia': 'Speichere die Karte und alle Viertel, um sie ohne Netz zu öffnen. Am besten mit WLAN.',
       bajando: 'Wird gespeichert. Lass barris offen, bis es fertig ist.',
       lista: 'Karte, Geschichten und Ziele öffnen sich ohne Netz. Nur die Suche braucht eine Verbindung.',
       'hay-nueva': 'Es gibt eine neue Version der Karte, am besten mit WLAN. Solange gilt die gespeicherte.',

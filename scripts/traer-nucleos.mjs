@@ -1,9 +1,9 @@
-// Descarga los núcleos de población de Mallorca (pueblos, pedanías y barrios) y los deja listos para dibujarlos.
+// Prepara las zonas estadísticas de cada barriada para dibujarlas sobre su pieza.
 //
-//   node scripts/traer-nucleos.mjs     escribe src/nucleos/datos/<código>.json
+//   node scripts/traer-nucleos.mjs     escribe src/nucleos/datos/<barriada>.json
 //
-// Va después de generar-mapa.mjs, porque apoya cada punto en el relieve de piezas.bin. Delimitación aproximada, no
-// oficial, de los núcleos del INE: IBESTAT e ICGIB, servida por IDEIB, CC BY. No reparte el término entero: solo lo poblado.
+// Va después de generar-mapa.mjs, porque apoya cada punto en el relieve de piezas.bin. Contornos: Ajuntament de Palma
+// (IMI, 2018). Nombres: «Les barriades de Palma», Ajuntament de Palma, CC BY 4.0.
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { gunzipSync } from 'node:zlib'
 import { feature } from 'topojson-client'
@@ -11,19 +11,13 @@ import { topology } from 'topojson-server'
 import { presimplify, simplify } from 'topojson-simplify'
 import { ESCALA, LON0, MER0, mercator } from './marco.mjs'
 
-const URL_NUCLEOS = 'https://ideib.caib.es/geoserveis/rest/services/public/GOIB_UnitatsEstadist_IB/MapServer/0/query'
 const ruta = (r) => new URL(`../${r}`, import.meta.url)
-/** Lo que no es un sitio donde vive gente. */
-const NO_ES_PUEBLO = /^(Aereport|Aeròdrom|Polígon)/
 /** En unidades cuadradas del mapa, que son hectáreas: triángulos que se quitan al aligerar y trozos que no se verían. */
 const AFINAR = 0.08
 const TROZO = 0.4
 
 const { pueblos } = JSON.parse(readFileSync(ruta('src/pueblos/pueblos.json')))
-const consulta = new URLSearchParams({ f: 'geojson', where: '1=1', outFields: 'NOM,ID_MUNICIPI', outSR: 4326, geometryPrecision: 6 })
-const r = await fetch(`${URL_NUCLEOS}?${consulta}`)
-const { features } = await r.json()
-if (!features?.length) throw new Error('No llegan los núcleos')
+const { features } = JSON.parse(readFileSync(ruta('scripts/palma/zonas.geojson')))
 
 const enMapa = (punto) => {
   const [x, y] = mercator(punto)
@@ -62,7 +56,6 @@ const altitud = ({ vertices, caras }, [x, z]) => {
 const nucleos = {
   type: 'FeatureCollection',
   features: features
-    .filter(({ properties: { NOM, ID_MUNICIPI } }) => pueblos.some((p) => p.id === ID_MUNICIPI) && !NO_ES_PUEBLO.test(NOM))
     .map(({ properties, geometry }) => {
       const poligonos = geometry.type === 'Polygon' ? [geometry.coordinates] : geometry.coordinates
       return { type: 'Feature', properties, geometry: { type: 'MultiPolygon', coordinates: poligonos.map((p) => p.map((a) => a.map(enMapa))) } }
@@ -71,7 +64,7 @@ const nucleos = {
 const ligera = simplify(presimplify(topology({ nucleos })), AFINAR)
 const cien = (n) => Math.round(n * 100)
 const mallas = relieves()
-const porPueblo = Map.groupBy(feature(ligera, ligera.objects.nucleos).features, (f) => f.properties.ID_MUNICIPI)
+const porPueblo = Map.groupBy(feature(ligera, ligera.objects.nucleos).features, (f) => f.properties.ID_BARRIADA)
 
 rmSync(ruta('src/nucleos/datos/'), { recursive: true, force: true })
 mkdirSync(ruta('src/nucleos/datos/'), { recursive: true })

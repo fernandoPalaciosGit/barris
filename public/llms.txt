@@ -1,12 +1,12 @@
 # Barris de Palma
 
-> Mapa en relieve de Mallorca que se recorre con el dedo: se toca un pueblo y se lee de dónde viene su nombre, qué cuenta su escudo y qué se puede hacer allí todo el año.
+> Mapa en relieve de Palma que se recorre con el dedo, barrio a barrio, hasta sus calles, casas y árboles.
 
-- [Abrir el mapa](https://barris.estoyenello.app/): los 53 municipios de la isla, cada uno con su lectura y sus fuentes.
+- [Abrir el mapa](https://barris.estoyenello.app/): 36 barriadas, cada una con sus zonas.
 - [Estoy en ello](https://estoyenello.app/): la portada, con el resto de herramientas.
 
-Cuando el origen de un nombre es dudoso, se dice. Las leyendas se cuentan como leyendas. Conviene confirmar horarios antes de una visita.
+Los edificios tienen su planta y el color de su tejado; las ventanas y el color de las fachadas son inventados, y algunas alturas, aproximadas.
 
-Datos del mapa: Copernicus (EU-DEM) e icgib.org, CC BY.
+Datos del mapa: Ajuntament de Palma (IMI, 2018), icgib.org (CC BY), OpenStreetMap y otros a través de Overture Maps (ODbL), PNOA 2024 (CC BY 4.0 scne.es) y Copernicus (EU-DEM).
 
 Uso: gratis, en castellano, catalán, inglés, alemán, sueco y letón, sin cuenta ni anuncios. Se puede instalar en el móvil.

@@ -12,7 +12,7 @@ const cargar = () => {
     t.anisotropy = 8
     return t
   }
-  return Promise.all([reintentar(cargarIsla, PAUSAS), textura('/mapa/relieve.webp'), textura('/mapa/costa.webp'), textura('/mapa/lindes.webp')]).catch((causa) => {
+  return Promise.all([reintentar(cargarIsla, PAUSAS), textura('/mapa/relieve.webp'), textura('/mapa/costa.webp'), textura('/mapa/lindes.webp'), textura('/mapa/entorno.webp'), textura('/mapa/ladera.webp')]).catch((causa) => {
     // Una imagen que no llega lanza un evento, no un error.
     throw new ErrorDeCarga(`No llega el mapa: ${causa instanceof Error ? causa.message : 'una imagen'}`)
   })

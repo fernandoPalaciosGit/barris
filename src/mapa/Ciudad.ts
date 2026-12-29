@@ -72,7 +72,9 @@ export class Ciudad {
         creciendo ||= sigue
       }
     })
-    const quiere = this.querer(nav, elegido ? pueblo(elegido).caja : null, casas > 0)
+    // La que se deja conserva sus casas hasta que se le va el color.
+    const suyas = new Set(this.piezas.filter((p) => p.name === elegido || (p.material as ShaderMaterial).uniforms.uElegido.value > 0.01).map((p) => p.name))
+    const quiere = this.querer(nav, [...suyas].map((id) => pueblo(id).caja), casas > 0)
     for (const [celda, lejos] of quiere) {
       const puesta = this.puestas.get(celda)
       if (!puesta) this.pedir(celda)
@@ -80,7 +82,7 @@ export class Ciudad {
         puesta.vista = this.turno
         for (const malla of puesta.mallas) {
           const { uCrece } = (malla.material as ShaderMaterial).uniforms
-          malla.visible = uCrece.value > 0.01 && (!malla.userData.copas || lejos < ALCANZA_ARBOLES || malla.name === elegido)
+          malla.visible = uCrece.value > 0.01 && (!malla.userData.copas || lejos < ALCANZA_ARBOLES || suyas.has(malla.name))
         }
       }
     }
@@ -90,8 +92,8 @@ export class Ciudad {
   }
 
   /** Celdas que se ven, de cerca a lejos, con su distancia al ojo. */
-  private querer({ camara, limites: { lienzo } }: Navegador, elegido: Caja | null, cerca: boolean) {
-    if (!cerca && !elegido) return new Map<string, number>()
+  private querer({ camara, limites: { lienzo } }: Navegador, suyas: Caja[], cerca: boolean) {
+    if (!cerca && !suyas.length) return new Map<string, number>()
     const mira = ojo(camara)
     const en = (x: number, y: number) => suelo(camara, lienzo, { x: x * lienzo.ancho, y: y * lienzo.alto })
     // Por abajo se mira un poco más allá: un edificio alto asoma antes que su pie.
@@ -104,7 +106,7 @@ export class Ciudad {
         if (datos.fina[f][col] !== '1') continue
         const [x, z] = [(col + 0.5) * CELDA, (f + 0.5) * CELDA]
         const lejos = Math.hypot(x - mira.x, mira.y, z - mira.z)
-        const suya = elegido && x > elegido[0] - CELDA / 2 && x < elegido[2] + CELDA / 2 && z > elegido[1] - CELDA / 2 && z < elegido[3] + CELDA / 2
+        const suya = suyas.some(([x0, z0, x1, z1]) => x > x0 - CELDA / 2 && x < x1 + CELDA / 2 && z > z0 - CELDA / 2 && z < z1 + CELDA / 2)
         if (suya || (cerca && lejos < ALCANZA)) salen.push([`${col}-${f}`, lejos, Math.hypot(x - medio.x, z - medio.z) - (suya ? 1000 : 0)])
       }
     }

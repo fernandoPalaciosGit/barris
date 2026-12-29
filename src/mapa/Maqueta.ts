@@ -33,6 +33,10 @@ const INSINUA = 0.3
 /** Cuánto se levanta una pieza: las grandes más, para que se note igual. */
 const levante = (id: string) => Math.min(14, Math.max(4, Math.sqrt(pueblo(id).area) * 0.14))
 
+/** Segundos que tarda el color en encenderse, y en irse de la barriada que se deja: despacio, para que siempre quede algo encendido. */
+const ENCIENDE = 0.1
+const RELEVO = 0.45
+
 /** Vaivén de la pieza al quedar en el aire, en segundos y en parte de su altura. Se apaga solo, y el mapa descansa. */
 const VAIVEN = { ciclo: 2.8, calma: 2.6, dura: 10, alto: 0.13 }
 const vaiven = (t: number) =>
@@ -78,7 +82,7 @@ export class Maqueta {
       const hueco = new Mesh(malla, materialHueco)
       hueco.position.y = -ORILLA + 0.05
       hueco.visible = false
-      return { id, pieza, hueco, contorno, aire: 0, y: 0, v: 0, derrame: 0, marca: 0, nucleos: null as Nucleos | null }
+      return { id, pieza, hueco, contorno, aire: 0, y: 0, v: 0, color: 0, derrame: 0, marca: 0, nucleos: null as Nucleos | null }
     })
     this.ciudad = new Ciudad(this.piezas.map(({ pieza }) => pieza), avisar)
     this.detalle = new Detalle(this.piezas.map(({ id, pieza: { material } }) => ({ id, uniforms: material.uniforms })), avisar)
@@ -188,6 +192,13 @@ export class Maqueta {
         p.nucleos.tirar()
         p.nucleos = null
       }
+      const falta = (suya ? 1 : 0) - p.color
+      const tinendo = !quieto && Math.abs(falta) > 0.01
+      p.color += tinendo ? falta * (1 - Math.exp(-segundos / (suya ? ENCIENDE : elegido ? RELEVO : 0.15))) : falta
+      if (falta) {
+        p.pieza.material.uniforms.uElegido.value = p.color
+        moviendo ||= tinendo
+      }
       if (p.y === meta && p.v === 0 && !meciendo) continue
       // Al subir flota, con un muelle blando; al bajar encaja como una ficha.
       const [fuerza, freno] = suya ? [90, 12] : [190, 24]
@@ -196,7 +207,6 @@ export class Maqueta {
       if (quieto || (!meciendo && Math.abs(p.v) < 0.05 && Math.abs(meta - p.y) < 0.02)) [p.y, p.v] = [meta, 0]
       else moviendo = true
       p.pieza.position.y = p.y
-      p.pieza.material.uniforms.uElegido.value = Math.min(1, Math.max(0, p.y / levante(p.id) / 0.85))
       p.pieza.material.uniforms.uVuela.value = Math.min(1, Math.max(0, p.y / 2))
       p.hueco.visible = p.y > 0.05
       p.contorno.visible = p.y > 0.4

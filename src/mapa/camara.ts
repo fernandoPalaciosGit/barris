@@ -107,6 +107,39 @@ export const vuelo = (a: Camara, b: Camara) => {
   }
 }
 
+/** Dos barriadas que se tocan, o casi: de una a otra se pasea, no se vuela. */
+export const vecinas = ([a0, b0, a1, b1]: Caja, [c0, d0, c1, d1]: Caja) => a0 <= c1 + 1 && c0 <= a1 + 1 && b0 <= d1 + 1 && d0 <= b1 + 1
+
+/** Al pasar a una vecina, cuánto más lejos o más cerca que su encuadre se puede seguir mirando. */
+const HOLGURA = 1.5
+const LUPA = 3.5
+
+/**
+ * Vista de una barriada vecina que conserva la altura de ahora siempre que se pueda. Si la persona se había acercado a
+ * mano, sigue así de cerca, sobre el centro de la nueva, en vez de alejarse hasta que quepa entera.
+ */
+export const alLado = (actual: Camara, encuadre: Camara, aMano: boolean, [x, z]: [number, number], lienzo: Lienzo, zona: Zona): Camara => {
+  const deCerca = aMano && actual.d < encuadre.d
+  const d = deCerca ? Math.max(actual.d, encuadre.d / LUPA) : entre(actual.d, encuadre.d, encuadre.d * HOLGURA)
+  const medio = { x: (zona.x0 + zona.x1) / 2, y: (zona.y0 + zona.y1) / 2 }
+  const [mira, c] = [suelo(encuadre, lienzo, medio), suelo({ x: 0, z: 0, d }, lienzo, medio)]
+  return { x: (deCerca ? x : mira.x) - c.x, z: (deCerca ? z : mira.z) - c.z, d }
+}
+
+/** Paseo entre vecinas: sin subir por el camino, con arranque y frenada más largos que los del vuelo. */
+export const paseo = (a: Camara, b: Camara) => {
+  const salto = Math.hypot(b.x - a.x, b.z - a.z) / Math.max(a.d, b.d)
+  const cambio = Math.abs(Math.log(b.d / a.d))
+  return {
+    duracion: Math.min(1500, 750 + salto * 600 + cambio * 300),
+    en: (t: number): Camara => {
+      const u = entre(t, 0, 1)
+      const s = u ** 3 * (u * (u * 6 - 15) + 10)
+      return { x: a.x + (b.x - a.x) * s, z: a.z + (b.z - a.z) * s, d: a.d * (b.d / a.d) ** s }
+    },
+  }
+}
+
 /** `entera` es la distancia a la que se ve toda la isla; `lejos`, el tope. */
 export type Limites = { caja: Caja; entera: number; lejos: number; lienzo: Lienzo; zona: Zona }
 

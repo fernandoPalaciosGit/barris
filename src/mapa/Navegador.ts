@@ -1,4 +1,4 @@
-import { ceder, grano, llevar, proyectar, retener, suelo, vuelo, type Camara, type Limites, type Punto } from './camara.ts'
+import { ceder, grano, llevar, paseo, proyectar, retener, suelo, vuelo, type Camara, type Limites, type Punto } from './camara.ts'
 
 const TOLERANCIA = 9 // píxeles que puede moverse un dedo sin dejar de ser un toque
 const FRENO = 0.3 // segundos que tarda la inercia en perder dos tercios
@@ -31,7 +31,9 @@ export class Navegador {
   private inicio: (Punto & { t: number }) | null = null
   private rastro: { x: number; z: number; d: number; t: number }[] = []
   private inercia = { x: 0, z: 0, d: 0 }
-  private viaje: { en: (t: number) => Camara; duracion: number; va: number } | null = null
+  private viaje: { en: (t: number) => Camara; duracion: number; va: number; destino: Camara } | null = null
+  /** La distancia la ha puesto la persona, con los dedos o la rueda. */
+  aMano = false
   private encima = false
   /** En este gesto ha habido dos dedos: es un zoom, no un paseo por el mapa. */
   private pellizco = false
@@ -49,12 +51,27 @@ export class Navegador {
     this.avisos = avisos
   }
 
+  /** Adónde va la vista, si va sola a alguna parte. */
+  get destino() {
+    return this.viaje?.destino ?? null
+  }
+
   volarA(destino: Camara) {
+    this.viajar(destino, vuelo)
+    this.aMano = false
+  }
+
+  /** Va a una barriada vecina. Si la persona había elegido la distancia, sigue siendo suya. */
+  pasearA(destino: Camara) {
+    this.viajar(destino, paseo)
+  }
+
+  private viajar(destino: Camara, modo: typeof vuelo) {
     this.dejarDeSeguir()
     this.giro.queda = 0
     this.inercia = { x: 0, z: 0, d: 0 }
     if (this.sinMovimiento) this.camara = destino
-    else this.viaje = { ...vuelo(this.camara, destino), va: 0 }
+    else this.viaje = { ...modo(this.camara, destino), va: 0, destino }
     this.avisos.onCambio()
   }
 
@@ -86,6 +103,7 @@ export class Navegador {
     if (!this.pellizco) this.dejarDeSeguir()
     const [antes, abiertos] = [this.medio(), this.apertura()]
     this.dedos.set(id, punto)
+    if (abiertos) this.aMano = true
     const zoom = abiertos ? abiertos / Math.max(1, this.apertura()) : 1
     this.libre = llevar(this.libre, this.limites.lienzo, antes, this.medio(), this.libre.d * zoom)
     this.camara = ceder(this.libre, this.limites)
@@ -117,6 +135,7 @@ export class Navegador {
     this.viaje = null
     this.inercia = { x: 0, z: 0, d: 0 }
     this.giro = { ...punto, queda: this.giro.queda + delta }
+    this.aMano = true
     if (this.sinMovimiento) this.girar(1)
     this.avisos.onCambio()
   }

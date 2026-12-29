@@ -31,6 +31,19 @@ export const ca: Textos = {
   cerrar: 'Tancar',
   fuente: (titulo) => `Font: ${titulo}`,
 
+  /** La pegatina de la esquina. */
+  compartir: {
+    compartir: 'Compartir l’app',
+    volver: 'Tornar a aferrar l’app',
+    cerrar: 'Tancar',
+    titulo: 'Mostra-la',
+    guia: 'Que hi apuntin amb la càmera',
+    enviar: 'Enviar-la a algú',
+    copiada: 'Enllaç copiat',
+    fallo: 'No s’ha pogut enviar. Mostra el codi.',
+  },
+  mensaje: 'Recorre Palma en relleu, barri a barri.',
+
   buscarPueblo: 'Cercar un barri',
   ningunPueblo: 'Cap barri no es diu així.',
   creditos:

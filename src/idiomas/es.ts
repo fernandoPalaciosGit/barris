@@ -42,6 +42,19 @@ export const es = {
   cerrar: 'Cerrar',
   fuente: (titulo: string) => `Fuente: ${titulo}`,
 
+  /** La pegatina de la esquina. */
+  compartir: {
+    compartir: 'Compartir la app',
+    volver: 'Volver a pegar la app',
+    cerrar: 'Cerrar',
+    titulo: 'Enséñala',
+    guia: 'Que apunten con la cámara',
+    enviar: 'Enviarla a alguien',
+    copiada: 'Enlace copiado',
+    fallo: 'No se ha podido enviar. Enseña el código.',
+  },
+  mensaje: 'Recorre Palma en relieve, barrio a barrio.',
+
   buscarPueblo: 'Buscar un barrio',
   ningunPueblo: 'Ningún barrio se llama así.',
   creditos:

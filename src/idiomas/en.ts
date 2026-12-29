@@ -29,6 +29,19 @@ export const en: Textos = {
   cerrar: 'Close',
   fuente: (titulo) => `Source: ${titulo}`,
 
+  /** La pegatina de la esquina. */
+  compartir: {
+    compartir: 'Share the app',
+    volver: 'Stick the app back down',
+    cerrar: 'Close',
+    titulo: 'Show it',
+    guia: 'They can point their camera at it',
+    enviar: 'Send it to someone',
+    copiada: 'Link copied',
+    fallo: 'It couldn’t be sent. Show the code instead.',
+  },
+  mensaje: 'Explore Palma in relief, one neighbourhood at a time.',
+
   buscarPueblo: 'Find a neighbourhood',
   ningunPueblo: 'No neighbourhood has that name.',
   creditos:

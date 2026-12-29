@@ -33,6 +33,7 @@ Para probar las consultas, copia `.dev.vars.example` como `.dev.vars`. Viene con
 - `src/leyendas/`: las figuras del mar. Se empieza con dos, y con cada una que se descubre asoma otra. Todas responden a un toque. `leyendas.ts` dice cuáles, dónde, de qué tamaño y con qué gesto propio; `gestos.ts` lee el dedo; los textos y sus fuentes están en `@pobles/textos/leyendas`.
 - Los valores de los filtros («Con mis padres»…) son claves: se guardan en los móviles y en D1. No se traducen; lo que se lee está en `opciones`.
 - `src/buscador/`: encuentra un pueblo por su nombre, también en castellano o con erratas. Los nombres en castellano están en `parecidos.ts`.
+- `src/compartir/`: la pegatina de la esquina, que se despega y enseña el QR para compartir la app. Es la misma que en parada, com-estam y mi-rueda: un arreglo hay que llevarlo a todas. De cada app son solo `qr.ts`, los textos y los colores.
 - `src/sin-conexion/` y `public/sw.js`: la copia para usar la app sin red. Solo se instala en los móviles que la piden, con red manda siempre el servidor y `/api/` nunca pasa por ella. `scripts/lista-sin-conexion.ts` apunta al compilar todo lo que hay en `dist/`, así que lo nuevo entra solo.
 - `src/consulta/`: lectura de la respuesta. `protocolo.ts` es el contrato con el Worker y `avisos.ts`, lo que se dice cuando algo la impide.
 - `src/fallos/`: qué pasa cuando algo falla. `Cortafuegos.tsx` aísla cada parte de la pantalla, `reintentar.ts` repite descargas y `registro.ts` manda los fallos al Worker (`worker/fallos.ts`).

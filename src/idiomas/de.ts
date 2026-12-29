@@ -31,6 +31,19 @@ export const de: Textos = {
   cerrar: 'Schließen',
   fuente: (titulo) => `Quelle: ${titulo}`,
 
+  /** La pegatina de la esquina. */
+  compartir: {
+    compartir: 'App teilen',
+    volver: 'App wieder ankleben',
+    cerrar: 'Schließen',
+    titulo: 'Zeig sie her',
+    guia: 'Einfach die Kamera daraufhalten',
+    enviar: 'An jemanden senden',
+    copiada: 'Link kopiert',
+    fallo: 'Senden hat nicht geklappt. Zeig den Code.',
+  },
+  mensaje: 'Entdecke Palma im Relief, Viertel für Viertel.',
+
   buscarPueblo: 'Viertel suchen',
   ningunPueblo: 'Kein Viertel heißt so.',
   creditos:

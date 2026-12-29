@@ -1,5 +1,5 @@
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore, type PointerEvent } from 'react'
-import { DE_LEJOS, encuadrar, MAR_ADENTRO, proyectar, type Lienzo, type Zona } from './camara.ts'
+import { alLado, DE_LEJOS, encuadrar, MAR_ADENTRO, proyectar, vecinas, type Lienzo, type Zona } from './camara.ts'
 import { ErrorDeCarga, olvidarCarga } from './carga.ts'
 import { Escena, type ManejoEscena, type Pulso } from './Escena.tsx'
 import { NoLlega } from '../fallos/Avisos.tsx'
@@ -113,9 +113,18 @@ export function Mapa({ lienzo, zona, elegido, latido, onElegir }: Props) {
   })
 
   // Vuela solo cuando cambia el pueblo o el hueco que deja el panel.
+  // A una vecina no se vuela: se sigue a la misma altura, como quien arrastra el mapa.
   const { x0, y0, x1, y1 } = zona
+  const anterior = useRef<string | null>(null)
   useEffect(() => {
-    if (elegido) nav.volarA(encuadrar(conAire(pueblo(elegido).caja), lienzo, { x0: x0 + 24, y0: y0 + 24, x1: x1 - 24, y1: y1 - 24 }))
+    const viene = anterior.current
+    anterior.current = elegido
+    if (!elegido) return
+    const { caja, centro } = pueblo(elegido)
+    const libre = { x0: x0 + 24, y0: y0 + 24, x1: x1 - 24, y1: y1 - 24 }
+    const encuadre = encuadrar(conAire(caja), lienzo, libre)
+    if (viene && viene !== elegido && vecinas(pueblo(viene).caja, caja)) nav.pasearA(alLado(nav.camara, encuadre, nav.aMano, centro, lienzo, libre))
+    else nav.volarA(encuadre)
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [elegido, nav, lienzo.ancho, lienzo.alto, x0, y0, x1, y1])
 

@@ -96,14 +96,17 @@ export class Detalle {
   }
 
   /** Devuelve si queda algo por fundir o por pasar a la gráfica. */
-  avanzar(gl: WebGLRenderer, segundos: number, { camara, limites: { lienzo }, sinMovimiento }: Navegador, elegido: string | null): boolean {
+  avanzar(gl: WebGLRenderer, segundos: number, { camara, destino, limites: { lienzo }, sinMovimiento }: Navegador, elegido: string | null): boolean {
     this.turno++
     if (camara.d < PREPARA || elegido) {
       this.atlas ??= this.reservar(lienzo)
       this.pedir(HOJA.ruta, FRANJAS)
     }
     const caja = elegido ? pueblo(elegido).caja : null
-    const quiere = new Map(quererTeselas(camara, lienzo, caja, this.columnas * this.filas).map((t) => [t.ruta, t]))
+    const caben = this.columnas * this.filas
+    // Lo del final del viaje se pide al salir, para que esté puesto al llegar.
+    const quiere = new Map(quererTeselas(camara, lienzo, caja, caben).map((t) => [t.ruta, t]))
+    for (const t of destino ? quererTeselas(destino, lienzo, caja, caben) : []) if (quiere.size < caben) quiere.set(t.ruta, t)
     for (const ruta of quiere.keys()) {
       const puesta = this.puestas.get(ruta)
       if (puesta) puesta.vista = this.turno

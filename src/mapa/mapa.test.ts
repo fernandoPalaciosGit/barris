@@ -3,11 +3,11 @@
 import { readFileSync } from 'node:fs'
 import { gunzipSync } from 'node:zlib'
 import { describe, expect, it, vi } from 'vitest'
-import { CERCA, encuadrar, inclinacion, llevar, proyectar, retener, suelo, vuelo, type Limites } from './camara.ts'
+import { alLado, CERCA, encuadrar, inclinacion, llevar, paseo, proyectar, retener, suelo, vecinas, vuelo, type Limites } from './camara.ts'
 import { Navegador } from './Navegador.ts'
 import { ISLA, MAPA } from './marco.ts'
 import { montarIsla } from './piezas.ts'
-import { PUEBLOS, puebloLlamado } from '../pueblos/pueblos.ts'
+import { pueblo, PUEBLOS, puebloLlamado } from '../pueblos/pueblos.ts'
 import { leerRelieve } from './relieve.ts'
 import { centrada, enPlano, nombreEn, pisados, situar, visibles } from './rotulos.ts'
 import { enPantalla, huecos, NIVELES, quererTeselas, type Nivel, type Tesela } from './teselas.ts'
@@ -53,6 +53,27 @@ describe('cámara', () => {
     expect(en(1).x).toBeCloseTo(cerca.x)
     expect(en(1).d).toBeCloseTo(cerca.d)
   })
+  it('entre vecinas se pasea a la misma altura, sin alejarse por el camino', () => {
+    const [a, b] = ['pere-garau', 'son-gotleu'].map((id) => pueblo(id))
+    expect(vecinas(a.caja, b.caja)).toBe(true)
+    expect(vecinas(a.caja, pueblo('establiments').caja)).toBe(false)
+    const [desde, encuadre] = [a, b].map(({ caja }) => encuadrar(caja, lienzo, zona))
+    const actual = { ...desde, d: encuadre.d * 1.1 }
+    const { en } = paseo(actual, alLado(actual, encuadre, false, b.centro, lienzo, zona))
+    for (let t = 0; t <= 1; t += 0.05) expect(en(t).d).toBeCloseTo(actual.d)
+    const centro = suelo(en(1), lienzo, { x: 195, y: 422 })
+    expect(centro.x).toBeCloseTo((b.caja[0] + b.caja[2]) / 2)
+    expect(centro.z).toBeCloseTo((b.caja[1] + b.caja[3]) / 2)
+  })
+  it('quien se ha acercado a mano sigue de cerca en la vecina', () => {
+    const b = pueblo('son-gotleu')
+    const encuadre = encuadrar(b.caja, lienzo, zona)
+    const actual = { ...encuadrar(pueblo('pere-garau').caja, lienzo, zona), d: encuadre.d / 2 }
+    const nueva = alLado(actual, encuadre, true, b.centro, lienzo, zona)
+    expect(nueva.d).toBe(actual.d)
+    expect(suelo(nueva, lienzo, { x: 195, y: 422 }).x).toBeCloseTo(b.centro[0])
+    expect(alLado(actual, encuadre, false, b.centro, lienzo, zona).d).toBe(encuadre.d)
+  })
   it('no deja perder la isla', () => {
     const c = retener({ x: 9000, z: -9000, d: 1 }, limites)
     const centro = suelo(c, lienzo, { x: 195, y: 422 })
@@ -76,6 +97,17 @@ describe('gestos', () => {
     while (nav.avanzar(1 / 60) && pasos < 1000) pasos++
     return pasos
   }
+  it('la distancia es de quien la ha puesto a mano, también tras pasar a una vecina', () => {
+    const { nav } = crear()
+    expect(nav.aMano).toBe(false)
+    nav.rueda({ x: 195, y: 422 }, -0.4)
+    expect(nav.aMano).toBe(true)
+    nav.pasearA({ ...nav.camara, x: nav.camara.x + 20 })
+    expect(nav.aMano).toBe(true)
+    nav.volarA(isla)
+    expect(nav.destino).toEqual(isla)
+    expect(nav.aMano).toBe(false)
+  })
   it('un dedo quieto es un toque y uno que se mueve, no', () => {
     const { nav, onToque } = crear()
     nav.baja(1, { x: 100, y: 100 }, 0)

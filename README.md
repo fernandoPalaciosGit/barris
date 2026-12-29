@@ -1,6 +1,6 @@
 # barris
 
-La app de los barrios de Palma. Nace de una copia de [pobles](https://github.com/fernandoPalaciosGit/pobles) (f2acb08). El mapa ya es el de las 36 barriadas; los textos están por escribir y la consulta todavía habla de pueblos. Hasta entonces no se indexa (`noindex` en `index.html`).
+La app de los barrios de Palma. Nace de una copia de [pobles](https://github.com/fernandoPalaciosGit/pobles) (f2acb08). El mapa ya es el de las 36 barriadas; la consulta ya pregunta por barriadas; los textos están por escribir. Hasta entonces no se indexa (`noindex` en `index.html`).
 
 Mapa en relieve de Palma que se recorre barrio a barrio, hasta sus calles. React, TypeScript, three.js y Vite, con un Worker de Cloudflare que pregunta a Claude.
 
@@ -41,12 +41,12 @@ Para probar las consultas, copia `.dev.vars.example` como `.dev.vars`. Viene con
 - `worker/prompt.ts`: el prompt. Si cambia el formato, cambia también `enPropuestas` y `trocear`.
 - `worker/almacen.ts`: todo el SQL. `migrations/` tiene el esquema; una migración ya aplicada no se edita, se añade otra. La base guarda el identificador de la barriada (`idDe`), no su nombre. En `consultas`, `motivo` dice por qué se cortó una y `dudosos`, cuántos hallazgos se guardaron sin enseñarse.
 - `worker/comprobar.ts`: separa los hallazgos de la respuesta y pide a Haiku que los clasifique y compruebe antes de guardarlos.
-- `worker/revisar.ts`: lo dudoso con dos sitios o más se revisa otra vez. Haiku abre las páginas citadas y quita lo que no respaldan ni ellas ni los fragmentos que se copiaron al buscar; si queda historia, pasa a firme y se publica. Corre con la misma tarea que las traducciones, un hallazgo por pasada.
-- `worker/traducir.ts`: traduce los hallazgos firmes a las demás lenguas. Corre cada 5 minutos (`triggers` en `wrangler.jsonc`), hasta dos hallazgos por pasada, y no guarda una traducción que haya tocado etiquetas, citas, pueblos o coordenadas.
+- `worker/revisar.ts`: lo dudoso se revisa otra vez. Haiku abre las páginas citadas y quita lo que no respaldan ni ellas ni los fragmentos que se copiaron al buscar; si queda historia y se ha abierto al menos una página de las que cita, o cita dos sitios distintos, pasa a firme y se publica. Corre con la misma tarea que las traducciones, un hallazgo por pasada.
+- `worker/traducir.ts`: traduce los hallazgos firmes a las demás lenguas. Corre cada 5 minutos (`triggers` en `wrangler.jsonc`), hasta dos hallazgos por pasada, y no guarda una traducción que haya tocado etiquetas, citas, barrios o coordenadas.
 - `src/visitas/hallados.ts`: junta en la lista de un pueblo las visitas fijas y los hallazgos.
 - `worker/grabado.ts`: respuestas de muestra para local y vistas previas.
 - `worker/visitas.json`: títulos de las visitas fijas, para que Claude no las repita. Lo escribe `pnpm test -u`.
-- `worker/pistas.ts`: herramientas de topónimos (NGIB, Govern de les Illes Balears, CC BY) y especies (GBIF) que Claude puede consultar.
+- `worker/pistas.ts`: herramientas que Claude puede consultar: nombres de calles y parajes (callejero y nomenclátor NGIB, del Govern de les Illes Balears, CC BY) y especies (GBIF). Solo devuelven lo que cae dentro del contorno de la barriada (`zona.ts`).
 - `src/mapa/teselas.ts` y `Detalle.ts`: el dibujo que aparece al acercarse. El primero elige qué teselas hacen falta y el segundo las pasa a la gráfica. Todo lo que se ve tiene que caber en los huecos: si no, el mapa parpadea al arrastrar, y hay una prueba que lo vigila.
 - `scripts/palma/`: contornos de las barriadas y las zonas, y `celdas.py`, que junta calles, edificios y árboles en `public/mapa/celdas/` (los datos de origen se bajan con `datos/`).
 - `src/mapa/Ciudad.ts`: carga las celdas cercanas y levanta edificios y árboles (`levantar.ts`). `dibujo.ts` pinta el suelo: lo usan las teselas al generarse y el móvil de cerca, en `suelo.worker.ts`.
@@ -62,7 +62,7 @@ Para probar las consultas, copia `.dev.vars.example` como `.dev.vars`. Viene con
 
 - La clave de la API vive solo en el Worker. El navegador nunca la ve.
 - A la consulta se llega por la entrada del final de las visitas, que pide la palabra de paso la primera vez en cada móvil. La protegen la palabra de paso y el tope de 5 consultas por minuto, en el Worker.
-- El Worker solo acepta pueblos y opciones conocidos, y repite 12 horas la misma respuesta a la misma petición.
+- El Worker solo acepta barriadas y opciones conocidas, y repite 12 horas la misma respuesta a la misma petición.
 - Lo firme y vigente lo lee cualquiera, sin palabra, en `GET /api/hallazgos?pueblo=…&idioma=…`. No pregunta a Claude.
 - La palabra viaja en el cuerpo de la petición: las cabeceras quedan escritas en el registro de Cloudflare.
 - Mientras Claude piensa, el Worker manda una línea vacía cada 2 segundos, porque algunas redes cierran una conexión callada. Se prueba sin gastar con `CLAUDE=grabado-lento`, que calla 40 segundos.
@@ -75,7 +75,7 @@ En el panel de Cloudflare, el Worker `barris` > Observability guarda 7 días de 
 
 - `"tipo":"navegador"`: un fallo en el móvil de alguien, con la parte de la app, la versión y el navegador. No lleva el pueblo, la salida ni la palabra.
 - `"tipo":"consulta"`: una línea por búsqueda, con cómo acabó (`completa`, `abandonada`, `cuenta`, `servicio`, `rechazo` o `corte`), los segundos y el gasto en tokens (`entrada`, `salida`, `cacheEscrita` y `cacheLeida`, cada uno con su precio) y en búsquedas. `cuenta` es que la clave no vale o no queda saldo.
-- `"tipo":"revision"`: una línea por hallazgo dudoso revisado, con lo que pasó al abrir cada página (`visitas`), los sitios que quedan citados, los datos quitados y los tokens.
+- `"tipo":"revision"`: una línea por hallazgo dudoso revisado, con lo que pasó al abrir cada página (`visitas`), si se abrió alguna de las que siguen citadas (`abierta`), los sitios que quedan citados, los datos quitados y los tokens.
 - `"tipo":"traduccion"`: una línea por hallazgo traducido, con las lenguas que faltaban, las hechas y los tokens.
 
 ## Publicación

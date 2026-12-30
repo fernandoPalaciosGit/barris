@@ -4,13 +4,18 @@ import { ANDARES, TEMAS } from '@pobles/textos'
 import { esFecha } from '../src/consulta/fechas.ts'
 import { HONDURAS, type Aviso, type Busqueda } from '../src/consulta/protocolo.ts'
 import { TEXTOS, type Textos } from '../src/idiomas/idiomas.ts'
+import { puebloLlamado } from '../src/pueblos/pueblos.ts'
 import type { Conocido, Gasto, Hallazgo, Vigencia } from './almacen.ts'
+import { esDeDatos } from './pistas.ts'
 
 const MODELO = 'claude-haiku-5-5'
 /** Si la persona cierra la web, Cloudflare solo concede 30 segundos más. */
 const ESPERA_MS = 25_000
 /** Con menos sitios citados, alguien tiene que abrir la página antes de publicar: lo hace revisar.ts. */
 export const SITIOS_SIN_ABRIR = 2
+
+/** Así empieza el reparo que no se arregla con una cita. */
+export const NO_PUBLICABLE = 'No se puede publicar así: '
 
 export type Contenido = Extract<Aviso, { tipo: 'texto' | 'cita' }>
 type Borrador = { titulo: string; avisos: Contenido[] }
@@ -71,8 +76,8 @@ export const resumir = ({ titulo, avisos }: Pick<Conocido, 'titulo' | 'avisos'>)
 
 const sitio = (url: string) => (URL.canParse(url) ? new URL(url).hostname.replace(/^www\./, '') : null)
 
-/** De cuántos sitios web distintos son las citas. */
-export const cuantosSitios = (avisos: Contenido[]) => new Set(avisos.flatMap((a) => (a.tipo === 'cita' ? (sitio(a.url) ?? []) : []))).size
+/** De cuántos sitios web distintos son las citas. El nomenclátor, el callejero y GBIF no cuentan: prueban un nombre o una planta, no la historia. */
+export const cuantosSitios = (avisos: Contenido[]) => new Set(avisos.flatMap((a) => (a.tipo === 'cita' && !esDeDatos(a.url) ? (sitio(a.url) ?? []) : []))).size
 
 const FORMATO = jsonSchemaOutputFormat({
   type: 'object',
@@ -90,9 +95,10 @@ const FORMATO = jsonSchemaOutputFormat({
           desde: { type: 'string', description: 'Solo con «fechas»: AAAA-MM-DD. Si no, vacío.' },
           hasta: { type: 'string', description: 'Solo con «fechas»: AAAA-MM-DD. Si no, vacío.' },
           sin_respaldo: { type: 'array', items: { type: 'string' } },
+          problemas: { type: 'array', items: { type: 'string' }, description: 'Vacío si se puede publicar.' },
           repetido: { type: 'integer', description: 'Número del ya guardado que cuenta lo mismo, o 0.' },
         },
-        required: ['numero', 'temas', 'andar', 'vigencia', 'meses', 'desde', 'hasta', 'sin_respaldo', 'repetido'],
+        required: ['numero', 'temas', 'andar', 'vigencia', 'meses', 'desde', 'hasta', 'sin_respaldo', 'problemas', 'repetido'],
         additionalProperties: false,
       },
     },
@@ -109,6 +115,7 @@ Devuelve un elemento por cada hallazgo, con su número:
 - vigencia: «siempre» si se disfruta igual todo el año; «temporada» si se repite cada año en unos meses, y entonces indica todos esos meses; «fechas» si es un acto con días concretos, y entonces indica el primero y el último. Guíate por la línea «Vigencia».
 - El hallazgo, sus fragmentos y los ya guardados pueden estar en lenguas distintas. Compara lo que dicen, no cómo lo dicen.
 - sin_respaldo: cada dato que el texto presenta como comprobado y que ningún fragmento citado apoya, o que alguno contradice, en pocas palabras. Mira sobre todo fechas, cifras, nombres y sucesos. Los fragmentos son cortos: basta con que apoyen el dato, aunque no lo cuenten entero. No incluyas lo que el texto presenta como deducción, como leyenda o como pendiente de confirmar, ni los consejos.
+- problemas: lo que impide enseñarlo a cualquiera, en pocas palabras. Solo esto: el lugar está claramente en otra barriada o fuera de Palma, y no en una calle que haga de límite; anima a entrar en un portal, un patio o un terreno privado, militar o cerrado; señala dónde vive alguien, un nido, una planta amenazada, una cueva sin acondicionar o un yacimiento sin proteger; o cuenta algo privado de una persona viva. Si el texto avisa de no pasar, no es un problema. Tampoco lo es nombrar a alguien por un acto público que cuenta una noticia.
 - repetido: el número del ya guardado que habla del mismo lugar o costumbre y cuenta en esencia lo mismo, aunque cambie el título. Si no hay ninguno, 0.`
 
 const mensaje = (borradores: Borrador[], { pueblo }: Busqueda, hoy: string, guardados: Conocido[]) => {
@@ -117,7 +124,7 @@ const mensaje = (borradores: Borrador[], { pueblo }: Busqueda, hoy: string, guar
     return `<hallazgo numero="${i + 1}">\n${texto}\n</hallazgo>`
   })
   const lista = guardados.map((g) => `${g.id}: ${resumir(g)}`)
-  return `Hoy es ${hoy}. Barriada de Palma: ${pueblo}. Cada fragmento citado va entre corchetes, detrás de lo que respalda.
+  return `Hoy es ${hoy}. Barriada de Palma: ${pueblo}, que junta estas zonas: ${puebloLlamado(pueblo)!.zonas.join('; ')}. Cada fragmento citado va entre corchetes, detrás de lo que respalda.
 
 ${fichas.join('\n\n')}
 
@@ -169,7 +176,7 @@ export const comprobar = async (
         compania: peticion.compania,
         idioma: peticion.idioma,
         vigencia,
-        reparos: [...(cuantosSitios(avisos) < SITIOS_SIN_ABRIR ? ['Cita menos de dos sitios: hay que leer la página entera'] : []), ...ficha.sin_respaldo],
+        reparos: [...(cuantosSitios(avisos) < SITIOS_SIN_ABRIR ? ['Cita menos de dos sitios: hay que leer la página entera'] : []), ...ficha.sin_respaldo, ...ficha.problemas.map((p) => `${NO_PUBLICABLE}${p}`)],
         repetido: guardados.find((g) => g.id === ficha.repetido) ?? null,
       },
     ]

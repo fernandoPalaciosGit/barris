@@ -5,7 +5,7 @@ import { afterAll, beforeEach, describe, expect, it, vi } from 'vitest'
 import { getPlatformProxy } from 'wrangler'
 import type { Aviso, Busqueda } from '../src/consulta/protocolo.ts'
 import { conocidos, guardar, publicados, reservar, vigente, type Hallazgo } from './almacen.ts'
-import { comprobar, separar } from './comprobar.ts'
+import { comprobar, cuantosSitios, separar } from './comprobar.ts'
 import { Buscador } from './buscador.ts'
 import worker, { type Entorno } from './index.ts'
 import { enAvisos, revisarDudoso, soloRecorta } from './revisar.ts'
@@ -148,8 +148,8 @@ it('reconoce las etiquetas aunque lleguen traducidas', () => {
 })
 
 it('duda si las fuentes son del mismo sitio o falta respaldo, y descarta una vigencia imposible', async () => {
-  const ficha = { temas: [], andar: 'Un paseo', vigencia: 'siempre', meses: [], desde: '', hasta: '', sin_respaldo: [], repetido: 7 }
-  const fichas = [ficha, { ...ficha, repetido: 99 }, { ...ficha, sin_respaldo: ['el año'] }, { ...ficha, vigencia: 'temporada', meses: [13] }]
+  const ficha = { temas: [], andar: 'Un paseo', vigencia: 'siempre', meses: [], desde: '', hasta: '', sin_respaldo: [], problemas: [], repetido: 7 }
+  const fichas = [ficha, { ...ficha, repetido: 99 }, { ...ficha, sin_respaldo: ['el año'] }, { ...ficha, vigencia: 'temporada', meses: [13] }, { ...ficha, problemas: ['invita a saltar una barrera'] }]
   const fetch = async () =>
     Response.json({
       type: 'message',
@@ -162,15 +162,20 @@ it('duda si las fuentes son del mismo sitio o falta respaldo, y descarta una vig
   const guardado = { id: 7, titulo: 'T', firme: true, caduca: HOY, avisos: [] }
   const { hallazgos, gasto } = await comprobar(
     new Anthropic({ apiKey: 'x', fetch }),
-    [dos, con('https://a.es/1', 'https://www.a.es/2'), dos, dos],
+    [dos, con('https://a.es/1', 'https://www.a.es/2'), dos, dos, dos],
     peticion,
     HOY,
     [guardado],
   )
-  expect(hallazgos.map((h) => h.reparos)).toEqual([[], ['Cita menos de dos sitios: hay que leer la página entera'], ['el año']])
-  expect(hallazgos.map((h) => h.repetido)).toEqual([guardado, null, guardado])
+  expect(hallazgos.map((h) => h.reparos)).toEqual([[], ['Cita menos de dos sitios: hay que leer la página entera'], ['el año'], ['No se puede publicar así: invita a saltar una barrera']])
+  expect(hallazgos.map((h) => h.repetido)).toEqual([guardado, null, guardado, guardado])
   expect(hallazgos[0].temas).toEqual(peticion.temas)
   expect(gasto).toEqual({ entrada: 5, salida: 6, busquedas: 0 })
+})
+
+it('un nombre de lugar o una planta no son una fuente de la historia', () => {
+  const datos = ['https://www.gbif.org/occurrence/2', 'https://intranet.caib.es/opendatacataleg/en/dataset/lloc_anomenat', 'https://ideib.caib.es/geoserveis/rest/services/public/GOIB_Adreces_IB/MapServer/2']
+  expect(cuantosSitios(['https://a.es/1', ...datos].map((u) => cita(u) as Extract<Aviso, { tipo: 'cita' }>))).toBe(1)
 })
 
 /** Cloudflare mantiene un objeto por nombre. Aquí duran lo que la prueba. */
@@ -439,6 +444,14 @@ describe('segunda revisión de lo dudoso', () => {
     await anotar({ ...dudoso, avisos: enAvisos(UNA_FUENTE, FUENTES, citas) })
     await revisarDudoso(db, revisor(veredicto).cliente, HOY)
     expect((await publicados(db, PERE_GARAU, 'es', HOY)).map((h) => h.texto)).toEqual([UNA_FUENTE])
+  })
+  it('no abre las fichas del nomenclátor, del callejero ni de GBIF', async () => {
+    await anotar({ ...dudoso, avisos: [...enAvisos(UNA_FUENTE, FUENTES, citas), cita('https://www.gbif.org/occurrence/2'), cita('https://ideib.caib.es/geoserveis/rest/services/public/GOIB_Adreces_IB/MapServer/2')] })
+    const { cuerpos, cliente } = revisor({ sirve: false, quitado: [], ficha: '' })
+    await revisarDudoso(db, cliente, HOY)
+    const { content } = JSON.parse(cuerpos[0]).messages[0] as { content: string }
+    expect(content).toContain('occurrence/2 (no abrir)')
+    expect(content).toContain('MapServer/2 (no abrir)')
   })
   it('si lo único citado es un PDF no gasta, y una caída no quita intentos', async () => {
     await anotar({ ...dudoso, avisos: [texto('## La mina\nTexto.'), cita('https://a.es/1.pdf'), texto('\n- Vigencia: todo el año')] })

@@ -4,6 +4,7 @@ import { Buscador } from './buscador/Buscador.tsx'
 import { Pegatina } from './compartir/Pegatina.tsx'
 import { QR } from './compartir/qr.ts'
 import { Cortafuegos } from './fallos/Cortafuegos.tsx'
+import { pedido } from './enlace.ts'
 import { useTextos } from './idiomas/idioma.ts'
 import { Selector } from './idiomas/Selector.tsx'
 import { Mapa } from './mapa/Mapa.tsx'
@@ -27,7 +28,7 @@ export function App() {
   const ancho = useSyncExternalStore(suscribir, () => window.innerWidth)
   const alto = useSyncExternalStore(suscribir, () => window.innerHeight)
   const lateral = ancho >= 860
-  const [elegido, setElegido] = useState<string | null>(null)
+  const [elegido, setElegido] = useState(() => pedido(window.location.search))
   const [latido, setLatido] = useState(0)
   const zona = {
     x0: elegido && lateral ? LATERAL : 0,

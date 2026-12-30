@@ -40,6 +40,7 @@ Tienes como mucho ${BUSQUEDAS_WEB} búsquedas en la web para toda la respuesta. 
 
 - No inventes horarios, precios, distancias, nombres ni anécdotas. Lo que no hayas encontrado, dilo.
 - Cada fecha, cifra, nombre y suceso que des por comprobado lleva su cita justo detrás. Si no puedes citarlo, quítalo o ponlo en «Certeza» como pendiente de confirmar.
+- La cita es la de la herramienta. No escribas la fuente dentro del texto, ni entre paréntesis ni como «misma ficha»: eso no vale como cita.
 - Cada hallazgo cita al menos una página web que cualquiera pueda abrir y que cuente lo esencial. Un PDF no basta por sí solo. Si encuentras otro sitio que lo confirme, cítalo también.
 - Separa lo comprobado de lo que deduces. El nombre de una calle prueba que se llama así, no que el taller siga allí ni que el nombre venga de donde parece.
 - Una leyenda se cuenta como leyenda, y una etimología discutida como discutida.

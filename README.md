@@ -70,14 +70,14 @@ Para probar las consultas, copia `.dev.vars.example` como `.dev.vars`. Viene con
 - La palabra viaja en el cuerpo de la petición: las cabeceras quedan escritas en el registro de Cloudflare.
 - Mientras Claude piensa, el Worker manda una línea vacía cada 2 segundos, porque algunas redes cierran una conexión callada. Se prueba sin gastar con `CLAUDE=grabado-lento`, que calla 40 segundos.
 - Entre toda la familia hay `CONSULTAS_AL_DIA` consultas diarias, contadas en D1. Si D1 no responde, no se consulta.
-- Cada consulta hace como mucho 6 peticiones a la API, con 4 búsquedas web por petición. A Claude se le pide que no pase de 10 en total (`BUSQUEDAS_WEB`) y se le avisa al llegar; no es un corte exacto. El modelo se cambia en `wrangler.jsonc` (`MODELO`).
+- Cada consulta hace como mucho 7 peticiones a la API y unas 10 búsquedas web (`BUSQUEDAS_WEB`). Claude lee los resultados directamente (`allowed_callers`), sin filtrarlos con código, para que lo que cuenta llegue con su cita. El modelo se cambia en `wrangler.jsonc` (`MODELO`).
 
 ## Fallos
 
 En el panel de Cloudflare, el Worker `barris` > Observability guarda 7 días de registro:
 
 - `"tipo":"navegador"`: un fallo en el móvil de alguien, con la parte de la app, la versión y el navegador. No lleva el pueblo, la salida ni la palabra.
-- `"tipo":"consulta"`: una línea por búsqueda, con cómo acabó (`completa`, `cuenta`, `servicio`, `rechazo` o `corte`), los segundos, cuántos la estaban mirando al acabar (`conectados`) y el gasto en tokens (`entrada`, `salida`, `cacheEscrita` y `cacheLeida`, cada uno con su precio) y en búsquedas. `cuenta` es que la clave no vale o no queda saldo.
+- `"tipo":"consulta"`: una línea por búsqueda, con cómo acabó (`completa`, `cuenta`, `servicio`, `rechazo` o `corte`), los segundos, cuántos la estaban mirando al acabar (`conectados`), las citas que trae (`citas`) y el gasto en tokens (`entrada`, `salida`, `cacheEscrita` y `cacheLeida`, cada uno con su precio) y en búsquedas. `cuenta` es que la clave no vale o no queda saldo.
 - `"tipo":"revision"`: una línea por hallazgo dudoso revisado, con lo que pasó al abrir cada página (`visitas`), si se abrió alguna de las que siguen citadas (`abierta`), los sitios que quedan citados, los datos quitados y los tokens.
 - `"tipo":"traduccion"`: una línea por hallazgo traducido, con las lenguas que faltaban, las hechas y los tokens.
 

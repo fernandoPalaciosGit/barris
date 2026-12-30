@@ -151,7 +151,7 @@ export class Buscador implements DurableObject {
     const ultimo = avisos.at(-1)
     const completa = ultimo?.tipo === 'fin'
     const motivo: MotivoSinGuardar = ultimo?.tipo === 'error' ? ultimo.motivo : 'corte'
-    console.log(JSON.stringify({ tipo: 'consulta', consulta, final: completa ? 'completa' : motivo, segundos: Math.round((Date.now() - inicio) / 1000), conectados: oyentes.size, ...gasto }))
+    console.log(JSON.stringify({ tipo: 'consulta', consulta, final: completa ? 'completa' : motivo, segundos: Math.round((Date.now() - inicio) / 1000), conectados: oyentes.size, citas: avisos.filter((a) => a.tipo === 'cita').length, ...gasto }))
     await anotar(DB, cliente, consulta, peticion, hoy, completa ? avisos : motivo, gasto)
     clearInterval(latido)
     marcha.acabada = true

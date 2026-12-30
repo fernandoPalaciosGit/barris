@@ -3,9 +3,11 @@ import { readdirSync, readFileSync } from 'node:fs'
 import Anthropic from '@anthropic-ai/sdk'
 import { afterAll, beforeEach, describe, expect, it, vi } from 'vitest'
 import { getPlatformProxy } from 'wrangler'
-import type { Aviso, Busqueda } from '../src/consulta/protocolo.ts'
+import { hoyEnMallorca } from '../src/consulta/fechas.ts'
+import { CABECERA_QUEDAN, type Aviso, type Busqueda } from '../src/consulta/protocolo.ts'
 import { conocidos, guardar, publicados, reservar, vigente, type Hallazgo } from './almacen.ts'
-import { comprobar, separar } from './comprobar.ts'
+import { comprobar, cuantosSitios, separar } from './comprobar.ts'
+import { Buscador } from './buscador.ts'
 import worker, { type Entorno } from './index.ts'
 import { enAvisos, revisarDudoso, soloRecorta } from './revisar.ts'
 import { enTexto, traducirPendientes } from './traducir.ts'
@@ -147,8 +149,8 @@ it('reconoce las etiquetas aunque lleguen traducidas', () => {
 })
 
 it('duda si las fuentes son del mismo sitio o falta respaldo, y descarta una vigencia imposible', async () => {
-  const ficha = { temas: [], andar: 'Un paseo', vigencia: 'siempre', meses: [], desde: '', hasta: '', sin_respaldo: [], repetido: 7 }
-  const fichas = [ficha, { ...ficha, repetido: 99 }, { ...ficha, sin_respaldo: ['el año'] }, { ...ficha, vigencia: 'temporada', meses: [13] }]
+  const ficha = { temas: [], andar: 'Un paseo', vigencia: 'siempre', meses: [], desde: '', hasta: '', sin_respaldo: [], problemas: [], repetido: 7 }
+  const fichas = [ficha, { ...ficha, repetido: 99 }, { ...ficha, sin_respaldo: ['el año'] }, { ...ficha, vigencia: 'temporada', meses: [13] }, { ...ficha, problemas: ['invita a saltar una barrera'] }]
   const fetch = async () =>
     Response.json({
       type: 'message',
@@ -161,27 +163,43 @@ it('duda si las fuentes son del mismo sitio o falta respaldo, y descarta una vig
   const guardado = { id: 7, titulo: 'T', firme: true, caduca: HOY, avisos: [] }
   const { hallazgos, gasto } = await comprobar(
     new Anthropic({ apiKey: 'x', fetch }),
-    [dos, con('https://a.es/1', 'https://www.a.es/2'), dos, dos],
+    [dos, con('https://a.es/1', 'https://www.a.es/2'), dos, dos, dos],
     peticion,
     HOY,
     [guardado],
   )
-  expect(hallazgos.map((h) => h.reparos)).toEqual([[], ['Cita menos de dos sitios: hay que leer la página entera'], ['el año']])
-  expect(hallazgos.map((h) => h.repetido)).toEqual([guardado, null, guardado])
+  expect(hallazgos.map((h) => h.reparos)).toEqual([[], ['Cita menos de dos sitios: hay que leer la página entera'], ['el año'], ['No se puede publicar así: invita a saltar una barrera']])
+  expect(hallazgos.map((h) => h.repetido)).toEqual([guardado, null, guardado, guardado])
   expect(hallazgos[0].temas).toEqual(peticion.temas)
   expect(gasto).toEqual({ entrada: 5, salida: 6, busquedas: 0 })
 })
 
-const pedir = async (cambio: Partial<Entorno> = {}) => {
-  vi.stubGlobal('caches', { default: { match: async () => undefined, put: async () => {} } })
+it('un nombre de lugar o una planta no son una fuente de la historia', () => {
+  const datos = ['https://www.gbif.org/occurrence/2', 'https://intranet.caib.es/opendatacataleg/en/dataset/lloc_anomenat', 'https://ideib.caib.es/geoserveis/rest/services/public/GOIB_Adreces_IB/MapServer/2']
+  expect(cuantosSitios(['https://a.es/1', ...datos].map((u) => cita(u) as Extract<Aviso, { tipo: 'cita' }>))).toBe(1)
+})
+
+/** Cloudflare mantiene un objeto por nombre. Aquí duran lo que la prueba. */
+const objetos = new Map<string, Buscador>()
+beforeEach(() => objetos.clear())
+let tareas: Promise<unknown>[] = []
+
+const llamar = (cambio: Partial<Entorno> = {}, recuperar = false) => {
   const entorno = { DB: db, CLAUDE: 'grabado', MODELO: 'x', CONSULTAS_AL_DIA: 1, LIMITE: { limit: async () => ({ success: true }) }, ...cambio } as unknown as Entorno
-  const tareas: Promise<unknown>[] = []
-  const ctx = { waitUntil: (p: Promise<unknown>) => tareas.push(p) } as unknown as ExecutionContext
+  const ctx = { waitUntil: (p: Promise<unknown>) => tareas.push(p) } as unknown as DurableObjectState
+  const getByName = (nombre: string) => {
+    if (!objetos.has(nombre)) objetos.set(nombre, new Buscador(ctx, entorno))
+    return { fetch: (url: string, init: RequestInit) => objetos.get(nombre)!.fetch(new Request(url, init) as never) }
+  }
+  entorno.BUSCADOR = { getByName } as unknown as DurableObjectNamespace
   const manana = new Date(Date.now() + 86_400_000).toISOString().slice(0, 10)
-  const request = new Request('https://x.es/api/consulta', { method: 'POST', body: JSON.stringify({ ...peticion, desde: manana, hasta: manana, codigo: 'muestra' }) })
-  const respuesta = await worker.fetch(request as Parameters<typeof worker.fetch>[0], entorno, ctx)
+  const request = new Request('https://x.es/api/consulta', { method: 'POST', body: JSON.stringify({ ...peticion, desde: manana, hasta: manana, codigo: 'muestra', recuperar }) })
+  return worker.fetch(request as Parameters<typeof worker.fetch>[0], entorno, {} as ExecutionContext)
+}
+const pedir = async (cambio: Partial<Entorno> = {}, recuperar = false) => {
+  const respuesta = await llamar(cambio, recuperar)
   const cuerpo = await respuesta.text()
-  await Promise.all(tareas)
+  await Promise.all(tareas.splice(0))
   return { estado: respuesta.status, cuerpo }
 }
 
@@ -199,8 +217,44 @@ it('de punta a punta con la respuesta grabada: contesta, guarda y corta al llega
       uso: JSON.stringify({ respuesta: { entrada: 1000, salida: 200, busquedas: 0, cacheEscrita: 0, cacheLeida: 0 }, comprobacion: { entrada: 1000, salida: 200, busquedas: 0 } }),
     },
   ])
+  // Lo mismo otra vez sale de la base, aunque ya no queden consultas y el objeto se haya apagado.
+  objetos.clear()
+  expect((await pedir()).cuerpo).toBe(cuerpo.replace(/^\n+/gm, ''))
+  expect(await consultas()).toHaveLength(1)
+  await db.prepare('UPDATE consultas SET terminada = terminada - ?').bind(12 * 3_600_000).run()
+  expect(await pedir({}, true)).toEqual({ estado: 404, cuerpo: '{"motivo":"corte"}' })
   expect(await pedir()).toEqual({ estado: 429, cuerpo: '{"motivo":"tope"}' })
   expect((await pedir({ CONSULTAS_AL_DIA: '1' as unknown as number })).estado).toBe(429)
+})
+
+it('sigue aunque el móvil se vaya, y quien vuelve se engancha sin pagar otra', async () => {
+  vi.useFakeTimers({ toFake: ['setTimeout', 'clearTimeout', 'setInterval', 'clearInterval'] })
+  const lento = { CLAUDE: 'grabado-lento' as const }
+  const avanzar = async (hasta: () => boolean) => {
+    while (!hasta()) {
+      await vi.advanceTimersByTimeAsync(1000)
+      await new Promise(setImmediate)
+    }
+  }
+  const lector = (await llamar(lento)).body!.getReader()
+  await vi.advanceTimersByTimeAsync(5000)
+  await lector.cancel()
+  // Dos a la vez, además de la que se fue.
+  const vueltas = await Promise.all([llamar(lento, true), llamar(lento)])
+  const cuerpos = vueltas.map((r) => r.text())
+  let listas = false
+  void Promise.all([...cuerpos, ...tareas]).then(() => (listas = true))
+  await avanzar(() => listas)
+  vi.useRealTimers()
+  for (const cuerpo of await Promise.all(cuerpos)) expect(cuerpo.trimEnd().endsWith('{"tipo":"fin"}')).toBe(true)
+  expect((await consultas()).map((c) => c.estado)).toEqual(['hecha'])
+  expect(await conocidos(db, PERE_GARAU)).toHaveLength(2)
+  tareas = []
+})
+
+it('recuperar nunca empieza una búsqueda', async () => {
+  expect(await pedir({}, true)).toEqual({ estado: 404, cuerpo: '{"motivo":"corte"}' })
+  expect(await consultas()).toEqual([])
 })
 
 it('mientras Claude piensa, la conexión no se queda callada', async () => {
@@ -318,9 +372,12 @@ it('una traducción rota no se enseña ni se paga sin fin, y una caída no gasta
 it('la lista de un pueblo se pide sin palabra', async () => {
   await anotar(firme)
   const pedirLista = (consulta: string, success = true) =>
-    worker.fetch(new Request(`https://x.es/api/hallazgos?${consulta}`) as never, { DB: db, LIMITE_LECTURA: { limit: async () => ({ success }) } } as unknown as Entorno, {} as ExecutionContext)
+    worker.fetch(new Request(`https://x.es/api/hallazgos?${consulta}`) as never, { DB: db, CONSULTAS_AL_DIA: '2', LIMITE_LECTURA: { limit: async () => ({ success }) } } as unknown as Entorno, {} as ExecutionContext)
   const respuesta = await pedirLista('pueblo=Pere+Garau&idioma=es')
   const [uno] = (await respuesta.json()) as object[]
+  expect(respuesta.headers.get(CABECERA_QUEDAN)).toBe('si')
+  for (const n of [1, 2]) await reservar(db, hoyEnMallorca(), PERE_GARAU, { ...peticion, desde: `2027-01-0${n}` }, 9)
+  expect((await pedirLista('pueblo=Pere+Garau&idioma=es')).headers.get(CABECERA_QUEDAN)).toBe('no')
   // Ni los reparos ni nada de quien buscó.
   expect(Object.keys(uno).sort()).toEqual(['andar', 'compania', 'fuentes', 'id', 'temas', 'texto'])
   expect((await pedirLista('pueblo=Otro&idioma=es')).status).toBe(400)
@@ -391,6 +448,14 @@ describe('segunda revisión de lo dudoso', () => {
     await anotar({ ...dudoso, avisos: enAvisos(UNA_FUENTE, FUENTES, citas) })
     await revisarDudoso(db, revisor(veredicto).cliente, HOY)
     expect((await publicados(db, PERE_GARAU, 'es', HOY)).map((h) => h.texto)).toEqual([UNA_FUENTE])
+  })
+  it('no abre las fichas del nomenclátor, del callejero ni de GBIF', async () => {
+    await anotar({ ...dudoso, avisos: [...enAvisos(UNA_FUENTE, FUENTES, citas), cita('https://www.gbif.org/occurrence/2'), cita('https://ideib.caib.es/geoserveis/rest/services/public/GOIB_Adreces_IB/MapServer/2')] })
+    const { cuerpos, cliente } = revisor({ sirve: false, quitado: [], ficha: '' })
+    await revisarDudoso(db, cliente, HOY)
+    const { content } = JSON.parse(cuerpos[0]).messages[0] as { content: string }
+    expect(content).toContain('occurrence/2 (no abrir)')
+    expect(content).toContain('MapServer/2 (no abrir)')
   })
   it('si lo único citado es un PDF no gasta, y una caída no quita intentos', async () => {
     await anotar({ ...dudoso, avisos: [texto('## La mina\nTexto.'), cita('https://a.es/1.pdf'), texto('\n- Vigencia: todo el año')] })

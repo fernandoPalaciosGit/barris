@@ -160,3 +160,35 @@ it('las instrucciones hablan de barriadas de Palma, no de pueblos', () => {
   const texto = mensaje({ ...peticion, pueblo: 'Bons Aires i Arxiduc' }, '2026-12-27', [])
   expect(texto).toContain('Barriada: Bons Aires i Arxiduc\nZonas que la forman: Bons Aires; Plaça de Toros; Arxiduc\n')
 })
+
+it('busca en la web sin código de por medio, para que los datos lleguen con cita', async () => {
+  const cuerpos: { tools: unknown[] }[] = []
+  vi.stubGlobal('fetch', async (_url: string, init: { body: string }) => {
+    cuerpos.push(JSON.parse(init.body))
+    return sse([inicio, ...texto, ...final('end_turn')])
+  })
+  await recoger()
+  expect(cuerpos[0].tools).toContainEqual(expect.objectContaining({ name: 'web_search', allowed_callers: ['direct'], max_uses: BUSQUEDAS_WEB }))
+})
+
+it('con una búsqueda web a medias devuelve solo las pistas, sin texto añadido', async () => {
+  const mezcla = [
+    ...busqueda,
+    { type: 'content_block_start', index: 1, content_block: { type: 'tool_use', id: 't', name: 'buscar_toponimos', input: {} } },
+    { type: 'content_block_stop', index: 1 },
+  ]
+  const respuestas = [sse([inicio, ...mezcla, ...final('tool_use')]), sse([inicio, ...texto, ...final('end_turn')])]
+  const cuerpos: { messages: { content: { type: string }[] }[] }[] = []
+  vi.stubGlobal('fetch', async (_url: string, init: { body: string }) => {
+    cuerpos.push(JSON.parse(init.body))
+    return respuestas.shift()
+  })
+  await recoger({ entrada: 0, salida: 0, busquedas: BUSQUEDAS_WEB })
+  expect(cuerpos[1].messages.at(-1)!.content.map((b) => b.type)).toEqual(['tool_result'])
+})
+
+it('pone cada cita detrás de su frase, aunque llegue antes', async () => {
+  const [abre, frase, cita, cierra] = texto
+  vi.stubGlobal('fetch', async () => sse([inicio, abre, cita, frase, cierra, ...final('end_turn')]))
+  expect((await recoger()).map((a) => a.tipo)).toEqual(['texto', 'cita', 'fin'])
+})

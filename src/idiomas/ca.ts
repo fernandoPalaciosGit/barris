@@ -147,10 +147,10 @@ export const ca: Textos = {
       ]
         .filter(Boolean)
         .join(', '),
-    otrasFechas: (cuando) => `Altres dates: ${cuando}`,
+    otrasFechas: (cuando) => `Només ${cuando}`,
     masAndar: (andar) => `S’hi camina més: ${minuscula(andar)}`,
     mejorCon: (companias) => `Millor ${lista(companias.map(minuscula))}`,
-    otroTema: (temas) => `Un altre tema: ${temas.map(minuscula).join(' · ')}`,
+    otroTema: (temas) => `Tema: ${temas.map(minuscula).join(' · ')}`,
   },
 
   datos: {
@@ -174,7 +174,7 @@ export const ca: Textos = {
     yaLaSabes: 'Ja saps la paraula. Toca per cercar-ho.',
     seAbreCon: 'S’obre amb una paraula que només sap la família.',
     buscandoEn: (pueblo) => `Cercant a ${pueblo}…`,
-    mientrasTanto: 'Tarda un minut o dos. Pots llegir altres visites o tancar aquest panell: el que surti s’afegirà a la llista. Això sí, no surtis de l’app.',
+    mientrasTanto: 'Tarda un minut o dos. Pots llegir altres visites o tancar aquest panell: el que surti s’afegirà a la llista. Si surts de l’app, en tornar encara serà aquí.',
     verComoVa: 'Veure com va',
     toponimos: 'Noms de lloc',
     especies: 'Espècies',

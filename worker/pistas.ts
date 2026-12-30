@@ -9,6 +9,8 @@ const FICHA_NGIB = 'https://intranet.caib.es/opendatacataleg/en/dataset/lloc_ano
 /** Callejero oficial. En el casco antiguo, donde el nomenclátor casi no tiene parajes, la historia está en los nombres de las calles. */
 const CALLEJERO = 'https://ideib.caib.es/geoserveis/rest/services/public/GOIB_Adreces_IB/MapServer/2'
 const GBIF = 'https://api.gbif.org/v1/occurrence/search'
+/** Las fichas de estas fuentes no cuentan nada del lugar: solo valen los datos que ya trajo la herramienta. */
+export const esDeDatos = (url: string) => url === FICHA_NGIB || url === CALLEJERO || url.startsWith('https://www.gbif.org/')
 const ESPERA_MS = 8_000
 const MAX_TOPONIMOS = 60
 const MAX_CALLES = 60

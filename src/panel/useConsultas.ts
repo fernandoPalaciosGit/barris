@@ -1,7 +1,7 @@
-import { useRef, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import type { Motivo } from '../consulta/avisos.ts'
 import { ErrorConsulta, preguntar } from '../consulta/preguntar.ts'
-import type { Busqueda } from '../consulta/protocolo.ts'
+import { HORAS_PARA_RECUPERAR, type Busqueda } from '../consulta/protocolo.ts'
 import { sumar, VACIA, type Respuesta } from '../consulta/respuesta.ts'
 import { registrar } from '../fallos/registro.ts'
 import * as memoria from '../memoria.ts'
@@ -9,9 +9,39 @@ import * as memoria from '../memoria.ts'
 export type Consulta = { busqueda: Busqueda; respuesta: Respuesta; error?: Motivo; /** La conexión se ha cerrado: lo encontrado ya está guardado. */ cerrada?: boolean }
 
 const CODIGO = 'barris:codigo'
+/** La búsqueda que aún no ha terminado de llegar. El móvil puede cerrar la página mientras se está en otra app. */
+const PENDIENTE = 'barris:busqueda'
+/** La búsqueda sigue en el servidor: si se corta la conexión, se vuelve a enganchar. */
+const REENGANCHES = 8
 
-/** Si el móvil se bloquea solo a mitad, corta la conexión y se pierde la búsqueda. Donde no se puede, no pasa nada. */
+/** Con la pantalla encendida se ve cómo va. Donde no se puede, no pasa nada. */
 const mantenerDespierta = () => navigator.wakeLock?.request('screen').catch(() => null)
+
+/** Espera cada vez más y, si la app no está a la vista, a que vuelva: hasta entonces el móvil no deja usar la red. */
+const antesDeVolver = async (intento: number, senal: AbortSignal) => {
+  await new Promise((listo) => setTimeout(listo, Math.min(500 * 2 ** (intento - 1), 10_000)))
+  if (!document.hidden || senal.aborted) return
+  await new Promise<void>((listo) => {
+    const fin = new AbortController()
+    const mirar = () => {
+      if (document.hidden && !senal.aborted) return
+      fin.abort()
+      listo()
+    }
+    document.addEventListener('visibilitychange', mirar, { signal: fin.signal })
+    senal.addEventListener('abort', mirar, { signal: fin.signal })
+  })
+}
+
+type Pendiente = { id: string; busqueda: Busqueda; empezada: number }
+const leerPendiente = (): Pendiente | null => {
+  try {
+    const pendiente = JSON.parse(memoria.leer(PENDIENTE) ?? 'null') as Pendiente | null
+    return pendiente?.id && pendiente.busqueda && Date.now() - pendiente.empezada < HORAS_PARA_RECUPERAR * 3_600_000 ? pendiente : null
+  } catch {
+    return null
+  }
+}
 
 /** Guarda lo encontrado en cada pueblo: al volver a él sigue ahí. */
 export function useConsultas() {
@@ -26,34 +56,70 @@ export function useConsultas() {
     setPalabra(nueva)
   }
 
-  const lanzar = async (id: string, busqueda: Busqueda, codigo = palabra) => {
+  /** `retomar`: seguir la que quedó a medias, sin empezar otra. */
+  const lanzar = async (id: string, busqueda: Busqueda, codigo = palabra, retomar = false) => {
     corte.current?.abort()
     const mio = new AbortController()
     corte.current = mio
     const poner = (cambio: (c: Consulta) => Consulta) => setConsultas((todas) => ({ ...todas, [id]: cambio(todas[id]) }))
     const cortar = (c: Consulta): Consulta => (c.respuesta.estado === 'en-curso' ? { ...c, respuesta: { ...c.respuesta, estado: 'cortada' } } : c)
+    const acabar = (cambio: (c: Consulta) => Consulta) => {
+      memoria.olvidar(PENDIENTE)
+      poner(cambio)
+    }
     poner(() => ({ busqueda, respuesta: VACIA }))
+    if (!retomar) memoria.guardar(PENDIENTE, JSON.stringify({ id, busqueda, empezada: Date.now() } satisfies Pendiente))
     const despierta = mantenerDespierta()
-    let aceptada = codigo === palabra
+    // El primer sí del servidor ya demuestra que la palabra vale, aunque luego se corte la red.
+    let aceptada = retomar
+    const alAceptar = () => {
+      if (codigo !== palabra) guardar(codigo)
+      aceptada = true
+    }
     try {
-      for await (const aviso of preguntar(busqueda, codigo, mio.signal)) {
-        // El primer aviso ya demuestra que la palabra vale, aunque luego se corte la red.
-        if (!aceptada) guardar(codigo)
-        aceptada = true
-        poner((c) => ({ ...c, respuesta: sumar(c.respuesta, aviso) }))
+      for (let intento = 0; ; intento++) {
+        try {
+          // Al volver, el servidor repite todo desde el principio.
+          let respuesta = VACIA
+          for await (const aviso of preguntar({ ...busqueda, codigo, ...((retomar || intento > 0) && { recuperar: true }) }, mio.signal, alAceptar)) {
+            respuesta = sumar(respuesta, aviso)
+            const actual = respuesta
+            poner((c) => ({ ...c, respuesta: actual }))
+          }
+          if (respuesta.estado === 'en-curso') throw new TypeError('sin final')
+          return acabar((c) => ({ ...c, cerrada: true }))
+        } catch (causa) {
+          if (mio.signal.aborted) return poner(cortar)
+          const motivo = causa instanceof ErrorConsulta ? causa.motivo : 'red'
+          const pasajero = motivo === 'red' || (intento > 0 && (motivo === 'limite' || motivo === 'servicio' || motivo === 'sin-base'))
+          // Si ni la primera petición llegó, no hay nada que esperar: un intento más, por si salió justo al cambiar de app.
+          if (pasajero && intento < (aceptada ? REENGANCHES : 1)) {
+            await antesDeVolver(intento + 1, mio.signal)
+            if (mio.signal.aborted) return poner(cortar)
+            continue
+          }
+          const error = motivo === 'corte' && !aceptada ? 'red' : motivo
+          if (error === 'servicio' || !(causa instanceof ErrorConsulta)) registrar('consulta', causa)
+          if (error === 'codigo') guardar('')
+          const conError = (c: Consulta): Consulta => (c.respuesta.estado === 'lista' ? c : { ...cortar(c), error })
+          // Sin red puede seguir en marcha en el servidor: la próxima vez que se abra la app se vuelve a mirar.
+          return pasajero && aceptada ? poner(conError) : acabar(conError)
+        }
       }
-      // Si la red se corta sin aviso final, no se queda buscando para siempre.
-      poner((c) => ({ ...cortar(c), cerrada: true }))
-    } catch (causa) {
-      if (mio.signal.aborted) return poner(cortar)
-      const error = causa instanceof ErrorConsulta ? causa.motivo : 'red'
-      if (error === 'servicio' || !(causa instanceof ErrorConsulta)) registrar('consulta', causa)
-      if (error === 'codigo') guardar('')
-      poner((c) => ({ ...cortar(c), error }))
     } finally {
       void despierta?.then((bloqueo) => bloqueo?.release()).catch(() => {})
     }
   }
+
+  const retomada = useRef(false)
+  useEffect(() => {
+    if (retomada.current) return
+    retomada.current = true
+    const pendiente = leerPendiente()
+    // oxlint-disable-next-line react/set-state-in-effect -- arranca una petición, no deriva estado.
+    if (pendiente && palabra) void lanzar(pendiente.id, pendiente.busqueda, palabra, true)
+    // oxlint-disable-next-line react-hooks/exhaustive-deps -- solo al abrir la app.
+  }, [])
 
   const buscandoEn = Object.values(consultas).find((c) => c.respuesta.estado === 'en-curso' && !c.error)?.busqueda.pueblo
   return { consultas, buscandoEn, lanzar, conocida: palabra !== '' }

@@ -145,10 +145,10 @@ export const en: Textos = {
       ]
         .filter(Boolean)
         .join(', '),
-    otrasFechas: (cuando) => `Other dates: ${cuando}`,
+    otrasFechas: (cuando) => `Only ${cuando}`,
     masAndar: (andar) => `More walking: ${minuscula(andar)}`,
     mejorCon: (companias) => `Best ${lista(companias.map(minuscula))}`,
-    otroTema: (temas) => `Another theme: ${temas.map(minuscula).join(' · ')}`,
+    otroTema: (temas) => `Theme: ${temas.map(minuscula).join(' · ')}`,
   },
 
   datos: {
@@ -172,7 +172,7 @@ export const en: Textos = {
     yaLaSabes: 'You already know the word. Tap to look for it.',
     seAbreCon: 'It opens with a word only the family knows.',
     buscandoEn: (pueblo) => `Searching in ${pueblo}…`,
-    mientrasTanto: 'It takes a minute or two. You can read other visits or close this panel: whatever turns up will be added to the list. Just don’t leave the app.',
+    mientrasTanto: 'It takes a minute or two. You can read other visits or close this panel: whatever turns up will be added to the list. If you leave the app, it will still be here when you come back.',
     verComoVa: 'See how it’s going',
     toponimos: 'Place names',
     especies: 'Species',

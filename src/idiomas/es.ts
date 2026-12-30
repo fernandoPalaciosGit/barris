@@ -163,10 +163,10 @@ export const es = {
       ]
         .filter(Boolean)
         .join(', '),
-    otrasFechas: (cuando: string) => `Otras fechas: ${cuando}`,
+    otrasFechas: (cuando: string) => `Solo ${cuando}`,
     masAndar: (andar: Opcion) => `Se anda más: ${minuscula(andar)}`,
     mejorCon: (companias: Opcion[]) => `Mejor ${lista(companias.map(minuscula))}`,
-    otroTema: (temas: Opcion[]) => `Otro tema: ${temas.map(minuscula).join(' · ')}`,
+    otroTema: (temas: Opcion[]) => `Tema: ${temas.map(minuscula).join(' · ')}`,
   },
 
   /** Etiquetas de los datos de una visita y de un hallazgo. Claude las escribe siempre en castellano. */
@@ -191,7 +191,7 @@ export const es = {
     yaLaSabes: 'Ya sabes la palabra. Toca para buscarlo.',
     seAbreCon: 'Se abre con una palabra que solo sabe la familia.',
     buscandoEn: (pueblo: string) => `Buscando en ${pueblo}…`,
-    mientrasTanto: 'Tarda uno o dos minutos. Puedes leer otras visitas o cerrar este panel: lo que salga se añadirá a la lista. Eso sí, no salgas de la app.',
+    mientrasTanto: 'Tarda uno o dos minutos. Puedes leer otras visitas o cerrar este panel: lo que salga se añadirá a la lista. Si sales de la app, al volver seguirá aquí.',
     verComoVa: 'Ver cómo va',
     toponimos: 'Nombres de lugar',
     especies: 'Especies',

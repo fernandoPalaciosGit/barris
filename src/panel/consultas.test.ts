@@ -54,3 +54,53 @@ it('una respuesta cortada recuerda por qué', async () => {
   expect(consultas.Sineu.respuesta).toMatchObject({ estado: 'cortada', motivo: 'cuenta' })
   expect(avisoDe('cuenta', es)).toContain('saldo')
 })
+
+const abierta = (texto: string) => new Response(new ReadableStream({ start: (c) => (c.enqueue(new TextEncoder().encode(texto)), setTimeout(() => c.error(new TypeError('Load failed')), 10)) }))
+
+it('si se corta la conexión, vuelve a engancharse sin empezar otra', async () => {
+  const pedidas: { recuperar?: boolean }[] = []
+  const respuestas = [() => abierta(lineas({ tipo: 'texto', texto: '## A me' })), () => new Response(lineas({ tipo: 'texto', texto: '## A medias' }, { tipo: 'fin' }))]
+  vi.stubGlobal('fetch', async (_: string, { body }: { body: string }) => {
+    pedidas.push(JSON.parse(body))
+    return respuestas.shift()!()
+  })
+  const { result } = renderHook(() => useConsultas())
+  act(() => void result.current.lanzar('Sineu', BUSQUEDA, 'muestra'))
+  await waitFor(() => expect(result.current.consultas.Sineu.cerrada).toBe(true), { timeout: 3000 })
+  expect(result.current.consultas.Sineu.respuesta).toMatchObject({ texto: '## A medias', estado: 'lista' })
+  expect(pedidas.map((p) => p.recuperar)).toEqual([undefined, true])
+  expect(localStorage.getItem('barris:busqueda')).toBeNull()
+})
+
+const pendiente = (hace: number) => {
+  localStorage.setItem('barris:codigo', 'muestra')
+  localStorage.setItem('barris:busqueda', JSON.stringify({ id: 'Sineu', busqueda: BUSQUEDA, empezada: Date.now() - hace }))
+}
+
+it('si el móvil cerró la página, al abrirla recupera la búsqueda', async () => {
+  pendiente(60_000)
+  const fetch = vi.fn<(url: string, init: { body: string }) => Promise<Response>>(async () => new Response(lineas({ tipo: 'texto', texto: '## Uno' }, { tipo: 'fin' })))
+  vi.stubGlobal('fetch', fetch)
+  const { result } = renderHook(() => useConsultas())
+  await waitFor(() => expect(result.current.consultas.Sineu?.cerrada).toBe(true))
+  expect(JSON.parse(fetch.mock.calls[0][1].body)).toMatchObject({ pueblo: 'Sineu', recuperar: true, codigo: 'muestra' })
+})
+
+it('si ya no está, lo dice y no insiste', async () => {
+  pendiente(60_000)
+  const fetch = vi.fn(async () => Response.json({ motivo: 'corte' }, { status: 404 }))
+  vi.stubGlobal('fetch', fetch)
+  const { result } = renderHook(() => useConsultas())
+  await waitFor(() => expect(result.current.consultas.Sineu?.error).toBe('corte'))
+  expect(result.current.buscandoEn).toBeUndefined()
+  expect(fetch).toHaveBeenCalledTimes(1)
+  expect(localStorage.getItem('barris:busqueda')).toBeNull()
+})
+
+it('una de ayer no se retoma', () => {
+  pendiente(13 * 3_600_000)
+  const fetch = vi.fn()
+  vi.stubGlobal('fetch', fetch)
+  renderHook(() => useConsultas())
+  expect(fetch).not.toHaveBeenCalled()
+})

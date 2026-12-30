@@ -147,10 +147,10 @@ export const de: Textos = {
       ]
         .filter(Boolean)
         .join(', '),
-    otrasFechas: (cuando) => `Andere Termine: ${cuando}`,
+    otrasFechas: (cuando) => `Nur ${cuando}`,
     masAndar: (andar) => `Mehr zu Fuß: ${seguido(andar)}`,
     mejorCon: (companias) => `Am besten ${lista(companias.map(seguido))}`,
-    otroTema: (temas) => `Anderes Thema: ${temas.map((tema) => opciones[tema]).join(' · ')}`,
+    otroTema: (temas) => `Thema: ${temas.map((tema) => opciones[tema]).join(' · ')}`,
   },
 
   datos: {
@@ -174,7 +174,7 @@ export const de: Textos = {
     yaLaSabes: 'Du kennst das Wort schon. Tippe, um danach zu suchen.',
     seAbreCon: 'Es öffnet sich mit einem Wort, das nur die Familie kennt.',
     buscandoEn: (pueblo) => `Suche in ${pueblo}…`,
-    mientrasTanto: 'Es dauert ein bis zwei Minuten. Du kannst andere Ausflüge lesen oder dieses Feld schließen: Was gefunden wird, kommt auf die Liste. Verlass nur die App nicht.',
+    mientrasTanto: 'Es dauert ein bis zwei Minuten. Du kannst andere Ausflüge lesen oder dieses Feld schließen: Was gefunden wird, kommt auf die Liste. Wenn du die App verlässt, ist die Suche beim Zurückkommen noch da.',
     verComoVa: 'Zwischenstand ansehen',
     toponimos: 'Ortsnamen',
     especies: 'Arten',

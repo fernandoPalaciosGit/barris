@@ -148,10 +148,10 @@ export const lv: Textos = {
     abrirMapa: 'Atvērt kartēs',
     todoElAno: 'Visu gadu',
     cuando: (dias, meses) => [dias && lista(dias.map((d) => DIENAS[semana(d)])), meses && lista(meses.map((m) => MENESI[mes(m)]))].filter(Boolean).join(', '),
-    otrasFechas: (cuando) => `Citi datumi: ${cuando}`,
+    otrasFechas: (cuando) => `Tikai ${cuando}`,
     masAndar: (andar) => `Vairāk jāiet: ${minuscula(andar)}`,
     mejorCon: (companias) => `Vislabāk ${lista(companias.map(minuscula))}`,
-    otroTema: (temas) => `Cita tēma: ${temas.map(minuscula).join(' · ')}`,
+    otroTema: (temas) => `Tēma: ${temas.map(minuscula).join(' · ')}`,
   },
 
   datos: {
@@ -175,7 +175,7 @@ export const lv: Textos = {
     yaLaSabes: 'Vārdu tu jau zini. Pieskaries, lai meklētu.',
     seAbreCon: 'To atver vārds, ko zina tikai ģimene.',
     buscandoEn: (pueblo) => `Meklēju šeit: ${pueblo}…`,
-    mientrasTanto: 'Tas aizņem minūti vai divas. Vari lasīt par citām vietām vai aizvērt šo paneli: atrastais tiks pievienots sarakstam. Tikai neaizver lietotni.',
+    mientrasTanto: 'Tas aizņem minūti vai divas. Vari lasīt par citām vietām vai aizvērt šo paneli: atrastais tiks pievienots sarakstam. Ja iziesi no lietotnes, atgriežoties meklēšana joprojām būs šeit.',
     verComoVa: 'Skatīt, kā veicas',
     toponimos: 'Vietvārdi',
     especies: 'Sugas',

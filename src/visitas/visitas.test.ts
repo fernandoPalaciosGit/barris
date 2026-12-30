@@ -35,11 +35,11 @@ describe('reparto de las visitas', () => {
   })
   it('lo que no encaja se queda, con su motivo', () => {
     const motivo = (cambio: Partial<Visita>) => reparto(cambio).otras[0].reparos
-    expect(motivo({ dias: [4] })).toEqual(['Otras fechas: jueves'])
-    expect(motivo({ meses: [2, 3] })).toEqual(['Otras fechas: en febrero y marzo'])
+    expect(motivo({ dias: [4] })).toEqual(['Solo jueves'])
+    expect(motivo({ meses: [2, 3] })).toEqual(['Solo en febrero y marzo'])
     expect(motivo({ andar: 'Media jornada' })).toEqual(['Se anda más: media jornada'])
     expect(motivo({ companias: ['Con niños', 'En pareja'] })).toEqual(['Mejor con niños y en pareja'])
-    expect(motivo({ temas: ['Mercado y mesa'] })).toEqual(['Otro tema: mercado y mesa'])
+    expect(motivo({ temas: ['Mercado y mesa'] })).toEqual(['Tema: mercado y mesa'])
   })
   it('pone antes lo que falla en menos cosas', () => {
     const lejos = { ...base, titulo: 'Lejos', andar: 'Media jornada', dias: [4] } satisfies Visita
@@ -50,7 +50,7 @@ describe('reparto de las visitas', () => {
   it('un acto con días concretos encaja solo si coincide alguno', () => {
     const acto = (desde: string, hasta: string) => repartir([{ ...base, fechas: { desde, hasta } }], { ...gustos, temas: [...gustos.temas] }, es)
     expect(acto('2027-01-03', '2027-01-05').encajan).toHaveLength(1)
-    expect(acto('2027-01-16', '2027-01-16').otras[0].reparos).toEqual(['Otras fechas: el sábado 16'])
+    expect(acto('2027-01-16', '2027-01-16').otras[0].reparos).toEqual(['Solo el sábado 16'])
   })
   it('dice cuándo', () => {
     expect(cuando(base, es)).toBe('')

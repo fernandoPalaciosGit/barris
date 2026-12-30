@@ -38,7 +38,7 @@ const eventos = [
   { type: 'message_stop' },
 ]
 
-const ficha = { temas: ['Naturaleza escondida'] satisfies Busqueda['temas'], andar: 'Casi nada', desde: '', hasta: '', sin_respaldo: [], repetido: 0 }
+const ficha = { temas: ['Naturaleza escondida'] satisfies Busqueda['temas'], andar: 'Casi nada', desde: '', hasta: '', sin_respaldo: [], problemas: [], repetido: 0 }
 const FICHAS = {
   hallazgos: [
     { ...ficha, numero: 1, vigencia: 'siempre', meses: [] },

@@ -184,12 +184,18 @@ it('si nada coincide del todo, la lista habla sola', async () => {
   localStorage.clear()
 })
 
-it('una barriada por escribir lo dice, y no ofrece filtrar', async () => {
+it('una barriada por escribir lo dice, y se puede elegir qué buscar en ella', async () => {
   localStorage.clear()
+  Element.prototype.scrollTo = vi.fn()
   render(<Panel id="son-gotleu" lateral={false} onCerrar={vi.fn()} onPueblo={vi.fn()} onLanzar={vi.fn()} />)
   expect(await screen.findByText('Las visitas de Son Gotleu están por escribir.')).toBeTruthy()
   expect(screen.queryByRole('button', { name: 'Filtrar visitas' })).toBeNull()
   expect(screen.queryByRole('button', { name: 'Leer su historia' })).toBeNull()
+  fireEvent.click(screen.getByRole('button', { name: '¿Cómo es tu salida?' }))
+  expect(screen.getByRole('combobox', { name: /Naturaleza escondida/ })).toBeTruthy()
+  fireEvent.click(screen.getByRole('button', { name: 'Buscar lo escondido' }))
+  expect(screen.getByLabelText('La palabra es')).toBeTruthy()
+  localStorage.clear()
 })
 
 describe('lo guardado en la base', () => {

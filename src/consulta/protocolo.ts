@@ -4,6 +4,8 @@ import type { ANDARES, COMPANIAS, Idioma, TEMAS } from '@pobles/textos'
 export const HONDURAS = ['Una curiosidad', 'Con su historia', 'A fondo'] as const
 export const MAX_TEMAS = 2
 export const MAX_DIAS = 14
+/** Lo que se puede volver a pedir sin pagar otra búsqueda. */
+export const HORAS_PARA_RECUPERAR = 12
 
 export type Busqueda = {
   pueblo: string
@@ -40,6 +42,10 @@ export type Aviso =
   | { tipo: 'fin' }
   | { tipo: 'error'; motivo: MotivoCorte }
 
+/** Lo que manda la web. `recuperar`: seguir una búsqueda que ya empezó, sin empezar otra. */
+export type Peticion = Busqueda & { codigo: string; recuperar?: boolean }
+
 /** Por qué una respuesta no llega al final. «cuenta»: la clave no vale o no queda saldo. */
 export type MotivoCorte = 'corte' | 'rechazo' | 'servicio' | 'cuenta'
-export type MotivoHttp = 'sin-configurar' | 'sin-base' | 'codigo' | 'limite' | 'tope' | 'peticion' | 'servicio'
+/** «corte»: se quería recuperar una búsqueda que ya no está. */
+export type MotivoHttp = 'sin-configurar' | 'sin-base' | 'codigo' | 'limite' | 'tope' | 'peticion' | 'servicio' | 'corte'

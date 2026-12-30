@@ -174,7 +174,7 @@ export const ca: Textos = {
     yaLaSabes: 'Ja saps la paraula. Toca per cercar-ho.',
     seAbreCon: 'S’obre amb una paraula que només sap la família.',
     buscandoEn: (pueblo) => `Cercant a ${pueblo}…`,
-    mientrasTanto: 'Tarda un minut o dos. Pots llegir altres visites o tancar aquest panell: el que surti s’afegirà a la llista. Això sí, no surtis de l’app.',
+    mientrasTanto: 'Tarda un minut o dos. Pots llegir altres visites o tancar aquest panell: el que surti s’afegirà a la llista. Si surts de l’app, en tornar encara serà aquí.',
     verComoVa: 'Veure com va',
     toponimos: 'Noms de lloc',
     especies: 'Espècies',

@@ -172,7 +172,7 @@ export const sv: Textos = {
     yaLaSabes: 'Du kan redan ordet. Tryck för att leta.',
     seAbreCon: 'Det öppnas med ett ord som bara familjen kan.',
     buscandoEn: (pueblo) => `Söker i ${pueblo}…`,
-    mientrasTanto: 'Det tar en minut eller två. Du kan läsa om andra besök eller stänga panelen: det som hittas läggs till i listan. Lämna bara inte appen.',
+    mientrasTanto: 'Det tar en minut eller två. Du kan läsa om andra besök eller stänga panelen: det som hittas läggs till i listan. Om du lämnar appen finns sökningen kvar när du kommer tillbaka.',
     verComoVa: 'Se hur det går',
     toponimos: 'Ortnamn',
     especies: 'Arter',

@@ -191,7 +191,7 @@ export const es = {
     yaLaSabes: 'Ya sabes la palabra. Toca para buscarlo.',
     seAbreCon: 'Se abre con una palabra que solo sabe la familia.',
     buscandoEn: (pueblo: string) => `Buscando en ${pueblo}…`,
-    mientrasTanto: 'Tarda uno o dos minutos. Puedes leer otras visitas o cerrar este panel: lo que salga se añadirá a la lista. Eso sí, no salgas de la app.',
+    mientrasTanto: 'Tarda uno o dos minutos. Puedes leer otras visitas o cerrar este panel: lo que salga se añadirá a la lista. Si sales de la app, al volver seguirá aquí.',
     verComoVa: 'Ver cómo va',
     toponimos: 'Nombres de lugar',
     especies: 'Especies',

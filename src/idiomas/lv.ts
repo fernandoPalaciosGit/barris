@@ -175,7 +175,7 @@ export const lv: Textos = {
     yaLaSabes: 'Vārdu tu jau zini. Pieskaries, lai meklētu.',
     seAbreCon: 'To atver vārds, ko zina tikai ģimene.',
     buscandoEn: (pueblo) => `Meklēju šeit: ${pueblo}…`,
-    mientrasTanto: 'Tas aizņem minūti vai divas. Vari lasīt par citām vietām vai aizvērt šo paneli: atrastais tiks pievienots sarakstam. Tikai neaizver lietotni.',
+    mientrasTanto: 'Tas aizņem minūti vai divas. Vari lasīt par citām vietām vai aizvērt šo paneli: atrastais tiks pievienots sarakstam. Ja iziesi no lietotnes, atgriežoties meklēšana joprojām būs šeit.',
     verComoVa: 'Skatīt, kā veicas',
     toponimos: 'Vietvārdi',
     especies: 'Sugas',

@@ -1,5 +1,6 @@
 import { Drawer } from '@base-ui/react/drawer'
 import { useRef, useState } from 'react'
+import { avisoDe } from '../consulta/avisos.ts'
 import type { Gustos } from '../consulta/protocolo.ts'
 import { useIdioma, useTextos } from '../idiomas/idioma.ts'
 import { pueblo } from '../pueblos/pueblos.ts'
@@ -119,6 +120,8 @@ function Contenido({ id, lateral, hoy, gustos, ajustada, consulta, buscandoEn, c
   const { nombre } = pueblo(id)
   const { guardados, alDia } = useGuardados(nombre, consulta?.cerrada)
   const enCurso = consulta?.respuesta.estado === 'en-curso' && !consulta.error
+  // Se dice también en la lista: quien vuelve de otra app no tiene por qué ir a buscarlo.
+  const fallo = !consulta || fallida || consulta.error === 'codigo' ? null : (consulta.error ?? (consulta.respuesta.estado === 'cortada' ? (consulta.respuesta.motivo ?? 'corte') : null))
   // En otra lengua se queda aparte: la lista va entera en la elegida.
   const terminada = encontrado && consulta.respuesta.estado === 'lista' && consulta.busqueda.idioma === idioma ? consulta : null
   const { recientes, previos } = juntar(terminada, guardados, alDia && consulta?.cerrada === true)
@@ -191,6 +194,11 @@ function Contenido({ id, lateral, hoy, gustos, ajustada, consulta, buscandoEn, c
         {vista === 'siempre' && (
           <>
             {enCurso && !ajustando && <Buscando pueblo={nombre} paso={consulta.respuesta.busquedas.at(-1)} onVer={() => ver('hallazgos')} />}
+            {fallo && !ajustando && (
+              <p className="aviso" role="alert">
+                {avisoDe(fallo, t)}
+              </p>
+            )}
             {filtrando && (
               <Preguntas
                 hoy={hoy}

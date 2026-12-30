@@ -1,12 +1,27 @@
 import { registrar } from '../fallos/registro.ts'
 import type { Motivo } from './avisos.ts'
-import type { Aviso, Busqueda } from './protocolo.ts'
+import type { Aviso, Peticion } from './protocolo.ts'
 
 export class ErrorConsulta extends Error {
   readonly motivo: Motivo
   constructor(motivo: Motivo) {
     super(motivo)
     this.motivo = motivo
+  }
+}
+
+/** El Worker manda algo cada 2 segundos. Con tanto silencio la conexión está muerta, aunque el móvil no se haya enterado: pasa al volver de otra app. */
+const SILENCIO_MS = 15_000
+
+const sinSilencio = async <T>(promesa: Promise<T>): Promise<T> => {
+  let reloj: ReturnType<typeof setTimeout> | undefined
+  const silencio = new Promise<never>((_, falla) => {
+    reloj = setTimeout(() => falla(new TypeError('silencio')), SILENCIO_MS)
+  })
+  try {
+    return await Promise.race([promesa, silencio])
+  } finally {
+    clearTimeout(reloj)
   }
 }
 
@@ -27,7 +42,7 @@ export async function* leerAvisos(cuerpo: ReadableStream<Uint8Array>): AsyncGene
   let resto = ''
   try {
     while (true) {
-      const { done, value } = await lector.read()
+      const { done, value } = await sinSilencio(lector.read())
       if (done) return
       const lineas = (resto + decodificador.decode(value, { stream: true })).split('\n')
       resto = lineas.pop()!
@@ -37,22 +52,26 @@ export async function* leerAvisos(cuerpo: ReadableStream<Uint8Array>): AsyncGene
       }
     }
   } finally {
-    // Si quien lee lo deja a medias, el Worker se entera y deja de gastar.
+    // La búsqueda sigue en el servidor aunque nadie escuche.
     lector.cancel().catch(() => {})
   }
 }
 
-export async function* preguntar(busqueda: Busqueda, codigo: string, signal: AbortSignal): AsyncGenerator<Aviso> {
-  const respuesta = await fetch('/api/consulta', {
-    method: 'POST',
-    headers: { 'content-type': 'application/json' },
-    body: JSON.stringify({ ...busqueda, codigo }),
-    signal,
-  })
+/** `alAceptar`: el servidor ha dado por buenas la palabra y la petición. */
+export async function* preguntar(peticion: Peticion, signal: AbortSignal, alAceptar: () => void): AsyncGenerator<Aviso> {
+  const respuesta = await sinSilencio(
+    fetch('/api/consulta', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify(peticion),
+      signal,
+    }),
+  )
   if (!respuesta.ok || !respuesta.body) {
     // Ha contestado alguien, así que red hay: si no dice el motivo, el problema es del servidor.
     const { motivo = 'servicio' } = (await respuesta.json().catch(() => ({}))) as { motivo?: Motivo }
     throw new ErrorConsulta(motivo)
   }
+  alAceptar()
   yield* leerAvisos(respuesta.body)
 }

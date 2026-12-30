@@ -39,6 +39,7 @@ Para probar las consultas, copia `.dev.vars.example` como `.dev.vars`. Viene con
 - `src/consulta/`: lectura de la respuesta. `protocolo.ts` es el contrato con el Worker y `avisos.ts`, lo que se dice cuando algo la impide.
 - `src/fallos/`: qué pasa cuando algo falla. `Cortafuegos.tsx` aísla cada parte de la pantalla, `reintentar.ts` repite descargas y `registro.ts` manda los fallos al Worker (`worker/fallos.ts`).
 - `src/memoria.ts`: único acceso a `localStorage`, que el navegador puede negar.
+- `worker/buscador.ts`: el objeto (Durable Object) donde corre cada búsqueda, uno por petición distinta. Sigue aunque el móvil se vaya, y quien pide lo mismo se engancha a ella.
 - `worker/prompt.ts`: el prompt. Si cambia el formato, cambia también `enPropuestas` y `trocear`.
 - `worker/almacen.ts`: todo el SQL. `migrations/` tiene el esquema; una migración ya aplicada no se edita, se añade otra. La base guarda el identificador de la barriada (`idDe`), no su nombre. En `consultas`, `motivo` dice por qué se cortó una y `dudosos`, cuántos hallazgos se guardaron sin enseñarse.
 - `worker/comprobar.ts`: separa los hallazgos de la respuesta y pide a Haiku que los clasifique y compruebe antes de guardarlos.
@@ -63,7 +64,8 @@ Para probar las consultas, copia `.dev.vars.example` como `.dev.vars`. Viene con
 
 - La clave de la API vive solo en el Worker. El navegador nunca la ve.
 - A la consulta se llega por la entrada del final de las visitas, que pide la palabra de paso la primera vez en cada móvil. La protegen la palabra de paso y el tope de 5 consultas por minuto, en el Worker.
-- El Worker solo acepta barriadas y opciones conocidas, y repite 12 horas la misma respuesta a la misma petición.
+- El Worker solo acepta barriadas y opciones conocidas, y durante 12 horas (`HORAS_PARA_RECUPERAR`) devuelve desde D1 la misma respuesta a la misma petición, sin gastar.
+- Si el móvil pierde la conexión o cierra la página, la búsqueda sigue y la app se vuelve a enganchar con `recuperar: true`, que nunca empieza otra. Publicar una versión nueva a mitad sí puede cortarla.
 - Lo firme y vigente lo lee cualquiera, sin palabra, en `GET /api/hallazgos?pueblo=…&idioma=…`. No pregunta a Claude.
 - La palabra viaja en el cuerpo de la petición: las cabeceras quedan escritas en el registro de Cloudflare.
 - Mientras Claude piensa, el Worker manda una línea vacía cada 2 segundos, porque algunas redes cierran una conexión callada. Se prueba sin gastar con `CLAUDE=grabado-lento`, que calla 40 segundos.
@@ -75,7 +77,7 @@ Para probar las consultas, copia `.dev.vars.example` como `.dev.vars`. Viene con
 En el panel de Cloudflare, el Worker `barris` > Observability guarda 7 días de registro:
 
 - `"tipo":"navegador"`: un fallo en el móvil de alguien, con la parte de la app, la versión y el navegador. No lleva el pueblo, la salida ni la palabra.
-- `"tipo":"consulta"`: una línea por búsqueda, con cómo acabó (`completa`, `abandonada`, `cuenta`, `servicio`, `rechazo` o `corte`), los segundos y el gasto en tokens (`entrada`, `salida`, `cacheEscrita` y `cacheLeida`, cada uno con su precio) y en búsquedas. `cuenta` es que la clave no vale o no queda saldo.
+- `"tipo":"consulta"`: una línea por búsqueda, con cómo acabó (`completa`, `cuenta`, `servicio`, `rechazo` o `corte`), los segundos, cuántos la estaban mirando al acabar (`conectados`) y el gasto en tokens (`entrada`, `salida`, `cacheEscrita` y `cacheLeida`, cada uno con su precio) y en búsquedas. `cuenta` es que la clave no vale o no queda saldo.
 - `"tipo":"revision"`: una línea por hallazgo dudoso revisado, con lo que pasó al abrir cada página (`visitas`), si se abrió alguna de las que siguen citadas (`abierta`), los sitios que quedan citados, los datos quitados y los tokens.
 - `"tipo":"traduccion"`: una línea por hallazgo traducido, con las lenguas que faltaban, las hechas y los tokens.
 

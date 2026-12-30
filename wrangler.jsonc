@@ -23,6 +23,9 @@
   },
   // Hallazgos y consultas. El esquema está en migrations/ y `pnpm publicar` lo aplica antes de publicar.
   "d1_databases": [{ "binding": "DB", "database_name": "barris", "database_id": "7b8bea01-6ed0-4691-84ce-e21595234d1f" }],
+  // Cada búsqueda corre en un objeto propio, que sigue aunque el móvil cierre la conexión.
+  "durable_objects": { "bindings": [{ "name": "BUSCADOR", "class_name": "Buscador" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Buscador"] }],
   // Tope de consultas por minuto y visitante: cada consulta gasta saldo de la API.
   // Los otros son para los fallos que apuntan los navegadores y para leer lo ya encontrado.
   "ratelimits": [
@@ -45,6 +48,7 @@
     },
     // La misma base que en wrangler.preview-migrations.jsonc.
     "d1_databases": [{ "binding": "DB", "database_name": "barris-pruebas", "database_id": "68096c79-eb83-4a5f-b4ef-55737ee14b81" }],
+    "durable_objects": { "bindings": [{ "name": "BUSCADOR", "class_name": "Buscador" }] },
     "ratelimits": [
       { "name": "LIMITE", "namespace_id": "4202", "simple": { "limit": 5, "period": 60 } },
       { "name": "LIMITE_FALLOS", "namespace_id": "4204", "simple": { "limit": 20, "period": 60 } },

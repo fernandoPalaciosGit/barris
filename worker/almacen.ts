@@ -27,8 +27,8 @@ export type Hallazgo = {
 export type Conocido = { id: number; titulo: string; firme: boolean; caduca: string; avisos: Aviso[] }
 /** Tokens y búsquedas. Lo que pasa por la caché de Claude tiene otro precio y no está en `entrada`. */
 export type Gasto = { entrada: number; salida: number; busquedas: number; cacheEscrita?: number; cacheLeida?: number }
-/** «abandonada»: la persona cerró la web. «comprobacion»: Haiku o la base fallaron con la respuesta ya entera. */
-export type MotivoSinGuardar = MotivoCorte | 'abandonada' | 'comprobacion'
+/** «comprobacion»: Haiku o la base fallaron con la respuesta ya entera. */
+export type MotivoSinGuardar = MotivoCorte | 'comprobacion'
 export type Uso = { respuesta: Gasto; comprobacion?: Gasto }
 
 const MESES_SIEMPRE = 12
@@ -74,6 +74,22 @@ export const vigente = (h: Conocido, hoy: string) => h.firme && h.caduca >= hoy
 /** Consulta sin resultado que comparar: no llegó al final o no se pudo comprobar. Cuenta para el tope porque ya ha gastado. */
 export const cortar = (db: D1Database, consulta: number, uso: Uso, motivo: MotivoSinGuardar) =>
   db.prepare("UPDATE consultas SET estado = 'cortada', motivo = ?, uso = ? WHERE id = ?").bind(motivo, JSON.stringify(uso), consulta).run()
+
+/** Deja la respuesta entera a mano de quien pida lo mismo, y quita las que ya han pasado el plazo. */
+export const archivar = (db: D1Database, consulta: number, avisos: Aviso[], ahora: number, plazo: number) =>
+  db.batch([
+    db.prepare('UPDATE consultas SET respuesta = ?, terminada = ? WHERE id = ?').bind(JSON.stringify(avisos), ahora, consulta),
+    db.prepare('UPDATE consultas SET respuesta = NULL WHERE respuesta IS NOT NULL AND terminada < ?').bind(ahora - plazo),
+  ])
+
+/** La respuesta a esta misma petición, si terminó después de `desde`. */
+export const archivada = async (db: D1Database, barriada: string, peticion: Omit<Busqueda, 'pueblo'>, desde: number): Promise<Aviso[] | null> => {
+  const respuesta = await db
+    .prepare('SELECT respuesta FROM consultas WHERE barriada = ? AND peticion = ? AND respuesta IS NOT NULL AND terminada >= ? ORDER BY id DESC LIMIT 1')
+    .bind(barriada, JSON.stringify(peticion), desde)
+    .first<string>('respuesta')
+  return respuesta === null ? null : (JSON.parse(respuesta) as Aviso[])
+}
 
 /** Guarda los hallazgos y cierra la consulta en un solo lote: o entra todo o no entra nada. */
 export const guardar = async (db: D1Database, consulta: number, barriada: string, hoy: string, hallazgos: Hallazgo[], uso: Uso) => {

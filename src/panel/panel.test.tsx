@@ -251,7 +251,8 @@ describe('lo guardado en la base', () => {
   it('una barriada vacía y sin búsquedas para hoy no enseña un botón que no lleva a nada', async () => {
     const cabecera = vi.fn(() => 'no')
     vi.stubGlobal('fetch', async () => ({ ok: true, json: async () => [], headers: { get: cabecera } }))
-    montar()
+    render(<Panel id="son-gotleu" lateral={false} onCerrar={vi.fn()} onPueblo={vi.fn()} onLanzar={vi.fn()} />)
+    expect(await screen.findByText('Las visitas de Son Gotleu están por escribir.')).toBeTruthy()
     await waitFor(() => expect(cabecera).toHaveBeenCalled())
     await waitFor(() => expect(document.querySelector('.pie')).toBeNull())
     expect(document.querySelector('.secreto')).toBeNull()

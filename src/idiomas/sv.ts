@@ -145,10 +145,10 @@ export const sv: Textos = {
       ]
         .filter(Boolean)
         .join(', '),
-    otrasFechas: (cuando) => `Andra datum: ${cuando}`,
+    otrasFechas: (cuando) => `Bara ${cuando}`,
     masAndar: (andar) => `Mer att gå: ${minuscula(andar)}`,
     mejorCon: (companias) => `Bäst ${lista(companias.map(minuscula))}`,
-    otroTema: (temas) => `Annat tema: ${temas.map(minuscula).join(' · ')}`,
+    otroTema: (temas) => `Tema: ${temas.map(minuscula).join(' · ')}`,
   },
 
   datos: {

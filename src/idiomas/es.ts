@@ -163,10 +163,10 @@ export const es = {
       ]
         .filter(Boolean)
         .join(', '),
-    otrasFechas: (cuando: string) => `Otras fechas: ${cuando}`,
+    otrasFechas: (cuando: string) => `Solo ${cuando}`,
     masAndar: (andar: Opcion) => `Se anda más: ${minuscula(andar)}`,
     mejorCon: (companias: Opcion[]) => `Mejor ${lista(companias.map(minuscula))}`,
-    otroTema: (temas: Opcion[]) => `Otro tema: ${temas.map(minuscula).join(' · ')}`,
+    otroTema: (temas: Opcion[]) => `Tema: ${temas.map(minuscula).join(' · ')}`,
   },
 
   /** Etiquetas de los datos de una visita y de un hallazgo. Claude las escribe siempre en castellano. */

@@ -145,10 +145,10 @@ export const en: Textos = {
       ]
         .filter(Boolean)
         .join(', '),
-    otrasFechas: (cuando) => `Other dates: ${cuando}`,
+    otrasFechas: (cuando) => `Only ${cuando}`,
     masAndar: (andar) => `More walking: ${minuscula(andar)}`,
     mejorCon: (companias) => `Best ${lista(companias.map(minuscula))}`,
-    otroTema: (temas) => `Another theme: ${temas.map(minuscula).join(' · ')}`,
+    otroTema: (temas) => `Theme: ${temas.map(minuscula).join(' · ')}`,
   },
 
   datos: {

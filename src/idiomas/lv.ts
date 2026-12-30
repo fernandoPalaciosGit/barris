@@ -148,10 +148,10 @@ export const lv: Textos = {
     abrirMapa: 'Atvērt kartēs',
     todoElAno: 'Visu gadu',
     cuando: (dias, meses) => [dias && lista(dias.map((d) => DIENAS[semana(d)])), meses && lista(meses.map((m) => MENESI[mes(m)]))].filter(Boolean).join(', '),
-    otrasFechas: (cuando) => `Citi datumi: ${cuando}`,
+    otrasFechas: (cuando) => `Tikai ${cuando}`,
     masAndar: (andar) => `Vairāk jāiet: ${minuscula(andar)}`,
     mejorCon: (companias) => `Vislabāk ${lista(companias.map(minuscula))}`,
-    otroTema: (temas) => `Cita tēma: ${temas.map(minuscula).join(' · ')}`,
+    otroTema: (temas) => `Tēma: ${temas.map(minuscula).join(' · ')}`,
   },
 
   datos: {

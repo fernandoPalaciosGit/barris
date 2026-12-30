@@ -147,10 +147,10 @@ export const de: Textos = {
       ]
         .filter(Boolean)
         .join(', '),
-    otrasFechas: (cuando) => `Andere Termine: ${cuando}`,
+    otrasFechas: (cuando) => `Nur ${cuando}`,
     masAndar: (andar) => `Mehr zu Fuß: ${seguido(andar)}`,
     mejorCon: (companias) => `Am besten ${lista(companias.map(seguido))}`,
-    otroTema: (temas) => `Anderes Thema: ${temas.map((tema) => opciones[tema]).join(' · ')}`,
+    otroTema: (temas) => `Thema: ${temas.map((tema) => opciones[tema]).join(' · ')}`,
   },
 
   datos: {

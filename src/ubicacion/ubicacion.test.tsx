@@ -86,6 +86,7 @@ beforeEach(() => {
 })
 afterEach(() => {
   cleanup()
+  vi.useRealTimers()
   vi.restoreAllMocks()
   vi.clearAllMocks()
 })
@@ -137,4 +138,52 @@ it('sin permiso lo explica, y descansa con la página escondida', () => {
   act(() => oyente!.mal({ code: 1, message: '' } as GeolocationPositionError))
   expect(screen.getByRole('status').textContent).toContain('Permite la ubicación')
   expect(screen.getByRole('button', { name: 'Ver dónde estoy' })).toBeTruthy()
+})
+
+it('descansa a los cinco minutos sin tocar ni andar, y despierta con el botón', () => {
+  vi.useFakeTimers()
+  const { container } = montar()
+  fireEvent.click(screen.getByRole('button'))
+  llega(CORT)
+  const minutos = (n: number) => act(() => vi.advanceTimersByTime(n * 60_000))
+  minutos(4)
+  // Un toque vuelve a poner la cuenta a cero.
+  fireEvent.pointerDown(document.body)
+  minutos(4)
+  // Andar, también.
+  for (let i = 1; i <= 8; i++) llega({ ...CORT, latitude: CORT.latitude + i * 0.0003 })
+  minutos(4)
+  expect(clearWatch).not.toHaveBeenCalled()
+  minutos(1.2)
+  expect(clearWatch).toHaveBeenCalledOnce()
+  expect(container.querySelector('.aqui.duerme')).not.toBeNull()
+  expect(screen.getByRole('status').textContent).toContain('Descanso')
+  minutos(10)
+  expect(watchPosition).toHaveBeenCalledOnce()
+  fireEvent.click(screen.getByRole('button', { name: 'Volver a buscarme' }))
+  expect(watchPosition).toHaveBeenCalledTimes(2)
+  llega(CORT)
+  expect(container.querySelector('.aqui.duerme')).toBeNull()
+  expect(screen.getByRole('status').textContent).toBe('Estás en Cort')
+})
+
+it('tras una ausencia larga no se reconecta sola; tras una corta, sí', () => {
+  vi.useFakeTimers()
+  montar()
+  fireEvent.click(screen.getByRole('button'))
+  llega(CORT)
+  const escondida = vi.spyOn(document, 'hidden', 'get')
+  // El iPhone congela los relojes de una página escondida: solo pasa la hora.
+  const fuera = (minutos: number) => {
+    escondida.mockReturnValue(true)
+    fireEvent(document, new Event('visibilitychange'))
+    vi.setSystemTime(Date.now() + minutos * 60_000)
+    escondida.mockReturnValue(false)
+    fireEvent(document, new Event('visibilitychange'))
+  }
+  fuera(2)
+  expect(watchPosition).toHaveBeenCalledTimes(2)
+  fuera(20)
+  expect(watchPosition).toHaveBeenCalledTimes(2)
+  expect(screen.getByRole('button', { name: 'Volver a buscarme' })).toBeTruthy()
 })

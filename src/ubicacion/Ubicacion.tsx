@@ -7,7 +7,7 @@ import { MEMORIA, Paso } from './Paso.ts'
 import { aMapa, METROS } from './tierra.ts'
 import './ubicacion.css'
 
-type Estado = 'apagada' | 'buscando' | 'viva' | 'denegada' | 'sin-senal' | 'fuera'
+type Estado = 'apagada' | 'buscando' | 'viva' | 'dormida' | 'denegada' | 'sin-senal' | 'fuera'
 /** El suelo bajo un sitio: su altura con la pieza encajada, y de qué pieza es. */
 export type Suelo = { id: string; y: number }
 export type ManejoUbicacion = {
@@ -38,12 +38,15 @@ const ALA = 'M1.200-2.500C5-9 12-11 20-7C17-5 16.500-2 17.500 2C14-.5 11.500.5 1
 const CUERPO = 'M-3.200-9Q-2-8.200-1.500-6.900H1.500Q2-8.200 3.200-9Q4.200-6.500 3.900-4C4.400 1 2.600 6.500 0 9C-2.600 6.500-4.400 1-3.900-4Q-4.200-6.500-3.200-9Z'
 /** Cada cuánto se envejecen las huellas, en milisegundos. */
 const REPASO = 5000
+/** Sin tocar la página ni andar en este tiempo, el GPS se apaga hasta que se toque el botón. */
+const DESCANSO = 5 * 60_000
+const TOQUES = ['pointerdown', 'wheel', 'keydown'] as const
 
 const dentro = ({ x, z }: { x: number; z: number }) => x >= MAPA[0] && z >= MAPA[1] && x <= MAPA[2] && z <= MAPA[3]
 
 /**
- * El punto que dice dónde se está. Solo pregunta al móvil cuando se toca su botón, y deja de hacerlo al apagarlo o al
- * salir de la página. La posición no sale de este componente: ni se guarda, ni se envía, ni se apunta en los fallos.
+ * El punto que dice dónde se está. Solo pregunta al móvil cuando se toca su botón, y deja de hacerlo al apagarlo, al
+ * salir de la página o tras un rato sin tocarla ni andar. La posición no sale de este componente: ni se guarda, ni se envía, ni se apunta en los fallos.
  */
 export function Ubicacion({ ref, nav, oculto, quieto, nombre, sueloEn, pintar }: Props) {
   const { ubicacion: t } = useTextos()
@@ -57,6 +60,7 @@ export function Ubicacion({ ref, nav, oculto, quieto, nombre, sueloEn, pintar }:
   const levantado = useRef<(id: string) => number>(() => 0)
   const punto = useRef<HTMLDivElement>(null)
   const huellas = useRef<SVGSVGElement>(null)
+  const dormida = estado === 'dormida'
   const encendida = estado === 'buscando' || estado === 'viva'
 
   const colocar = useCallback(() => {
@@ -120,6 +124,8 @@ export function Ubicacion({ ref, nav, oculto, quieto, nombre, sueloEn, pintar }:
     let cuadro = 0
     let antes = 0
     let pintado = { x: 0, z: 0 }
+    let toque = Date.now()
+    const tocado = () => (toque = Date.now())
 
     const andar = (ms: number) => {
       const falta = suPaso.avanzar(Math.min(0.1, antes ? (ms - antes) / 1000 : 0), llamado.current.quieto)
@@ -154,18 +160,32 @@ export function Ubicacion({ ref, nav, oculto, quieto, nombre, sueloEn, pintar }:
       if (vigia !== null) navigator.geolocation.clearWatch(vigia)
       vigia = null
     }
-    /** Con la pantalla apagada o en otra app no se gasta batería. */
+    /** Dice si toca descansar, y descansa. Andar deja huellas, y cuenta como usar la página. */
+    const descansar = () => {
+      const ahora = Date.now()
+      if (ahora - Math.max(toque, suPaso.huellas.at(-1)?.t ?? 0) < DESCANSO) return false
+      suPaso.reposar(ahora)
+      nav.dejarDeSeguir()
+      setSigue(false)
+      setEstado(suPaso.sitio ? 'dormida' : 'apagada')
+      return true
+    }
+    /** Con la pantalla apagada o en otra app no se gasta batería. Tras una ausencia larga tampoco se reconecta sin que lo pidan. */
     const mirar = () => {
       if (document.hidden) return parar()
+      if (descansar()) return
       vigia ??= navigator.geolocation.watchPosition(alLlegar, alFallar, { enableHighAccuracy: true, maximumAge: 2000, timeout: 20_000 })
     }
     mirar()
     const reloj = setInterval(() => {
+      if (descansar()) return
       suPaso.reposar(Date.now())
       colocar()
     }, REPASO)
     document.addEventListener('visibilitychange', mirar)
+    for (const t of TOQUES) document.addEventListener(t, tocado, { capture: true, passive: true })
     return () => {
+      for (const t of TOQUES) document.removeEventListener(t, tocado, { capture: true })
       document.removeEventListener('visibilitychange', mirar)
       parar()
       clearInterval(reloj)
@@ -191,18 +211,19 @@ export function Ubicacion({ ref, nav, oculto, quieto, nombre, sueloEn, pintar }:
     apagada: null,
     buscando: t.buscando,
     viva: sigue ? [en ? t.en(nombre(en)) : t.aqui, margen > MARGEN_CLARO && t.margen(margen)].filter(Boolean).join(', ') : null,
+    dormida: t.dormida,
     denegada: t.denegada,
     'sin-senal': t.sinSenal,
     fuera: t.fuera,
   }[estado]
   return (
     <>
-      {estado === 'viva' && (
+      {(estado === 'viva' || dormida) && (
         <>
-          <svg className="huellas" ref={huellas} aria-hidden="true">
+          <svg className={dormida ? 'huellas dormidas' : 'huellas'} ref={huellas} aria-hidden="true">
             {Array.from({ length: TRAMOS }, (_, i) => <path key={i} />)}
           </svg>
-          <div className="aqui" ref={punto} aria-hidden="true">
+          <div className={dormida ? 'aqui duerme' : 'aqui'} ref={punto} aria-hidden="true">
             <div className="aqui-suelo">
               <i className="halo" />
               <svg className="rumbo" viewBox="-40 -40 80 80">
@@ -223,7 +244,7 @@ export function Ubicacion({ ref, nav, oculto, quieto, nombre, sueloEn, pintar }:
                   <path d={CUERPO} />
                 </g>
               ))}
-              <path className="ojos" d="M-1.600-3.600h0M1.600-3.600h0" />
+              <path className="ojos" d={dormida ? 'M-2.500-3.600q.9 .8 1.800 0M.7-3.600q.9 .8 1.800 0' : 'M-1.600-3.600h0M1.600-3.600h0'} />
             </svg>
           </div>
         </>
@@ -233,7 +254,7 @@ export function Ubicacion({ ref, nav, oculto, quieto, nombre, sueloEn, pintar }:
         <button
           type="button"
           className={`localizar ${estado}${sigue ? ' sigue' : ''}`}
-          aria-label={estado === 'viva' && !sigue ? t.centrar : encendida ? t.apagar : t.encender}
+          aria-label={dormida ? t.despertar : estado === 'viva' && !sigue ? t.centrar : encendida ? t.apagar : t.encender}
           onClick={tocar}
         >
           <svg viewBox="0 0 44 44" aria-hidden="true">

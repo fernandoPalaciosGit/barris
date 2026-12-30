@@ -67,6 +67,8 @@ export const lv: Textos = {
     encender: 'Rādīt, kur esmu',
     apagar: 'Vairs nerādīt, kur esmu',
     centrar: 'Atpakaļ pie manis',
+    despertar: 'Meklēt mani vēlreiz',
+    dormida: 'Atpūšos, lai taupītu bateriju. Pieskaries pogai, un es tevi atradīšu.',
     buscando: 'Meklē tevi…',
     en: (barrio) => `Tu esi šeit: ${barrio}`,
     aqui: 'Tu esi šeit',

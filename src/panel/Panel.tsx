@@ -124,6 +124,8 @@ function Contenido({ id, lateral, hoy, gustos, ajustada, consulta, buscandoEn, c
   const { recientes, previos } = juntar(terminada, guardados, alDia && consulta?.cerrada === true)
   const lista = Array.isArray(visitas) ? [...recientes, ...visitas, ...previos] : visitas
   const encajan = Array.isArray(lista) ? repartir(lista, gustos, t).encajan.length : 0
+  /** Aún no tiene visitas: no hay lista que filtrar, y lo que se responde solo sirve para buscar. */
+  const vacia = Array.isArray(lista) && lista.length === 0
   const aparte = encontrado && !enCurso && recientes.length === 0
   const ver = (nueva: Vista) => {
     setVista(nueva)
@@ -216,15 +218,22 @@ function Contenido({ id, lateral, hoy, gustos, ajustada, consulta, buscandoEn, c
           </>
         )}
       </Drawer.Content>
-      {/* Sin visitas escritas no hay nada que filtrar. */}
       {/* Con los filtros a la vista no queda nada que pulsar: la lista ya está cambiada. */}
-      {(vista !== 'siempre' || ajustando || !ajustada) && !(vista === 'siempre' && Array.isArray(lista) && lista.length === 0) && (
+      {(vista !== 'siempre' || ajustando || !ajustada) && (
         <footer className="pie">
           <Brujula
-            etiqueta={ajustando && encajan > 0 ? t.panel.verTantas(encajan) : ajustando || ajustada || vista !== 'siempre' ? (enCurso && !ajustando ? t.panel.verMientras : t.panel.ver) : t.panel.filtrar}
+            etiqueta={vacia && vista !== 'hallazgos' ? (ajustando ? t.panel.buscarEscondido : t.preguntas.titulo) : ajustando && encajan > 0 ? t.panel.verTantas(encajan) : ajustando || ajustada || vista !== 'siempre' ? (enCurso && !ajustando ? t.panel.verMientras : t.panel.ver) : t.panel.filtrar}
             buscando={enCurso}
             onToque={() => {
+              if (ajustando && vacia && !buscandoEn) {
+                onGustos({})
+                return ver('secreto')
+              }
               if (ajustando) return aceptar()
+              if (vacia && vista === 'secreto') {
+                ver('siempre')
+                return setAjustando(true)
+              }
               if (vista !== 'siempre') return ver('siempre')
               ver('siempre')
               setAjustando(!ajustada)

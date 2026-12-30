@@ -50,16 +50,20 @@ export async function* consultar(peticion: Busqueda, { cliente, modelo, hoy, sen
       { signal: senal },
     )
 
+    // La API puede mandar las citas antes que la frase a la que pertenecen: se dicen al cerrar el bloque, detrás de su texto.
+    let citas: Aviso[] = []
     for await (const evento of flujo) {
       if (evento.type === 'content_block_delta') {
         if (evento.delta.type === 'text_delta') yield { tipo: 'texto', texto: evento.delta.text }
         if (evento.delta.type === 'citations_delta') {
           const { citation } = evento.delta
           const url = citation.type === 'web_search_result_location' ? citation.url : citation.type === 'search_result_location' ? citation.source : null
-          if (url) yield { tipo: 'cita', url, titulo: ('title' in citation && citation.title) || url, fragmento: ('cited_text' in citation && citation.cited_text) || '' }
+          if (url) citas.push({ tipo: 'cita', url, titulo: ('title' in citation && citation.title) || url, fragmento: ('cited_text' in citation && citation.cited_text) || '' })
         }
       }
       if (evento.type === 'content_block_stop') {
+        yield* citas
+        citas = []
         const bloque = flujo.currentMessage?.content[evento.index]
         if (bloque?.type === 'server_tool_use' && bloque.name === 'web_search') {
           const { query } = bloque.input as { query?: unknown }

@@ -1,7 +1,7 @@
 // @vitest-environment node
 import { expect, it } from 'vitest'
 import { lugarEn } from '../src/consulta/respuesta.ts'
-import { enTexto, equivale } from './traducir.ts'
+import { enTexto, equivale, tituloTraducido } from './traducir.ts'
 
 const original = '## El pou\nCerca de [[Sant Joan]], de 1.200 m.[1][2]\n- Dónde: Es Pou (39.6401, 3.0112)[1]\n- Vigencia: todo el año'
 const buena = '## The well\nNear [[Sant Joan]], 1,200 m.[2][1]\n\n- Dónde: Es Pou (39.6401, 3.0112)[1]\n- Vigencia: all year'
@@ -16,6 +16,14 @@ it.each([
   ['unas coordenadas tocadas', buena.replace('39.6401', '39.6410')],
   ['un comentario delante', `Here it is:\n${buena}`],
 ])('rechaza %s', (_, mala) => expect(equivale(original, mala)).toBe(false))
+
+it('detecta un título sin traducir', () => {
+  const largo = '## La cala por donde entró la fiesta\nTexto'
+  expect(tituloTraducido(largo, '## La cala por donde entró la fiesta\nText', 'es', 'en')).toBe(false)
+  expect(tituloTraducido(largo, '## The cove where the feast came in\nText', 'es', 'en')).toBe(true)
+  expect(tituloTraducido(largo, largo, 'es', 'ca')).toBe(true)
+  expect(tituloTraducido('## Es Pou de Ternelles\nTexto', '## Es Pou de Ternelles\nText', 'es', 'en')).toBe(true)
+})
 
 it('numera las citas guardadas', () => {
   const cita = { tipo: 'cita', url: 'https://a.es', titulo: 'A', fragmento: 'f' } as const

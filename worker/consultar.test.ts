@@ -186,3 +186,9 @@ it('con una búsqueda web a medias devuelve solo las pistas, sin texto añadido'
   await recoger({ entrada: 0, salida: 0, busquedas: BUSQUEDAS_WEB })
   expect(cuerpos[1].messages.at(-1)!.content.map((b) => b.type)).toEqual(['tool_result'])
 })
+
+it('pone cada cita detrás de su frase, aunque llegue antes', async () => {
+  const [abre, frase, cita, cierra] = texto
+  vi.stubGlobal('fetch', async () => sse([inicio, abre, cita, frase, cierra, ...final('end_turn')]))
+  expect((await recoger()).map((a) => a.tipo)).toEqual(['texto', 'cita', 'fin'])
+})

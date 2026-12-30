@@ -17,7 +17,7 @@ Un programa lee el resultado, así que conserva exactamente:
 - Los barrios entre dobles corchetes, como [[Pere Garau]], sin cambiar ni una letra.
 - Las cifras y las coordenadas.
 
-Los nombres propios de lugares, personas y fiestas se quedan en catalán. Traduce lo que dice, sin añadir, quitar ni suavizar nada: lo dudoso sigue siendo dudoso. Que suene natural, no literal.`
+Los nombres propios de lugares, personas y fiestas se quedan en catalán. El título también se traduce, salvo que sea solo un nombre propio. Traduce lo que dice, sin añadir, quitar ni suavizar nada: lo dudoso sigue siendo dudoso. Que suene natural, no literal.`
 
 /** El texto con las citas numeradas, como lo pinta la web. */
 export const enTexto = (avisos: Aviso[]) => {
@@ -33,13 +33,19 @@ const esqueleto = (texto: string) => {
 }
 export const equivale = (original: string, traducido: string) => esqueleto(original) === esqueleto(traducido)
 
-const traducir = async (cliente: Anthropic, texto: string, idioma: Idioma) => {
+const titulo = (texto: string) => texto.split('\n')[0].trim()
+/** El castellano y el catalán pueden compartir un título. En las demás lenguas, si sigue igual y no es corto, se ha quedado sin traducir. */
+const HERMANAS: Idioma[] = ['es', 'ca']
+export const tituloTraducido = (original: string, traducido: string, de: Idioma, a: Idioma) =>
+  (HERMANAS.includes(de) && HERMANAS.includes(a)) || titulo(original) !== titulo(traducido) || titulo(original).split(/\s+/).length < 6
+
+const traducir = async (cliente: Anthropic, texto: string, de: Idioma, idioma: Idioma) => {
   const respuesta = await cliente.messages.create(
     { model: MODELO, max_tokens: 8_000, system: SISTEMA, messages: [{ role: 'user', content: `Traduce al ${LENGUAS[idioma]}.\n\n<ficha>\n${texto}\n</ficha>` }] },
     { timeout: ESPERA_MS, maxRetries: 0 },
   )
   const traducido = respuesta.content.map((b) => (b.type === 'text' ? b.text : '')).join('').trim()
-  return { traducido: respuesta.stop_reason === 'end_turn' && equivale(texto, traducido) ? traducido : null, uso: respuesta.usage }
+  return { traducido: respuesta.stop_reason === 'end_turn' && equivale(texto, traducido) && tituloTraducido(texto, traducido, de, idioma) ? traducido : null, uso: respuesta.usage }
 }
 
 /** La API ha contestado que no puede: no se ha gastado y se puede repetir. Un plazo agotado sí puede haber gastado. */
@@ -53,7 +59,7 @@ export const traducirPendientes = async (db: D1Database, cliente: Anthropic, hoy
     const gasto = { entrada: 0, salida: 0 }
     const intentos = await Promise.allSettled(
       faltan.map(async (i) => {
-        const { traducido, uso } = await traducir(cliente, texto, i)
+        const { traducido, uso } = await traducir(cliente, texto, idioma, i)
         gasto.entrada += uso.input_tokens
         gasto.salida += uso.output_tokens
         if (traducido) await guardarTraduccion(db, id, consulta, i, traducido)

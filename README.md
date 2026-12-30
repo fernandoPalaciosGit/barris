@@ -69,7 +69,7 @@ Para probar las consultas, copia `.dev.vars.example` como `.dev.vars`. Viene con
 - Lo firme y vigente lo lee cualquiera, sin palabra, en `GET /api/hallazgos?pueblo=…&idioma=…`. No pregunta a Claude.
 - La palabra viaja en el cuerpo de la petición: las cabeceras quedan escritas en el registro de Cloudflare.
 - Mientras Claude piensa, el Worker manda una línea vacía cada 2 segundos, porque algunas redes cierran una conexión callada. Se prueba sin gastar con `CLAUDE=grabado-lento`, que calla 40 segundos.
-- Entre toda la familia hay `CONSULTAS_AL_DIA` consultas diarias, contadas en D1. Si D1 no responde, no se consulta.
+- Entre toda la familia hay `CONSULTAS_AL_DIA` consultas diarias, contadas en D1. Con todas gastadas, la app no ofrece la búsqueda hasta el día siguiente: lo sabe por la cabecera `x-quedan-busquedas` de la lista de la barriada. No hay límite por barriada. Si D1 no responde, no se consulta.
 - Cada consulta hace como mucho 7 peticiones a la API y unas 10 búsquedas web (`BUSQUEDAS_WEB`). Claude lee los resultados directamente (`allowed_callers`), sin filtrarlos con código, para que lo que cuenta llegue con su cita. El modelo se cambia en `wrangler.jsonc` (`MODELO`).
 
 ## Fallos

@@ -49,3 +49,6 @@ export type Peticion = Busqueda & { codigo: string; recuperar?: boolean }
 export type MotivoCorte = 'corte' | 'rechazo' | 'servicio' | 'cuenta'
 /** «corte»: se quería recuperar una búsqueda que ya no está. */
 export type MotivoHttp = 'sin-configurar' | 'sin-base' | 'codigo' | 'limite' | 'tope' | 'peticion' | 'servicio' | 'corte'
+
+/** Va con la lista de un pueblo: «no» cuando la familia ha hecho ya todas las búsquedas del día. */
+export const CABECERA_QUEDAN = 'x-quedan-busquedas'

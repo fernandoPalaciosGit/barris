@@ -14,12 +14,8 @@
   "preview_urls": true,
   "vars": {
     "MODELO": "claude-opus-5-6",
-    // Límites de gasto.
-    // Consultas a Claude al día, entre toda la familia.
-    "CONSULTAS_AL_DIA": 3,
-    // Consultas seguidas sin nada nuevo que agotan un pueblo y tema, y días que descansa. Se aplicarán al enseñar lo guardado.
-    "CONSULTAS_SIN_NOVEDAD": 2,
-    "DIAS_DE_DESCANSO": 30
+    // Límite de gasto: consultas a Claude al día, entre toda la familia y para cualquier barriada. Al llegar, la búsqueda no se ofrece.
+    "CONSULTAS_AL_DIA": 3
   },
   // Hallazgos y consultas. El esquema está en migrations/ y `pnpm publicar` lo aplica antes de publicar.
   "d1_databases": [{ "binding": "DB", "database_name": "barris", "database_id": "7b8bea01-6ed0-4691-84ce-e21595234d1f" }],
@@ -42,8 +38,6 @@
     "vars": {
       "MODELO": "claude-opus-5-6",
       "CONSULTAS_AL_DIA": 3,
-      "CONSULTAS_SIN_NOVEDAD": 2,
-      "DIAS_DE_DESCANSO": 30,
       "CLAUDE": "grabado"
     },
     // La misma base que en wrangler.preview-migrations.jsonc.

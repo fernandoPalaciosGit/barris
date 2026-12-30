@@ -2,7 +2,7 @@ import { act, cleanup, fireEvent, render, renderHook, screen, waitFor } from '@t
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { TEMAS } from '@pobles/textos'
 import { diaDeSemana } from '../consulta/fechas.ts'
-import type { Aviso, Busqueda, Guardado } from '../consulta/protocolo.ts'
+import { CABECERA_QUEDAN, type Aviso, type Busqueda, type Guardado } from '../consulta/protocolo.ts'
 import { VACIA } from '../consulta/respuesta.ts'
 import { es } from '../idiomas/es.ts'
 import { TEXTOS } from '../idiomas/idiomas.ts'
@@ -236,6 +236,25 @@ describe('lo guardado en la base', () => {
     montar()
     await waitFor(() => expect(titulos().length).toBeGreaterThan(0))
     expect(screen.queryByRole('alert')).toBeNull()
+  })
+
+  it.each([['si', true], ['no', false]])('con la cabecera en «%s», la búsqueda se ofrece o no existe', async (quedan, hay) => {
+    localStorage.setItem('barris:codigo', 'muestra')
+    vi.stubGlobal('fetch', async () => Response.json([guardado(1)], { headers: { [CABECERA_QUEDAN]: quedan } }))
+    montar()
+    await waitFor(() => expect(titulos()).toContain('Guardado 1'))
+    expect(document.querySelector('.secreto') !== null).toBe(hay)
+    expect(screen.queryByRole('button', { name: 'Buscar lo escondido' }) !== null).toBe(hay)
+    expect(screen.queryByRole('alert')).toBeNull()
+  })
+
+  it('una barriada vacía y sin búsquedas para hoy no enseña un botón que no lleva a nada', async () => {
+    const cabecera = vi.fn(() => 'no')
+    vi.stubGlobal('fetch', async () => ({ ok: true, json: async () => [], headers: { get: cabecera } }))
+    montar()
+    await waitFor(() => expect(cabecera).toHaveBeenCalled())
+    await waitFor(() => expect(document.querySelector('.pie')).toBeNull())
+    expect(document.querySelector('.secreto')).toBeNull()
   })
 
   it('mientras se busca se puede leer la lista, y al acabar lo encontrado va delante', async () => {

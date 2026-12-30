@@ -60,6 +60,10 @@ export const reservar = (db: D1Database, hoy: string, barriada: string, peticion
     .bind(hoy, barriada, JSON.stringify(peticion), tope)
     .first<number>('id')
 
+/** Si aún se puede buscar hoy. Para ofrecerlo o no: quien aparta de verdad es `reservar`. */
+export const quedanConsultas = async (db: D1Database, hoy: string, tope: number) =>
+  ((await db.prepare('SELECT count(*) AS hechas FROM consultas WHERE dia = ?').bind(hoy).first<number>('hechas')) ?? 0) < tope
+
 /** Lo guardado de una barriada, lo último primero. Incluye lo dudoso y lo caducado, que puede volver a comprobarse. */
 export const conocidos = async (db: D1Database, barriada: string): Promise<Conocido[]> => {
   const { results } = await db

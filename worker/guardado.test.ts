@@ -3,7 +3,8 @@ import { readdirSync, readFileSync } from 'node:fs'
 import Anthropic from '@anthropic-ai/sdk'
 import { afterAll, beforeEach, describe, expect, it, vi } from 'vitest'
 import { getPlatformProxy } from 'wrangler'
-import type { Aviso, Busqueda } from '../src/consulta/protocolo.ts'
+import { hoyEnMallorca } from '../src/consulta/fechas.ts'
+import { CABECERA_QUEDAN, type Aviso, type Busqueda } from '../src/consulta/protocolo.ts'
 import { conocidos, guardar, publicados, reservar, vigente, type Hallazgo } from './almacen.ts'
 import { comprobar, cuantosSitios, separar } from './comprobar.ts'
 import { Buscador } from './buscador.ts'
@@ -371,9 +372,12 @@ it('una traducción rota no se enseña ni se paga sin fin, y una caída no gasta
 it('la lista de un pueblo se pide sin palabra', async () => {
   await anotar(firme)
   const pedirLista = (consulta: string, success = true) =>
-    worker.fetch(new Request(`https://x.es/api/hallazgos?${consulta}`) as never, { DB: db, LIMITE_LECTURA: { limit: async () => ({ success }) } } as unknown as Entorno, {} as ExecutionContext)
+    worker.fetch(new Request(`https://x.es/api/hallazgos?${consulta}`) as never, { DB: db, CONSULTAS_AL_DIA: '2', LIMITE_LECTURA: { limit: async () => ({ success }) } } as unknown as Entorno, {} as ExecutionContext)
   const respuesta = await pedirLista('pueblo=Pere+Garau&idioma=es')
   const [uno] = (await respuesta.json()) as object[]
+  expect(respuesta.headers.get(CABECERA_QUEDAN)).toBe('si')
+  for (const n of [1, 2]) await reservar(db, hoyEnMallorca(), PERE_GARAU, { ...peticion, desde: `2027-01-0${n}` }, 9)
+  expect((await pedirLista('pueblo=Pere+Garau&idioma=es')).headers.get(CABECERA_QUEDAN)).toBe('no')
   // Ni los reparos ni nada de quien buscó.
   expect(Object.keys(uno).sort()).toEqual(['andar', 'compania', 'fuentes', 'id', 'temas', 'texto'])
   expect((await pedirLista('pueblo=Otro&idioma=es')).status).toBe(400)

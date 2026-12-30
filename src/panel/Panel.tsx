@@ -118,7 +118,9 @@ function Contenido({ id, lateral, hoy, gustos, ajustada, consulta, buscandoEn, c
   const { presentacion, visitas, recargar } = useFicha(id)
   const filtrando = ajustada || ajustando
   const { nombre } = pueblo(id)
-  const { guardados, alDia } = useGuardados(nombre, consulta?.cerrada)
+  const { guardados, alDia, quedan } = useGuardados(nombre, consulta?.cerrada)
+  // Con el tope del día gastado, la búsqueda no existe hasta mañana.
+  const sePuedeBuscar = quedan && consulta?.error !== 'tope'
   const enCurso = consulta?.respuesta.estado === 'en-curso' && !consulta.error
   // Se dice también en la lista: quien vuelve de otra app no tiene por qué ir a buscarlo.
   const fallo = !consulta || fallida || consulta.error === 'codigo' ? null : (consulta.error ?? (consulta.respuesta.estado === 'cortada' ? (consulta.respuesta.motivo ?? 'corte') : null))
@@ -129,6 +131,7 @@ function Contenido({ id, lateral, hoy, gustos, ajustada, consulta, buscandoEn, c
   const encajan = Array.isArray(lista) ? repartir(lista, gustos, t).encajan.length : 0
   /** Aún no tiene visitas: no hay lista que filtrar, y lo que se responde solo sirve para buscar. */
   const vacia = Array.isArray(lista) && lista.length === 0
+  const soloBuscar = vacia && sePuedeBuscar
   const aparte = encontrado && !enCurso && recientes.length === 0
   const ver = (nueva: Vista) => {
     setVista(nueva)
@@ -185,7 +188,7 @@ function Contenido({ id, lateral, hoy, gustos, ajustada, consulta, buscandoEn, c
               {t.panel.verEncontrado}
             </button>
           )}
-          {vista === 'siempre' && !ajustando && conocida && !aparte && !buscandoEn && (
+          {vista === 'siempre' && !ajustando && conocida && sePuedeBuscar && !aparte && !buscandoEn && (
             <button type="button" className="volver" onClick={() => ver('secreto')}>
               {t.panel.buscarEscondido}
             </button>
@@ -221,24 +224,25 @@ function Contenido({ id, lateral, hoy, gustos, ajustada, consulta, buscandoEn, c
               </p>
             )}
             <Visitas onReintentar={recargar} onPueblo={onPueblo} visitas={lista} idioma={presentacion?.idioma ?? idioma} pueblo={nombre} gustos={filtrando ? gustos : null}>
-              {buscandoEn ? buscandoEn !== nombre && <Buscando pueblo={buscandoEn} /> : secreto(false)}
+              {buscandoEn ? buscandoEn !== nombre && <Buscando pueblo={buscandoEn} /> : sePuedeBuscar && secreto(false)}
             </Visitas>
           </>
         )}
       </Drawer.Content>
       {/* Con los filtros a la vista no queda nada que pulsar: la lista ya está cambiada. */}
-      {(vista !== 'siempre' || ajustando || !ajustada) && (
+      {/* En una barriada vacía y sin búsquedas para hoy, tampoco. */}
+      {(vista !== 'siempre' || ajustando || (!ajustada && (!vacia || sePuedeBuscar))) && (
         <footer className="pie">
           <Brujula
-            etiqueta={vacia && vista !== 'hallazgos' ? (ajustando ? t.panel.buscarEscondido : t.preguntas.titulo) : ajustando && encajan > 0 ? t.panel.verTantas(encajan) : ajustando || ajustada || vista !== 'siempre' ? (enCurso && !ajustando ? t.panel.verMientras : t.panel.ver) : t.panel.filtrar}
+            etiqueta={soloBuscar && vista !== 'hallazgos' ? (ajustando ? t.panel.buscarEscondido : t.preguntas.titulo) : ajustando && encajan > 0 ? t.panel.verTantas(encajan) : ajustando || ajustada || vista !== 'siempre' ? (enCurso && !ajustando ? t.panel.verMientras : t.panel.ver) : t.panel.filtrar}
             buscando={enCurso}
             onToque={() => {
-              if (ajustando && vacia && !buscandoEn) {
+              if (ajustando && soloBuscar && !buscandoEn) {
                 onGustos({})
                 return ver('secreto')
               }
               if (ajustando) return aceptar()
-              if (vacia && vista === 'secreto') {
+              if (soloBuscar && vista === 'secreto') {
                 ver('siempre')
                 return setAjustando(true)
               }

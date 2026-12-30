@@ -1,7 +1,7 @@
 import Anthropic from '@anthropic-ai/sdk'
 import { hoyEnMallorca } from '../src/consulta/fechas.ts'
-import type { MotivoHttp } from '../src/consulta/protocolo.ts'
-import { publicados } from './almacen.ts'
+import { CABECERA_QUEDAN, type MotivoHttp } from '../src/consulta/protocolo.ts'
+import { publicados, quedanConsultas } from './almacen.ts'
 import type { Encargo } from './buscador.ts'
 import { leerCodigo, normalizar } from './codigo.ts'
 import { anotarFallo } from './fallos.ts'
@@ -20,8 +20,6 @@ export type Entorno = {
   LIMITE_LECTURA: RateLimit
   MODELO: string
   CONSULTAS_AL_DIA: number
-  CONSULTAS_SIN_NOVEDAD: number
-  DIAS_DE_DESCANSO: number
   /** «grabado» responde con una muestra, sin clave ni gasto, y «grabado-lento» tarda en hacerlo. Solo en local y en las vistas previas. */
   CLAUDE?: string
   ANTHROPIC_API_KEY?: string
@@ -74,7 +72,9 @@ async function leer(request: Request, env: Entorno): Promise<Response> {
   // Si alguien agota las lecturas gratuitas de D1, la búsqueda también se para.
   const { success } = await env.LIMITE_LECTURA.limit({ key: request.headers.get('cf-connecting-ip') ?? 'local' })
   if (!success) return fallo(429, 'limite')
-  return Response.json(await publicados(env.DB, idDe(pueblo), idioma, hoyEnMallorca()), { headers: { 'cache-control': 'no-store' } })
+  const hoy = hoyEnMallorca()
+  const [lista, quedan] = await Promise.all([publicados(env.DB, idDe(pueblo), idioma, hoy), quedanConsultas(env.DB, hoy, Number(env.CONSULTAS_AL_DIA))])
+  return Response.json(lista, { headers: { 'cache-control': 'no-store', [CABECERA_QUEDAN]: quedan ? 'si' : 'no' } })
 }
 
 export default {

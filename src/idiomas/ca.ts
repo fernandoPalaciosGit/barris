@@ -47,7 +47,7 @@ export const ca: Textos = {
   buscarPueblo: 'Cercar un barri',
   ningunPueblo: 'Cap barri no es diu així.',
   creditos:
-    'Barriades: elaboració pròpia amb les zones estadístiques de l’Ajuntament de Palma (IMI, 2018). Carrers, illes de cases i ombres: obra derivada de BTIB 2021 i del model LIDAR, CC BY icgib.org. Edificis, camins i parcs: © col·laboradors d’OpenStreetMap i altres, a través d’Overture Maps, ODbL. Arbres i color de les teulades: mesurats a l’ortofoto PNOA 2024, CC BY 4.0 scne.es. Relleu EU-DEM: dades de Copernicus finançades per la Unió Europea. Finestres i colors de façana, inventats. Districtes: Ajuntament de Palma (BOIB, 21-11-2015).',
+    'Barriades: elaboració pròpia amb les zones estadístiques de l’Ajuntament de Palma (IMI, 2018). Carrers, illes de cases i ombres: obra derivada de BTIB 2021 i del model LIDAR, CC BY icgib.org. Edificis, camins, parcs i noms dels carrers: © col·laboradors d’OpenStreetMap i altres, a través d’Overture Maps, ODbL. Arbres i color de les teulades: mesurats a l’ortofoto PNOA 2024, CC BY 4.0 scne.es. Relleu EU-DEM: dades de Copernicus finançades per la Unió Europea. Finestres i colors de façana, inventats. Districtes: Ajuntament de Palma (BOIB, 21-11-2015).',
 
   mapa: {
     pueblos: 'Barris de Palma',

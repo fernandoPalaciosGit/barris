@@ -123,6 +123,10 @@ export const visibles = (rotulos: Rotulo[], { d, elegido, antes, nucleos, pisado
   return vistos
 }
 
+/** Lo que ocupan en la pantalla los nombres que se ven. */
+export const ocupados = (rotulos: Rotulo[], vistos: Vistos, d: number, elegido: string | null): Recuadro[] =>
+  rotulos.flatMap((r, i) => (vistos.has(r.id) ? [cajaNombre(r, PUEBLOS[i], d < GRANDES, r.id === elegido)] : []))
+
 /** Alto mínimo que se deja al dedo sobre un nombre, a cada lado. */
 const DEDO = 16
 /** Barriada cuyo nombre está bajo el dedo: de lejos la pieza es más pequeña que su nombre, y el toque iría a la vecina. */

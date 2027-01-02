@@ -2,6 +2,8 @@ import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState, useS
 import type { ManejoAreas } from '../areas/Areas.tsx'
 import { areaEn, fuerzaAreas, MIRADOR, nitidezPueblos } from '../areas/areas.ts'
 import { DE_LEJOS, encuadrar, MAR_ADENTRO, proyectar, sinAlejarse, suelo, type Lienzo, type Zona } from './camara.ts'
+import { Calles, type ManejoCalles } from '../calles/Calles.tsx'
+import { calleEn, traerCalles, type Recuadro } from '../calles/calles.ts'
 import { ErrorDeCarga, olvidarCarga } from './carga.ts'
 import { Escena, type ManejoEscena, type Pulso } from './Escena.tsx'
 import { NoLlega } from '../fallos/Avisos.tsx'
@@ -16,7 +18,7 @@ import { pueblo, PUEBLOS, type Caja } from '../pueblos/pueblos.ts'
 import { useTextos } from '../idiomas/idioma.ts'
 import { Ubicacion, type ManejoUbicacion } from '../ubicacion/Ubicacion.tsx'
 import { useNucleos } from '../nucleos/useNucleos.ts'
-import { centrada, enPlano, GRANDES, nombreEn, nucleosVisibles, pisados, rotularNucleos, situar, visibles, type Rotulo, type Vistos } from './rotulos.ts'
+import { centrada, enPlano, GRANDES, nombreEn, nucleosVisibles, ocupados, pisados, rotularNucleos, situar, visibles, type Rotulo, type Vistos } from './rotulos.ts'
 
 type Props = {
   lienzo: Lienzo
@@ -71,6 +73,7 @@ export function Mapa({ lienzo, zona, elegido, area, latido, onElegir, onArea }: 
   /** El área abierta ya se ha llegado a ver: al alejarse o acercarse de más, se cierra. */
   const areaVista = useRef(false)
   const ubicacion = useRef<ManejoUbicacion>(null)
+  const calles = useRef<ManejoCalles>(null)
   const alListo = useCallback(() => escena.current?.repintar(), [])
   /** El dedo que está usando una figura del mar, y los que mueven el mapa. */
   const enFigura = useRef<number | null>(null)
@@ -209,10 +212,21 @@ export function Mapa({ lienzo, zona, elegido, area, latido, onElegir, onArea }: 
       const actual = marco.current?.dataset.elegido || null
       const suyos = listaNucleos.current?.children as HTMLCollectionOf<HTMLElement> | undefined
       const alto = actual ? levantado(actual) : 0
-      rotulados?.forEach(({ x, y, z }, i) => {
-        const p = proyectar(camara, nav.limites.lienzo, x, y + alto, z)
+      const sitios = rotulados?.map(({ x, y, z }) => proyectar(camara, nav.limites.lienzo, x, y + alto, z))
+      sitios?.forEach((p, i) => {
         suyos?.[i]?.style.setProperty('transform', `translate(${p.x.toFixed(1)}px, ${p.y.toFixed(1)}px)`)
       })
+      // Las calles escriben donde las barriadas y sus zonas dejan sitio.
+      calles.current?.mover(camara, nav.limites.lienzo, parado, levantado, () => [
+        ...[ubicacion.current?.tapa() ?? []].filter((r): r is Recuadro => r.length > 0),
+        ...ocupados(rotulos, memoria.current.vistos, camara.d, actual),
+        ...(sitios ?? []).flatMap(({ x, y }, i): Recuadro[] => {
+          if (!suyos?.[i]?.classList.contains('visible')) return []
+          const { nombre, cabeza } = rotulados![i]
+          const medio = (nombre.length * (cabeza ? 10.5 : 7.4)) / 2 + 4
+          return [[x - medio, y - 11, x + medio, y + 11]]
+        }),
+      ])
       const ahora = performance.now()
       if (!parado && ahora - memoria.current.t < 110) return
       const deCerca = camara.d < GRANDES
@@ -306,6 +320,11 @@ export function Mapa({ lienzo, zona, elegido, area, latido, onElegir, onArea }: 
           </Lienzo3D>
         )}
       </div>
+      {!sinMapa && (
+        <Cortafuegos sitio="pantalla">
+          <Calles ref={calles} sueloEn={(sitio) => escena.current?.sueloEn(sitio) ?? null} pintar={() => escena.current?.pintar()} />
+        </Cortafuegos>
+      )}
       <nav className="nombres" ref={nombresCaja} aria-label={t.mapa.pueblos}>
         {sinMapa === 'sin-relieve' && <NoLlega texto={t.mapa.sinRelieve} onReintentar={recargar} />}
         {sinMapa === 'sin-grafica' && <p className="aviso">{t.mapa.sinGrafica}</p>}
@@ -357,6 +376,7 @@ export function Mapa({ lienzo, zona, elegido, area, latido, onElegir, onArea }: 
             quieto={quieto}
             nombre={(id) => pueblo(id).nombre}
             sueloEn={(sitio) => escena.current?.sueloEn(sitio) ?? null}
+            calleEn={async (sitio, antes) => calleEn(await traerCalles(), sitio, antes)}
             pintar={() => escena.current?.pintar()}
           />
         </Cortafuegos>

@@ -1,0 +1,30 @@
+{
+  "huella": "c6461272a6a6",
+  "lema": "Son Sunyer dārzu ciems",
+  "parrafos": [
+    "No kurienes vārds, rakstītu neesam atraduši. Zināms, ka zeme piederēja Son Sunyer muižai, ko 1905. gadā sāka pārdot pa gabaliem.",
+    "Līdz ar dzelzceļu 1916. gadā izveidojās ciems starp sakņu dārziem un smilšakmens lauztuvēm. Tas ir Palmas rajons, bet saglabājis ciema gaisotni."
+  ],
+  "visitas": {
+    "las-cuevas-de-son-sunyer": {
+      "titulo": "Deviņas alas mirušajiem",
+      "dato": "Pirms apmēram 3 500 gadiem kāds te klintī izcirta deviņas alas, lai apglabātu savējos.",
+      "historia": "Devītā atklājās 2024. gadā, un pie tās vēl strādā: akmens soli, niša, sajaukti kauli, keramika. 16. un 17. gadsimtā akmens lauzšana daļu iznīcināja.",
+      "donde": "Son Sunyer, es Pil·larí nomalē.",
+      "antes": "Tie ir izrakumi. Pajautā, vai tos var apskatīt."
+    },
+    "la-feria-del-llonguet": {
+      "titulo": "Svētki maizītei",
+      "dato": "Aprīļa pēdējā svētdienā es Pil·larí svin maizīti. Llonguet te kopš 2015. gada ir pašai savs gadatirgus.",
+      "historia": "Tā ir Palmas maizīte, un te tā ir ceptuvju un bāru zvaigzne. 2026. gadā gadatirgus notika desmito reizi.",
+      "donde": "Es Pil·larí centrs.",
+      "antes": "Pārbaudi gadatirgus datumu."
+    },
+    "una-semana-en-la-cantera": {
+      "titulo": "Nedēļa akmeņlauztuvē",
+      "dato": "Akmeņlauži pirmdien pirms rītausmas devās ceļā ar ēdienu visai nedēļai. Daži gāja 25 kilometrus.",
+      "historia": "Viņi gulēja būdās bez durvīm, ziemā ar priežu zariem, ar smilšakmens galdu un eļļas lampu. Medīja strazdus, trušus un ežus. Es Pil·larí izauga ar šo amatu.",
+      "donde": "Es Pil·larí apkārtne. Neej iežogotos īpašumos."
+    }
+  }
+}

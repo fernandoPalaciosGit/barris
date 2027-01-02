@@ -1,6 +1,6 @@
 # barris
 
-La app de los barrios de Palma. Nace de una copia de [pobles](https://github.com/fernandoPalaciosGit/pobles) (f2acb08). El mapa ya es el de las 36 barriadas; la consulta ya pregunta por barriadas; los textos están por escribir. Hasta entonces no se indexa (`noindex` en `index.html`).
+La app de los barrios de Palma. Nace de una copia de [pobles](https://github.com/fernandoPalaciosGit/pobles) (f2acb08). El mapa ya es el de las 36 barriadas; la consulta ya pregunta por barriadas; las 36 barriadas tienen presentación y visitas en los seis idiomas. Todavía no se indexa (`noindex` en `index.html`).
 
 Mapa en relieve de Palma que se recorre barrio a barrio, hasta sus calles. React, TypeScript, three.js y Vite, con un Worker de Cloudflare que pregunta a Claude.
 

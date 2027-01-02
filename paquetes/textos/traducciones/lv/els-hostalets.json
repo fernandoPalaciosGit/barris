@@ -1,0 +1,28 @@
+{
+  "huella": "19a60c0bb196",
+  "lema": "Iebraucamā vieta pirms pilsētas",
+  "parrafos": [
+    "Hostalet ir maza iebraucamā vieta. Te apstājās zemnieki, kas brauca tirgoties uz Palmu un gribēja tirgū ierasties atpūtušies. Viena no tām jau 17. gadsimtā piederēja Canyelles ģimenei.",
+    "Pēc tam nāca fabrikas un līdz ar tām zemās mājas ļaudīm no ciemiem."
+  ],
+  "visitas": {
+    "donde-dormian-los-payeses": {
+      "titulo": "Kur gulēja zemnieki",
+      "dato": "Hostalet d’en Canyelles deva gultu tiem, kas nāca pa Inkas ceļu. 1685. gadā to novērtēja par 240 mārciņām.",
+      "historia": "Tā atradās tūlīt aiz joslas mūru priekšā, kur celt nedrīkstēja. No iebraucamās vietas palicis vārds. Noej šī ceļojuma beigas kājām, uz centru.",
+      "donde": "Els Hostalets, virzienā uz centru."
+    },
+    "quinientas-mujeres-y-la-seda": {
+      "titulo": "Ses Sedes sievietes",
+      "dato": "Can Ponsa tekstilfabrika Ses Sedes deva darbu ap 500 cilvēkiem. Deviņas no desmit bija sievietes.",
+      "historia": "To atvēra 1909. gadā un slēdza 1978. gadā. Tās vietā kopš 1996. gada ir valsts valodu skola. No stellu trokšņa uz neregulāro darbības vārdu troksni.",
+      "donde": "Escola Oficial d’Idiomes, Carrer d’Aragó."
+    },
+    "plantas-bajas-de-pueblo": {
+      "titulo": "Zemas mājas ar pusciemu iekšā",
+      "dato": "1945. gadā pāris no Sant Joan nopirka vienstāva māju šajā ielā. Viņš bija mehāniķis, viņa slimnieku kopēja.",
+      "historia": "Kaimiņos bija ļaudis no Andračas un Muro, un pirmo atbraucēju no kontinenta iesauca par mursieti. Sameklē zemās mājas, kas vēl turas.",
+      "donde": "Carrer de Jacint Verdaguer."
+    }
+  }
+}

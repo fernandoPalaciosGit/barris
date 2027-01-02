@@ -1,0 +1,28 @@
+{
+  "huella": "d9929a309518",
+  "lema": "Ein Heiliger mitten im Wasser",
+  "parrafos": [
+    "Um das 13. Jahrhundert errichtete man auf der Ebene von Catí ein Oratorium für den heiligen Georg, und das Dorf übernahm den Namen. Ringsum lag eine Lagune.",
+    "Im 19. Jahrhundert legte ein Holländer sie trocken. Die Felder sind das, was unter Wasser war, und darüber fliegen seit 1960 die Flugzeuge."
+  ],
+  "visitas": {
+    "el-holandes-que-seco-la-laguna": {
+      "titulo": "Der Holländer, der die Lagune trockenlegte",
+      "dato": "Die Windmühlen dieser Ebene mahlten nicht: Sie holten Wasser herauf. Die erste brachte ein holländischer Ingenieur, Paul Bouvy, um 1845.",
+      "historia": "Er kam, um einen Sumpf trockenzulegen. Das Modell entwarf ein Zimmermann aus es Molinar, Damià Reixac. In ganz Palma zählt man 1.050. Manche sind verlassen, einige wurden restauriert.",
+      "donde": "Feldwege des Pla de Sant Jordi, ab dem Dorf."
+    },
+    "una-muralla-entre-dos-casas": {
+      "titulo": "Eine Mauer auf einem Baugrundstück",
+      "dato": "Zwischen zwei Wohnblocks steht eine talayotische Mauer, aus dem 8. oder 7. Jahrhundert vor Christus.",
+      "historia": "Man baute um sie herum und ließ ihr eine Lücke. Die Nachbarn putzten sie, und seit 2019 haben sie die Schlüssel.",
+      "donde": "Cas Quitxero, am Ende der gleichnamigen Straße."
+    },
+    "el-oratorio-derribado": {
+      "titulo": "Das abgerissene Oratorium",
+      "dato": "Das Dorf entstand aus einem Oratorium von etwa dem 13. Jahrhundert. 1949 wurde es abgerissen.",
+      "historia": "Die heutige Kirche wirkt wie ein römischer Tempel. Vom alten Oratorium ist geblieben, was sich am schwersten abreißen lässt: der Name.",
+      "donde": "Kirche Sant Jordi."
+    }
+  }
+}

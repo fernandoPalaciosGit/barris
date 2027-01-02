@@ -1,0 +1,28 @@
+{
+  "huella": "f82184e38d58",
+  "lema": "Die Madonna am Weg nach Manacor",
+  "parrafos": [
+    "Der Name stammt von einem Oratorium der Muttergottes der Einsamkeit, das Minimenbrüder hier im 16. Jahrhundert vor der Stadt hatten.",
+    "1851 begann man, einen Garten in Bauplätze zu teilen, dann kamen die Fabriken: Decken, Schuhe, Maschinen. In der Republik tauschte es seinen Namen gegen la Llibertat, die Freiheit."
+  ],
+  "visitas": {
+    "mantas-para-cuba": {
+      "titulo": "Decken für Kuba",
+      "dato": "Von Can Ribas gingen Wolldecken nach Kuba, Beirut und Damaskus. Zeitweise arbeiteten hier mehr als 400 Menschen.",
+      "historia": "1960 wurde geschlossen. Geblieben sind ein rund 30 Meter hoher Schornstein mitten auf einem Platz und einige Hallen. Stell dich darunter und schau hinauf.",
+      "donde": "Can Ribas, zwischen dem Carrer de Brotad und dem Platz."
+    },
+    "los-zapatos-del-gorila": {
+      "titulo": "Die Schuhe, zu denen es einen Ball gab",
+      "dato": "Die Schuhe Gorila begannen hier in den vierziger Jahren. Der Name kam von King Kong.",
+      "historia": "Jaume Salom stellte sie her, mit Gummisohle. Zu jedem Paar gab es einen grünen Ball. Wer mit jemandem in reiferem Alter aus Spanien kommt, sollte fragen: Den Rest macht die Erinnerung.",
+      "donde": "La Soledat Nord. Ein Gang durch die Straßen, die Marke ist nicht mehr hier."
+    },
+    "el-barrio-que-se-llamo-libertad": {
+      "titulo": "Das Viertel, das Freiheit hieß",
+      "dato": "1931 wurde aus la Soledat, der Einsamkeit, la Llibertat, die Freiheit. 1935 eröffneten die Anarchisten hier ein Kulturhaus.",
+      "historia": "Der Krieg schnitt alles ab. Die neugotische Kirche ist von 1885, die staatliche Schule von 1933: Nacheinander gelesen sind es zwei Arten, die Welt verbessern zu wollen.",
+      "donde": "Kirche und Schule von la Soledat."
+    }
+  }
+}

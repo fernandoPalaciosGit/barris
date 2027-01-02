@@ -1,0 +1,29 @@
+{
+  "huella": "b6e0b6b001ea",
+  "lema": "Tjugoen invånare och en sandstrand",
+  "parrafos": [
+    "1887 bodde 21 personer här, fiskare och stenbrytare, intill sanden som gav namnet. Torrent dels Jueus delar orten mellan Palma och Llucmajor.",
+    "1913 ritade Gaspar Bennàzar en sommarstad ovanpå tallskogen. Den tog tid att fylla, men fylldes. Les Meravelles föddes på trettiotalet."
+  ],
+  "visitas": {
+    "la-iglesia-de-cristal": {
+      "titulo": "Glaskyrkan",
+      "dato": "Nära stranden ligger en kyrka nästan utan väggar: 37 betongribbor och mellan dem färgat glas.",
+      "historia": "Josep Ferragut byggde den åt franciskanerna. Den invigdes i oktober 1968. Han dog samma år. Gå dit en solig dag.",
+      "donde": "La Porciúncula.",
+      "antes": "Kolla besökstiderna."
+    },
+    "los-trencadors": {
+      "titulo": "Att skära marken för hand",
+      "dato": "Före hotellen skars sten för hand här. En trencador tog block av sandstenen marès ur en grop i marken.",
+      "historia": "Järnvägen från 1916 fick stenbrotten att växa. 1958 patenterades en maskin, och på några år var yrket borta. Leta efter de raka snitten i kustens klippor: havet har inte gjort dem.",
+      "donde": "S’Arenal, längs stranden mot bäckravinen."
+    },
+    "un-plano-sobre-el-pinar": {
+      "titulo": "En plan ovanpå tallskogen",
+      "dato": "Den 28 juli 1913 ritade Gaspar Bennàzar planen för att dela upp en tallskog på godset Son Sunyer. Ägaren hade gått i konkurs.",
+      "historia": "Omkring 1920 öppnade det första hotellet, Terminus. Les Meravelles byggdes mellan 1934 och 1936. I parken kan man ännu föreställa sig skogen före turismen.",
+      "donde": "Parc de les Meravelles."
+    }
+  }
+}

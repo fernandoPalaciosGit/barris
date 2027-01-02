@@ -18,7 +18,7 @@ import { atajos, decir, semanas, tocarDia } from './plazos.ts'
 import { Secreto } from './Secreto.tsx'
 import { guardarFrase, recordarFrase, useFrase } from './useFrase.ts'
 
-// Las barriadas están por escribir: estas dos se prueban con textos que ya existen.
+// Estas dos se prueban con textos fijos, para que no dependan de los que se escriban.
 vi.mock('@pobles/textos', async (original) => {
   const textos = await original<typeof import('@pobles/textos')>()
   const muestras: Record<string, string> = { 'pere-garau': '07060', 'el-rafal': '07019' }

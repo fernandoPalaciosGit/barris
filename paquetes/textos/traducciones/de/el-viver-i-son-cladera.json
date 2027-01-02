@@ -1,0 +1,29 @@
+{
+  "huella": "50c2f35d2d9d",
+  "lema": "Ungeteerte Straßen und ein Verein",
+  "parrafos": [
+    "Ein viver ist eine Baumschule. Von welcher der Name kommt, haben wir nirgends geschrieben gefunden. 1965 war das Viertel fast leer, mit Straßen aus Erde.",
+    "Son Cladera kam zwei Jahre später, Verge de Lluc schon 1957. Alle drei wuchsen durch Nachbarn, die immer wieder forderten: eine Brücke, Gehwege, einen Arzt."
+  ],
+  "visitas": {
+    "el-gigante-de-son-cladera": {
+      "titulo": "Der Riese von Son Cladera",
+      "dato": "Die Nachbarn haben einen eigenen Festriesen, Jaume, von 1986. Der Bildhauer Mateu Forteza schuf ihn, und seine Reparatur bezahlte man mit dem Verkauf von Schmalzgebäck.",
+      "historia": "Der Verein begann 1976 über einem Kino. 1980 erkämpfte er eine Fußgängerbrücke über die Autobahn. Patron ist der heilige Jakob, im Juli.",
+      "donde": "Plaça de Nostra Senyora del Roser.",
+      "antes": "Schau ins Festprogramm."
+    },
+    "los-que-llegaron-en-1965": {
+      "titulo": "Die 1965 kamen",
+      "dato": "Joan und Francisca, aus Ruberts und Lloret, heirateten und zogen nach es Viver. Die Straßen waren aus Erde, und Nachbarn gab es kaum.",
+      "historia": "Er fuhr für Hotels und dann Taxi. Mehr Leute kamen aus den Dörfern, aus sa Pobla, aus Muro, und sie gründeten einen Verein. Ein Viertel beginnt, wenn jemand nebenan klopft.",
+      "donde": "Es Viver, durch seine Straßen."
+    },
+    "las-casas-del-obispado": {
+      "titulo": "Ein gesegnetes Viertel",
+      "dato": "Am 2. April 1957 wurde ein ganzes Viertel gesegnet. Es bekam den Namen der Inselpatronin, der Muttergottes von Lluc.",
+      "historia": "Es waren Sozialwohnungen, vom Architekten Antoni Roca Cabanellas. Die Bahnlinie teilt es in zwei Hälften. Beginn auf dem Kirchplatz.",
+      "donde": "Plaça de la Mare de Déu de Lluc."
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "huella": "d9929a309518",
+  "lema": "Svētais ūdens vidū",
+  "parrafos": [
+    "Ap 13. gadsimtu Catí līdzenumā uzcēla kapelu svētajam Jurim, un ciems pārņēma viņa vārdu. Apkārt bija lagūna.",
+    "19. gadsimtā kāds holandietis to nosusināja. Lauki ir tas, kas bija zem ūdens, un virs tiem kopš 1960. gada lido lidmašīnas."
+  ],
+  "visitas": {
+    "el-holandes-que-seco-la-laguna": {
+      "titulo": "Holandietis, kas nosusināja lagūnu",
+      "dato": "Šī līdzenuma vējdzirnavas nemala: tās cēla ūdeni. Pirmās ap 1845. gadu atveda holandiešu inženieris Paul Bouvy.",
+      "historia": "Viņš ieradās nosusināt purvu. Modeli izdomāja galdnieks no es Molinar, Damià Reixac. Visā Palmā to saskaitīts 1 050. Dažas ir pamestas, dažas atjaunotas.",
+      "donde": "Pla de Sant Jordi ceļi, no ciema."
+    },
+    "una-muralla-entre-dos-casas": {
+      "titulo": "Mūris tukšā gabalā",
+      "dato": "Starp diviem dzīvojamiem namiem ir talajotu laika mūris, no 8. vai 7. gadsimta pirms Kristus.",
+      "historia": "Apkārt uzcēla mājas un atstāja tam spraugu. Kaimiņi to iztīrīja, un kopš 2019. gada viņiem ir atslēgas.",
+      "donde": "Cas Quitxero, tāda paša nosaukuma ielas galā."
+    },
+    "el-oratorio-derribado": {
+      "titulo": "Nojauktā kapela",
+      "dato": "Ciems radās no apmēram 13. gadsimta kapelas. To nojauca 1949. gadā.",
+      "historia": "Tagadējā baznīca atgādina romiešu templi. No vecās kapelas palicis tas, ko nojaukt visgrūtāk: vārds.",
+      "donde": "Sant Jordi baznīca."
+    }
+  }
+}

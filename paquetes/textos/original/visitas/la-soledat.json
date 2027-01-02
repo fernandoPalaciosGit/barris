@@ -1,0 +1,109 @@
+[
+  {
+    "id": "mantas-para-cuba",
+    "titulo": "Mantas para Cuba",
+    "dato": "De Can Ribas salían mantas de lana hacia Cuba, Beirut y Damasco. Llegó a dar trabajo a más de 400 personas.",
+    "historia": "Cerró en 1960. Queda una chimenea de unos 30 metros en medio de una plaza, y algunas naves. Ponte debajo y mira hacia arriba.",
+    "temas": [
+      "Oficios y piedra",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Can Ribas, entre el carrer de Brotad y la plaza.",
+    "lugar": [
+      39.5698,
+      2.6707
+    ],
+    "fuentes": [
+      [
+        "Can Ribas, Artxipèlag",
+        "https://artxipelag.com/patrimoni-industrial/can-ribas/?lang=es"
+      ],
+      [
+        "Conversion of Can Ribas, PublicSpace",
+        "https://www.publicspace.org/works/-/project/g125-conversion-of-can-ribas-factory-into-a-public-space"
+      ],
+      [
+        "L’oblidada ànima obrera de Palma, Ara Balears",
+        "https://www.arabalears.cat/societat/oblidada-anima-obrera-palma_130_4743579.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "los-zapatos-del-gorila",
+    "titulo": "Los zapatos que regalaban una pelota",
+    "dato": "Los zapatos Gorila empezaron aquí en los años cuarenta. El nombre salió de King Kong.",
+    "historia": "Los hacía Jaume Salom, con suela de goma. Con cada par regalaban una pelota verde. Si vas con alguien de cierta edad, pregúntale: la memoria hará el resto.",
+    "temas": [
+      "Oficios y piedra",
+      "Leyendas y lugares con nombre"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "La Soledat Nord. Es un paseo por las calles, la marca ya no está aquí.",
+    "lugar": [
+      39.5732,
+      2.6743
+    ],
+    "fuentes": [
+      [
+        "L’oblidada ànima obrera de Palma, Ara Balears",
+        "https://www.arabalears.cat/societat/oblidada-anima-obrera-palma_130_4743579.html"
+      ],
+      [
+        "Cosas que no sabías de Gorila, MarketingNews",
+        "https://www.marketingnews.es/marcas/noticia/1100254054305/cosas-que-no-sabias-de-la-marca-de-zapatos-gorila.1.html"
+      ],
+      [
+        "La Soledad, Wikipedia",
+        "https://es.wikipedia.org/wiki/La_Soledad_(Palma_de_Mallorca)"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "el-barrio-que-se-llamo-libertad",
+    "titulo": "El barrio que se llamó Libertad",
+    "dato": "En 1931 la Soledat pasó a llamarse la Llibertat. En 1935 los anarquistas abrieron aquí un ateneo.",
+    "historia": "La guerra lo cortó todo. La iglesia, neogótica, es de 1885, y la escuela pública, de 1933: se pueden leer seguidas, como dos maneras de querer arreglar el mundo.",
+    "temas": [
+      "Leyendas y lugares con nombre",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "La iglesia y la escuela de la Soledat.",
+    "lugar": [
+      39.57,
+      2.6729
+    ],
+    "fuentes": [
+      [
+        "L’oblidada ànima obrera de Palma, Ara Balears",
+        "https://www.arabalears.cat/societat/oblidada-anima-obrera-palma_130_4743579.html"
+      ],
+      [
+        "La Soledad, Wikipedia",
+        "https://es.wikipedia.org/wiki/La_Soledad_(Palma_de_Mallorca)"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  }
+]

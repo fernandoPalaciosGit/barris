@@ -12,7 +12,11 @@
     "El jardín de mar y viento. Jardines de Marivent, en Cala Major.",
     "La capilla que estorbaba. Capilla de Sant Nicolau, en Portopí."
   ],
-  "Can Pastilla": [],
+  "Can Pastilla": [
+    "La plaza de la taberna. Plaça de Pius IX.",
+    "La higuera de los canteros. Es Carnatge, a pie desde Can Pastilla.",
+    "Un nombre que no engaña. Es Carnatge, por el paseo de la costa."
+  ],
   "Cort i la Seu": [
     "La campana con apellido. Ajuntament de Palma, en la plaça de Cort.",
     "El olivo que se mudó. Plaça de Cort.",
@@ -26,16 +30,32 @@
     "La última casa de campo. Ca l’Ardiaca. Se mira desde fuera.",
     "El barrio que se llamó Corea. Junto a la iglesia de Sant Francesc de Paula."
   ],
-  "El Coll d'en Rabassa": [],
+  "El Coll d'en Rabassa": [
+    "La torre que se metió bajo tierra. Parc de la Torre d’en Pau.",
+    "La chimenea del yeso. Passeig de Cala Gamba.",
+    "El reloj que venía del tren. Plaça de l’Església."
+  ],
   "El Fortí i el Camp d'en Serralta": [
     "La pista que esperó a los árboles. Velòdrom del Tirador, junto a la Riera. Se ve desde fuera.",
     "Una puerta sin estadio. Antiguo estadio Lluís Sitjar, cerca de la plaça Barcelona. Se ve desde fuera.",
     "El obispo de los patines. Plaça del Bisbe Berenguer de Palou.",
     "La isla en postales. Casa Planas, carrer de Sant Ferran."
   ],
-  "El Molinar": [],
-  "El Pil·larí": [],
-  "El Rafal": [],
+  "El Molinar": [
+    "La casa roja que fue iglesia. Es Portitxol. Es una casa particular: se mira desde la calle.",
+    "Las costureras. Plaça del Remei y calles de es Molinar.",
+    "Ir en tranvía a la orilla. Paseo junto al mar, desde es Portitxol."
+  ],
+  "El Pil·larí": [
+    "Nueve cuevas para los muertos. Son Sunyer, a las afueras de es Pil·larí.",
+    "Una fiesta para un panecillo. Centro de es Pil·larí.",
+    "Una semana en la cantera. Alrededores de es Pil·larí. No entres en fincas cerradas."
+  ],
+  "El Rafal": [
+    "El parque de una vecina. Parc de Rosa Bueno.",
+    "El seminario en medio del campo. Seminari Nou, en Son Gibert. Se mira desde fuera.",
+    "El rafal que ya no está. Parc des Rafal Vell."
+  ],
   "El Secar de la Real": [
     "El monasterio que se mudó dos veces. Monestir de la Real.",
     "Los libros de Ramon Llull. Monestir de la Real.",
@@ -46,20 +66,36 @@
     "El parque donde se esperaba. Parc de la Quarentena, entre El Terreno y el paseo marítimo.",
     "La plaza que no dormía. Plaça Gomila, en El Terreno."
   ],
-  "El Viver i Son Cladera": [],
-  "Els Hostalets": [],
+  "El Viver i Son Cladera": [
+    "El gigante de Son Cladera. Plaça de Nostra Senyora del Roser.",
+    "Los que llegaron en 1965. Es Viver, por sus calles.",
+    "Un barrio bendecido. Plaça de la Mare de Déu de Lluc."
+  ],
+  "Els Hostalets": [
+    "Donde dormían los payeses. Els Hostalets, hacia el centro.",
+    "Las mujeres de Ses Sedes. Escola Oficial d’Idiomes, en el carrer d’Aragó.",
+    "Plantas bajas con medio pueblo dentro. Carrer de Jacint Verdaguer."
+  ],
   "Establiments": [
     "La casa del viento. Establiments, desde la iglesia. Son Vent es una casa particular y no se visita.",
     "El tranvía que subía al campo. Creu d’Establiments, en la carretera.",
     "Los viejos y los nuevos. Por el camí de Sarrià, hacia sa Capelleta."
   ],
-  "Foners i Nou Llevant": [],
+  "Foners i Nou Llevant": [
+    "El edificio que no cayó. Edifici de Gesa. Se mira desde fuera.",
+    "Las casas de la eléctrica. Poblat de Gesa, cerca del Palau de Congressos. Vive gente: se mira desde la calle.",
+    "El refugio de debajo de la casa. Miquel Santandreu con Joan Alcover. Se mira desde la calle."
+  ],
   "Gènova i la Bonanova": [
     "Buscaban agua. Coves de Gènova, en el barrio de Gènova.",
     "La Virgen que llegó en grúa. Mirador de na Burguesa, encima de Gènova.",
     "La de las buenas noticias. Santuari de la Bonanova."
   ],
-  "L'Arenal i les Meravelles": [],
+  "L'Arenal i les Meravelles": [
+    "La iglesia de cristal. La Porciúncula.",
+    "Cortar la tierra a mano. S’Arenal, por la orilla hacia el torrente.",
+    "Un plano sobre el pinar. Parc de les Meravelles."
+  ],
   "La Calatrava": [
     "El portero que llegó a santo. Església de Monti-sion, en el carrer de Monti-sion.",
     "El mundo, dibujado en el barrio. Plaça del Temple, en la Calatrava.",
@@ -75,7 +111,11 @@
     "La muralla que quisieron tirar. Es Baluard, en la plaça de la Porta de Santa Catalina.",
     "El paseo que fue un río. Passeig del Born, desde la font de les Tortugues."
   ],
-  "La Soledat": [],
+  "La Soledat": [
+    "Mantas para Cuba. Can Ribas, entre el carrer de Brotad y la plaza.",
+    "Los zapatos que regalaban una pelota. La Soledat Nord. Es un paseo por las calles, la marca ya no está aquí.",
+    "El barrio que se llamó Libertad. La iglesia y la escuela de la Soledat."
+  ],
   "La Vileta": [
     "Las calles que no van rectas. Alrededor del carrer del Comte, en la Vileta.",
     "La iglesia que se quedó pequeña. Església de la Immaculada Concepció, en la Vileta.",
@@ -93,7 +133,11 @@
     "El belén de la tempestad. Església de l’Anunciació, la Sang, en la plaça de l’Hospital.",
     "Flores en el cauce. La Rambla."
   ],
-  "Sant Jordi": [],
+  "Sant Jordi": [
+    "El holandés que secó la laguna. Caminos del pla de Sant Jordi, desde el pueblo.",
+    "Una muralla en un solar. Cas Quitxero, al final de la calle del mismo nombre.",
+    "El oratorio que tiraron. Església de Sant Jordi."
+  ],
   "Santa Catalina i el Jonquet": [
     "Quedan cinco. Plaça del Vapor, en el Jonquet.",
     "El molino del contrabandista. Molí de sa Garriguera, en el alto del Jonquet.",
@@ -115,7 +159,11 @@
     "El colegio que estaba demasiado lejos. Col·legi Sagrat Cor. Se mira desde fuera.",
     "Una ventana gótica entre tiendas. Son Cotoner."
   ],
-  "Son Ferriol": [],
+  "Son Ferriol": [
+    "Calles de campamento romano. Entre la carretera de Manacor y la de Sineu.",
+    "El café que fue un pueblo. Can Tunis, en la carretera de Manacor.",
+    "El santo de los animales. Església de Sant Antoni Abat."
+  ],
   "Son Gotleu": [
     "La finca bajo la plaza. Plaça d’Orson Welles.",
     "La banda que salió de la parroquia. Parròquia del Corpus Christi.",

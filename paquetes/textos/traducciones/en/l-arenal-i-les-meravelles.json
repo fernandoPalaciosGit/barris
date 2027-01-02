@@ -1,0 +1,29 @@
+{
+  "huella": "b6e0b6b001ea",
+  "lema": "Twenty-one residents and a stretch of sand",
+  "parrafos": [
+    "In 1887, 21 people lived here, fishermen and quarrymen, beside the sand that gives it its name. The torrent dels Jueus splits it between Palma and Llucmajor.",
+    "In 1913 Gaspar Bennàzar drew a summer town over the pine wood. It took its time to fill, but fill it did. Les Meravelles was born in the thirties."
+  ],
+  "visitas": {
+    "la-iglesia-de-cristal": {
+      "titulo": "The glass church",
+      "dato": "Close to the beach there is a church with almost no walls: 37 concrete ribs and, between them, coloured glass.",
+      "historia": "Josep Ferragut built it for the Franciscans. It was consecrated in October 1968. He died that same year. Go on a sunny day.",
+      "donde": "La Porciúncula.",
+      "antes": "Check the visiting hours."
+    },
+    "los-trencadors": {
+      "titulo": "Cutting the ground by hand",
+      "dato": "Before the hotels, stone was cut by hand here. A trencador took blocks of marès sandstone out of a pit in the ground.",
+      "historia": "The railway of 1916 made the quarries grow. In 1958 a machine was patented, and within a few years the trade was gone. Look for the straight cuts in the rocks of the coast: the sea did not make them.",
+      "donde": "S’Arenal, along the shore towards the torrent."
+    },
+    "un-plano-sobre-el-pinar": {
+      "titulo": "A plan over the pine wood",
+      "dato": "On 28 July 1913 Gaspar Bennàzar drew the plan to divide up a pine wood on the Son Sunyer estate. Its owner had gone bankrupt.",
+      "historia": "Around 1920 the first hotel opened, the Terminus. Les Meravelles was built between 1934 and 1936. In the park you can still picture the wood there was before tourism.",
+      "donde": "Parc de les Meravelles."
+    }
+  }
+}

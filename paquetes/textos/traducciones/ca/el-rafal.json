@@ -1,0 +1,28 @@
+{
+  "huella": "7dfd5cf8f529",
+  "lema": "La paraula més vella del barri",
+  "parrafos": [
+    "Rafal ve de l’àrab rahl, una casta de finca de camp. El d’aquí, es Rafal, era on avui es creuen la Via de Cintura i el carrer d’Aragó, i ha desaparegut.",
+    "Quan es repartí l’illa després de la conquesta, només al districte de la ciutat es comptaven 81 rafals. Aquest es feu barri, i per partida doble: el Vell i el Nou."
+  ],
+  "visitas": {
+    "la-mujer-del-parque": {
+      "titulo": "El parc d’una veïna",
+      "dato": "Aquest parc du el nom d’una veïna. Rosa Bueno vengué a viure al Rafal Nou als anys setanta i acabà presidint els veïns de tot Palma.",
+      "historia": "Demanà millors serveis als barris i que es comptàs amb la gent. Morí el 2009. Una escultura de Joan Costa la recorda davant el parc.",
+      "donde": "Parc de Rosa Bueno."
+    },
+    "el-seminario-en-el-campo": {
+      "titulo": "El seminari enmig del camp",
+      "dato": "Quan es feu el Seminari Nou, començat el 1949, als voltants gairebé no hi vivia ningú.",
+      "historia": "Formà capellans fins al 1980. Avui continua dedicat a l’ensenyament, i la ciutat l’ha envoltat. Des de fora encara s’entén la idea: un edifici gran, enfora de tot.",
+      "donde": "Seminari Nou, a Son Gibert. Es mira des de fora."
+    },
+    "el-rafal-que-ya-no-esta": {
+      "titulo": "El rafal que ja no hi és",
+      "dato": "Tot el barri es diu com una casa de camp que ningú no et pot mostrar. Era a prop del creuer d’Aragó amb la Via de Cintura.",
+      "historia": "El parc des Rafal Vell és un bon lloc per pensar-hi. El 1685 el terme de Palma tenia unes 700 propietats, entre possessions, horts i molins. En queda sobretot el nom.",
+      "donde": "Parc des Rafal Vell."
+    }
+  }
+}

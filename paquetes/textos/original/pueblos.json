@@ -1341,5 +1341,245 @@
         "https://www.ultimahora.es/noticias/palma/2026/02/01/2560371/son-gotleu-busca-pasado-barrio-obrero.html"
       ]
     ]
+  },
+  "els-hostalets": {
+    "lema": "La posada antes de la ciudad",
+    "parrafos": [
+      "Un hostalet es un hostal pequeño. Aquí paraban los payeses que iban a vender a Palma y querían llegar al mercado descansados. Uno de ellos era de la familia Canyelles, ya en el siglo XVII.",
+      "Luego vinieron las fábricas, y con ellas las casas bajas de gente llegada de los pueblos."
+    ],
+    "fuentes": [
+      [
+        "Los Hostalets, Wikipedia",
+        "https://es.wikipedia.org/wiki/Los_Hostalets"
+      ],
+      [
+        "1.250 metres, Joan Cabot",
+        "https://joancabot.substack.com/p/1250-metres"
+      ],
+      [
+        "La Part Forana que emigrà a Palma, Ara Balears",
+        "https://www.arabalears.cat/societat/part-forana-emigra-palma_130_5381506.html"
+      ]
+    ]
+  },
+  "la-soledat": {
+    "lema": "La Virgen del camino de Manacor",
+    "parrafos": [
+      "El nombre es de un oratorio de la Mare de Déu de la Soledat que tenían aquí unos frailes mínimos, en el siglo XVI, fuera de la ciudad.",
+      "En 1851 empezó a repartirse un huerto en solares, y después llegaron las fábricas: mantas, zapatos, maquinaria. Durante la República cambió el nombre por el de la Llibertat."
+    ],
+    "fuentes": [
+      [
+        "L’oblidada ànima obrera de Palma, Ara Balears",
+        "https://www.arabalears.cat/societat/oblidada-anima-obrera-palma_130_4743579.html"
+      ],
+      [
+        "La Soledad, Wikipedia",
+        "https://es.wikipedia.org/wiki/La_Soledad_(Palma_de_Mallorca)"
+      ]
+    ]
+  },
+  "foners-i-nou-llevant": {
+    "lema": "Los honderos, camino de Llucmajor",
+    "parrafos": [
+      "Un foner es un hondero. Los de Baleares lucharon con Aníbal, y cuentan que de niños no comían hasta acertar en el blanco. Por qué esta calle lleva su nombre no lo hemos encontrado escrito.",
+      "Era el principio del camino viejo de Llucmajor. El Nou Llevant se llamó Polígono de Levante hasta 2014."
+    ],
+    "fuentes": [
+      [
+        "Foners, Wikipedia",
+        "https://es.wikipedia.org/wiki/Foners"
+      ],
+      [
+        "Foners de Baleares, Última Hora",
+        "https://www.ultimahora.es/noticias/sociedad/2021/04/19/1254749/historia-mallorca-foners-primeros-francotiradores.html"
+      ],
+      [
+        "Del Polígono de Levante a Nou Llevant, Mallorca Diario",
+        "https://www.mallorcadiario.com/del-poligono-de-levante-a-nou-llevant"
+      ]
+    ]
+  },
+  "el-rafal": {
+    "lema": "La palabra más vieja del barrio",
+    "parrafos": [
+      "Rafal viene del árabe rahl, una clase de finca de campo. El de aquí, es Rafal, estaba donde hoy se cruzan la Via de Cintura y la calle Aragó, y ha desaparecido.",
+      "Cuando se repartió la isla tras la conquista, solo en el distrito de la ciudad se contaban 81 rafals. Este se hizo barrio, y por partida doble: el Vell y el Nou."
+    ],
+    "fuentes": [
+      [
+        "Rafal, Toponímia de Mallorca",
+        "https://toponimiamallorca.net/index.php?Itemid=61&catid=35&id=40%3Arafal&option=com_content&view=article"
+      ],
+      [
+        "Palma, envoltada de possessions, Ara Balears",
+        "https://www.arabalears.cat/cultura/palma-envoltada-possessions_1_2677078.html"
+      ],
+      [
+        "La Part Forana que emigrà a Palma, Ara Balears",
+        "https://www.arabalears.cat/societat/part-forana-emigra-palma_130_5381506.html"
+      ]
+    ]
+  },
+  "el-viver-i-son-cladera": {
+    "lema": "Calles sin asfaltar y una asociación",
+    "parrafos": [
+      "Un viver es un vivero de plantas. De cuál viene el nombre no lo hemos encontrado escrito. En 1965 era un barrio casi vacío, con las calles de tierra.",
+      "Son Cladera es de dos años después, y Verge de Lluc, de 1957. Los tres se fueron haciendo a base de vecinos que pedían: un puente, aceras, un médico."
+    ],
+    "fuentes": [
+      [
+        "La Part Forana que emigrà a Palma, Ara Balears",
+        "https://www.arabalears.cat/societat/part-forana-emigra-palma_130_5381506.html"
+      ],
+      [
+        "Associació de Veïns de Son Cladera",
+        "https://avsoncladera.blogspot.com/2009/"
+      ],
+      [
+        "Verge de Lluc, Última Hora",
+        "https://www.ultimahora.es/noticias/palma/2024/04/08/2131737/palma-verge-lluc-barrio-olvidado-periferia-palma.html"
+      ]
+    ]
+  },
+  "el-molinar": {
+    "lema": "Ochenta molinos frente al mar",
+    "parrafos": [
+      "El nombre es por los molinos de harina. En 1906 un escritor contó setenta u ochenta a lo largo de esta costa. Hoy quedan dos, frente a la playa de Can Pere Antoni.",
+      "Alrededor crecieron casas de pescadores y merenderos, y después llegaron el gas, el petróleo y la luz. Las casas bajas son de entonces. Los precios, de ahora."
+    ],
+    "fuentes": [
+      [
+        "Es Molinar, Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/es-molinar"
+      ],
+      [
+        "Historia del Portitxol, Última Hora",
+        "https://www.ultimahora.es/noticias/sociedad/2022/08/14/1771797/rosalia-historia-portitxol-enclave-despecha.html"
+      ],
+      [
+        "El Primer Molinar, Última Hora",
+        "https://www.ultimahora.es/xaloc/historia/2023/11/10/2047557/historia-mallorca-primer-molinar-horta-avall-eixample-llevant-palma-1.html"
+      ]
+    ]
+  },
+  "el-coll-d-en-rabassa": {
+    "lema": "El paso de los Rabassa",
+    "parrafos": [
+      "Un coll es un paso entre alturas. Este se nombra ya en el siglo XIV, y lo más probable es que Rabassa fuera la familia que recibió las tierras tras la conquista de 1230.",
+      "Vivió de la piedra. Del Coll salió marès para las murallas, la catedral y muchas casas de Palma. Si la ciudad es dorada al atardecer, algo de culpa tiene este barrio."
+    ],
+    "fuentes": [
+      [
+        "Així era es Coll d’en Rabassa, ARCA",
+        "https://arcapatrimoni.blogspot.com/2012/10/recorregut-embarcat-aixi-era-es-coll.html"
+      ],
+      [
+        "Ruta del Coll d’en Rabassa, CAIB",
+        "https://e-alvac.caib.es/es/rutas-ruta13.html"
+      ],
+      [
+        "Torre d’en Pau, Última Hora",
+        "https://www.ultimahora.es/xaloc/historia/2023/05/22/1303011/historia-palma-torre-den-pau-baluarte-artillero-del-coll-den-rabassa.html"
+      ]
+    ]
+  },
+  "can-pastilla": {
+    "lema": "Una taberna y tabaco de contrabando",
+    "parrafos": [
+      "Pastilla era como venía prensado el tabaco de contrabando, y se vendía en una taberna que había aquí a finales del siglo XIX. En un plano de 1905 ya pone C. Pastilla.",
+      "Los que urbanizaron la playa quisieron llamarla Sant Antoni de la Platja, que quedaba más fino. Ganó la taberna."
+    ],
+    "fuentes": [
+      [
+        "Can Pastilla, Mallorca Diario",
+        "https://www.mallorcadiario.com/can-pastilla-tradicion-pluralidad-y-turismo"
+      ],
+      [
+        "Can Pastilla, el origen del nombre",
+        "https://canpastilla07610.tumblr.com/post/29544490868/can-pastilla-el-origen-del-nombre"
+      ]
+    ]
+  },
+  "l-arenal-i-les-meravelles": {
+    "lema": "Veintiún vecinos y un arenal",
+    "parrafos": [
+      "En 1887 vivían aquí 21 personas, pescadores y canteros, al lado de la arena que da el nombre. El torrente dels Jueus lo parte entre Palma y Llucmajor.",
+      "En 1913 Gaspar Bennàzar dibujó una ciudad de veraneo sobre el pinar. Tardó en llenarse, pero se llenó. Les Meravelles nació en los años treinta."
+    ],
+    "fuentes": [
+      [
+        "S’Arenal, Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/sarenal"
+      ],
+      [
+        "La ciutat turística pren forma, Palma XXI",
+        "https://palmaxxi.com/capitols/la-ciutat-turistica-pren-forma/"
+      ],
+      [
+        "Son Sunyer, Des del pinar",
+        "https://desdelpinar.wordpress.com/sonsunyer/"
+      ]
+    ]
+  },
+  "el-pillari": {
+    "lema": "El pueblo de los huertos de Son Sunyer",
+    "parrafos": [
+      "De dónde sale el nombre no lo hemos encontrado escrito. Lo que sí se sabe es que era tierra de la finca de Son Sunyer, que empezó a venderse a trozos en 1905.",
+      "Con el tren, en 1916, se formó el pueblo, entre huertos y canteras de marès. Es un barrio de Palma, pero conserva el aire de pueblo."
+    ],
+    "fuentes": [
+      [
+        "Es Pil·larí, Última Hora",
+        "https://www.ultimahora.es/noticias/palma/2024/02/05/2095971/palma-pil-lari-barrio-palma-alma-pueblo.html"
+      ],
+      [
+        "Son Sunyer, Des del pinar",
+        "https://desdelpinar.wordpress.com/sonsunyer/"
+      ]
+    ]
+  },
+  "son-ferriol": {
+    "lema": "El pueblo que trazó un cura",
+    "parrafos": [
+      "Joan Ferriol era el dueño de la finca en 1713. Dos siglos después, el capellán Bartomeu Font la partió en solares para que la gente pobre pudiera comprarse uno.",
+      "Costaban una peseta el metro. Durante años unos decían Can Tunis, por el café, y otros la Creu Vermella. En 1957 se pusieron de acuerdo en Son Ferriol."
+    ],
+    "fuentes": [
+      [
+        "Son Ferriol celebra cent anys, Ara Balears",
+        "https://www.arabalears.cat/societat/son-ferriol-celebra-cent-poble_1_1248587.html"
+      ],
+      [
+        "Son Ferriol sopla cien velas, Última Hora",
+        "https://www.ultimahora.es/noticias/local/2017/11/12/306489/son-ferriol-sopla-este-ano-cien-velas.html"
+      ],
+      [
+        "Son Ferriol, Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/son-ferriol"
+      ]
+    ]
+  },
+  "sant-jordi": {
+    "lema": "Un santo en medio del agua",
+    "parrafos": [
+      "Hacia el siglo XIII levantaron un oratorio a Sant Jordi en el llano de Catí, y el pueblo tomó el nombre. Alrededor había una albufera.",
+      "En el siglo XIX un holandés la secó. Los campos son lo que había debajo del agua, y por encima, desde 1960, pasan los aviones."
+    ],
+    "fuentes": [
+      [
+        "Historia de Sant Jordi, Última Hora",
+        "https://www.ultimahora.es/xaloc/historia/2023/04/26/1924773/historia-mallorca-sant-jordi.html"
+      ],
+      [
+        "El pla de Sant Jordi, Ara Balears",
+        "https://www.arabalears.cat/esports/pla-sant-jordi-palma-deixada_1_1689571.html"
+      ],
+      [
+        "Sant Jordi, Última Hora",
+        "https://www.ultimahora.es/noticias/palma/2024/06/10/2176987/palma-sant-jordi-barrio-pueblo.html"
+      ]
+    ]
   }
 }

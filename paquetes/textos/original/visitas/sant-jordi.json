@@ -1,0 +1,108 @@
+[
+  {
+    "id": "el-holandes-que-seco-la-laguna",
+    "titulo": "El holandés que secó la laguna",
+    "dato": "Los molinos de este llano no molían: sacaban agua. El primero lo trajo un ingeniero holandés, Paul Bouvy, hacia 1845.",
+    "historia": "Vino a secar un pantano. El modelo lo diseñó un carpintero del Molinar, Damià Reixac. En todo Palma se cuentan 1.050. Los hay abandonados, y unos cuantos se han restaurado.",
+    "temas": [
+      "Oficios y piedra",
+      "Naturaleza escondida"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Caminos del pla de Sant Jordi, desde el pueblo.",
+    "lugar": [
+      39.5544,
+      2.7779
+    ],
+    "fuentes": [
+      [
+        "Molinos en Mallorca, Última Hora",
+        "https://www.ultimahora.es/noticias/local/2024/12/29/2297685/molinos-mallorca-tierra-aspas.html"
+      ],
+      [
+        "El pla de Sant Jordi, Ara Balears",
+        "https://www.arabalears.cat/esports/pla-sant-jordi-palma-deixada_1_1689571.html"
+      ],
+      [
+        "Paul Bouvy, blog de Pep Aguiló",
+        "https://pepaguilo.blogspot.com/2009/12/mallorca-deberia-dedicar-dos-momumentos.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "una-muralla-entre-dos-casas",
+    "titulo": "Una muralla en un solar",
+    "dato": "Entre dos bloques de pisos hay una muralla talayótica, de los siglos VIII o VII antes de Cristo.",
+    "historia": "Le construyeron alrededor y le dejaron un hueco. Los vecinos la limpiaron y desde 2019 tienen las llaves.",
+    "temas": [
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Cas Quitxero, al final de la calle del mismo nombre.",
+    "lugar": [
+      39.5533,
+      2.7762
+    ],
+    "fuentes": [
+      [
+        "Cas Quitxero, Última Hora",
+        "https://www.ultimahora.es/noticias/palma/2019/10/20/1114885/cort-entidades-vecinales-sant-jordi-recuperan-yacimiento-cas-quitxero.html"
+      ],
+      [
+        "Cas Quitxero, Balears Antiga",
+        "https://balearesantigua.com/cas-quitxero/"
+      ],
+      [
+        "El pla de Sant Jordi, Ara Balears",
+        "https://www.arabalears.cat/esports/pla-sant-jordi-palma-deixada_1_1689571.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "el-oratorio-derribado",
+    "titulo": "El oratorio que tiraron",
+    "dato": "El pueblo nació de un oratorio de hacia el siglo XIII. Lo derribaron en 1949.",
+    "historia": "La iglesia de hoy tiene aire de templo romano. Del viejo oratorio queda lo más difícil de tirar: el nombre.",
+    "temas": [
+      "Raíces y linajes",
+      "Leyendas y lugares con nombre"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Església de Sant Jordi.",
+    "lugar": [
+      39.5552,
+      2.7779
+    ],
+    "fuentes": [
+      [
+        "El pla de Sant Jordi, Ara Balears",
+        "https://www.arabalears.cat/esports/pla-sant-jordi-palma-deixada_1_1689571.html"
+      ],
+      [
+        "Historia de Sant Jordi, Última Hora",
+        "https://www.ultimahora.es/xaloc/historia/2023/04/26/1924773/historia-mallorca-sant-jordi.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  }
+]

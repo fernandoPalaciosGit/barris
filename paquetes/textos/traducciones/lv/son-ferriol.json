@@ -1,0 +1,30 @@
+{
+  "huella": "985853df758f",
+  "lema": "Ciems, ko uzzīmēja priesteris",
+  "parrafos": [
+    "1713. gadā muiža piederēja Joan Ferriol. Divus gadsimtus vēlāk priesteris Bartomeu Font to sadalīja gabalos, lai nabadzīgi ļaudis varētu kādu nopirkt.",
+    "Tie maksāja vienu pesetu metrā. Gadiem vieni teica Can Tunis, pēc kafejnīcas, citi la Creu Vermella. 1957. gadā vienojās par Son Ferriol."
+  ],
+  "visitas": {
+    "un-campamento-romano": {
+      "titulo": "Ielas kā romiešu nometnē",
+      "dato": "Son Ferriol ielas ir taisnas, jo priesteris, kas tās zīmēja, par paraugu ņēma romiešu nometni.",
+      "historia": "Gabalus viņš sāka pārdot 1918. gadā. Karš visu apturēja, un daudziem nācās pārdot tālāk. Ej no Manakoras ceļa līdz Sineu ceļam, plāna malām, un nepazudīsi.",
+      "donde": "Starp Manakoras un Sineu ceļu."
+    },
+    "el-cafe-de-can-tunis": {
+      "titulo": "Kafejnīca, kas bija ciems",
+      "dato": "Pirms ciema bija kafejnīca. Bartomeu Oliver atvēra Can Tunis 1898. gadā pie Manakoras ceļa.",
+      "historia": "Blakus parādījās veikals, bārddzinis, kalējs un galdnieks. Tur viss sākās, un gadiem visu vietu sauca kafejnīcas vārdā.",
+      "donde": "Can Tunis, pie Manakoras ceļa.",
+      "antes": "Pārliecinies, ka ir atvērts."
+    },
+    "el-campanario-de-sant-antoni": {
+      "titulo": "Dzīvnieku svētais",
+      "dato": "Zemnieku ciemā aizbildnim bija jābūt svētajam Antonijam Vientuļniekam, dzīvnieku svētajam.",
+      "historia": "Viņa baznīcu uzcēla piecdesmitajos gados, un torni iesvētīja 1961. gada 4. jūnijā. Sant Antoni dienā, janvārī, ciems svin.",
+      "donde": "Sant Antoni Abat baznīca.",
+      "antes": "Pārbaudi, vai tā ir atvērta."
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "huella": "50c2f35d2d9d",
+  "lema": "Dirt streets and an association",
+  "parrafos": [
+    "A viver is a plant nursery. Which one gave its name, we have not found written down. In 1965 this was an almost empty neighbourhood, with dirt streets.",
+    "Son Cladera came two years later, and Verge de Lluc in 1957. All three took shape through neighbours who kept asking: for a bridge, pavements, a doctor."
+  ],
+  "visitas": {
+    "el-gigante-de-son-cladera": {
+      "titulo": "The giant of Son Cladera",
+      "dato": "The neighbours have a giant of their own, called Jaume, from 1986. The sculptor Mateu Forteza made him, and they paid for his repair by selling doughnuts.",
+      "historia": "The association began in 1976, above a cinema. In 1980 it won a footbridge over the motorway. The patron is Saint James, in July.",
+      "donde": "Plaça de Nostra Senyora del Roser.",
+      "antes": "Check the festival programme."
+    },
+    "los-que-llegaron-en-1965": {
+      "titulo": "Those who came in 1965",
+      "dato": "Joan and Francisca, from Ruberts and Lloret, got married and came to es Viver. The streets were dirt, and there were hardly any neighbours.",
+      "historia": "He drove for hotels and then a taxi. More people came from the villages, from sa Pobla, from Muro, and they set up an association. A neighbourhood begins when someone knocks next door.",
+      "donde": "Es Viver, along its streets."
+    },
+    "las-casas-del-obispado": {
+      "titulo": "A blessed neighbourhood",
+      "dato": "On 2 April 1957 a whole neighbourhood was blessed. It was named after the island’s patron, Our Lady of Lluc.",
+      "historia": "It was subsidised housing, by the architect Antoni Roca Cabanellas. The railway cuts it in two. Start from the church square.",
+      "donde": "Plaça de la Mare de Déu de Lluc."
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "huella": "19622ea652a0",
+  "lema": "El coll dels Rabassa",
+  "parrafos": [
+    "Un coll és un pas entre altures. Aquest ja s’anomena al segle XIV, i el més probable és que Rabassa fos la família que rebé les terres després de la conquesta del 1230.",
+    "Visqué de la pedra. Del Coll sortí marès per a les murades, la catedral i moltes cases de Palma. Si la ciutat és daurada al capvespre, una mica de culpa la té aquest barri."
+  ],
+  "visitas": {
+    "la-torre-que-se-trago-la-tierra": {
+      "titulo": "La torre que es posà davall terra",
+      "dato": "On hi havia una torre de guaita feren, a finals del segle XIX, una fortalesa enfonsada: fossat, polvorí i quarter subterrani.",
+      "historia": "El nom és d’un torrer, Pau Roig. La torre vella l’esbucaren el 1904. L’Ajuntament comprà la bateria el 1975 i ara és un parc amb jocs infantils. Un bon final per a un canó.",
+      "donde": "Parc de la Torre d’en Pau."
+    },
+    "la-chimenea-del-yeso": {
+      "titulo": "La xemeneia del guix",
+      "dato": "A Cala Gamba hi ha una xemeneia d’uns 15 metres sense fàbrica davall. Era d’un forn de guix de finals del segle XIX.",
+      "historia": "La pedra arribava per mar, en llaüt, fins a un caló que es diu precisament de sa Barca Guixera. La xemeneia és de marès del mateix Coll.",
+      "donde": "Passeig de Cala Gamba."
+    },
+    "el-reloj-de-la-estacion": {
+      "titulo": "El rellotge que venia del tren",
+      "dato": "El rellotge del campanar del Coll marcava abans les hores de l’antiga estació del tren.",
+      "historia": "L’església es començà el 1884 i es beneí el 1887, en un poble que vivia de la pedra. Mira l’hora i pensa en qui corria per no perdre el tren.",
+      "donde": "Plaça de l’Església."
+    }
+  }
+}

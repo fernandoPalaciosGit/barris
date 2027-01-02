@@ -1,0 +1,28 @@
+{
+  "huella": "f82184e38d58",
+  "lema": "La Mare de Déu del camí de Manacor",
+  "parrafos": [
+    "El nom és d’un oratori de la Mare de Déu de la Soledat que tenien aquí uns frares mínims, al segle XVI, fora de la ciutat.",
+    "El 1851 es començà a repartir un hort en solars, i després arribaren les fàbriques: mantes, sabates, maquinària. Durant la República canvià el nom pel de la Llibertat."
+  ],
+  "visitas": {
+    "mantas-para-cuba": {
+      "titulo": "Mantes per a Cuba",
+      "dato": "De Can Ribas sortien mantes de llana cap a Cuba, Beirut i Damasc. Arribà a donar feina a més de 400 persones.",
+      "historia": "Tancà el 1960. En queda una xemeneia d’uns 30 metres enmig d’una plaça, i algunes naus. Posa-t’hi davall i mira cap amunt.",
+      "donde": "Can Ribas, entre el carrer de Brotad i la plaça."
+    },
+    "los-zapatos-del-gorila": {
+      "titulo": "Les sabates que regalaven una pilota",
+      "dato": "Les sabates Gorila començaren aquí als anys quaranta. El nom sortí de King Kong.",
+      "historia": "Les feia Jaume Salom, amb sola de goma. Amb cada parell regalaven una pilota verda. Si hi vas amb algú d’una certa edat, demana-li: la memòria farà la resta.",
+      "donde": "La Soledat Nord. És una passejada pels carrers, la marca ja no és aquí."
+    },
+    "el-barrio-que-se-llamo-libertad": {
+      "titulo": "El barri que es digué Llibertat",
+      "dato": "El 1931 la Soledat passà a dir-se la Llibertat. El 1935 els anarquistes obriren aquí un ateneu.",
+      "historia": "La guerra ho tallà tot. L’església, neogòtica, és del 1885, i l’escola pública, del 1933: es poden llegir seguides, com dues maneres de voler arreglar el món.",
+      "donde": "L’església i l’escola de la Soledat."
+    }
+  }
+}

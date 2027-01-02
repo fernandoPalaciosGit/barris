@@ -1,0 +1,29 @@
+{
+  "huella": "50c2f35d2d9d",
+  "lema": "Carrers sense asfaltar i una associació",
+  "parrafos": [
+    "Un viver és un lloc on es crien plantes. De quin ve el nom no ho hem trobat escrit. El 1965 era un barri quasi buit, amb els carrers de terra.",
+    "Son Cladera és de dos anys després, i Verge de Lluc, del 1957. Tots tres s’anaren fent a força de veïns que demanaven: un pont, voreres, un metge."
+  ],
+  "visitas": {
+    "el-gigante-de-son-cladera": {
+      "titulo": "El gegant de Son Cladera",
+      "dato": "Els veïns tenen gegant propi, nom Jaume i és del 1986. El feu l’escultor Mateu Forteza i l’arreglaren venent bunyols.",
+      "historia": "L’associació començà el 1976, damunt un cinema. El 1980 aconseguí un pont per travessar l’autopista a peu. El patró és sant Jaume, al juliol.",
+      "donde": "Plaça de Nostra Senyora del Roser.",
+      "antes": "Confirma el programa de les festes."
+    },
+    "los-que-llegaron-en-1965": {
+      "titulo": "Els que arribaren el 1965",
+      "dato": "En Joan i na Francisca, de Ruberts i de Lloret, es casaren i vengueren al Viver. Els carrers eren de terra, i de veïns quasi no n’hi havia.",
+      "historia": "Ell conduí per a hotels i després un taxi. Arribà més gent dels pobles, de sa Pobla, de Muro, i muntaren una associació. Un barri comença quan algú toca la porta del costat.",
+      "donde": "Es Viver, pels seus carrers."
+    },
+    "las-casas-del-obispado": {
+      "titulo": "Un barri beneït",
+      "dato": "El 2 d’abril de 1957 beneïren un barri sencer. Li posaren el nom de la patrona de l’illa, la Mare de Déu de Lluc.",
+      "historia": "Eren habitatges protegits, de l’arquitecte Antoni Roca Cabanellas. La via del tren el parteix en dos. Comença per la plaça de l’església.",
+      "donde": "Plaça de la Mare de Déu de Lluc."
+    }
+  }
+}

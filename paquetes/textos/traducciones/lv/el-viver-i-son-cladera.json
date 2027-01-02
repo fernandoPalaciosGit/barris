@@ -1,0 +1,29 @@
+{
+  "huella": "50c2f35d2d9d",
+  "lema": "Zemes ielas un biedrība",
+  "parrafos": [
+    "Viver ir stādaudzētava. No kuras nācis vārds, rakstītu neesam atraduši. 1965. gadā te bija gandrīz tukšs rajons ar zemes ielām.",
+    "Son Cladera radās divus gadus vēlāk, Verge de Lluc 1957. gadā. Visi trīs izauga, kaimiņiem prasot: tiltu, ietves, ārstu."
+  ],
+  "visitas": {
+    "el-gigante-de-son-cladera": {
+      "titulo": "Son Cladera milzis",
+      "dato": "Kaimiņiem ir pašiem savs svētku milzis Jaume, no 1986. gada. To veidoja tēlnieks Mateu Forteza, un remontam naudu savāca, pārdodot virtuļus.",
+      "historia": "Biedrība sākās 1976. gadā virs kinoteātra. 1980. gadā tā panāca gājēju tiltu pār autostrādi. Aizbildnis ir svētais Jēkabs, jūlijā.",
+      "donde": "Plaça de Nostra Senyora del Roser.",
+      "antes": "Pārbaudi svētku programmu."
+    },
+    "los-que-llegaron-en-1965": {
+      "titulo": "Tie, kas atnāca 1965. gadā",
+      "dato": "Joan un Francisca, no Ruberts un Lloret, apprecējās un atnāca uz es Viver. Ielas bija no zemes, un kaimiņu gandrīz nebija.",
+      "historia": "Viņš brauca viesnīcām un pēc tam ar taksometru. Nāca vēl ļaudis no ciemiem, no sa Pobla, no Muro, un nodibināja biedrību. Rajons sākas, kad kāds pieklauvē pie blakus durvīm.",
+      "donde": "Es Viver, pa tā ielām."
+    },
+    "las-casas-del-obispado": {
+      "titulo": "Iesvētīts rajons",
+      "dato": "1957. gada 2. aprīlī iesvētīja veselu rajonu. Tam deva salas aizbildnes, Lluc Dievmātes, vārdu.",
+      "historia": "Tie bija sociālie dzīvokļi, arhitekts Antoni Roca Cabanellas. Dzelzceļš to sadala divās daļās. Sāc no baznīcas laukuma.",
+      "donde": "Plaça de la Mare de Déu de Lluc."
+    }
+  }
+}

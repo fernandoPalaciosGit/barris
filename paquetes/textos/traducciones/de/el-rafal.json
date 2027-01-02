@@ -1,0 +1,28 @@
+{
+  "huella": "7dfd5cf8f529",
+  "lema": "Das älteste Wort des Viertels",
+  "parrafos": [
+    "Rafal kommt vom arabischen rahl, einer Art Landgut. Das hiesige, es Rafal, lag dort, wo sich heute die Via de Cintura und der Carrer d’Aragó kreuzen, und ist verschwunden.",
+    "Als die Insel nach der Eroberung verteilt wurde, zählte man allein im Bezirk der Stadt 81 rafals. Dieses wurde zum Viertel, und gleich doppelt: das Alte und das Neue."
+  ],
+  "visitas": {
+    "la-mujer-del-parque": {
+      "titulo": "Der Park einer Nachbarin",
+      "dato": "Dieser Park heißt nach einer Nachbarin. Rosa Bueno zog in den siebziger Jahren ins Rafal Nou und stand am Ende den Anwohnern ganz Palmas vor.",
+      "historia": "Sie forderte bessere Dienste in den Vierteln und dass man die Leute anhört. 2009 starb sie. Eine Skulptur von Joan Costa erinnert vor dem Park an sie.",
+      "donde": "Parc de Rosa Bueno."
+    },
+    "el-seminario-en-el-campo": {
+      "titulo": "Das Priesterseminar im Feld",
+      "dato": "Als man 1949 mit dem Seminari Nou begann, wohnte ringsum kaum jemand.",
+      "historia": "Bis 1980 bildete es Priester aus. Noch heute wird hier unterrichtet, und die Stadt hat es umschlossen. Von außen versteht man die Idee noch: ein großes Gebäude, weit weg von allem.",
+      "donde": "Seminari Nou, in Son Gibert. Man schaut von außen."
+    },
+    "el-rafal-que-ya-no-esta": {
+      "titulo": "Das Rafal, das es nicht mehr gibt",
+      "dato": "Das ganze Viertel heißt nach einem Landgut, das dir niemand zeigen kann. Es lag nahe der Kreuzung von Aragó und Via de Cintura.",
+      "historia": "Der Park des Rafal Vell ist ein guter Ort, um daran zu denken. 1685 zählte das Umland von Palma rund 700 Besitzungen, Güter, Gärten und Mühlen. Geblieben ist vor allem der Name.",
+      "donde": "Parc des Rafal Vell."
+    }
+  }
+}

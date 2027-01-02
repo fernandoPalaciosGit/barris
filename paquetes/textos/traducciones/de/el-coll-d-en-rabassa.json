@@ -1,0 +1,28 @@
+{
+  "huella": "19622ea652a0",
+  "lema": "Der Pass der Rabassa",
+  "parrafos": [
+    "Ein coll ist ein Übergang zwischen Anhöhen. Dieser wird schon im 14. Jahrhundert genannt, und Rabassa war wohl die Familie, die das Land nach der Eroberung von 1230 bekam.",
+    "Man lebte vom Stein. Vom Coll kam der Sandstein marès für die Mauern, die Kathedrale und viele Häuser Palmas. Wenn die Stadt am Abend golden ist, hat dieses Viertel eine Mitschuld."
+  ],
+  "visitas": {
+    "la-torre-que-se-trago-la-tierra": {
+      "titulo": "Der Turm, der unter die Erde ging",
+      "dato": "Wo ein Wachturm stand, baute man Ende des 19. Jahrhunderts eine versenkte Festung: Graben, Pulverkammer und unterirdische Kaserne.",
+      "historia": "Der Name gehört einem Turmwächter, Pau Roig. Der alte Turm wurde 1904 abgerissen. 1975 kaufte die Stadt die Batterie, und heute ist sie ein Park mit Spielplatz. Ein gutes Ende für eine Kanone.",
+      "donde": "Parc de la Torre d’en Pau."
+    },
+    "la-chimenea-del-yeso": {
+      "titulo": "Der Gipsschornstein",
+      "dato": "In Cala Gamba steht ein rund 15 Meter hoher Schornstein ohne Fabrik darunter. Er gehörte zu einem Gipsofen vom Ende des 19. Jahrhunderts.",
+      "historia": "Der Stein kam übers Meer, im Boot, zu einer Bucht, die genau danach heißt: sa Barca Guixera, das Gipsboot. Der Schornstein ist aus dem Sandstein des Coll.",
+      "donde": "Passeig de Cala Gamba."
+    },
+    "el-reloj-de-la-estacion": {
+      "titulo": "Die Uhr, die vom Bahnhof kam",
+      "dato": "Die Uhr im Glockenturm des Coll zeigte früher die Zeit am alten Bahnhof an.",
+      "historia": "Die Kirche wurde 1884 begonnen und 1887 geweiht, in einem Ort, der vom Stein lebte. Schau auf die Uhr und denk an die, die zum Zug rannten.",
+      "donde": "Plaça de l’Església."
+    }
+  }
+}

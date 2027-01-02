@@ -1,0 +1,107 @@
+[
+  {
+    "id": "un-campamento-romano",
+    "titulo": "Calles de campamento romano",
+    "dato": "Las calles de Son Ferriol son rectas porque el cura que las trazó copió un campamento romano.",
+    "historia": "Empezó a vender solares en 1918. La guerra lo paró todo, y muchos tuvieron que revender. Camina de la carretera de Manacor a la de Sineu, que son los bordes del plano, y no te perderás.",
+    "temas": [
+      "Raíces y linajes",
+      "Leyendas y lugares con nombre"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Entre la carretera de Manacor y la de Sineu.",
+    "lugar": [
+      39.5784,
+      2.7119
+    ],
+    "fuentes": [
+      [
+        "Son Ferriol sopla cien velas, Última Hora",
+        "https://www.ultimahora.es/noticias/local/2017/11/12/306489/son-ferriol-sopla-este-ano-cien-velas.html"
+      ],
+      [
+        "Son Ferriol celebra cent anys, Ara Balears",
+        "https://www.arabalears.cat/societat/son-ferriol-celebra-cent-poble_1_1248587.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "el-cafe-de-can-tunis",
+    "titulo": "El café que fue un pueblo",
+    "dato": "Antes del pueblo hubo un café. Bartomeu Oliver abrió el de Can Tunis en 1898, en la carretera de Manacor.",
+    "historia": "A su lado salieron una tienda, una barbería, un herrero y un carpintero. Ahí empezó todo, y durante años el sitio entero se llamó como el café.",
+    "temas": [
+      "Leyendas y lugares con nombre",
+      "Mercado y mesa"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Can Tunis, en la carretera de Manacor.",
+    "lugar": [
+      39.5715,
+      2.7205
+    ],
+    "antes": "Confirma que está abierto.",
+    "fuentes": [
+      [
+        "Son Ferriol, Mallorca Diario",
+        "https://www.mallorcadiario.com/son-ferriol"
+      ],
+      [
+        "Son Ferriol, Wikipedia",
+        "https://en.wikipedia.org/wiki/Son_Ferriol"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "el-campanario-de-sant-antoni",
+    "titulo": "El santo de los animales",
+    "dato": "En un pueblo de payeses, el patrón tenía que ser Sant Antoni Abat, el de los animales.",
+    "historia": "Su iglesia se hizo en los años cincuenta, y la torre se bendijo el 4 de junio de 1961. Por Sant Antoni, en enero, el pueblo hace fiesta.",
+    "temas": [
+      "Raíces y linajes",
+      "Fiesta y tradición"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Església de Sant Antoni Abat.",
+    "lugar": [
+      39.5749,
+      2.7161
+    ],
+    "antes": "Confirma si está abierta.",
+    "fuentes": [
+      [
+        "Son Ferriol, Mallorca Diario",
+        "https://www.mallorcadiario.com/son-ferriol"
+      ],
+      [
+        "Son Ferriol, Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/son-ferriol"
+      ],
+      [
+        "Son Ferriol celebra cent anys, Ara Balears",
+        "https://www.arabalears.cat/societat/son-ferriol-celebra-cent-poble_1_1248587.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  }
+]

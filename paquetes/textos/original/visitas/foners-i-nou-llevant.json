@@ -1,0 +1,101 @@
+[
+  {
+    "id": "el-edificio-que-no-cayo",
+    "titulo": "El edificio que no cayó",
+    "dato": "Lo compraron en 2005 para derribarlo y hacer pisos de lujo. Lo salvó que lo declararan protegido en 2007.",
+    "historia": "Es la antigua sede de la compañía eléctrica, de Josep Ferragut, que murió en 1968 sin verla abierta: se inauguró en 1977. Ahora es del Ayuntamiento, que quiere llenarla de libros.",
+    "temas": [
+      "Oficios y piedra",
+      "Leyendas y lugares con nombre"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Edifici de Gesa. Se mira desde fuera.",
+    "lugar": [
+      39.5641,
+      2.6602
+    ],
+    "fuentes": [
+      [
+        "El edificio Gesa, elDiario.es",
+        "https://www.eldiario.es/illes-balears/sociedad/pelotazo-pulmon-cultural-sera-gigante-paseo-maritimo-palma-ladrillo-no-logro-tumbar_1_13504014.html"
+      ],
+      [
+        "El edificio Gesa, bien protegido, Mallorca Diario",
+        "https://www.mallorcadiario.com/el-edificio-gesa-bien-protegido"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "las-casas-de-la-electrica",
+    "titulo": "Las casas de la eléctrica",
+    "dato": "Entre torres de lujo quedan los pisos que la compañía eléctrica hizo para sus obreros, a mediados del siglo XX.",
+    "historia": "También son de Josep Ferragut. De aquellos vecinos quedan ocho o nueve. La luz de Palma empezó cerca: la primera central se abrió en 1903 en Can Pere Antoni.",
+    "temas": [
+      "Oficios y piedra",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Poblat de Gesa, cerca del Palau de Congressos. Vive gente: se mira desde la calle.",
+    "lugar": [
+      39.564,
+      2.665
+    ],
+    "fuentes": [
+      [
+        "El poblado de Gesa, Última Hora",
+        "https://www.ultimahora.es/noticias/palma/2026/08/30/2695753/poblado-gesa-resistencia-cada-vez-mas-exclusivo-nou-llevant.html"
+      ],
+      [
+        "L’oblidada ànima obrera de Palma, Ara Balears",
+        "https://www.arabalears.cat/societat/oblidada-anima-obrera-palma_130_4743579.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "el-refugio-bajo-la-casa",
+    "titulo": "El refugio de debajo de la casa",
+    "dato": "Una mujer de 97 años recuerda las sirenas y las carreras al refugio. Dicen que es de 1937.",
+    "historia": "Está bajo un edificio de 1933 en la esquina de Miquel Santandreu con Joan Alcover. Ningún técnico lo ha inspeccionado. El derribo se paró en noviembre de 2026, de momento por tres meses.",
+    "temas": [
+      "Leyendas y lugares con nombre",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Miquel Santandreu con Joan Alcover. Se mira desde la calle.",
+    "lugar": [
+      39.5688,
+      2.6598
+    ],
+    "antes": "Comprueba si el edificio sigue en pie.",
+    "fuentes": [
+      [
+        "Refugio de Foners, Última Hora",
+        "https://www.ultimahora.es/noticias/palma/2026/11/02/2741229/vecina-palma-confirma-existencia-refugio-antiaereo-edificio-foners-arca-quiere-proteger.html"
+      ],
+      [
+        "Patrimonio frena el derribo, elDiario.es",
+        "https://www.eldiario.es/illes-balears/sociedad/patrimonio-frena-derribo-inmueble-guarda-memoria-bombardeos-guerra-civil-palma_1_13650203.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  }
+]

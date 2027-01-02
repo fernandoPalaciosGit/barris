@@ -1,0 +1,29 @@
+{
+  "huella": "b6e0b6b001ea",
+  "lema": "Vint-i-un veïns i un arenal",
+  "parrafos": [
+    "El 1887 vivien aquí 21 persones, pescadors i trencadors, devora l’arena que dona el nom. El torrent dels Jueus el parteix entre Palma i Llucmajor.",
+    "El 1913 Gaspar Bennàzar dibuixà una ciutat d’estiueig damunt el pinar. Tardà a omplir-se, però s’omplí. Ses Meravelles nasqué als anys trenta."
+  ],
+  "visitas": {
+    "la-iglesia-de-cristal": {
+      "titulo": "L’església de vidre",
+      "dato": "A prop de la platja hi ha una església quasi sense parets: 37 nervis de formigó, i entremig, vidre de colors.",
+      "historia": "La feu Josep Ferragut per als franciscans. Es consagrà l’octubre del 1968. Ell morí aquell mateix any. Ves-hi un dia de sol.",
+      "donde": "La Porciúncula.",
+      "antes": "Confirma l’horari de visita."
+    },
+    "los-trencadors": {
+      "titulo": "Tallar la terra a mà",
+      "dato": "Abans dels hotels, aquí es tallava pedra a mà. Un trencador treia blocs de marès d’un clot a terra.",
+      "historia": "El tren, del 1916, feu créixer les pedreres. El 1958 es patentà una màquina, i l’ofici s’acabà en pocs anys. Cerca els talls rectes a les roques de la costa: no els feu la mar.",
+      "donde": "S’Arenal, per la vorera cap al torrent."
+    },
+    "un-plano-sobre-el-pinar": {
+      "titulo": "Un plànol damunt el pinar",
+      "dato": "El 28 de juliol de 1913 Gaspar Bennàzar signà el plànol per parcel·lar un pinar de la possessió de Son Sunyer. L’amo havia fet fallida.",
+      "historia": "Cap al 1920 obrí el primer hotel, el Terminus. Ses Meravelles es feu entre 1934 i 1936. Al parc encara es pot imaginar el bosc d’abans del turisme.",
+      "donde": "Parc de les Meravelles."
+    }
+  }
+}

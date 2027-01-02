@@ -1,0 +1,29 @@
+{
+  "huella": "3ed8549798b5",
+  "lema": "En krog och smuggeltobak",
+  "parrafos": [
+    "Pastilla, en kaka, var så smuggeltobaken kom pressad, och den såldes på en krog som låg här i slutet av 1800-talet. På en karta från 1905 står det redan C. Pastilla.",
+    "De som bebyggde stranden ville kalla den Sant Antoni de la Platja, det lät finare. Krogen vann."
+  ],
+  "visitas": {
+    "la-plaza-de-la-taberna": {
+      "titulo": "Krogens torg",
+      "dato": "Tobakskrogen låg ungefär där det här torget ligger i dag. Den ägdes av en stenhuggare.",
+      "historia": "Nu är det marknad här. Få kan säga att en hel stadsdel är uppkallad efter deras varor.",
+      "donde": "Plaça de Pius IX.",
+      "antes": "Kolla marknadsdagarna."
+    },
+    "la-higuera-de-los-canteros": {
+      "titulo": "Stenbrytarnas fikonträd",
+      "dato": "Bland stenbrotten i es Carnatge växer ett stort fikonträd. Arbetarna planterade det, för skuggans och matens skull.",
+      "historia": "Det är den sista obebyggda biten av Palmas kust. I de huggna väggarna ser man gamla sanddyner som blivit sten, och i några spår av Myotragus, ett däggdjur som levde på Balearerna.",
+      "donde": "Es Carnatge, till fots från Can Pastilla."
+    },
+    "un-nombre-que-no-engana": {
+      "titulo": "Ett namn som inte döljer något",
+      "dato": "Es Carnatge kommer av carn, kött. Från 1890 till 1959 fördes döda arbetsdjur hit, så att de inte skulle hamna i havet.",
+      "historia": "Efter inbördeskriget smugglades kaffe, tobak och penicillin mellan klipporna. Och i början av 1900-talet levde munksälen ännu i en grotta. I dag finns här toppskarvar och folk som springer.",
+      "donde": "Es Carnatge, längs kustvägen."
+    }
+  }
+}

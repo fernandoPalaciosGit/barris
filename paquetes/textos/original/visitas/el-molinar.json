@@ -1,0 +1,104 @@
+[
+  {
+    "id": "la-casa-roja-que-fue-iglesia",
+    "titulo": "La casa roja que fue iglesia",
+    "dato": "En el Portitxol hay una casa pintada de rojo con una ventana redonda. Era el oratorio de la Mare de Déu del Remei, del siglo XIX.",
+    "historia": "Se quedó sin oficio en 1928, al abrirse la iglesia nueva de Guillem Forteza. Pasó años abandonada y acabó siendo una vivienda. La ventana redonda es lo que la delata.",
+    "temas": [
+      "Raíces y linajes",
+      "Leyendas y lugares con nombre"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Es Portitxol. Es una casa particular: se mira desde la calle.",
+    "lugar": [
+      39.5604,
+      2.6709
+    ],
+    "fuentes": [
+      [
+        "The history of el Molinar",
+        "https://predatorsl.com/en/the-history-of-el-molinar/"
+      ],
+      [
+        "Historia del Portitxol, Última Hora",
+        "https://www.ultimahora.es/noticias/sociedad/2022/08/14/1771797/rosalia-historia-portitxol-enclave-despecha.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "las-costureras-del-molinar",
+    "titulo": "Las costureras",
+    "dato": "Aurora Picornell nació aquí en 1912. Cosía, y en 1931 organizó el sindicato de las costureras de Baleares.",
+    "historia": "La mataron el 5 de enero de 1937, con otras cuatro mujeres. Tenía 24 años. La isla las llama les Roges des Molinar, y sus restos se identificaron más de ochenta años después. Se viene a decir los nombres: Aurora, Catalina, Antònia, Maria, Belarmina.",
+    "temas": [
+      "Leyendas y lugares con nombre",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Plaça del Remei y calles de es Molinar.",
+    "lugar": [
+      39.5592,
+      2.6756
+    ],
+    "fuentes": [
+      [
+        "Aurora Picornell, Wikipedia",
+        "https://en.wikipedia.org/wiki/Aurora_Picornell"
+      ],
+      [
+        "Les Roges del Molinar, elDiario.es",
+        "https://www.eldiario.es/illes-balears/sociedad/identifican-restos-cinco-roges-molinar_1_9898587.html"
+      ],
+      [
+        "Historia del Portitxol, Última Hora",
+        "https://www.ultimahora.es/noticias/sociedad/2022/08/14/1771797/rosalia-historia-portitxol-enclave-despecha.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "el-tranvia-de-la-playa",
+    "titulo": "Ir en tranvía a la orilla",
+    "dato": "Desde el 14 de agosto de 1920 se venía de Palma al Molinar en tranvía. Aquí la ciudad pasaba los domingos.",
+    "historia": "Compartían orilla los bañistas, los pescadores y una refinería de petróleo. Ahora el camino se hace andando, pegado al agua. Ve al atardecer, que es lo que siempre ha tenido de balde.",
+    "temas": [
+      "Oficios y piedra",
+      "Naturaleza escondida"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Paseo junto al mar, desde es Portitxol.",
+    "lugar": [
+      39.56,
+      2.6701
+    ],
+    "fuentes": [
+      [
+        "The history of el Molinar",
+        "https://predatorsl.com/en/the-history-of-el-molinar/"
+      ],
+      [
+        "L’oblidada ànima obrera de Palma, Ara Balears",
+        "https://www.arabalears.cat/societat/oblidada-anima-obrera-palma_130_4743579.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  }
+]

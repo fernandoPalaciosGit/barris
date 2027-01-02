@@ -1,0 +1,29 @@
+{
+  "huella": "41455a253f9c",
+  "lema": "Die Schleuderer, am Weg nach Llucmajor",
+  "parrafos": [
+    "Ein foner ist ein Steinschleuderer. Die von den Balearen kämpften für Hannibal, und man erzählt, dass sie als Kinder nichts zu essen bekamen, bis sie das Ziel trafen. Warum diese Straße nach ihnen heißt, haben wir nirgends geschrieben gefunden.",
+    "Hier begann der alte Weg nach Llucmajor. Nou Llevant hieß bis 2014 Polígono de Levante."
+  ],
+  "visitas": {
+    "el-edificio-que-no-cayo": {
+      "titulo": "Das Gebäude, das nicht fiel",
+      "dato": "2005 wurde es gekauft, um es für Luxuswohnungen abzureißen. Gerettet hat es, dass es 2007 unter Schutz gestellt wurde.",
+      "historia": "Es ist der frühere Sitz der Stromgesellschaft, von Josep Ferragut, der 1968 starb und die Eröffnung 1977 nicht erlebte. Heute gehört es der Stadt, die es mit Büchern füllen will.",
+      "donde": "Edifici de Gesa. Man schaut von außen."
+    },
+    "las-casas-de-la-electrica": {
+      "titulo": "Die Häuser der Stromgesellschaft",
+      "dato": "Zwischen Luxustürmen stehen noch die Wohnungen, die die Stromgesellschaft Mitte des 20. Jahrhunderts für ihre Arbeiter baute.",
+      "historia": "Auch sie sind von Josep Ferragut. Von den ersten Bewohnern sind acht oder neun geblieben. Palmas elektrisches Licht begann in der Nähe: Das erste Kraftwerk öffnete 1903 in Can Pere Antoni.",
+      "donde": "Poblat de Gesa, beim Palau de Congressos. Hier wohnen Leute: Man schaut von der Straße."
+    },
+    "el-refugio-bajo-la-casa": {
+      "titulo": "Der Bunker unter dem Haus",
+      "dato": "Eine Frau von 97 Jahren erinnert sich an die Sirenen und das Rennen in den Schutzraum. Er soll von 1937 sein.",
+      "historia": "Er liegt unter einem Gebäude von 1933 an der Ecke Miquel Santandreu und Joan Alcover. Kein Fachmann hat ihn untersucht. Der Abriss wurde im November 2026 gestoppt, vorerst für drei Monate.",
+      "donde": "Miquel Santandreu, Ecke Joan Alcover. Man schaut von der Straße.",
+      "antes": "Prüf, ob das Gebäude noch steht."
+    }
+  }
+}

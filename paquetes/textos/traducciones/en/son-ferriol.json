@@ -1,0 +1,30 @@
+{
+  "huella": "985853df758f",
+  "lema": "The village a priest laid out",
+  "parrafos": [
+    "Joan Ferriol owned the estate in 1713. Two centuries later the priest Bartomeu Font split it into plots so that poor people could buy one.",
+    "They cost one peseta a metre. For years some said Can Tunis, after the café, and others la Creu Vermella. In 1957 it was agreed: Son Ferriol."
+  ],
+  "visitas": {
+    "un-campamento-romano": {
+      "titulo": "Streets of a Roman camp",
+      "dato": "Son Ferriol’s streets are straight because the priest who drew them copied a Roman camp.",
+      "historia": "He began selling plots in 1918. The war stopped everything, and many had to sell again. Walk from the Manacor road to the Sineu road, the edges of the plan, and you will not get lost.",
+      "donde": "Between the Manacor and Sineu roads."
+    },
+    "el-cafe-de-can-tunis": {
+      "titulo": "The café that was a village",
+      "dato": "Before the village there was a café. Bartomeu Oliver opened Can Tunis in 1898, on the Manacor road.",
+      "historia": "Beside it came a shop, a barber, a blacksmith and a carpenter. That is where it all began, and for years the whole place went by the name of the café.",
+      "donde": "Can Tunis, on the Manacor road.",
+      "antes": "Check that it is open."
+    },
+    "el-campanario-de-sant-antoni": {
+      "titulo": "The animals’ saint",
+      "dato": "In a village of farmers, the patron had to be Saint Anthony the Abbot, the one for animals.",
+      "historia": "His church was built in the fifties, and the tower was blessed on 4 June 1961. For Sant Antoni, in January, the village celebrates.",
+      "donde": "Church of Sant Antoni Abat.",
+      "antes": "Check whether it is open."
+    }
+  }
+}

@@ -1,0 +1,101 @@
+[
+  {
+    "id": "la-plaza-de-la-taberna",
+    "titulo": "La plaza de la taberna",
+    "dato": "La taberna del tabaco estaba más o menos donde hoy está esta plaza. Era de un cantero.",
+    "historia": "Ahora hay mercado. Pocos pueden decir que un barrio entero se llama como su mercancía.",
+    "temas": [
+      "Leyendas y lugares con nombre",
+      "Mercado y mesa"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Plaça de Pius IX.",
+    "lugar": [
+      39.5363,
+      2.7178
+    ],
+    "antes": "Confirma los días de mercado.",
+    "fuentes": [
+      [
+        "Can Pastilla, Mallorca Diario",
+        "https://www.mallorcadiario.com/can-pastilla-tradicion-pluralidad-y-turismo"
+      ],
+      [
+        "Can Pastilla, el origen del nombre",
+        "https://canpastilla07610.tumblr.com/post/29544490868/can-pastilla-el-origen-del-nombre"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "la-higuera-de-los-canteros",
+    "titulo": "La higuera de los canteros",
+    "dato": "Entre las canteras de es Carnatge crece una higuera grande. La plantaron los trabajadores, para tener sombra y comida.",
+    "historia": "Es el último trozo de costa de Palma sin edificar. En las paredes cortadas se ven dunas antiguas, hechas piedra, y en alguna, huellas de Myotragus, un mamífero que vivió en Baleares.",
+    "temas": [
+      "Naturaleza escondida",
+      "Oficios y piedra"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Es Carnatge, a pie desde Can Pastilla.",
+    "lugar": [
+      39.5403,
+      2.7059
+    ],
+    "fuentes": [
+      [
+        "Es Carnatge, Última Hora",
+        "https://www.ultimahora.es/noticias/sociedad/2018/09/18/1026099/otro-carnatge-interesante-historia-zona-gran-interes-natural-palma.html"
+      ],
+      [
+        "Es Carnatge, Ruta Litoral de Palma",
+        "https://rutalitoral.palma.cat/ruta_litoral/carnatge_es.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "un-nombre-que-no-engana",
+    "titulo": "Un nombre que no engaña",
+    "dato": "Es Carnatge viene de carne. De 1890 a 1959 se traían aquí los animales de trabajo muertos, para que no acabaran en el mar.",
+    "historia": "En la posguerra, entre las rocas pasaban café, tabaco y penicilina. Y a principios del siglo XX todavía vivía la foca monje en una cueva. Hoy hay cormoranes y gente que corre.",
+    "temas": [
+      "Leyendas y lugares con nombre",
+      "Naturaleza escondida"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Es Carnatge, por el paseo de la costa.",
+    "lugar": [
+      39.5423,
+      2.7021
+    ],
+    "fuentes": [
+      [
+        "Es Carnatge, Ruta Litoral de Palma",
+        "https://rutalitoral.palma.cat/ruta_litoral/carnatge_es.html"
+      ],
+      [
+        "Es Carnatge, Última Hora",
+        "https://www.ultimahora.es/noticias/sociedad/2018/09/18/1026099/otro-carnatge-interesante-historia-zona-gran-interes-natural-palma.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  }
+]

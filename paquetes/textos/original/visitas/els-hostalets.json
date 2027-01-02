@@ -1,0 +1,104 @@
+[
+  {
+    "id": "donde-dormian-los-payeses",
+    "titulo": "Donde dormían los payeses",
+    "dato": "El hostalet d’en Canyelles daba cama a los que venían por el camino de Inca. En 1685 lo tasaron en 240 libras.",
+    "historia": "Estaba justo pasada la franja donde no se podía construir, delante de las murallas. De la posada queda el nombre. Haz el final de aquel viaje a pie, hacia el centro.",
+    "temas": [
+      "Raíces y linajes",
+      "Leyendas y lugares con nombre"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Els Hostalets, hacia el centro.",
+    "lugar": [
+      39.5809,
+      2.6638
+    ],
+    "fuentes": [
+      [
+        "Los Hostalets, Wikipedia",
+        "https://es.wikipedia.org/wiki/Los_Hostalets"
+      ],
+      [
+        "1.250 metres, Joan Cabot",
+        "https://joancabot.substack.com/p/1250-metres"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "quinientas-mujeres-y-la-seda",
+    "titulo": "Las mujeres de Ses Sedes",
+    "dato": "La fábrica textil de Can Ponsa, Ses Sedes, dio trabajo a unas 500 personas. Nueve de cada diez eran mujeres.",
+    "historia": "Abrió en 1909 y cerró en 1978. En su solar está desde 1996 la Escola Oficial d’Idiomes. Del ruido de los telares al de los verbos irregulares.",
+    "temas": [
+      "Oficios y piedra",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Escola Oficial d’Idiomes, en el carrer d’Aragó.",
+    "lugar": [
+      39.5775,
+      2.6609
+    ],
+    "fuentes": [
+      [
+        "L’esplendorós passat industrial de Pere Garau, Ara Balears",
+        "https://www.arabalears.cat/societat/l-esplendoros-passat-industrial-pere-garau_130_4927213.html"
+      ],
+      [
+        "La Part Forana que emigrà a Palma, Ara Balears",
+        "https://www.arabalears.cat/societat/part-forana-emigra-palma_130_5381506.html"
+      ],
+      [
+        "Pere Garau, biografía de un barrio, Última Hora",
+        "https://www.ultimahora.es/noticias/palma/2024/01/21/2089671/palma-pere-garau-biografia-barrio-historico.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "plantas-bajas-de-pueblo",
+    "titulo": "Plantas bajas con medio pueblo dentro",
+    "dato": "En 1945 una pareja de Sant Joan compró una planta baja en esta calle. Él era mecánico; ella, auxiliar de enfermería.",
+    "historia": "Entre los vecinos había gente de Andratx y de Muro, y el primero que vino de la Península se quedó con el mote de el murciano. Busca las casas bajas que aguantan.",
+    "temas": [
+      "Raíces y linajes"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Carrer de Jacint Verdaguer.",
+    "lugar": [
+      39.5813,
+      2.6617
+    ],
+    "fuentes": [
+      [
+        "La Part Forana que emigrà a Palma, Ara Balears",
+        "https://www.arabalears.cat/societat/part-forana-emigra-palma_130_5381506.html"
+      ],
+      [
+        "Los Hostalets, Wikipedia",
+        "https://es.wikipedia.org/wiki/Los_Hostalets"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  }
+]

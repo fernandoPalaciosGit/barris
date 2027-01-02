@@ -1,0 +1,30 @@
+{
+  "huella": "c6461272a6a6",
+  "lema": "El poble dels horts de Son Sunyer",
+  "parrafos": [
+    "D’on surt el nom no ho hem trobat escrit. El que sí que se sap és que era terra de la possessió de Son Sunyer, que es començà a vendre a trossos el 1905.",
+    "Amb el tren, el 1916, es formà el poble, entre horts i pedreres de marès. És un barri de Palma, però conserva l’aire de poble."
+  ],
+  "visitas": {
+    "las-cuevas-de-son-sunyer": {
+      "titulo": "Nou coves per als morts",
+      "dato": "Fa uns 3.500 anys algú excavà aquí nou coves a la roca per enterrar els seus.",
+      "historia": "La novena aparegué el 2024, i encara s’hi fa feina: bancs de pedra, un nínxol, ossos mesclats, ceràmica. Als segles XVI i XVII, l’extracció de marès en destruí una part.",
+      "donde": "Son Sunyer, als afores des Pil·larí.",
+      "antes": "És una excavació. Demana si es pot veure."
+    },
+    "la-feria-del-llonguet": {
+      "titulo": "Una festa per a un panet",
+      "dato": "El darrer diumenge d’abril, es Pil·larí celebra un panet. El llonguet té fira pròpia aquí des del 2015.",
+      "historia": "És un pa de Palma, i aquí és l’estrella de forns i bars. El 2026 se’n feu la desena edició.",
+      "donde": "Centre des Pil·larí.",
+      "antes": "Confirma la data de la fira."
+    },
+    "una-semana-en-la-cantera": {
+      "titulo": "Una setmana a la pedrera",
+      "dato": "Els trencadors sortien el dilluns de matinada amb el menjar de tota la setmana. Alguns caminaven 25 quilòmetres.",
+      "historia": "Dormien en barraques sense porta, amb branques de pi a l’hivern, una taula de marès i un llum d’oli. Caçaven tords i conills, i eriçons. Es Pil·larí cresqué amb aquest ofici.",
+      "donde": "Voltants des Pil·larí. No entris a finques tancades."
+    }
+  }
+}

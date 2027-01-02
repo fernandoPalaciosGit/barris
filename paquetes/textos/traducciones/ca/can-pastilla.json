@@ -1,0 +1,29 @@
+{
+  "huella": "3ed8549798b5",
+  "lema": "Una taverna i tabac de contraban",
+  "parrafos": [
+    "Pastilla era com venia premsat el tabac de contraban, i es venia a una taverna que hi havia aquí a finals del segle XIX. En un plànol del 1905 ja hi diu C. Pastilla.",
+    "Els que urbanitzaren la platja volgueren dir-li Sant Antoni de la Platja, que quedava més fi. Guanyà la taverna."
+  ],
+  "visitas": {
+    "la-plaza-de-la-taberna": {
+      "titulo": "La plaça de la taverna",
+      "dato": "La taverna del tabac era més o manco on avui hi ha aquesta plaça. Era d’un picapedrer.",
+      "historia": "Ara hi ha mercat. Pocs poden dir que un barri sencer du el nom de la seva mercaderia.",
+      "donde": "Plaça de Pius IX.",
+      "antes": "Confirma els dies de mercat."
+    },
+    "la-higuera-de-los-canteros": {
+      "titulo": "La figuera dels trencadors",
+      "dato": "Entre les pedreres des Carnatge creix una figuera grossa. La plantaren els treballadors, per tenir ombra i menjar.",
+      "historia": "És el darrer tros de costa de Palma sense edificar. A les parets tallades es veuen dunes antigues, fetes pedra, i a alguna, petjades de Myotragus, un mamífer que visqué a les Balears.",
+      "donde": "Es Carnatge, a peu des de Can Pastilla."
+    },
+    "un-nombre-que-no-engana": {
+      "titulo": "Un nom que no enganya",
+      "dato": "Es Carnatge ve de carn. Del 1890 al 1959 es duien aquí els animals de feina morts, perquè no acabassin a la mar.",
+      "historia": "A la postguerra, entre les roques passaven cafè, tabac i penicil·lina. I a principis del segle XX encara vivia el vell marí en una cova. Avui hi ha corbs marins i gent que corre.",
+      "donde": "Es Carnatge, pel passeig de la costa."
+    }
+  }
+}

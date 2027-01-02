@@ -1,0 +1,28 @@
+{
+  "huella": "5a553cfa5e28",
+  "lema": "Vuitanta molins davant la mar",
+  "parrafos": [
+    "El nom és pels molins de farina. El 1906 un escriptor en comptà setanta o vuitanta al llarg d’aquesta costa. Avui en queden dos, davant la platja de Can Pere Antoni.",
+    "Al voltant cresqueren cases de pescadors i berenadors, i després arribaren el gas, el petroli i el llum. Les cases baixes són d’aquell temps. Els preus, d’ara."
+  ],
+  "visitas": {
+    "la-casa-roja-que-fue-iglesia": {
+      "titulo": "La casa vermella que fou església",
+      "dato": "Al Portitxol hi ha una casa pintada de vermell amb una finestra rodona. Era l’oratori de la Mare de Déu del Remei, del segle XIX.",
+      "historia": "Quedà sense ofici el 1928, quan s’obrí l’església nova de Guillem Forteza. Passà anys abandonada i acabà essent un habitatge. La finestra rodona és el que la delata.",
+      "donde": "Es Portitxol. És una casa particular: es mira des del carrer."
+    },
+    "las-costureras-del-molinar": {
+      "titulo": "Les cosidores",
+      "dato": "Aurora Picornell nasqué aquí el 1912. Cosia, i el 1931 organitzà el sindicat de les cosidores de les Balears.",
+      "historia": "La mataren el 5 de gener de 1937, amb quatre dones més. Tenia 24 anys. L’illa en diu les Roges des Molinar, i les seves restes s’identificaren més de vuitanta anys després. S’hi ve a dir els noms: Aurora, Catalina, Antònia, Maria, Belarmina.",
+      "donde": "Plaça del Remei i carrers des Molinar."
+    },
+    "el-tranvia-de-la-playa": {
+      "titulo": "Anar amb tramvia a la vorera de mar",
+      "dato": "Des del 14 d’agost de 1920 es venia de Palma al Molinar amb tramvia. Aquí la ciutat passava els diumenges.",
+      "historia": "Compartien vorera els banyistes, els pescadors i una refineria de petroli. Ara el camí es fa a peu, aferrat a l’aigua. Ves-hi al capvespre, que és el que sempre ha tengut de franc.",
+      "donde": "Passeig vora la mar, des des Portitxol."
+    }
+  }
+}

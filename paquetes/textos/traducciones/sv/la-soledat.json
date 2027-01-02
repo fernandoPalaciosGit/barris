@@ -1,0 +1,28 @@
+{
+  "huella": "f82184e38d58",
+  "lema": "Madonnan vid Manacorvägen",
+  "parrafos": [
+    "Namnet kommer från ett oratorium åt Ensamhetens madonna som minimbröder hade här på 1500-talet, utanför staden.",
+    "1851 började en odling delas upp i tomter, och sedan kom fabrikerna: filtar, skor, maskiner. Under republiken bytte stadsdelen namn till la Llibertat, friheten."
+  ],
+  "visitas": {
+    "mantas-para-cuba": {
+      "titulo": "Filtar till Kuba",
+      "dato": "Från Can Ribas gick yllefiltar till Kuba, Beirut och Damaskus. Som mest arbetade över 400 personer här.",
+      "historia": "Fabriken stängde 1960. Kvar finns en skorsten på omkring 30 meter mitt på ett torg, och några hallar. Ställ dig under den och titta upp.",
+      "donde": "Can Ribas, mellan Carrer de Brotad och torget."
+    },
+    "los-zapatos-del-gorila": {
+      "titulo": "Skorna som kom med en boll",
+      "dato": "Skorna Gorila började här på fyrtiotalet. Namnet kom från King Kong.",
+      "historia": "Jaume Salom gjorde dem, med gummisula. Med varje par följde en grön boll. Går du hit med någon till åren från Spanien, fråga: minnet sköter resten.",
+      "donde": "La Soledat Nord. Det är en promenad på gatorna, märket finns inte längre här."
+    },
+    "el-barrio-que-se-llamo-libertad": {
+      "titulo": "Kvarteret som hette Frihet",
+      "dato": "1931 bytte la Soledat, ensamheten, namn till la Llibertat, friheten. 1935 öppnade anarkisterna ett kulturhus här.",
+      "historia": "Kriget satte stopp för allt. Kyrkan, nygotisk, är från 1885 och folkskolan från 1933: läs dem i följd, som två sätt att vilja laga världen.",
+      "donde": "Kyrkan och skolan i la Soledat."
+    }
+  }
+}

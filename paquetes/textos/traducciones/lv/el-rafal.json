@@ -1,0 +1,28 @@
+{
+  "huella": "7dfd5cf8f529",
+  "lema": "Rajona vecākais vārds",
+  "parrafos": [
+    "Rafal nāk no arābu rahl, lauku īpašuma veida. Šejienes es Rafal atradās tur, kur tagad krustojas Via de Cintura un Carrer d’Aragó, un ir pazudis.",
+    "Kad pēc iekarošanas salu sadalīja, pilsētas apgabalā vien saskaitīja 81 rafal. Šis kļuva par rajonu, un uzreiz divkārt: Vecais un Jaunais."
+  ],
+  "visitas": {
+    "la-mujer-del-parque": {
+      "titulo": "Kaimiņienes parks",
+      "dato": "Šis parks nosaukts kaimiņienes vārdā. Rosa Bueno septiņdesmitajos gados atnāca dzīvot uz Rafal Nou un galu galā vadīja visas Palmas iedzīvotāju biedrības.",
+      "historia": "Viņa prasīja labākus pakalpojumus rajonos un lai ieklausās cilvēkos. Viņa nomira 2009. gadā. Parka priekšā viņu atgādina Joan Costa skulptūra.",
+      "donde": "Parc de Rosa Bueno."
+    },
+    "el-seminario-en-el-campo": {
+      "titulo": "Seminārs lauku vidū",
+      "dato": "Kad 1949. gadā sāka celt Seminari Nou, apkārt gandrīz neviens nedzīvoja.",
+      "historia": "Tas gatavoja priesterus līdz 1980. gadam. Te joprojām māca, un pilsēta to ir ielenkusi. No ārpuses vēl var saprast domu: liela ēka, tālu no visa.",
+      "donde": "Seminari Nou, Son Gibert. Skaties no ārpuses."
+    },
+    "el-rafal-que-ya-no-esta": {
+      "titulo": "Rafal, kura vairs nav",
+      "dato": "Viss rajons nosaukts lauku mājas vārdā, ko neviens nevar parādīt. Tā atradās pie Aragó un Via de Cintura krustojuma.",
+      "historia": "Rafal Vell parks ir laba vieta, kur par to padomāt. 1685. gadā Palmas laukos bija ap 700 īpašumu: muižas, dārzi un dzirnavas. Palicis galvenokārt vārds.",
+      "donde": "Parc des Rafal Vell."
+    }
+  }
+}

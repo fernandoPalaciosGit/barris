@@ -7,6 +7,7 @@ import { EnMapa } from './EnMapa.tsx'
 import type { Hallado } from './hallados.ts'
 import { Linde, Orilla } from './Linde.tsx'
 import { Propuesta } from './Propuesta.tsx'
+import { Quitar } from './Quitar.tsx'
 import type { Carga } from './useFicha.ts'
 import { cuando, repartir } from './visitas.ts'
 
@@ -25,11 +26,13 @@ type Props = {
   gustos: Gustos | null
   onReintentar: () => void
   onPueblo: (id: string) => void
+  /** Alguien ha quitado un hallazgo para todos. */
+  onQuitado: (id: number, titulo: string) => void
   /** Va detrás de las visitas y espera a que carguen, para no asomar antes que ellas. */
   children?: ReactNode
 }
 /** Lo que se puede hacer en un pueblo sin preguntar a Claude. */
-export function Visitas({ visitas, idioma, pueblo, gustos, onReintentar, onPueblo, children }: Props) {
+export function Visitas({ visitas, idioma, pueblo, gustos, onReintentar, onPueblo, onQuitado, children }: Props) {
   const t = useTextos()
   const suyo = useIdioma()
   if (visitas === 'cargando') return null
@@ -40,7 +43,7 @@ export function Visitas({ visitas, idioma, pueblo, gustos, onReintentar, onPuebl
       ) : (
         <>
           {idioma !== suyo && <NoLlega texto={t.visitas.sinTraducir} onReintentar={onReintentar} />}
-          <Lista idioma={idioma} visitas={visitas} pueblo={pueblo} gustos={gustos} onPueblo={onPueblo} />
+          <Lista idioma={idioma} visitas={visitas} pueblo={pueblo} gustos={gustos} onPueblo={onPueblo} onQuitado={onQuitado} />
         </>
       )}
       {children}
@@ -48,9 +51,9 @@ export function Visitas({ visitas, idioma, pueblo, gustos, onReintentar, onPuebl
   )
 }
 
-type ListaProps = Pick<Props, 'idioma' | 'pueblo' | 'gustos' | 'onPueblo'> & { visitas: Entrada[] }
+type ListaProps = Pick<Props, 'idioma' | 'pueblo' | 'gustos' | 'onPueblo' | 'onQuitado'> & { visitas: Entrada[] }
 
-function Lista({ visitas, idioma, pueblo, gustos, onPueblo }: ListaProps) {
+function Lista({ visitas, idioma, pueblo, gustos, onPueblo, onQuitado }: ListaProps) {
   const t = useTextos()
   const suyo = useIdioma()
   const [enteras, setEnteras] = useState(false)
@@ -64,12 +67,12 @@ function Lista({ visitas, idioma, pueblo, gustos, onPueblo }: ListaProps) {
   const abierta = gustos !== null && gustos.hondura !== 'Una curiosidad'
   const pintar = (entrada: Entrada, abierta: boolean, reparo?: string) =>
     'propuesta' in entrada ? (
-      <Propuesta propuesta={entrada.propuesta} fuentes={entrada.fuentes} idioma={suyo} pueblo={pueblo} plegada onPueblo={onPueblo}>
-        {entrada.marca && (
-          <p className="reparo" lang={suyo}>
-            {entrada.marca === 'nuevo' ? t.visitas.recienEncontrado : t.visitas.sinConfirmar}
-          </p>
-        )}
+      <Propuesta propuesta={entrada.propuesta} fuentes={entrada.fuentes} idioma={suyo} pueblo={pueblo} plegada onPueblo={onPueblo} pie={entrada.id !== undefined && <Quitar id={entrada.id} onQuitado={() => onQuitado(entrada.id!, entrada.propuesta.titulo)} />}>
+        <p className="senas" lang={suyo}>
+          <span>{[...entrada.temas, entrada.andar].map((o) => t.opciones[o]).join(' · ')}</span>
+          {entrada.quien && <span>{t.visitas.loBusco(entrada.quien)}</span>}
+          {entrada.marca && <span>{entrada.marca === 'nuevo' ? t.visitas.recienEncontrado : t.visitas.sinPublicar}</span>}
+        </p>
         {reparo && (
           <p className="reparo" lang={suyo}>
             {reparo}

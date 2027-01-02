@@ -142,7 +142,8 @@ export const ca: Textos = {
     masDetalle: 'La seva història i com anar-hi',
     verMas: (n) => `Veure’n ${n} més`,
     recienEncontrado: 'Acabat de trobar',
-    sinConfirmar: 'Sense confirmar: només ho veus tu, fins que tanquis barris',
+    sinPublicar: 'Desat, encara sense publicar',
+    loBusco: (quien) => `Ho va cercar ${quien}`,
     abrirMapa: 'Obrir al mapa',
     todoElAno: 'Tot l’any',
     cuando: (dias, meses) =>
@@ -168,6 +169,15 @@ export const ca: Textos = {
     'Para contar': 'Per contar',
   },
 
+  quitar: {
+    quitar: 'Llevar aquesta troballa',
+    seguro: 'Llevar-la per a tothom?',
+    aviso: 'Fes-ho només si saps que no és fidedigna o que no s’hauria de veure. Desapareix de tots els mòbils i no es tornarà a proposar.',
+    si: 'Sí, llevar',
+    cancelar: 'Cancel·lar',
+    fallo: 'No s’ha pogut llevar. Comprova la xarxa i torna-ho a provar.',
+  },
+
   busqueda: {
     nombre: 'Cerca de la família',
     palabra: 'La paraula és',
@@ -178,6 +188,8 @@ export const ca: Textos = {
     hayAlgo: (pueblo) => `Hi ha alguna cosa amagada a ${pueblo}`,
     yaLaSabes: 'Ja saps la paraula. Toca per cercar-ho.',
     seAbreCon: 'S’obre amb una paraula que només sap la família.',
+    quien: 'Qui cerca',
+    quienNota: 'Si poses un nom, el veurà tothom a la fitxa.',
     buscandoEn: (pueblo) => `Cercant a ${pueblo}…`,
     mientrasTanto: 'Tarda un minut o dos. Pots llegir altres visites o tancar aquest panell: el que surti s’afegirà a la llista. Si surts de l’app, en tornar encara serà aquí.',
     verComoVa: 'Veure com va',

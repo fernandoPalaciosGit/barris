@@ -157,7 +157,8 @@ export const es = {
     masDetalle: 'Su historia y cómo ir',
     verMas: (n: number) => `Ver ${n} más`,
     recienEncontrado: 'Recién encontrado',
-    sinConfirmar: 'Sin confirmar: solo lo ves tú, hasta que cierres barris',
+    sinPublicar: 'Guardado, aún sin publicar',
+    loBusco: (quien: string) => `Lo buscó ${quien}`,
     abrirMapa: 'Abrir en el mapa',
     todoElAno: 'Todo el año',
     /** `dias` y `meses` son fechas cualesquiera que caen en ellos. */
@@ -185,6 +186,15 @@ export const es = {
     'Para contar': 'Para contar',
   },
 
+  quitar: {
+    quitar: 'Quitar este hallazgo',
+    seguro: '¿Quitarlo para todos?',
+    aviso: 'Hazlo solo si sabes que no es fidedigno o que no debería verse. Desaparece de todos los móviles y no se volverá a proponer.',
+    si: 'Sí, quitar',
+    cancelar: 'Cancelar',
+    fallo: 'No se ha podido quitar. Comprueba tu red y vuelve a probar.',
+  },
+
   busqueda: {
     nombre: 'Búsqueda de la familia',
     palabra: 'La palabra es',
@@ -195,6 +205,8 @@ export const es = {
     hayAlgo: (pueblo: string) => `Hay algo escondido en ${pueblo}`,
     yaLaSabes: 'Ya sabes la palabra. Toca para buscarlo.',
     seAbreCon: 'Se abre con una palabra que solo sabe la familia.',
+    quien: 'Quién busca',
+    quienNota: 'Si pones un nombre, lo verá cualquiera en la ficha.',
     buscandoEn: (pueblo: string) => `Buscando en ${pueblo}…`,
     mientrasTanto: 'Tarda uno o dos minutos. Puedes leer otras visitas o cerrar este panel: lo que salga se añadirá a la lista. Si sales de la app, al volver seguirá aquí.',
     verComoVa: 'Ver cómo va',

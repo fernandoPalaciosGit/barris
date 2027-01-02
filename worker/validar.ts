@@ -1,6 +1,6 @@
 import { ANDARES, COMPANIAS, IDIOMAS, TEMAS, type Idioma } from '@pobles/textos'
 import { PUEBLOS as CATALOGO } from '../src/pueblos/pueblos.ts'
-import { HONDURAS, MAX_DIAS, MAX_TEMAS, type Busqueda } from '../src/consulta/protocolo.ts'
+import { HONDURAS, MAX_DIAS, MAX_QUIEN, MAX_TEMAS, type Busqueda } from '../src/consulta/protocolo.ts'
 import { diasEntre, esFecha } from '../src/consulta/fechas.ts'
 
 export const esIdioma = (valor: unknown): valor is Idioma => IDIOMAS.includes(valor as Idioma)
@@ -10,6 +10,13 @@ export const esPueblo = (valor: unknown): valor is string => typeof valor === 's
 /** Lo que se guarda en la base: el nombre puede cambiar de grafía, y el identificador no. */
 export const idDe = (pueblo: string) => PUEBLOS.get(pueblo)!
 const esta = <T extends string>(lista: readonly T[], valor: unknown): valor is T => lista.includes(valor as T)
+
+/** La firma de quien busca. La lee cualquiera en la ficha, así que solo letras y corta. */
+export const leerQuien = (cuerpo: unknown): string | null => {
+  const { quien } = (cuerpo ?? {}) as { quien?: unknown }
+  const nombre = typeof quien === 'string' ? quien.trim().replace(/\s+/g, ' ') : ''
+  return nombre.length <= MAX_QUIEN && /^\p{L}[\p{L}\p{M}'’. -]*$/u.test(nombre) ? nombre : null
+}
 
 /** Solo valores conocidos: nadie puede usar la clave para preguntar otra cosa. */
 export const validar = (cuerpo: unknown, hoy: string): Busqueda | null => {

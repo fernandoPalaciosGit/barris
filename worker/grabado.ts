@@ -6,12 +6,12 @@ import type { Busqueda } from '../src/consulta/protocolo.ts'
  */
 const bloque = (texto: string, url?: string) => ({ texto, url })
 const RESPUESTA = [
-  bloque('## Hallazgo de muestra\n'),
+  bloque('## Hallazgo de muestra\n- En breve: una ficha inventada para probar cómo se ve\n'),
   bloque('Texto de muestra con una fuente', 'https://example.com/uno'),
   bloque(' y con otra distinta.', 'https://example.org/dos'),
   bloque('\n- Dónde: un lugar inventado\n- Andar: 1 km, llano\n- Vigencia: todo el año\n- Cuándo: el primer día por la mañana\n- Certeza: es una muestra\n\n'),
-  bloque('## Segunda muestra\n'),
-  bloque('Este solo tiene una fuente, así que queda como dudoso.', 'https://example.com/tres'),
+  bloque('## Segunda muestra\n- En breve: otra ficha inventada, con una sola fuente\n'),
+  bloque('Este solo tiene una fuente, así que se publica y se revisa después.', 'https://example.com/tres'),
   bloque('\n- Dónde: otro lugar inventado\n- Vigencia: de noviembre a enero\n- Cuándo: el último día\n- Certeza: es una muestra'),
 ]
 

@@ -5,10 +5,12 @@ import { HORAS_PARA_RECUPERAR, type Busqueda } from '../consulta/protocolo.ts'
 import { sumar, VACIA, type Respuesta } from '../consulta/respuesta.ts'
 import { registrar } from '../fallos/registro.ts'
 import * as memoria from '../memoria.ts'
+import { leerPalabra, olvidarPalabra, recordarPalabra, usePalabra } from '../palabra.ts'
 
-export type Consulta = { busqueda: Busqueda; respuesta: Respuesta; error?: Motivo; /** La conexión se ha cerrado: lo encontrado ya está guardado. */ cerrada?: boolean }
+export type Consulta = { busqueda: Busqueda; respuesta: Respuesta; error?: Motivo; /** La conexión se ha cerrado: lo encontrado ya está guardado. */ cerrada?: boolean; /** Títulos que alguien ha quitado después desde este móvil. */ quitados?: string[] }
+/** Lo que se escribe para buscar. Sin `codigo`, vale la palabra que ya se recuerda. */
+export type Paso = { codigo?: string; quien: string }
 
-const CODIGO = 'barris:codigo'
 /** La búsqueda que aún no ha terminado de llegar. El móvil puede cerrar la página mientras se está en otra app. */
 const PENDIENTE = 'barris:busqueda'
 /** La búsqueda sigue en el servidor: si se corta la conexión, se vuelve a enganchar. */
@@ -46,18 +48,13 @@ const leerPendiente = (): Pendiente | null => {
 /** Guarda lo encontrado en cada pueblo: al volver a él sigue ahí. */
 export function useConsultas() {
   const [consultas, setConsultas] = useState<Record<string, Consulta>>({})
-  /** La última palabra que el servidor aceptó en este móvil. */
-  const [palabra, setPalabra] = useState(() => memoria.leer(CODIGO) ?? '')
+  const conocida = usePalabra() !== ''
   const corte = useRef<AbortController>(null)
 
-  const guardar = (nueva: string) => {
-    if (nueva) memoria.guardar(CODIGO, nueva)
-    else memoria.olvidar(CODIGO)
-    setPalabra(nueva)
-  }
-
-  /** `retomar`: seguir la que quedó a medias, sin empezar otra. */
-  const lanzar = async (id: string, busqueda: Busqueda, codigo = palabra, retomar = false) => {
+  /** Sin `paso`, sigue la que quedó a medias, sin empezar otra. */
+  const lanzar = async (id: string, busqueda: Busqueda, paso?: Paso) => {
+    const retomar = !paso
+    const codigo = paso?.codigo ?? leerPalabra()
     corte.current?.abort()
     const mio = new AbortController()
     corte.current = mio
@@ -73,7 +70,7 @@ export function useConsultas() {
     // El primer sí del servidor ya demuestra que la palabra vale, aunque luego se corte la red.
     let aceptada = retomar
     const alAceptar = () => {
-      if (codigo !== palabra) guardar(codigo)
+      if (!aceptada) recordarPalabra(codigo)
       aceptada = true
     }
     try {
@@ -81,7 +78,7 @@ export function useConsultas() {
         try {
           // Al volver, el servidor repite todo desde el principio.
           let respuesta = VACIA
-          for await (const aviso of preguntar({ ...busqueda, codigo, ...((retomar || intento > 0) && { recuperar: true }) }, mio.signal, alAceptar)) {
+          for await (const aviso of preguntar({ ...busqueda, ...(paso && { quien: paso.quien, codigo }), ...((retomar || intento > 0) && { recuperar: true }) }, mio.signal, alAceptar)) {
             respuesta = sumar(respuesta, aviso)
             const actual = respuesta
             poner((c) => ({ ...c, respuesta: actual }))
@@ -99,8 +96,8 @@ export function useConsultas() {
             continue
           }
           const error = motivo === 'corte' && !aceptada ? 'red' : motivo
+          if (error === 'codigo') olvidarPalabra()
           if (error === 'servicio' || !(causa instanceof ErrorConsulta)) registrar('consulta', causa)
-          if (error === 'codigo') guardar('')
           const conError = (c: Consulta): Consulta => (c.respuesta.estado === 'lista' ? c : { ...cortar(c), error })
           // Sin red puede seguir en marcha en el servidor: la próxima vez que se abra la app se vuelve a mirar.
           return pasajero && aceptada ? poner(conError) : acabar(conError)
@@ -117,10 +114,14 @@ export function useConsultas() {
     retomada.current = true
     const pendiente = leerPendiente()
     // oxlint-disable-next-line react/set-state-in-effect -- arranca una petición, no deriva estado.
-    if (pendiente && palabra) void lanzar(pendiente.id, pendiente.busqueda, palabra, true)
+    if (pendiente) void lanzar(pendiente.id, pendiente.busqueda)
     // oxlint-disable-next-line react-hooks/exhaustive-deps -- solo al abrir la app.
   }, [])
 
+  /** Lo quitado tampoco se enseña entre lo recién encontrado. */
+  const olvidar = (id: string, titulo: string) =>
+    setConsultas((todas) => (todas[id] ? { ...todas, [id]: { ...todas[id], quitados: [...(todas[id].quitados ?? []), titulo] } } : todas))
+
   const buscandoEn = Object.values(consultas).find((c) => c.respuesta.estado === 'en-curso' && !c.error)?.busqueda.pueblo
-  return { consultas, buscandoEn, lanzar, conocida: palabra !== '' }
+  return { consultas, buscandoEn, lanzar, olvidar, conocida }
 }

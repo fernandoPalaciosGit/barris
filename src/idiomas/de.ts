@@ -142,7 +142,8 @@ export const de: Textos = {
     masDetalle: 'Geschichte und Anfahrt',
     verMas: (n) => `${n} weitere ansehen`,
     recienEncontrado: 'Gerade gefunden',
-    sinConfirmar: 'Unbestätigt: Nur du siehst es, bis du barris schließt',
+    sinPublicar: 'Gespeichert, noch nicht veröffentlicht',
+    loBusco: (quien) => `Gesucht von ${quien}`,
     abrirMapa: 'In Karten öffnen',
     todoElAno: 'Das ganze Jahr',
     cuando: (dias, meses) =>
@@ -168,6 +169,15 @@ export const de: Textos = {
     'Para contar': 'Zum Erzählen',
   },
 
+  quitar: {
+    quitar: 'Diesen Fund entfernen',
+    seguro: 'Für alle entfernen?',
+    aviso: 'Tu das nur, wenn du weißt, dass er nicht stimmt oder nicht zu sehen sein sollte. Er verschwindet von allen Handys und wird nicht wieder vorgeschlagen.',
+    si: 'Ja, entfernen',
+    cancelar: 'Abbrechen',
+    fallo: 'Das Entfernen hat nicht geklappt. Prüfe deine Verbindung und versuch es noch einmal.',
+  },
+
   busqueda: {
     nombre: 'Suche der Familie',
     palabra: 'Das Wort ist',
@@ -178,6 +188,8 @@ export const de: Textos = {
     hayAlgo: (pueblo) => `In ${pueblo} ist etwas verborgen`,
     yaLaSabes: 'Du kennst das Wort schon. Tippe, um danach zu suchen.',
     seAbreCon: 'Es öffnet sich mit einem Wort, das nur die Familie kennt.',
+    quien: 'Wer sucht',
+    quienNota: 'Wenn du einen Namen angibst, können ihn alle beim Fund lesen.',
     buscandoEn: (pueblo) => `Suche in ${pueblo}…`,
     mientrasTanto: 'Es dauert ein bis zwei Minuten. Du kannst andere Ausflüge lesen oder dieses Feld schließen: Was gefunden wird, kommt auf die Liste. Wenn du die App verlässt, ist die Suche beim Zurückkommen noch da.',
     verComoVa: 'Zwischenstand ansehen',

@@ -1,8 +1,8 @@
 import Anthropic from '@anthropic-ai/sdk'
 import { hoyEnMallorca } from '../src/consulta/fechas.ts'
 import { HORAS_PARA_RECUPERAR, type Aviso, type Busqueda, type MotivoCorte } from '../src/consulta/protocolo.ts'
-import { archivar, archivada, conocidos, cortar, guardar, reservar, vigente, type Gasto, type MotivoSinGuardar, type Uso } from './almacen.ts'
-import { comprobar, resumir, separar } from './comprobar.ts'
+import { apuntar, archivar, archivada, conocidos, cortar, reservar, sabido, type Gasto, type MotivoSinGuardar, type Uso } from './almacen.ts'
+import { comprobarConsulta, resumir, separar } from './comprobar.ts'
 import { consultar } from './consultar.ts'
 import { grabado, grabadoLento } from './grabado.ts'
 import { esDeMuestra, fallo, type Entorno } from './index.ts'
@@ -10,7 +10,7 @@ import { idDe } from './validar.ts'
 import visitas from './visitas.json' with { type: 'json' }
 
 /** `recuperar`: solo si ya está en marcha o terminada. Nunca empieza otra, que costaría dinero. */
-export type Encargo = { peticion: Busqueda; recuperar: boolean }
+export type Encargo = { peticion: Busqueda; recuperar: boolean; /** Con qué nombre firma quien busca, si lo ha puesto. */ quien: string | null }
 
 /** Mientras Claude piensa no hay nada que enviar, y algunas redes cierran una conexión callada en pocos segundos. */
 const LATIDO_MS = 2000
@@ -28,22 +28,19 @@ const motivoDe = (error: unknown): MotivoCorte =>
     ? 'cuenta'
     : 'servicio'
 
-/** Comprueba y guarda lo encontrado, o anota que la consulta se cortó. Nunca lanza: la persona ya tiene su respuesta. */
+/** Guarda lo encontrado y después lo comprueba, o anota que la consulta se cortó. Nunca lanza: la persona ya tiene su respuesta. */
 async function anotar(db: D1Database, cliente: Anthropic, consulta: number, peticion: Busqueda, hoy: string, avisos: Aviso[] | MotivoSinGuardar, gasto: Gasto) {
   const uso: Uso = { respuesta: gasto }
-  const barriada = idDe(peticion.pueblo)
   try {
     if (typeof avisos === 'string') return void (await cortar(db, consulta, uso, avisos))
-    // Lo primero: aunque falle la comprobación, la respuesta ya está pagada.
+    // Lo primero, porque ya está pagada: si falla lo siguiente, la tarea de cada 5 minutos la rescata de aquí.
     await archivar(db, consulta, avisos, Date.now(), PLAZO_MS).catch((error: unknown) => console.error('archivar', error))
-    const borradores = separar(avisos)
-    if (!borradores.length) return await guardar(db, consulta, barriada, hoy, [], uso)
-    const { hallazgos, gasto: comprobacion } = await comprobar(cliente, borradores, peticion, hoy, await conocidos(db, barriada))
-    await guardar(db, consulta, barriada, hoy, hallazgos, { ...uso, comprobacion })
+    await apuntar(db, consulta, idDe(peticion.pueblo), peticion, hoy, separar(avisos), uso)
   } catch (error) {
     console.error('guardar', error)
-    await cortar(db, consulta, uso, 'comprobacion').catch((otro) => console.error('cortar', otro))
+    return void (await cortar(db, consulta, uso, 'base').catch((otro) => console.error('cortar', otro)))
   }
+  await comprobarConsulta(db, cliente, consulta, hoy).catch((error: unknown) => console.error('comprobar', error))
 }
 
 type Marcha = {
@@ -76,7 +73,7 @@ export class Buscador implements DurableObject {
     return respuesta
   }
 
-  async #atender({ peticion, recuperar }: Encargo): Promise<Response> {
+  async #atender({ peticion, recuperar, quien }: Encargo): Promise<Response> {
     // Quien vuelve también quiere saber cómo se cortó.
     if (this.#marcha && (recuperar || !this.#marcha.acabada)) return this.#escuchar(this.#marcha)
     const { DB: db, CONSULTAS_AL_DIA } = this.#env
@@ -88,13 +85,13 @@ export class Buscador implements DurableObject {
       if (previa) return responder(previa.map(enLinea).join(''))
       if (recuperar) return fallo(404, 'corte')
       const guardados = await conocidos(db, barriada)
-      const sabido = [...visitas[pueblo as keyof typeof visitas], ...guardados.filter((g) => vigente(g, hoy)).map(resumir)]
+      const yaDicho = [...visitas[pueblo as keyof typeof visitas], ...guardados.filter((g) => sabido(g, hoy)).map(resumir)]
       // Puede llegar como texto desde .dev.vars o el panel, y para SQLite cualquier número es menor que un texto.
-      const consulta = await reservar(db, hoy, barriada, resto, Number(CONSULTAS_AL_DIA))
+      const consulta = await reservar(db, hoy, barriada, resto, Number(CONSULTAS_AL_DIA), quien)
       if (consulta === null) return fallo(429, 'tope')
       const marcha: Marcha = { avisos: [], oyentes: new Set(), acabada: false }
       this.#marcha = marcha
-      this.#ctx.waitUntil(this.#buscar(marcha, consulta, peticion, hoy, sabido))
+      this.#ctx.waitUntil(this.#buscar(marcha, consulta, peticion, hoy, yaDicho))
       return this.#escuchar(marcha)
     } catch (error) {
       // Sin base no hay tope, así que no se gasta.
@@ -119,7 +116,7 @@ export class Buscador implements DurableObject {
     )
   }
 
-  async #buscar(marcha: Marcha, consulta: number, peticion: Busqueda, hoy: string, sabido: string[]) {
+  async #buscar(marcha: Marcha, consulta: number, peticion: Busqueda, hoy: string, yaDicho: string[]) {
     const { avisos, oyentes } = marcha
     const { CLAUDE, ANTHROPIC_API_KEY, MODELO, DB } = this.#env
     const cliente = new Anthropic({ apiKey: ANTHROPIC_API_KEY ?? 'grabado', ...(esDeMuestra(this.#env) && { fetch: CLAUDE === 'grabado' ? grabado : grabadoLento }) })
@@ -143,7 +140,7 @@ export class Buscador implements DurableObject {
     const inicio = Date.now()
     const gasto = { entrada: 0, salida: 0, busquedas: 0, cacheEscrita: 0, cacheLeida: 0 }
     try {
-      for await (const aviso of consultar(peticion, { cliente, modelo: MODELO, hoy, senal: AbortSignal.timeout(MAXIMO_MS), sabido, gasto })) decir(aviso)
+      for await (const aviso of consultar(peticion, { cliente, modelo: MODELO, hoy, senal: AbortSignal.timeout(MAXIMO_MS), sabido: yaDicho, gasto })) decir(aviso)
     } catch (error) {
       console.error('consulta', error)
       decir({ tipo: 'error', motivo: motivoDe(error) })

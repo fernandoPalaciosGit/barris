@@ -1,0 +1,10 @@
+/* Nombres de las áreas: salen entre los de los pueblos y «sa Roqueta». Los toques los recoge .tacto, por debajo. */
+.areas { --fuerza: 0; position: absolute; inset: 0; pointer-events: none; }
+.areas button { position: absolute; left: 0; top: 0; width: 0; height: 0; opacity: var(--fuerza); pointer-events: none; will-change: transform; }
+.areas button:focus-visible { opacity: 1; outline: 0; }
+/* La letra va a su tamaño mayor y encoge con el mapa. Su medida, en Areas.tsx. */
+.areas span { position: absolute; transform: translate(-50%, -50%); white-space: nowrap; color: #fffaf0; font: italic 600 24px/1 'Literata Variable', serif; letter-spacing: 0.03em; text-shadow: 0 0 5px rgb(15 46 58 / 0.95), 0 0 11px rgb(15 46 58 / 0.8), 0 1px 3px rgb(15 46 58 / 0.9); transition: opacity 0.3s; }
+.areas button:focus-visible span { outline: 4px solid #fff; outline-offset: 6px; border-radius: 6px; }
+.areas .callada span { opacity: 0.45; }
+.leyenda.de-area { animation-delay: 0.1s; }
+@media (prefers-reduced-motion: reduce) { .areas span { transition: none; } }

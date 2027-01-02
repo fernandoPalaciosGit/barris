@@ -22,6 +22,8 @@ type Props = {
   ref: Ref<ManejoEscena>
   nav: Navegador
   elegido: string | null
+  /** El área que se está leyendo. */
+  area: string | null
   /** Los del elegido. */
   nucleos: Carga
   /** Dónde podría tocar el dedo que guía, en píxeles. */
@@ -30,12 +32,12 @@ type Props = {
   onPulso: (pulso: Pulso) => void
 }
 
-export function Escena({ ref, nav, elegido, nucleos, dianas, onPulso }: Props) {
+export function Escena({ ref, nav, elegido, area, nucleos, dianas, onPulso }: Props) {
   const datos = use(isla())
   const { invalidate, get } = useThree()
   const maqueta = useMemo(() => new Maqueta(...datos, invalidate), [datos, invalidate])
   if (import.meta.env.DEV) Object.assign(window, { __maqueta: maqueta, __gl: get().gl })
-  useEffect(() => invalidate(), [elegido, invalidate])
+  useEffect(() => invalidate(), [elegido, area, invalidate])
   useEffect(() => {
     if (!elegido || !Array.isArray(nucleos)) return
     maqueta.ponerNucleos(elegido, nucleos)
@@ -86,7 +88,7 @@ export function Escena({ ref, nav, elegido, nucleos, dianas, onPulso }: Props) {
         ...suelo(nav.camara, nav.limites.lienzo, punto),
         vale: () => maqueta.puebloEn(punto, nav.limites.lienzo, camera) === id,
       }))
-    const anima = maqueta.avanzar(gl, ahora, segundos, elegido, nav, paradas)
+    const anima = maqueta.avanzar(gl, ahora, segundos, elegido, nav, paradas, area)
 
     const { d } = nav.camara
     const { x, y, z } = ojo(nav.camara)

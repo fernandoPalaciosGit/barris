@@ -38,11 +38,13 @@ type Props = {
   oculto: boolean
   /** Ya hay figuras que colocar. */
   onListo: () => void
+  /** Se abre una leyenda. */
+  onAbrir: () => void
 }
 type Sitio = Punto & { l: Leyenda; ancho: number; rumbo: Punto; visible: boolean }
 
 /** Las figuras del mar y la leyenda que cuenta cada una. */
-export default function Mar({ ref, oculto, onListo }: Props) {
+export default function Mar({ ref, oculto, onListo, onAbrir }: Props) {
   const t = useTextos()
   const textos = TEXTOS_LEYENDAS[useIdioma()]
   const [halladas, setHalladas] = useState(() => leerHalladas(memoria.leer(CLAVE)))
@@ -75,6 +77,7 @@ export default function Mar({ ref, oculto, onListo }: Props) {
       const { viento, grados } = pararRosa(giro)
       if (id === 'rosa') poner(id, { '--giro': `${grados}deg` })
       navigator.vibrate?.(12)
+      onAbrir()
       setAbierta({ id, viento, arriba: !!sitio && sitio.y > window.innerHeight * 0.55, derecha: !!sitio && sitio.x < window.innerWidth / 2 })
       setHalladas((antes) => {
         const ahora = [...new Set([...antes, id])]
@@ -82,7 +85,7 @@ export default function Mar({ ref, oculto, onListo }: Props) {
         return ahora
       })
     },
-    [acabar],
+    [acabar, onAbrir],
   )
   const cerrar = useCallback(() => {
     for (const { id } of figuras) poner(id, { '--giro': '0deg', '--tx': '0px', '--ty': '0px' })

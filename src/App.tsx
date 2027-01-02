@@ -29,6 +29,11 @@ export function App() {
   const alto = useSyncExternalStore(suscribir, () => window.innerHeight)
   const lateral = ancho >= 860
   const [elegido, setElegido] = useState(() => pedido(window.location.search))
+  const [area, setArea] = useState<string | null>(null)
+  const elegir = (id: string) => {
+    setArea(null)
+    setElegido(id)
+  }
   const [latido, setLatido] = useState(0)
   const zona = {
     x0: elegido && lateral ? LATERAL : 0,
@@ -41,11 +46,11 @@ export function App() {
     <CSPProvider disableStyleElements>
       <Pegatina visible={elegido === null} app={{ title: 'Barris de Palma', text: t.mensaje, url: DIRECCION }} qr={QR} tinta="#0b4456" colores={COLORES} textos={t.compartir}>
       <main>
-        <Mapa lienzo={{ ancho, alto }} zona={zona} elegido={elegido} latido={latido} onElegir={setElegido} />
+        <Mapa lienzo={{ ancho, alto }} zona={zona} elegido={elegido} area={area} latido={latido} onElegir={elegir} onArea={setArea} />
         <h1 className="solo-lectores">barris</h1>
         {/* El mapa se vale sin ellos. */}
         <Cortafuegos sitio="pantalla">
-          <Buscador oculto={elegido !== null} onElegir={setElegido} />
+          <Buscador oculto={elegido !== null} onElegir={elegir} onArea={setArea} />
         </Cortafuegos>
         {/* El idioma va en la esquina: de cerca el avión se esconde y no debe dejar un hueco. */}
         <div className="esquina">

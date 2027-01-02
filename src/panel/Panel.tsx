@@ -21,6 +21,8 @@ import { useFrase } from './useFrase.ts'
 /** Fracción de la pantalla que ocupa el panel a medio abrir. */
 export const MEDIO = 0.5
 const ENTERO = 0.9
+/** Un toque aquí no empieza a arrastrar el panel: así el arrastre no puede quedarse con el clic. */
+const SIN_ARRASTRE = { 'data-base-ui-swipe-ignore': '' }
 
 type Vista = 'hallazgos' | 'siempre' | 'secreto'
 type Props = {
@@ -170,7 +172,7 @@ function Contenido({ id, lateral, hoy, gustos, ajustada, consulta, buscandoEn, c
             </>
           )}
         </div>
-        <Drawer.Close className="cerrar" aria-label={t.cerrar}>
+        <Drawer.Close className="cerrar" {...SIN_ARRASTRE} aria-label={t.cerrar}>
           <svg viewBox="0 0 24 24" aria-hidden="true">
             <path d="M6 6l12 12M18 6L6 18" />
           </svg>
@@ -179,17 +181,17 @@ function Contenido({ id, lateral, hoy, gustos, ajustada, consulta, buscandoEn, c
       <Drawer.Content className="cuerpo" ref={cuerpo}>
         <div className="caminos">
           {(vista === 'hallazgos' || vista === 'secreto') && (
-            <button type="button" className="volver" onClick={() => ver('siempre')}>
+            <button type="button" className="volver" {...SIN_ARRASTRE} onClick={() => ver('siempre')}>
               {t.panel.queHacer(nombre)}
             </button>
           )}
           {vista !== 'hallazgos' && !ajustando && aparte && (
-            <button type="button" className="volver" onClick={() => ver('hallazgos')}>
+            <button type="button" className="volver" {...SIN_ARRASTRE} onClick={() => ver('hallazgos')}>
               {t.panel.verEncontrado}
             </button>
           )}
           {vista === 'siempre' && !ajustando && conocida && sePuedeBuscar && !aparte && !buscandoEn && (
-            <button type="button" className="volver" onClick={() => ver('secreto')}>
+            <button type="button" className="volver" {...SIN_ARRASTRE} onClick={() => ver('secreto')}>
               {t.panel.buscarEscondido}
             </button>
           )}
@@ -264,13 +266,13 @@ function Lectura({ nombre, lema, parrafos, idioma, lateral }: LecturaProps) {
   const t = useTextos()
   return (
     <Drawer.Root swipeDirection={lateral ? 'left' : 'down'}>
-      <Drawer.Trigger className="leer">{t.panel.leer}</Drawer.Trigger>
+      <Drawer.Trigger className="leer" {...SIN_ARRASTRE}>{t.panel.leer}</Drawer.Trigger>
       <Drawer.Portal>
         <Drawer.Backdrop className="velo" forceRender />
         <Drawer.Viewport className="sitio">
           <Drawer.Popup className={lateral ? 'panel lateral lectura' : 'panel lectura'}>
             <div className="asa" />
-            <Drawer.Close className="cerrar" aria-label={t.panel.cerrarHistoria}>
+            <Drawer.Close className="cerrar" {...SIN_ARRASTRE} aria-label={t.panel.cerrarHistoria}>
               <svg viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M6 6l12 12M18 6L6 18" />
               </svg>

@@ -58,6 +58,8 @@ export const uniformes = {
   uAlza: { value: 1 },
   /** Cuánto se apaga el resto cuando hay un pueblo levantado. */
   uCalma: { value: 0 },
+  /** Cuánto mandan las áreas: las juntas entre pueblos se borran. */
+  uAreas: { value: 0 },
   uSombra: { value: null as Texture | null },
   uSombraCaja: { value: new Vector4() },
   uLindes: { value: null as Texture | null },
@@ -123,6 +125,8 @@ export const materialPieza = (relieve: Texture, [x0, z0, x1, z1]: Caja) =>
       ...uniformes,
       uRelieve: { value: relieve },
       uElegido: { value: 0 },
+      /** Cuánto se apaga porque se está leyendo otra área. El segundo es para la parte que cae en otro distrito. */
+      uCallada: { value: new Vector2() },
       /** 1 mientras la pieza está en el aire: no recibe su propia sombra. */
       uVuela: { value: 0 },
       uCaja: { value: new Vector4(x0, z0, x1, z1) },
@@ -143,12 +147,15 @@ export const materialPieza = (relieve: Texture, [x0, z0, x1, z1]: Caja) =>
     polygonOffsetUnits: 1,
     vertexShader: /* glsl */ `
       attribute float pared;
+      attribute float aparte;
       uniform float uAlza;
+      varying float vAparte;
       varying vec3 vSitio;
       varying float vPared;
       varying float vNivel;
       void main() {
         vPared = pared;
+        vAparte = aparte;
         vec3 p = position;
         if (p.y > 0.0) p.y *= uAlza;
         vSitio = p;
@@ -165,6 +172,9 @@ export const materialPieza = (relieve: Texture, [x0, z0, x1, z1]: Caja) =>
       uniform vec3 uMares, uMaresHondo, uPapel, uLuz;
       uniform vec2 uOrigen, uMarca;
       uniform float uElegido, uVuela, uCalma;
+      uniform vec2 uCallada;
+      uniform float uAreas;
+      varying float vAparte;
       varying vec3 vSitio;
       varying float vPared;
       varying float vNivel;
@@ -197,12 +207,13 @@ export const materialPieza = (relieve: Texture, [x0, z0, x1, z1]: Caja) =>
         }
         // Junta entre piezas: sombra pegada al linde, de grosor fijo en pantalla.
         float alLinde = (1.0 - texture2D(uLindes, enRelieve).r) * 16.0 / (uGrano * 5.0);
-        float junta = pow(max(0.0, 1.0 - alLinde), 1.6) * (1.0 - uVuela);
+        float junta = pow(max(0.0, 1.0 - alLinde), 1.6) * (1.0 - uVuela) * (1.0 - 0.85 * uAreas);
         c *= 1.0 - junta * vec3(0.46, 0.38, 0.40);
         c = mix(c, c * vec3(0.38, 0.48, 0.52), sombra(vSitio.xz) * (1.0 - uVuela));
         float gris = dot(c, vec3(0.3, 0.59, 0.11));
         float apagado = uCalma * (1.0 - uElegido);
         c = mix(c, mix(vec3(gris), uPapel, 0.35), apagado * 0.62);
+        c = mix(c, mix(vec3(gris), uPapel, 0.3), mix(uCallada.x, uCallada.y, vAparte) * 0.7);
         float metros = vSitio.y * METROS;
         float l = luz(vSitio.xz);
         float o = onda(vSitio.xz);

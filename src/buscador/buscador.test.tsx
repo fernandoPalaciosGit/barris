@@ -57,9 +57,10 @@ describe('parecidos', () => {
 describe('buscador', () => {
   const montar = () => {
     const onElegir = vi.fn()
-    render(<Buscador oculto={false} onElegir={onElegir} />)
+    const onArea = vi.fn()
+    render(<Buscador oculto={false} onElegir={onElegir} onArea={onArea} />)
     const campo = screen.getByRole<HTMLInputElement>('textbox', { name: 'Buscar un barrio' })
-    return { onElegir, campo }
+    return { onElegir, onArea, campo }
   }
   it('la lista solo sale al tocarlo, y al elegir se cierra y se vacía', () => {
     const { onElegir, campo } = montar()
@@ -88,5 +89,14 @@ describe('buscador', () => {
     fireEvent.change(campo, { target: { value: 'la lon' } })
     fireEvent.submit(campo.closest('form')!)
     expect(onElegir).toHaveBeenCalledWith(puebloLlamado('La Llotja i el Puig de Sant Pere')!.id)
+  })
+  it('un distrito también se encuentra, y sin escribir no sale', () => {
+    const { onElegir, onArea, campo } = montar()
+    fireEvent.focus(campo)
+    expect(screen.getAllByRole('button')).toHaveLength(PUEBLOS.length)
+    fireEvent.change(campo, { target: { value: 'poniente' } })
+    fireEvent.submit(campo.closest('form')!)
+    expect(onArea).toHaveBeenCalledWith('ponent')
+    expect(onElegir).not.toHaveBeenCalled()
   })
 })

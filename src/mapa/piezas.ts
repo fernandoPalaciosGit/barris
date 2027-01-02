@@ -5,8 +5,8 @@ import { PUEBLOS } from '../pueblos/pueblos.ts'
 import { leerRelieve, type Encargo, type Relieve, type Trazado } from './relieve.ts'
 
 export type Forma = { id: string; malla: BufferGeometry; linde: LineSegmentsGeometry }
-/** Las piezas y las líneas que las separan entre sí y del mar. */
-export type Isla = { formas: Forma[]; interiores: Float32Array; orilla: Float32Array }
+/** Las piezas y las líneas que las separan entre sí y del mar. Las `fronteras` separan además dos áreas. */
+export type Isla = { formas: Forma[]; interiores: Float32Array; fronteras: Float32Array; orilla: Float32Array }
 
 const montar = ({ id, posiciones, pared, indices, linde }: Trazado): Forma => {
   const malla = new BufferGeometry()

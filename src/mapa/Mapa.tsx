@@ -1,7 +1,7 @@
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore, type PointerEvent } from 'react'
 import type { ManejoAreas } from '../areas/Areas.tsx'
 import { areaEn, fuerzaAreas, MIRADOR, nitidezPueblos } from '../areas/areas.ts'
-import { alLado, DE_LEJOS, encuadrar, MAR_ADENTRO, proyectar, suelo, vecinas, type Lienzo, type Zona } from './camara.ts'
+import { DE_LEJOS, encuadrar, MAR_ADENTRO, proyectar, sinAlejarse, suelo, type Lienzo, type Zona } from './camara.ts'
 import { ErrorDeCarga, olvidarCarga } from './carga.ts'
 import { Escena, type ManejoEscena, type Pulso } from './Escena.tsx'
 import { NoLlega } from '../fallos/Avisos.tsx'
@@ -61,6 +61,8 @@ export function Mapa({ lienzo, zona, elegido, area, latido, onElegir, onArea }: 
   const quieto = useSyncExternalStore(suscribirQuietud, () => QUIETUD.matches)
   const escena = useRef<ManejoEscena>(null)
   const marco = useRef<HTMLDivElement>(null)
+  /** Zona elegida con el dedo, y el punto del suelo que se tocó. */
+  const tocado = useRef<{ id: string; x: number; z: number } | null>(null)
   const nombres = useRef(new Map<string, HTMLButtonElement>())
   const nombresCaja = useRef<HTMLElement>(null)
   const mano = useRef<HTMLDivElement>(null)
@@ -126,23 +128,23 @@ export function Mapa({ lienzo, zona, elegido, area, latido, onElegir, onArea }: 
         escena.current?.ondaEn(nav.dedo)
         if (!id) return
         navigator.vibrate?.(12)
+        tocado.current = { id, ...suelo(nav.camara, nav.limites.lienzo, punto) }
         onElegir(id)
       },
     })
   })
 
-  // Vuela solo cuando cambia el pueblo o el hueco que deja el panel.
-  // A una vecina no se vuela: se sigue a la misma altura, como quien arrastra el mapa.
+  // Se mueve solo cuando cambia la zona elegida o el hueco que deja el panel.
+  // De lejos se acerca; de cerca nunca se aleja: la distancia la ha puesto quien mira.
   const { x0, y0, x1, y1 } = zona
-  const anterior = useRef<string | null>(null)
   useEffect(() => {
-    const viene = anterior.current
-    anterior.current = elegido
     if (!elegido) return
-    const { caja, centro } = pueblo(elegido)
+    const { caja, centro: [x, z] } = pueblo(elegido)
     const libre = { x0: x0 + 24, y0: y0 + 24, x1: x1 - 24, y1: y1 - 24 }
     const encuadre = encuadrar(conAire(caja), lienzo, libre)
-    if (viene && viene !== elegido && vecinas(pueblo(viene).caja, caja)) nav.pasearA(alLado(nav.camara, encuadre, nav.aMano, centro, lienzo, libre))
+    const sitio = tocado.current?.id === elegido ? tocado.current : { x, z }
+    const cerca = sinAlejarse(nav.camara, encuadre, caja, sitio, lienzo, libre)
+    if (cerca) nav.pasearA(cerca)
     else nav.volarA(encuadre)
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [elegido, nav, lienzo.ancho, lienzo.alto, x0, y0, x1, y1])

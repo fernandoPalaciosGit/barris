@@ -32,8 +32,6 @@ export class Navegador {
   private rastro: { x: number; z: number; d: number; t: number }[] = []
   private inercia = { x: 0, z: 0, d: 0 }
   private viaje: { en: (t: number) => Camara; duracion: number; va: number; destino: Camara } | null = null
-  /** La distancia la ha puesto la persona, con los dedos o la rueda. */
-  aMano = false
   private encima = false
   /** En este gesto ha habido dos dedos: es un zoom, no un paseo por el mapa. */
   private pellizco = false
@@ -58,10 +56,9 @@ export class Navegador {
 
   volarA(destino: Camara) {
     this.viajar(destino, vuelo)
-    this.aMano = false
   }
 
-  /** Va a una barriada vecina. Si la persona había elegido la distancia, sigue siendo suya. */
+  /** Va a otra vista a la misma altura, como quien arrastra el mapa. */
   pasearA(destino: Camara) {
     this.viajar(destino, paseo)
   }
@@ -103,7 +100,6 @@ export class Navegador {
     if (!this.pellizco) this.dejarDeSeguir()
     const [antes, abiertos] = [this.medio(), this.apertura()]
     this.dedos.set(id, punto)
-    if (abiertos) this.aMano = true
     const zoom = abiertos ? abiertos / Math.max(1, this.apertura()) : 1
     this.libre = llevar(this.libre, this.limites.lienzo, antes, this.medio(), this.libre.d * zoom)
     this.camara = ceder(this.libre, this.limites)
@@ -135,7 +131,6 @@ export class Navegador {
     this.viaje = null
     this.inercia = { x: 0, z: 0, d: 0 }
     this.giro = { ...punto, queda: this.giro.queda + delta }
-    this.aMano = true
     if (this.sinMovimiento) this.girar(1)
     this.avisos.onCambio()
   }

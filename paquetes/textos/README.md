@@ -6,6 +6,7 @@ Lo que se cuenta de los 53 municipios de Mallorca: lema, lectura, qué se ve en 
 - `original/visitas/<código>.json`: las visitas, en castellano.
 - `traducciones/<idioma>/<código>.json`: solo los textos. Coordenadas, temas y fuentes se toman del original.
 - `leyendas/<idioma>.json`: las leyendas del mar. Se piden aparte, en `@pobles/textos/leyendas`, que también guarda sus fuentes.
+- `areas/<idioma>.json`: los distritos. Se piden aparte, en `@pobles/textos/areas`, con sus fuentes.
 - `index.ts`: tipos y cómo se cargan. Los JSON se descargan de uno en uno, con `import()`; hace falta un empaquetador que lo admita, como Vite.
 
 ## Cambiar un texto
@@ -16,7 +17,7 @@ Lo que se cuenta de los 53 municipios de Mallorca: lema, lectura, qué se ve en 
 
 ## Añadir un idioma
 
-1. Crea `traducciones/<idioma>/` con los 53 archivos y `leyendas/<idioma>.json`, y añádelo a `IDIOMAS` y a `leyendas.ts`.
+1. Crea `traducciones/<idioma>/` con los 53 archivos `leyendas/<idioma>.json` y `areas/<idioma>.json`, y añádelo a `IDIOMAS`, a `leyendas.ts` y a `areas.ts`.
 2. En la app, `pnpm build` y las pruebas señalan lo que falta: `src/idiomas/<idioma>.ts`, su nombre y la lengua del prompt.
 
 ## Usarlo en otra app

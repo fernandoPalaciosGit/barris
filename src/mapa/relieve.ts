@@ -1,3 +1,5 @@
+import { areaEn } from '../areas/areas.ts'
+
 // Lectura del relieve, sin three ni React: la hace relieve.worker.ts, para no parar la página al abrir.
 
 /** El relieve se exagera: a escala real la Tramuntana apenas se levantaría de la mesa. */
@@ -18,7 +20,7 @@ export type Trazado = {
   /** Extremos de cada tramo del borde. */
   linde: Float32Array<ArrayBuffer>
 }
-export type Relieve = { piezas: Trazado[]; interiores: Float32Array<ArrayBuffer>; orilla: Float32Array<ArrayBuffer> }
+export type Relieve = { piezas: Trazado[]; interiores: Float32Array<ArrayBuffer>; fronteras: Float32Array<ArrayBuffer>; orilla: Float32Array<ArrayBuffer> }
 export type Encargo = { datos: ArrayBuffer; ids: string[] }
 
 /**
@@ -72,27 +74,31 @@ const trazar = (id: string, puntos: Uint16Array, caras: Uint16Array, bordes: Uin
   return { id, posiciones, pared, indices, linde }
 }
 
+type Tramo = { tramo: Float32Array; veces: number; area: string; frontera: boolean }
+
 /**
- * Separa los lindes entre dos pueblos, que en las piezas vienen repetidos, de la costa. Cada tramo sale una sola vez:
+ * Separa los lindes entre dos pueblos, que en las piezas vienen repetidos, de la costa. Los que además separan dos
+ * áreas van aparte, en `fronteras`. Cada tramo sale una sola vez:
  * dibujado dos veces, el trazo engorda a trozos.
  */
 const repartirLindes = (piezas: Trazado[]) => {
-  const tramos = new Map<string, { tramo: Float32Array; veces: number }>()
-  for (const { linde } of piezas) {
+  const tramos = new Map<string, Tramo>()
+  for (const { id, linde } of piezas) {
     for (let i = 0; i < linde.length; i += 6) {
       const tramo = linde.subarray(i, i + 6)
       const [a, b] = [`${tramo[0]},${tramo[2]}`, `${tramo[3]},${tramo[5]}`]
       const clave = a < b ? `${a}|${b}` : `${b}|${a}`
       const visto = tramos.get(clave)
-      if (visto) visto.veces++
-      else tramos.set(clave, { tramo, veces: 1 })
+      const area = areaEn(id, (tramo[0] + tramo[3]) / 2, (tramo[2] + tramo[5]) / 2)
+      if (visto) Object.assign(visto, { veces: visto.veces + 1, frontera: visto.area !== area })
+      else tramos.set(clave, { tramo, veces: 1, area, frontera: false })
     }
   }
-  const juntar = (deCosta: boolean) => {
-    const suyos = [...tramos.values()].filter(({ veces }) => (veces === 1) === deCosta)
+  const juntar = (vale: (t: Tramo) => boolean) => {
+    const suyos = [...tramos.values()].filter(vale)
     const todos = new Float32Array(suyos.length * 6)
     suyos.forEach(({ tramo }, i) => todos.set(tramo, i * 6))
     return todos
   }
-  return { interiores: juntar(false), orilla: juntar(true) }
+  return { interiores: juntar((t) => t.veces > 1 && !t.frontera), fronteras: juntar((t) => t.frontera), orilla: juntar((t) => t.veces === 1) }
 }

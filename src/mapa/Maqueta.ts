@@ -1,16 +1,17 @@
-import { Mesh, PlaneGeometry, Raycaster, Vector2, Vector3, type Camera, type Texture, type WebGLRenderer } from 'three'
+import { BufferAttribute, Mesh, PlaneGeometry, Raycaster, Vector2, Vector3, type Camera, type Texture, type WebGLRenderer } from 'three'
 import { LineMaterial } from 'three/addons/lines/LineMaterial.js'
 import { LineSegments2 } from 'three/addons/lines/LineSegments2.js'
 import { LineSegmentsGeometry } from 'three/addons/lines/LineSegmentsGeometry.js'
+import { areaDe, areaEn, fuerzaAreas, PARTIDAS } from '../areas/areas.ts'
 import { DE_LEJOS, grano, type Lienzo, type Punto } from './camara.ts'
 import { Guia, type Parada } from './Guia.ts'
 import { materialHueco, materialMar, materialPieza, uniformes } from './materiales.ts'
 import type { Navegador } from './Navegador.ts'
 import { Oleaje } from './Oleaje.ts'
-import { Nucleos } from './Nucleos.ts'
+import { entreZonas, Nucleos } from './Nucleos.ts'
 import type { Nucleo } from '../nucleos/nucleos.ts'
 import type { Isla } from './piezas.ts'
-import type { Volumen } from './relieve.ts'
+import { aUnidades, type Volumen } from './relieve.ts'
 import { Sombra } from './Sombra.ts'
 import { Ciudad } from './Ciudad.ts'
 import { Detalle } from './Detalle.ts'
@@ -50,12 +51,19 @@ const trazo = (color: string, linewidth: number) => {
   }
   return material
 }
+/** Grosor de un linde, y lo que engorda el que separa dos áreas. */
+const LINDE = 1.25
+const REFUERZO = 0.9
 const lineas = (posiciones: Float32Array, material: LineMaterial) => new LineSegments2(new LineSegmentsGeometry().setPositions(posiciones), material)
 
 /** Los objetos de three que forman la isla y lo que cambia en ellos de un fotograma a otro. */
 export class Maqueta {
   readonly piezas
   readonly lindes: LineSegments2
+  /** Los lindes que separan también dos áreas. */
+  private readonly fronteras: LineSegments2
+  /** Lo que parte en dos una barriada que cae en dos distritos. */
+  private readonly cortes: LineSegments2
   readonly ciudad: Ciudad
   readonly mar: Mesh
   readonly detalle: Detalle
@@ -70,7 +78,7 @@ export class Maqueta {
   private inicio = 0
   private onda = 0
 
-  constructor({ formas, interiores, orilla }: Isla, relieve: Texture, costa: Texture, lindes: Texture, entorno: Texture, ladera: Texture, avisar: () => void) {
+  constructor({ formas, interiores, fronteras, orilla }: Isla, relieve: Texture, costa: Texture, lindes: Texture, entorno: Texture, ladera: Texture, avisar: () => void) {
     uniformes.uLindes.value = lindes
     uniformes.uLadera.value = ladera
     this.piezas = formas.map(({ id, malla, linde }) => {
@@ -84,9 +92,21 @@ export class Maqueta {
       hueco.visible = false
       return { id, pieza, hueco, contorno, aire: 0, y: 0, v: 0, color: 0, derrame: 0, marca: 0, nucleos: null as Nucleos | null }
     })
+    for (const { barriada, area } of PARTIDAS) {
+      const { geometry } = this.piezas.find((p) => p.id === barriada)!.pieza
+      const { position } = geometry.attributes
+      geometry.setAttribute('aparte', new BufferAttribute(Float32Array.from({ length: position.count }, (_, i) => Number(areaEn(barriada, position.getX(i), position.getZ(i)) === area)), 1))
+    }
     this.ciudad = new Ciudad(this.piezas.map(({ pieza }) => pieza), avisar)
     this.detalle = new Detalle(this.piezas.map(({ id, pieza: { material } }) => ({ id, uniforms: material.uniforms })), avisar)
-    this.lindes = lineas(interiores, trazo('#ffffff', 1.25))
+    this.lindes = lineas(interiores, trazo('#ffffff', LINDE))
+    this.fronteras = lineas(fronteras, trazo('#ffffff', LINDE))
+    this.lindes.add(this.fronteras)
+    const cortes = PARTIDAS.flatMap(({ aparte, resto }) => entreZonas([aparte, { ...resto[0], anillos: resto.flatMap((z) => z.anillos) }]))
+    this.cortes = lineas(new Float32Array(cortes.flat().flatMap(([x, z, y]) => [x / 100, aUnidades(y), z / 100])), trazo('#ffffff', LINDE + REFUERZO))
+    this.cortes.material.transparent = true
+    this.cortes.visible = false
+    this.lindes.add(this.cortes)
     this.lindes.add(lineas(orilla, trazo('#fbfdf6', 0.8)))
     this.mar = new Mesh(new PlaneGeometry(16000, 16000).rotateX(-Math.PI / 2).translate(ANCHO / 2, 0, ALTO / 2), materialMar(costa, entorno))
     this.mar.renderOrder = -1
@@ -137,7 +157,7 @@ export class Maqueta {
   }
 
   /** Avanza todas las animaciones. Devuelve si queda alguna en marcha. */
-  avanzar(gl: WebGLRenderer, ahora: number, segundos: number, elegido: string | null, nav: Navegador, paradas: () => Parada[]): boolean {
+  avanzar(gl: WebGLRenderer, ahora: number, segundos: number, elegido: string | null, nav: Navegador, paradas: () => Parada[], area: string | null): boolean {
     this.inicio ||= ahora
     const lleva = ahora - this.inicio
     const quieto = nav.sinMovimiento
@@ -174,11 +194,41 @@ export class Maqueta {
     const calmando = !quieto && Math.abs(falta) > 0.01
     calma.value += calmando ? falta * (1 - Math.exp(-segundos / 0.14)) : falta
 
+    const callando = this.marcarAreas(segundos, elegido ? 0 : fuerzaAreas(d / entera), area, quieto)
     const moviendo = this.moverPiezas(segundos, elegido, quieto)
     const afinando = this.detalle.avanzar(gl, segundos, nav, elegido)
     const creciendo = this.ciudad.avanzar(segundos, nav, elegido)
     const marcando = this.marcar(segundos, toca, elegido, quieto)
-    return subida < 1 || guiando || this.onda > 0 || calmando || moviendo || marcando || afinando || creciendo
+    return subida < 1 || guiando || callando || this.onda > 0 || calmando || moviendo || marcando || afinando || creciendo
+  }
+
+  /** De lejos los lindes entre barriadas se borran y queda el de cada distrito. Si se está leyendo uno, los demás se apagan. */
+  private marcarAreas(segundos: number, fuerza: number, area: string | null, quieto: boolean) {
+    uniformes.uAreas.value = fuerza
+    this.borrarLindes(fuerza)
+    this.cortes.visible = fuerza > 0
+    this.cortes.material.opacity = fuerza
+    let callando = false
+    for (const { id, pieza } of this.piezas) {
+      const callada = pieza.material.uniforms.uCallada.value as Vector2
+      const aparte = PARTIDAS.find((p) => p.barriada === id)?.area ?? areaDe(id)
+      const meta = new Vector2(area && areaDe(id) !== area ? 1 : 0, area && aparte !== area ? 1 : 0)
+      const sigue = !quieto && callada.distanceTo(meta) > 0.01
+      callada.lerp(meta, sigue ? 1 - Math.exp(-segundos / 0.15) : 1)
+      callando ||= sigue
+    }
+    return callando
+  }
+
+  private borrarLindes(fuerza: number) {
+    const { material } = this.lindes
+    // Solo mientras hace falta: lo transparente se pinta después y de cerca cambiaría el orden.
+    if (material.transparent !== fuerza > 0) {
+      material.transparent = fuerza > 0
+      material.needsUpdate = true
+    }
+    material.opacity = 1 - 0.8 * fuerza
+    this.fronteras.material.linewidth = LINDE + REFUERZO * fuerza
   }
 
   private moverPiezas(segundos: number, elegido: string | null, quieto: boolean) {

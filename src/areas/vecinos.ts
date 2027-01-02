@@ -52,6 +52,8 @@ const trozos = ({ id, x, y, giro }: Puesto): Recuadro[] =>
     const [medioX, medioY] = [Math.abs(Math.cos(giro) * ancho(id)) / 8, Math.abs(Math.sin(giro) * ancho(id)) / 8]
     return [x + dx - medioX - LETRA / 2, y + dy - medioY - LETRA / 2, x + dx + medioX + LETRA / 2, y + dy + medioY + LETRA / 2]
   })
+/** Lo que ocupan en la pantalla los nombres de unas parejas. */
+export const ocupan = (parejas: Pareja[], camara: Camara, lienzo: Lienzo) => parejas.flatMap((p) => colocar(p, camara, lienzo).flatMap(trozos))
 const pisa = (a: Recuadro, b: Recuadro) => a[0] < b[2] && b[0] < a[2] && a[1] < b[3] && b[1] < a[3]
 
 type Vista = {

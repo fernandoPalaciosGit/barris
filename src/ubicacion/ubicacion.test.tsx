@@ -4,7 +4,7 @@ import { encuadrar, proyectar, type Limites } from '../mapa/camara.ts'
 import { MAPA } from '../mapa/marco.ts'
 import { Navegador } from '../mapa/Navegador.ts'
 import { MEMORIA, Paso } from './Paso.ts'
-import { aMapa, METROS } from './tierra.ts'
+import { aMapa, METROS, type Sitio } from './tierra.ts'
 import { Ubicacion } from './Ubicacion.tsx'
 
 const CORT = { longitude: 2.6502, latitude: 39.5696 }
@@ -91,9 +91,9 @@ afterEach(() => {
   vi.clearAllMocks()
 })
 const llega = (coords: { longitude: number; latitude: number }, accuracy = 12) => act(() => oyente!.bien({ coords: { ...coords, accuracy } } as GeolocationPosition))
-const montar = () => {
+const montar = (calleEn: (sitio: Sitio, antes: string | null) => Promise<string | null> = async () => null) => {
   const nav = new Navegador(todo, limites)
-  return render(<Ubicacion ref={null} nav={nav} oculto={false} quieto nombre={() => 'Cort'} sueloEn={() => ({ id: 'x', y: 0 })} pintar={() => {}} />)
+  return render(<Ubicacion ref={null} nav={nav} oculto={false} quieto nombre={() => 'Cort'} sueloEn={() => ({ id: 'x', y: 0 })} calleEn={calleEn} pintar={() => {}} />)
 }
 
 it('no pregunta al móvil hasta que se toca, dice dónde se está y se apaga del todo', () => {
@@ -186,4 +186,23 @@ it('tras una ausencia larga no se reconecta sola; tras una corta, sí', () => {
   fuera(20)
   expect(watchPosition).toHaveBeenCalledTimes(2)
   expect(screen.getByRole('button', { name: 'Volver a buscarme' })).toBeTruthy()
+})
+
+it('dice la calle con buena señal, y con mala solo la barriada', async () => {
+  montar(async () => 'Carrer de Sant Miquel')
+  fireEvent.click(screen.getByRole('button'))
+  llega(CORT)
+  await act(async () => {})
+  expect(screen.getByRole('status').textContent).toBe('Estás en Carrer de Sant Miquel, Cort')
+  llega(CORT, 50)
+  await act(async () => {})
+  expect(screen.getByRole('status').textContent).toBe('Estás en Cort')
+})
+
+it('sin los nombres de las calles sigue diciendo la barriada', async () => {
+  montar(() => Promise.reject(new Error('sin red')))
+  fireEvent.click(screen.getByRole('button'))
+  llega(CORT)
+  await act(async () => {})
+  expect(screen.getByRole('status').textContent).toBe('Estás en Cort')
 })

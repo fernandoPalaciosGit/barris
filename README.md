@@ -54,6 +54,7 @@ Para probar las consultas, copia `.dev.vars.example` como `.dev.vars`. Viene con
 - `src/mapa/teselas.ts` y `Detalle.ts`: el dibujo que aparece al acercarse. El primero elige qué teselas hacen falta y el segundo las pasa a la gráfica. Todo lo que se ve tiene que caber en los huecos: si no, el mapa parpadea al arrastrar, y hay una prueba que lo vigila.
 - `scripts/palma/`: contornos de las barriadas y las zonas, y `celdas.py`, que junta calles, edificios y árboles en `public/mapa/celdas/` (los datos de origen se bajan con `datos/`).
 - `src/mapa/Ciudad.ts`: carga las celdas cercanas y levanta edificios y árboles (`levantar.ts`). `dibujo.ts` pinta el suelo: lo usan las teselas al generarse y el móvil de cerca, en `suelo.worker.ts`.
+- `src/calles/`: los nombres de las calles. `calles.ts` decide cuáles caben (`ASOMAN`: desde qué distancia, según su importancia) y en qué calle se está; `Calles.tsx` los escribe. Salen de `public/mapa/calles.bin`, que prepara `scripts/palma/calles.py`. Es un solo archivo para toda la ciudad a propósito: así, bajarlo no dice por dónde anda quien lo pide.
 - `scripts/traer-limites.mjs`: aligera los límites de las barriadas.
 - `scripts/generar-teselas.mjs`: dibuja las teselas y la hoja de fondo. Va después de `celdas.py`.
 - `scripts/generar-mapa.mjs`: genera el relieve, la costa, la distancia a los lindes (`lindes.webp`, para la sombra de las juntas) y `pueblos.json` (`pnpm geo`). Solo hace falta si cambian los datos de origen.

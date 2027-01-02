@@ -1,6 +1,6 @@
 # barris
 
-La app de los barrios de Palma. Nace de una copia de [pobles](https://github.com/fernandoPalaciosGit/pobles) (f2acb08). El mapa ya es el de las 36 barriadas; la consulta ya pregunta por barriadas; las 36 barriadas tienen presentación y visitas en los seis idiomas. Todavía no se indexa (`noindex` en `index.html`).
+La app de los barrios de Palma. Nace de una copia de [pobles](https://github.com/fernandoPalaciosGit/pobles) (f2acb08). El mapa ya es el de las 36 barriadas; la consulta ya pregunta por barriadas; las 36 barriadas tienen presentación y visitas en los seis idiomas.
 
 Mapa en relieve de Palma que se recorre barrio a barrio, hasta sus calles. React, TypeScript, three.js y Vite, con un Worker de Cloudflare que pregunta a Claude.
 
@@ -97,8 +97,9 @@ Cada push a `main` se publica en https://barris.estoyenello.app con Cloudflare W
 ## Datos
 
 - Relieve: EU-DEM, a través de Terrain Tiles (Mapzen, en AWS). Producido con datos de Copernicus financiados por la Unión Europea.
-- Límites, costa y detalle: obra derivada de las unidades administrativas, la BTIB 2021 y el modelo de sombras LIDAR, CC BY icgib.org.
-- Núcleos de población: delimitación aproximada y no oficial de los núcleos del INE, de IBESTAT e IDEIB, CC BY. Marca lo poblado; ningún organismo publica hasta dónde llega cada pedanía.
-- La cita de estas fuentes y de las figuras de los escudos, que piden sus licencias, está al final de la lista del buscador.
-- Los escudos son dibujos propios a partir de la heráldica de cada pueblo, no los oficiales. Autores y licencias de las figuras: `src/pueblos/escudos/LICENCIAS.md`.
+- Barriadas: elaboración propia con las zonas estadísticas del Ajuntament de Palma (IMI, 2018). Distritos: Ajuntament de Palma (BOIB, 21-11-2015).
+- Calles, manzanas y sombras: obra derivada de la BTIB 2021 y del modelo de sombras LIDAR, CC BY icgib.org.
+- Edificios, caminos y parques: © colaboradores de OpenStreetMap y otros, a través de Overture Maps, ODbL.
+- Árboles y color de los tejados: medidos en la ortofoto PNOA 2024, CC BY 4.0 scne.es. Las ventanas y el color de las fachadas son inventados.
+- La cita de estas fuentes, que piden sus licencias, está al final de la lista del buscador (`creditos` en `src/idiomas/`).
 - Las figuras del mar y el pergamino son dibujos propios. Las fuentes de cada leyenda están en `paquetes/textos/leyendas.ts` y no se enseñan en la app.

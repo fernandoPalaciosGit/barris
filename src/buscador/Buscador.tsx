@@ -1,16 +1,17 @@
 import { useRef, useState } from 'react'
 import { useTextos } from '../idiomas/idioma.ts'
-import { parecidos, PUESTOS } from './parecidos.ts'
+import { areasParecidas, parecidos, PUESTOS } from './parecidos.ts'
 
-type Props = { oculto: boolean; onElegir: (id: string) => void }
+type Props = { oculto: boolean; onElegir: (id: string) => void; onArea: (id: string) => void }
 
 /** Para quien recuerda el nombre de un pueblo, pero no dónde está. De cerca se pliega en la lupa. */
-export function Buscador({ oculto, onElegir }: Props) {
+export function Buscador({ oculto, onElegir, onArea }: Props) {
   const t = useTextos()
   const campo = useRef<HTMLInputElement>(null)
   const [abierto, setAbierto] = useState(false)
   const [texto, setTexto] = useState('')
   const pueblos = parecidos(texto)
+  const areas = areasParecidas(texto)
 
   const cerrar = () => {
     setAbierto(false)
@@ -20,6 +21,10 @@ export function Buscador({ oculto, onElegir }: Props) {
   const elegir = (id: string) => {
     cerrar()
     onElegir(id)
+  }
+  const irA = (area: string) => {
+    cerrar()
+    onArea(area)
   }
   return (
     <>
@@ -36,7 +41,9 @@ export function Buscador({ oculto, onElegir }: Props) {
         <form
           onSubmit={(e) => {
             e.preventDefault()
-            if (texto.trim() && pueblos.length) elegir(pueblos[0].id)
+            if (!texto.trim()) return
+            if (pueblos.length) elegir(pueblos[0].id)
+            else if (areas.length) irA(areas[0].id)
           }}
         >
           <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -66,8 +73,18 @@ export function Buscador({ oculto, onElegir }: Props) {
                   </button>
                 </li>
               ))}
+              {areas.map(({ id, nombre }) => (
+                <li key={id}>
+                  <button type="button" onClick={() => irA(id)}>
+                    <span />
+                    <div>
+                      {nombre} <em>{t.areas.clase}</em>
+                    </div>
+                  </button>
+                </li>
+              ))}
             </ul>
-            <p role="status">{pueblos.length ? '' : t.ningunPueblo}</p>
+            <p role="status">{pueblos.length || areas.length ? '' : t.ningunPueblo}</p>
             {/* Las licencias de los datos piden citarlos. */}
             {!texto && <small>{t.creditos}</small>}
           </div>

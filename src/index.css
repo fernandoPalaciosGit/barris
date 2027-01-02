@@ -102,6 +102,7 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 .buscador .encontrados { margin-top: 8px; max-height: min(420px, 42dvh); overscroll-behavior: contain; }
 .encontrados button { display: grid; grid-template-columns: 1.5em 1fr; gap: 12px; align-items: baseline; align-content: center; width: 100%; min-height: 46px; padding: 6px 14px; border-radius: 12px; text-align: left; font-size: 1.0625rem; line-height: 1.2; }
 .encontrados span { font-size: 0.8125rem; font-variant-numeric: tabular-nums; text-align: right; color: var(--tinta-suave); }
+.encontrados em { margin-left: 4px; font-size: 0.875rem; font-style: normal; color: var(--tinta-suave); }
 .encontrados button:active, .encontrados button:focus-visible { background: var(--papel-sombra); }
 .encontrados small { display: block; margin-top: 6px; padding: 12px 14px 8px; border-top: 1px solid var(--papel-sombra); font-size: 0.75rem; line-height: 1.4; color: var(--tinta-suave); }
 .encontrados p:not(:empty) { padding: 12px 14px; color: var(--tinta-suave); }

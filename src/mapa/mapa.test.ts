@@ -179,7 +179,7 @@ describe('gestos', () => {
 
 describe('pueblos y piezas', () => {
   const { buffer, byteOffset, byteLength } = gunzipSync(readFileSync('public/mapa/piezas.bin'))
-  const { formas, interiores, orilla } = montarIsla(leerRelieve({ datos: buffer.slice(byteOffset, byteOffset + byteLength) as ArrayBuffer, ids: PUEBLOS.map((p) => p.id) }))
+  const { formas, interiores, fronteras, orilla } = montarIsla(leerRelieve({ datos: buffer.slice(byteOffset, byteOffset + byteLength) as ArrayBuffer, ids: PUEBLOS.map((p) => p.id) }))
   it('están las 36 barriadas, el aeropuerto y el puerto, cada uno con su pieza', () => {
     expect(PUEBLOS).toHaveLength(38)
     expect(formas.map((f) => f.id)).toEqual(PUEBLOS.map((p) => p.id))
@@ -189,7 +189,7 @@ describe('pueblos y piezas', () => {
   })
   it('cada linde se dibuja una sola vez, y la costa aparte', () => {
     const total = formas.reduce((n, { linde }) => n + linde.attributes.instanceStart.array.length, 0)
-    expect(interiores.length * 2 + orilla.length).toBe(total)
+    expect((interiores.length + fronteras.length) * 2 + orilla.length).toBe(total)
     expect(interiores.length).toBeGreaterThan(0)
     // Pere Garau no toca el mar: ninguno de sus lados es costa.
     const claves = (t: ArrayLike<number>) => Array.from({ length: t.length / 6 }, (_, i) => [0, 2, 3, 5].map((k) => t[i * 6 + k]).join())

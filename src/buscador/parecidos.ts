@@ -1,3 +1,4 @@
+import { AREAS, type Area } from '../areas/areas.ts'
 import { PUEBLOS, type Pueblo } from '../pueblos/pueblos.ts'
 
 /** Cómo se llaman en castellano las que no se encontrarían por parecido. */
@@ -63,4 +64,13 @@ export const parecidos = (texto: string): Pueblo[] => {
   if (empiezan.length + dentro.length || t.length < 4) return [...empiezan, ...dentro]
   const margen = t.length < 7 ? 1 : 2
   return los((n) => erratas(t, n) <= margen)
+}
+
+const AREAS_EN_CASTELLANO: Partial<Record<Area['id'], string>> = { centre: 'Centro', ponent: 'Poniente', nord: 'Norte', llevant: 'Levante', platja: 'Playa de Palma' }
+
+/** Distritos con una palabra que empiece así. Sin escribir nada no sale ninguna: la lista es de barriadas. */
+export const areasParecidas = (texto: string): Area[] => {
+  const t = llano(texto)
+  if (t.length < 2) return []
+  return AREAS.filter(({ id, nombre }) => [nombre, AREAS_EN_CASTELLANO[id] ?? ''].some((n) => ` ${llano(n)}`.includes(` ${t}`)))
 }

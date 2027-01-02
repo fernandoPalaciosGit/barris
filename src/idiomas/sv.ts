@@ -45,7 +45,7 @@ export const sv: Textos = {
   buscarPueblo: 'Sök en stadsdel',
   ningunPueblo: 'Ingen stadsdel heter så.',
   creditos:
-    'Stadsdelar: egen indelning av de statistiska områdena från Ajuntament de Palma (IMI, 2018). Gator, kvarter och skuggor: bearbetning av BTIB 2021 och LIDAR-modellen, CC BY icgib.org. Byggnader, stigar och parker: © OpenStreetMaps bidragsgivare med flera, via Overture Maps, ODbL. Träd och takfärger: uppmätta i ortofotot PNOA 2024, CC BY 4.0 scne.es. Relief EU-DEM: Copernicusdata finansierade av Europeiska unionen. Fönster och fasadfärger är påhittade.',
+    'Stadsdelar: egen indelning av de statistiska områdena från Ajuntament de Palma (IMI, 2018). Gator, kvarter och skuggor: bearbetning av BTIB 2021 och LIDAR-modellen, CC BY icgib.org. Byggnader, stigar och parker: © OpenStreetMaps bidragsgivare med flera, via Overture Maps, ODbL. Träd och takfärger: uppmätta i ortofotot PNOA 2024, CC BY 4.0 scne.es. Relief EU-DEM: Copernicusdata finansierade av Europeiska unionen. Fönster och fasadfärger är påhittade. Distrikt: Ajuntament de Palma (BOIB, 21-11-2015).',
 
   mapa: {
     pueblos: 'Stadsdelar i Palma',
@@ -67,6 +67,11 @@ export const sv: Textos = {
     denegada: 'Mobilen visar inte var du är. Tillåt plats för barris i inställningarna och tryck igen.',
     sinSenal: 'Ingen signal. Prova utomhus.',
     fuera: 'Just nu är du utanför den här kartan.',
+  },
+
+  areas: {
+    lista: 'Palmas distrikt',
+    clase: 'Distrikt',
   },
 
   leyendas: {

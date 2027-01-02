@@ -54,7 +54,7 @@ export const lv: Textos = {
   buscarPueblo: 'Meklēt apkaimi',
   ningunPueblo: 'Neviena apkaime tā nesaucas.',
   creditos:
-    'Apkaimes: pašu veidots Ajuntament de Palma (IMI, 2018) statistikas zonu sadalījums. Ielas, kvartāli un ēnas: atvasināts darbs no BTIB 2021 un LIDAR modeļa, CC BY icgib.org. Ēkas, celiņi un parki: © OpenStreetMap dalībnieki un citi, ar Overture Maps starpniecību, ODbL. Koki un jumtu krāsas: izmērīti PNOA 2024 ortofoto, CC BY 4.0 scne.es. Reljefs EU-DEM: Copernicus dati, ko finansē Eiropas Savienība. Logi un fasāžu krāsas ir izdomātas.',
+    'Apkaimes: pašu veidots Ajuntament de Palma (IMI, 2018) statistikas zonu sadalījums. Ielas, kvartāli un ēnas: atvasināts darbs no BTIB 2021 un LIDAR modeļa, CC BY icgib.org. Ēkas, celiņi un parki: © OpenStreetMap dalībnieki un citi, ar Overture Maps starpniecību, ODbL. Koki un jumtu krāsas: izmērīti PNOA 2024 ortofoto, CC BY 4.0 scne.es. Reljefs EU-DEM: Copernicus dati, ko finansē Eiropas Savienība. Logi un fasāžu krāsas ir izdomātas. Distrikti: Ajuntament de Palma (BOIB, 21-11-2015).',
 
   mapa: {
     pueblos: 'Palmas apkaimes',
@@ -76,6 +76,11 @@ export const lv: Textos = {
     denegada: 'Telefons nerāda, kur tu esi. Iestatījumos atļauj barris izmantot atrašanās vietu un pieskaries vēlreiz.',
     sinSenal: 'Nav signāla. Pamēģini ārā.',
     fuera: 'Šobrīd tu esi ārpus šīs kartes.',
+  },
+
+  areas: {
+    lista: 'Palmas distrikti',
+    clase: 'Distrikts',
   },
 
   leyendas: {

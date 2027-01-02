@@ -1,5 +1,7 @@
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore, type PointerEvent } from 'react'
-import { alLado, DE_LEJOS, encuadrar, MAR_ADENTRO, proyectar, vecinas, type Lienzo, type Zona } from './camara.ts'
+import type { ManejoAreas } from '../areas/Areas.tsx'
+import { areaEn, fuerzaAreas, MIRADOR, nitidezPueblos } from '../areas/areas.ts'
+import { alLado, DE_LEJOS, encuadrar, MAR_ADENTRO, proyectar, suelo, vecinas, type Lienzo, type Zona } from './camara.ts'
 import { ErrorDeCarga, olvidarCarga } from './carga.ts'
 import { Escena, type ManejoEscena, type Pulso } from './Escena.tsx'
 import { NoLlega } from '../fallos/Avisos.tsx'
@@ -21,9 +23,12 @@ type Props = {
   /** Parte de la pantalla que no tapa el panel. */
   zona: Zona
   elegido: string | null
+  /** El área que se está leyendo. */
+  area: string | null
   /** Cada vez que cambia, una onda recorre el pueblo elegido. */
   latido: number
   onElegir: (id: string) => void
+  onArea: (id: string | null) => void
 }
 
 const QUIETUD = matchMedia('(prefers-reduced-motion: reduce)')
@@ -34,6 +39,9 @@ const suscribirQuietud = (avisar: () => void) => {
 
 /** Las figuras del mar llegan cuando el mapa ya se ve. */
 const Mar = lazy(() => import('../leyendas/Mar.tsx'))
+
+/** Los nombres de las áreas, también: no se ven hasta que alguien se aleja. */
+const Areas = lazy(() => import('../areas/Areas.tsx'))
 
 /** Píxeles entre el centro de un nombre y la punta del dedo que guía. */
 const BAJO_NOMBRE = 14
@@ -48,7 +56,7 @@ const conAire = ([x0, z0, x1, z1]: Caja): Caja => {
   return [x - lado, z - lado, x + lado, z + lado]
 }
 
-export function Mapa({ lienzo, zona, elegido, latido, onElegir }: Props) {
+export function Mapa({ lienzo, zona, elegido, area, latido, onElegir, onArea }: Props) {
   const t = useTextos()
   const quieto = useSyncExternalStore(suscribirQuietud, () => QUIETUD.matches)
   const escena = useRef<ManejoEscena>(null)
@@ -57,6 +65,9 @@ export function Mapa({ lienzo, zona, elegido, latido, onElegir }: Props) {
   const nombresCaja = useRef<HTMLElement>(null)
   const mano = useRef<HTMLDivElement>(null)
   const mar = useRef<ManejoMar>(null)
+  const areas = useRef<ManejoAreas>(null)
+  /** El área abierta ya se ha llegado a ver: al alejarse o acercarse de más, se cierra. */
+  const areaVista = useRef(false)
   const ubicacion = useRef<ManejoUbicacion>(null)
   const alListo = useCallback(() => escena.current?.repintar(), [])
   /** El dedo que está usando una figura del mar, y los que mueven el mapa. */
@@ -102,6 +113,14 @@ export function Mapa({ lienzo, zona, elegido, latido, onElegir }: Props) {
       onCambio: () => escena.current?.repintar(),
       onToque: (punto) => {
         if (mar.current?.cerrar()) return
+        if (!elegido && fuerzaAreas(nav.camara.d / nav.limites.entera) > 0.5) {
+          const debajo = escena.current?.puebloEn(punto)
+          const sitio = suelo(nav.camara, nav.limites.lienzo, punto)
+          const suya = areas.current?.en(punto) ?? (debajo ? areaEn(debajo, sitio.x, sitio.z) : null)
+          escena.current?.ondaEn(nav.dedo)
+          if (suya) navigator.vibrate?.(12)
+          return onArea(suya === area ? null : suya)
+        }
         const { rotulos, vistos } = memoria.current
         const id = nombreEn(rotulos, vistos, nav.camara.d, elegido, punto) ?? escena.current?.puebloEn(punto)
         escena.current?.ondaEn(nav.dedo)
@@ -128,6 +147,20 @@ export function Mapa({ lienzo, zona, elegido, latido, onElegir }: Props) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [elegido, nav, lienzo.ancho, lienzo.alto, x0, y0, x1, y1])
 
+  // Pedida desde el buscador o desde una lectura, hay que alejarse para verla.
+  useEffect(() => {
+    areaVista.current = false
+    if (!area) return
+    mar.current?.cerrar()
+    const { lienzo, zona, entera } = nav.limites
+    if (fuerzaAreas(nav.camara.d / entera) > 0.5) return
+    const d = entera * MIRADOR
+    // Con la pantalla de pie, sube un poco: debajo va lo que se cuenta.
+    const y1 = lienzo.alto > lienzo.ancho ? Math.min(zona.y1, lienzo.alto - (lienzo.ancho < 360 ? 290 : 200)) : zona.y1
+    const centro = suelo({ x: 0, z: 0, d }, lienzo, { x: lienzo.ancho / 2, y: (84 + y1) / 2 })
+    nav.volarA({ x: (ISLA[0] + ISLA[2]) / 2 - centro.x, z: (ISLA[1] + ISLA[3]) / 2 - centro.z, d })
+  }, [area, nav])
+
   useEffect(() => {
     if (!latido || !elegido) return
     const [x, z] = pueblo(elegido).centro
@@ -151,11 +184,18 @@ export function Mapa({ lienzo, zona, elegido, latido, onElegir }: Props) {
         if (boton) boton.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px)`
       }
       memoria.current.rotulos = rotulos
+      areas.current?.mover(camara, nav.limites.lienzo, nav.limites.entera)
       mar.current?.mover(camara, nav.limites.lienzo, nav.limites.entera)
       ubicacion.current?.mover(levantado)
       // Mar adentro los nombres se apagan: no cabrían.
-      const nitidez = Math.min(1, Math.max(0, (1.45 - camara.d / nav.limites.entera) / 0.2)).toFixed(2)
-      nombresCaja.current?.style.setProperty('opacity', nitidez)
+      const nitidez = nitidezPueblos(camara.d / nav.limites.entera)
+      nombresCaja.current?.style.setProperty('opacity', nitidez.toFixed(2))
+      const fuerza = fuerzaAreas(camara.d / nav.limites.entera)
+      if (fuerza > 0.5) areaVista.current = true
+      else if (fuerza === 0 && areaVista.current) {
+        areaVista.current = false
+        onArea(null)
+      }
       if (alza === 1) setConMar(true)
       mano.current?.classList.toggle('visible', !!guia)
       if (guia) {
@@ -197,7 +237,7 @@ export function Mapa({ lienzo, zona, elegido, latido, onElegir }: Props) {
       for (const [id, boton] of nombres.current) boton.classList.toggle('visible', vistos.has(id))
       setCerca(camara.d < nav.limites.entera * DE_LEJOS)
     },
-    [nav, rotulados],
+    [nav, rotulados, onArea],
   )
 
   const punto = (e: PointerEvent) => ({ x: e.clientX, y: e.clientY })
@@ -259,7 +299,7 @@ export function Mapa({ lienzo, zona, elegido, latido, onElegir }: Props) {
         {!sinMapa && (
           <Lienzo3D key={intento} onFallo={alFallar}>
             <Suspense fallback={null}>
-              <Escena ref={escena} nav={nav} elegido={elegido} nucleos={nucleos} dianas={dianas} onPulso={alPulso} />
+              <Escena ref={escena} nav={nav} elegido={elegido} area={area} nucleos={nucleos} dianas={dianas} onPulso={alPulso} />
             </Suspense>
           </Lienzo3D>
         )}
@@ -292,10 +332,17 @@ export function Mapa({ lienzo, zona, elegido, latido, onElegir }: Props) {
           ))}
         </ul>
       )}
+      {conMar && !sinMapa && !elegido && (
+        <Cortafuegos sitio="pantalla">
+          <Suspense fallback={null}>
+            <Areas ref={areas} abierta={area} onAbrir={onArea} onListo={alListo} />
+          </Suspense>
+        </Cortafuegos>
+      )}
       {conMar && !sinMapa && (
         <Cortafuegos sitio="pantalla">
           <Suspense fallback={null}>
-            <Mar ref={mar} oculto={elegido !== null} onListo={alListo} />
+            <Mar ref={mar} oculto={elegido !== null} onListo={alListo} onAbrir={() => onArea(null)} />
           </Suspense>
         </Cortafuegos>
       )}

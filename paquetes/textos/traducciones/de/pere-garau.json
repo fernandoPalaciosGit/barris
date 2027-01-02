@@ -1,0 +1,29 @@
+{
+  "huella": "ea86b89ff176",
+  "lema": "Der Ingenieur der Eisenbahn",
+  "parrafos": [
+    "Pere Garau war Bauingenieur und plante die Strecke des Zugs nach Sóller. Er starb 1919, und das Viertel, das damals entstand, behielt seinen Namen.",
+    "Vorher waren hier das Gut Son Coc, das man ab 1910 aufteilte, und la Paloma, benannt nach einer Anisbrennerei. Ein Ingenieur und ein Likör: Es gibt schlechtere Gründer."
+  ],
+  "visitas": {
+    "el-mercado-de-los-coches-funebres": {
+      "titulo": "Der Markt, der etwas anderes werden sollte",
+      "dato": "Auf diesem Grundstück sollte die Garage der Leichenwagen stehen. Die Nachbarn protestierten und bekamen einen Markt.",
+      "historia": "Guillem Forteza entwarf ihn 1934, eröffnet wurde er Anfang der vierziger Jahre. Eingekauft wird hier redend, und in mehr als einer Sprache.",
+      "donde": "Mercat de Pere Garau.",
+      "antes": "Schau nach, an welchen Tagen draußen Stände stehen."
+    },
+    "ses-cent-cases": {
+      "titulo": "Die hundert Häuser, und es sind 102",
+      "dato": "Eine Genossenschaft von Briefträgern wollte anständige Häuser für Arbeiter. Sie hieß La Redención del Hogar, und es gelang ihr.",
+      "historia": "Gebaut hat sie zwischen den zwanziger Jahren und 1934 Carles Garau, der Sohn des Ingenieurs. Jedes hatte Erdgeschoss, Obergeschoss, Hof und Zisterne. Alle sagen Ses Cent Cases, die hundert Häuser, und es sind 102.",
+      "donde": "Ses Cent Cases, am Carrer de l’Arquebisbe Aspàreg. Hier wohnen Leute: Man schaut von der Straße."
+    },
+    "una-rueda-de-columnas": {
+      "titulo": "Ein Rad aus Säulen",
+      "dato": "Offiziell trägt der Platz den Namen eines republikanischen Politikers, Francesc Garcia Orell. Die Leute nennen ihn Säulenplatz.",
+      "historia": "Die Säulen stehen paarweise im Kreis und tragen eine Pergola. Gezeichnet hat ihn Guillem Forteza, von dem auch der Markt ist, gebaut wurde er in den dreißiger Jahren. Geh innen einmal ganz herum.",
+      "donde": "Plaça de les Columnes."
+    }
+  }
+}

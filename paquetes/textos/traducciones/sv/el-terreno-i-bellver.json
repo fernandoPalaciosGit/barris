@@ -1,0 +1,29 @@
+{
+  "huella": "66d06042602e",
+  "lema": "Stadsdelen som började med en kanik",
+  "parrafos": [
+    "El Terreno har fått namn efter ett lanthus som en kanik vid katedralen, Jaime Oliver, byggde 1769 nedanför Bellverskogen.",
+    "1821 drev gula febern ut folk ur Palma, och sluttningen fylldes av skjul. Senare kom de tillbaka för nöjes skull. 1887 fanns här mer än 300 hus, och sedan kom utlänningarna."
+  ],
+  "visitas": {
+    "el-castillo-redondo": {
+      "titulo": "Den runda borgen",
+      "dato": "Bellvers fängelse kallades l’Olla, grytan. Det låg i källaren i det stora tornet, skilt från borgen av en bro.",
+      "historia": "Borgen påbörjades omkring 1300 som hus åt kung Jaume II. Den är rund, och en guide säger att det inte finns någon liknande i Spanien. Sedan blev den fängelse: Jovellanos satt här i sex år, till 1808. På den övre terrassen finns fångarnas teckningar och bokstäver kvar. Runt om är det tallskog.",
+      "donde": "Castell de Bellver, mitt i Bosc de Bellver.",
+      "antes": "Skogen är fri att gå i. För att komma in i borgen behövs biljett."
+    },
+    "cuarenta-dias-de-espera": {
+      "titulo": "Parken där man väntade",
+      "dato": "Den här trädgården var en karantänsstation. Här väntade de som misstänktes bära på pest, utan att få sätta sin fot i staden.",
+      "historia": "Den byggdes i mitten av 1600-talet på grund av en epidemi som svepte över Medelhavet. Portens bågar och en del av muren finns kvar. Parken är från 1970.",
+      "donde": "Parc de la Quarentena, mellan El Terreno och strandpromenaden."
+    },
+    "la-plaza-que-no-dormia": {
+      "titulo": "Torget som aldrig sov",
+      "dato": "På femtio- och sextiotalet var Plaça Gomila känt över halva världen för sina uteserveringar och nattklubbar.",
+      "historia": "Livligt var det redan innan: 1936 hade stadsdelen 15 hotell. Sedan tog strandvägen ifrån den havsbaden, och natten flyttade någon annanstans.",
+      "donde": "Plaça Gomila, i El Terreno."
+    }
+  }
+}

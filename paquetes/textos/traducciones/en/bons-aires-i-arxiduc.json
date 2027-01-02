@@ -1,0 +1,35 @@
+{
+  "huella": "aaec47345401",
+  "lema": "The archduke’s new town",
+  "parrafos": [
+    "When Palma pulled down its walls, this is where it grew. Bernat Calvet drew the plan in 1901, in a half circle around the old city.",
+    "One street was named after Archduke Ludwig Salvator, the Austrian who travelled the island and described it, and the name passed to the neighbourhood. Where the good airs of Bons Aires come from, we have not found written down."
+  ],
+  "visitas": {
+    "carreras-de-avestruces": {
+      "titulo": "The ring where ostriches raced",
+      "dato": "The Coliseu Balear went up in about ten months and opened on 21 July 1929. Gaspar Bennàzar designed it.",
+      "historia": "It has seen bulls, concerts and even ostrich races. In 1967 it held 33 bullfights, more than Madrid’s 31. That is why many people call the area Plaça de Toros.",
+      "donde": "Coliseu Balear. The outside can always be seen.",
+      "antes": "Inside, it only opens when there is an event."
+    },
+    "el-bosque-de-los-galgos": {
+      "titulo": "The greyhounds’ wood",
+      "dato": "From 1932 to 1999 greyhounds raced here. Now there is a wood in the middle of the city, opened in 2022.",
+      "historia": "The works uncovered some 100 metres of the Font de la Vila channel, which brought water to the Muslim city from the 10th century. The trees are young: come back each year to see how much they have grown.",
+      "donde": "Bosc urbà del Canòdrom."
+    },
+    "la-casa-de-la-esquina": {
+      "titulo": "The house on the corner",
+      "dato": "Can Segura was probably the most important private house built on the avenues, where the city wall used to be.",
+      "historia": "It dates from 1907, in Modernista style, by Francesc Roca. The fourth floor is not his: it was added in 1945. From across the street, look for the point where the hand changes.",
+      "donde": "Can Segura, on the avinguda del Comte de Sallent. Seen from the street."
+    },
+    "el-archiduque-en-relieve": {
+      "titulo": "The archduke in relief",
+      "dato": "The obelisk in this square carries reliefs by Jaume Mir dedicated to the archduke, from the fifties.",
+      "historia": "Nearby, at the Set Aigües, there was from around 1449 a hospital for lepers, outside the walls. Nothing is left. It makes you think, what a city carves and what it forgets.",
+      "donde": "Plaça del Cardenal Reig."
+    }
+  }
+}

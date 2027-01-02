@@ -1,0 +1,28 @@
+{
+  "huella": "a43ddf38a526",
+  "lema": "El poble que dugué l’aigua",
+  "parrafos": [
+    "Son Sardina era una possessió dels comtes d’Aiamans. D’on sortí aquesta sardina, tan enfora de la mar, no ho explica ningú. Son Espanyol era una altra possessió, més amunt.",
+    "Hi havia aigua, molins i horts, i la gent s’hi anà quedant al voltant. Cap al 1880 arribaren cases d’estiu, i el 1888 una fàbrica de teixits."
+  ],
+  "visitas": {
+    "el-rector-que-intervino": {
+      "titulo": "El rector que donà la cara",
+      "dato": "A la Guerra Civil detengueren aquí 13 socialistes. Es creu que no en mataren cap, i el mèrit el té el capellà.",
+      "historia": "Era Gabriel Mairata, primer rector de la parròquia des del 1913. L’església és més vella: es començà el 1708, quan això eren quatre cases i depenia de Sant Jaume, a Palma.",
+      "donde": "Església de Son Sardina."
+    },
+    "los-molinos-sin-viento": {
+      "titulo": "Molins sense vent",
+      "dato": "Els molins de Son Sardina no tenien antenes: els movia l’aigua, i ja hi eren en època musulmana.",
+      "historia": "Baixava de tres fonts, la de la Vila, la d’en Baster i la de Mestre Pere. Molts feren feina fins a mitjan segle XX. Encara se’n recorden els noms: el dels Reis, el d’en Palmer, el de l’Alzina.",
+      "donde": "Son Sardina, pel camí de les síquies."
+    },
+    "el-claustro-de-la-universidad": {
+      "titulo": "La universitat en una possessió",
+      "dato": "El rectorat és la casa d’una possessió, Son Lledó, de cap al 1880. A dins hi havia 3.378 papers d’una família noble.",
+      "historia": "La universitat els digitalitzà i els tornà el 2007. En un altre edifici del campus, el Ramon Llull, hi ha part del claustre d’un convent de Palma, Santa Catalina de Sena.",
+      "donde": "Campus de la Universitat de les Illes Balears."
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "huella": "0da050ed3a2b",
+  "lema": "The governor’s garden",
+  "parrafos": [
+    "Real has nothing to do with the king. It is probably the Arabic arriat, a garden: that of the city’s Muslim governor.",
+    "Everything turned around a monastery, owner of land and of water. When the State sold it off, in the 19th century, its fields went to private owners. In 1887 this was 188 scattered buildings, with no centre."
+  ],
+  "visitas": {
+    "un-campamento-en-un-jardin": {
+      "titulo": "The monastery that moved twice",
+      "dato": "The monks first tried Esporles, then an estate near here, and around 1266 they settled at la Real.",
+      "historia": "Tradition has it that earlier, in 1229, James I’s troops camped in this garden while they besieged the city. The Cistercians left in 1835. Other friars have lived here since 1897.",
+      "donde": "Monestir de la Real.",
+      "antes": "The cloister is not always open. Ask first."
+    },
+    "los-libros-de-llull": {
+      "titulo": "Ramon Llull’s books",
+      "dato": "Ramon Llull studied within these walls, and in his will he left the friars his library.",
+      "historia": "He had been a man of the court and wanted to learn everything. Here they suggested books to him between 1265 and 1269, and later he came back to write. There are still books at la Real: the Biblioteca Balear.",
+      "donde": "Monestir de la Real.",
+      "antes": "The library is for research. Check whether you can go in."
+    },
+    "el-reparto-del-agua": {
+      "titulo": "The water deal",
+      "dato": "In 1310 the abbot and King James II split two springs: the Font de la Vila for Palma, the Font d’en Baster for the monastery.",
+      "historia": "That water had irrigated fields and turned mills since Muslim times. The en Baster irrigators formed a syndicate in 1870. To walk around the Secar is to follow old water channels.",
+      "donde": "Paths between la Real and Son Espases."
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "huella": "a1fbed91d0fe",
+  "lema": "Mazā pilsētiņa",
+  "parrafos": [
+    "Vileta nozīmē maza pilsētiņa. Tā dzima Son Palmer muižā, kad īpašnieks to no 1740. līdz 1742. gadam sadalīja apbūves gabalos. Ļaudis šo vietu sauca par el Patatí.",
+    "Te dzīvoja zemnieki un vīri, kas tuvējās raktuvēs ieguva ģipsi. Vēlāk no Palmas uz vasaru brauca ģimenes. Blakus muiža Son Serra no 1820. gada piepildījās ar taisnām ielām."
+  ],
+  "visitas": {
+    "un-barrio-dentro-de-una-finca": {
+      "titulo": "Ieliņas un taisnas ielas",
+      "dato": "Vecajā kodolā ir mazas ieliņas. To uzcēla vispirms, no 1740. gada.",
+      "historia": "Pietiek pāriet uz Son Serra, lai pamanītu atšķirību: tur no 1820. gada tās jau novilka taisnas. Īsā pastaigā redzams, kā astoņdesmit gados mainījās veids, kā būvē rajonu.",
+      "donde": "Ap Carrer del Comte, la Vileta."
+    },
+    "una-iglesia-con-prisa": {
+      "titulo": "Baznīca, ar kuru nepietika",
+      "dato": "La Vileta baznīca radās 1802. gadā. Pēc vienpadsmit gadiem jau sāka celt citu.",
+      "historia": "Jaunā, iesākta 1813. gadā, ir tā, ko redzi. Pagāja gadsimts, līdz tā kļuva par draudzes baznīcu: līdz 1913. gadam tā bija pakļauta Santa Creu baznīcai Palmas centrā.",
+      "donde": "Immaculada Concepció baznīca, la Vileta."
+    },
+    "la-casa-con-la-fecha-en-romano": {
+      "titulo": "Māja, kas gaida",
+      "dato": "Virs Son Peretó durvīm rakstīts MDCCCLV: gads, kad ēkas atjaunoja.",
+      "historia": "Te auga mandeļkoki. Pašvaldība ēkas pārņēma deviņdesmitajos gados, un iedzīvotāji jau vairāk nekā trīsdesmit gadu lūdz tās salabot un izmantot. Neviens nezina, kas bija Peretó.",
+      "donde": "Cases de Son Peretó, blakus parkam ar tādu pašu nosaukumu. Apskatāmas no ārpuses."
+    }
+  }
+}

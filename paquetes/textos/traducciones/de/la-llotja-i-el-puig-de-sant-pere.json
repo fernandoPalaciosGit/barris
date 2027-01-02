@@ -1,0 +1,30 @@
+{
+  "huella": "3d15559a4db9",
+  "lema": "Die Kaufleute und die Fischer",
+  "parrafos": [
+    "Unten die Llotja, wo die Kaufleute ihre Geschäfte abschlossen. Oben der Puig, der nach dem heiligen Petrus heißt: Die Fischerbruderschaft, die ihm geweiht war, gab es schon 1576.",
+    "1943 sollte nach einem Plan der ganze Puig abgerissen werden. 1975 stürzten zwei Häuser ein, und eine Mutter und ihr kleiner Sohn starben. Die Bewohner verlangten, das Viertel instand zu setzen, statt es abzureißen, und 1980 kam der Plan dafür."
+  ],
+  "visitas": {
+    "la-gargola-que-tiene-frio": {
+      "titulo": "Der Wasserspeier, der friert",
+      "dato": "Ein Wasserspeier der Llotja beklagt sich seit Jahrhunderten über das Wetter: „O com es fret“, oh, wie kalt es ist.",
+      "historia": "Guillem Sagrera baute das Haus der Kaufleute zwischen 1426 und 1447. Drinnen stehen sechs gedrehte Säulen ohne Kapitell, die sich oben wie Palmen öffnen. Über der Tür bewacht ein Engel die Ware. Als der Handel nachließ, diente der Bau als Lager und als Kanonenfabrik.",
+      "donde": "La Llotja, an der Plaça de la Llotja.",
+      "antes": "Von außen sieht man sie immer. Für innen schau nach, ob es eine Ausstellung gibt."
+    },
+    "la-muralla-que-quisieron-tirar": {
+      "titulo": "Die Mauer, die weg sollte",
+      "dato": "1963 rissen die Besitzer der Bastion Sant Pere einen Teil der Stadtmauer nieder, um bauen zu können.",
+      "historia": "Die Bastion war von 1578 und bis 1952 militärisch genutzt worden. Die Stadt protestierte, und kurz darauf wurde Haft für den Eigentümer und den Bauunternehmer angekündigt. Was übrig war, wurde geschützt und wieder aufgebaut. Seit 2004 ist es ein Kunstmuseum, Es Baluard.",
+      "donde": "Es Baluard, an der Plaça de la Porta de Santa Catalina.",
+      "antes": "Das Museum kostet Eintritt. Prüfe die Öffnungszeiten."
+    },
+    "el-paseo-que-fue-rio": {
+      "titulo": "Die Promenade, die ein Fluss war",
+      "dato": "Durch den Born floss einst sa Riera ins Meer. Im Oktober 1403 schwoll sie plötzlich an und riss etwa 5.000 Menschen in den Tod.",
+      "historia": "1613 begann man, sie außen um die Stadtmauer zu leiten, und schüttete das Bett zu. Es blieb eine lange ebene Fläche, und daraus wurde die Promenade. Der Schildkrötenbrunnen ist von 1833 und einer Prinzessin gewidmet, der späteren Isabel II.",
+      "donde": "Passeig del Born, ab der Font de les Tortugues."
+    }
+  }
+}

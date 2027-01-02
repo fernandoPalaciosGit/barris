@@ -1,0 +1,37 @@
+{
+  "huella": "54aa21d61956",
+  "lema": "Två församlingar och en bäckravin",
+  "parrafos": [
+    "Båda namnen kommer från kyrkor. Församlingen Sant Nicolau grundades 1302, eftersom Santa Eulàlia inte hann med.",
+    "Sa Riera rann genom kvarteret längs la Rambla, tills man på 1600-talet ledde den utanför stadsmuren. Avenyn Jaume III är mycket yngre: Gabriel Alomar ritade den i mitten av 1900-talet."
+  ],
+  "visitas": {
+    "la-piedra-de-la-espera": {
+      "titulo": "Väntans sten",
+      "dato": "Vid väggen till Sant Nicolau finns en sten. Traditionen säger att helgonet Catalina Tomàs satt där och väntade.",
+      "historia": "Hon var en flicka från Valldemossa som tjänade i ett hus i Palma och ville bli nunna. Hon väntade på att bli antagen i klostret Santa Magdalena. 1552 fick hon komma in, och där finns hennes kropp.",
+      "donde": "Església de Sant Nicolau, utvändigt, vid absiden."
+    },
+    "el-primer-telefono": {
+      "titulo": "Öns första telefon",
+      "dato": "Gran Hotel öppnade 1903. Det var det första hotellet på Mallorca med elektriskt ljus och telefon.",
+      "historia": "Lluís Domènech i Montaner ritade det, och det är en av de första modernistiska byggnaderna i Palma. Det stängde 1941 och blev statliga kontor, som tog bort bågar och pelare. I dag är det restaurerat och ett konstcentrum.",
+      "donde": "Gran Hotel, CaixaForum, vid Plaça de Weyler.",
+      "antes": "Fasaden går alltid att se. Utställningarna kostar."
+    },
+    "el-belen-del-naufragio": {
+      "titulo": "Krubban från stormen",
+      "dato": "I kyrkan la Sang finns en napolitansk julkrubba från 1400-talet. Den sägs vara den äldsta i Europa som fortfarande används.",
+      "historia": "Legenden berättar att en italiensk kapten omkring 1536 överraskades av en storm nära bukten och skänkte den till några munkar när han kom i hamn. Madonnan har kläder som drottning Isabel II gav henne 1858. Sedan 2026 går krubban att se igen, efter mer än tio år.",
+      "donde": "Església de l’Anunciació, la Sang, vid Plaça de l’Hospital.",
+      "antes": "Kolla kyrkans öppettider."
+    },
+    "el-rio-de-las-flores": {
+      "titulo": "Blommor i fåran",
+      "dato": "Rambla kommer av arabiskans ramla, sandbädd. Här rann vattnet i sa Riera; nu står här blomsterstånd.",
+      "historia": "1613 leddes vattnet om och fåran fylldes igen. Det finns ett tiotal kiosker kvar, och i flera av dem har samma familj stått i generationer.",
+      "donde": "La Rambla.",
+      "antes": "Stånden öppnar på förmiddagen."
+    }
+  }
+}

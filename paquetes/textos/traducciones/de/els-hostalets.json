@@ -1,0 +1,28 @@
+{
+  "huella": "19a60c0bb196",
+  "lema": "Das Gasthaus vor der Stadt",
+  "parrafos": [
+    "Ein hostalet ist ein kleines Gasthaus. Hier hielten die Bauern, die in Palma verkaufen und ausgeruht auf den Markt kommen wollten. Eines gehörte schon im 17. Jahrhundert der Familie Canyelles.",
+    "Dann kamen die Fabriken, und mit ihnen die niedrigen Häuser der Leute aus den Dörfern."
+  ],
+  "visitas": {
+    "donde-dormian-los-payeses": {
+      "titulo": "Wo die Bauern schliefen",
+      "dato": "Der hostalet d’en Canyelles gab denen ein Bett, die auf dem Weg von Inca kamen. 1685 schätzte man ihn auf 240 Pfund.",
+      "historia": "Er lag gleich hinter dem Streifen vor den Mauern, auf dem man nicht bauen durfte. Vom Gasthaus ist der Name geblieben. Geh das Ende jener Reise zu Fuß, Richtung Zentrum.",
+      "donde": "Els Hostalets, Richtung Zentrum."
+    },
+    "quinientas-mujeres-y-la-seda": {
+      "titulo": "Die Frauen von Ses Sedes",
+      "dato": "Die Textilfabrik Can Ponsa, Ses Sedes, gab rund 500 Menschen Arbeit. Neun von zehn waren Frauen.",
+      "historia": "Sie öffnete 1909 und schloss 1978. Auf dem Gelände steht seit 1996 die staatliche Sprachenschule. Vom Lärm der Webstühle zu dem der unregelmäßigen Verben.",
+      "donde": "Escola Oficial d’Idiomes, am Carrer d’Aragó."
+    },
+    "plantas-bajas-de-pueblo": {
+      "titulo": "Niedrige Häuser mit dem halben Dorf darin",
+      "dato": "1945 kaufte ein Paar aus Sant Joan in dieser Straße ein Haus zu ebener Erde. Er war Mechaniker, sie Pflegehelferin.",
+      "historia": "Unter den Nachbarn waren Leute aus Andratx und Muro, und der erste vom Festland bekam den Spitznamen der Murcianer. Such die niedrigen Häuser, die noch stehen.",
+      "donde": "Carrer de Jacint Verdaguer."
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "huella": "ea86b89ff176",
+  "lema": "The railway engineer",
+  "parrafos": [
+    "Pere Garau was a civil engineer who laid out the Sóller railway. He died in 1919, and the neighbourhood then being born kept his name.",
+    "Before that this was the estate of Son Coc, which began to be split up in 1910, and la Paloma, named after an anise distillery. An engineer and a liqueur: there are worse founders."
+  ],
+  "visitas": {
+    "el-mercado-de-los-coches-funebres": {
+      "titulo": "The market that might have been something else",
+      "dato": "This plot was going to be the garage for the hearses. The neighbours protested, and got a market.",
+      "historia": "Guillem Forteza designed it in 1934 and it opened in the early forties. Shopping here is done by talking, and in more than one language.",
+      "donde": "Mercat de Pere Garau.",
+      "antes": "Check which days there are stalls in the street."
+    },
+    "ses-cent-cases": {
+      "titulo": "The hundred houses, all 102 of them",
+      "dato": "A postmen’s cooperative wanted decent houses for workers. It was called La Redención del Hogar, and it managed it.",
+      "historia": "They were built between the twenties and 1934 by Carles Garau, the engineer’s son. Each had a ground floor, an upper floor, a yard and a cistern. Everyone calls them Ses Cent Cases, the hundred houses, and there are 102.",
+      "donde": "Ses Cent Cases, on the carrer de l’Arquebisbe Aspàreg. People live here: look from the street."
+    },
+    "una-rueda-de-columnas": {
+      "titulo": "A wheel of columns",
+      "dato": "Officially it bears the name of a republican politician, Francesc Garcia Orell. People call it the square of the Columns.",
+      "historia": "The columns go in pairs, in a circle, and hold up a pergola. Guillem Forteza drew it, the same man as the market, and it was made in the thirties. Walk one full turn inside it.",
+      "donde": "Plaça de les Columnes."
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "huella": "107fceca44c4",
+  "lema": "The slingers, on the road to Llucmajor",
+  "parrafos": [
+    "A foner is a slinger. Those of the Balearics fought for Hannibal, and the story goes that as children they did not eat until they hit the target. Why this street bears their name, we have not found written down.",
+    "It was the start of the old road to Llucmajor. Nou Llevant was called Polígono de Levante until 2014."
+  ],
+  "visitas": {
+    "el-edificio-que-no-cayo": {
+      "titulo": "The building that did not fall",
+      "dato": "It was bought in 2005 to be pulled down for luxury flats. What saved it was being listed in 2007.",
+      "historia": "It is the former head office of the electricity company, by Josep Ferragut, who died in 1968 and never saw it open: it was inaugurated in 1977. Now it belongs to the city, which wants to fill it with books.",
+      "donde": "Edifici de Gesa. Look from outside."
+    },
+    "las-casas-de-la-electrica": {
+      "titulo": "The electric company’s houses",
+      "dato": "Among the luxury towers are the flats the electricity company built for its workers in the second half of the 20th century.",
+      "historia": "Of those first neighbours eight or nine remain. Palma’s electric light began nearby: the first power station opened in 1903 at Can Pere Antoni.",
+      "donde": "Poblat de Gesa, near the Palau de Congressos. People live here: look from the street."
+    },
+    "el-refugio-bajo-la-casa": {
+      "titulo": "The shelter under the house",
+      "dato": "A woman of 97 remembers the sirens and the dash to the shelter. It is said to date from 1937.",
+      "historia": "It lies under a building from 1933 on the corner of Miquel Santandreu and Joan Alcover. No expert has inspected it. The demolition was halted in November 2026, for three months for now.",
+      "donde": "Miquel Santandreu and Joan Alcover. Look from the street.",
+      "antes": "Check whether the building is still standing."
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "huella": "0cd34b82b45d",
+  "lema": "Eighty mills facing the sea",
+  "parrafos": [
+    "The name comes from the flour mills. In 1906 a writer remembered seventy or eighty along this shore. Today they are almost all gone.",
+    "Fishermen’s houses and summer homes grew up around them, and then came gas, oil and electricity. The low houses are from back then. The prices are from now."
+  ],
+  "visitas": {
+    "la-casa-roja-que-fue-iglesia": {
+      "titulo": "The red house that was a church",
+      "dato": "In es Portitxol there is a house painted red with a round window. It was the oratory of Our Lady of Remedy, from the 19th century.",
+      "historia": "It lost its job in 1928, when Guillem Forteza’s new church opened. It stood empty for years and ended up as a home. The round window gives it away.",
+      "donde": "Es Portitxol. It is a private house: look from the street."
+    },
+    "las-costureras-del-molinar": {
+      "titulo": "The seamstresses",
+      "dato": "Aurora Picornell was born here in 1912. She sewed, and in 1931 she organised the seamstresses’ union of the Balearics.",
+      "historia": "She was killed in January 1937, with four other women. She was 24. The island calls them les Roges des Molinar, the Reds of es Molinar, and their remains were identified more than eighty years later. You come here to say the names: Aurora, Catalina, Antònia, Maria, Belarmina.",
+      "donde": "Plaça del Remei and the streets of es Molinar."
+    },
+    "el-tranvia-de-la-playa": {
+      "titulo": "By tram to the shore",
+      "dato": "From 14 August 1920 you could come from Palma to es Molinar by tram. This is where the city spent its Sundays.",
+      "historia": "It was not all leisure: an oil refinery and the power station worked close by. Now you do the way on foot, right by the water. Go at sunset, the one thing here that has always been free.",
+      "donde": "Seafront walk, from es Portitxol."
+    }
+  }
+}

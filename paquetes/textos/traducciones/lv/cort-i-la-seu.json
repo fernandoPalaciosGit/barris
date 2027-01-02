@@ -1,0 +1,42 @@
+{
+  "huella": "366adef78aec",
+  "lema": "Kūriju laukums",
+  "parrafos": [
+    "Cort nāk no kūrijām, kancelejām, kurās salas kungi kārtoja savas lietas. Visas atradās pie šī laukuma. La Seu ir katedrāle: katalāņu valodā sēdeklis.",
+    "Laukumā tirgoja kokmateriālus, diegus, kokvilnu un zīdu. Tas bija mazāks nekā tagad: 1921. gadā nojauca kvartālu, kas to sašaurināja."
+  ],
+  "visitas": {
+    "la-campana-con-nombre": {
+      "titulo": "Zvans ar uzvārdu",
+      "dato": "Rātsnama zvanu sauc en Figuera. Tas ir sudrabkaļa uzvārds, kurš to izgatavoja 1386. gadā.",
+      "historia": "Ilgu laiku stundas ar roku zvanīja īpašs cilvēks. Zvans ieplaisāja, un Joan Cardell ap 1680. gadu to pārlēja. Arī pulkstenim gājis raibi: reiz tas apstājās, jo kāds uz tā asīm bija izkāris veļu.",
+      "donde": "Ajuntament de Palma, Plaça de Cort."
+    },
+    "el-olivo-que-se-mudo": {
+      "titulo": "Olīvkoks, kas pārcēlās",
+      "dato": "Olīvkokam Cort laukumā ir ap 600 gadu, bet te tas dzīvo tikai kopš 1989. gada.",
+      "historia": "To atveda no Pedruixella Petit muižas Pollença, kur tas jau pozēja gleznotājiem un fotogrāfiem. Nākamajā gadā tas atkal izdzina asnus. Kādā stumbra mezglā daži saskata ausi.",
+      "donde": "Plaça de Cort."
+    },
+    "el-banco-de-las-excusas": {
+      "titulo": "Aizbildinājumu sols",
+      "dato": "Akmens solam pie rātsnama ir vārds: banc des si no fos, „ja nebūtu” sols.",
+      "historia": "Tur saulē sēdēja tie, kas nestrādāja, un vienmēr sāka vienādi: ja nebūtu šis, ja nebūtu tas. To sauc arī par slaistu solu.",
+      "donde": "Ajuntament fasādes pakājē, Plaça de Cort."
+    },
+    "un-ocho-de-luz": {
+      "titulo": "Gaismas astotnieks",
+      "dato": "Divos rītos gadā, 2. februārī un 11. novembrī, saule katedrālē uzzīmē astotnieku.",
+      "historia": "Gaisma ieplūst pa lielo rozeti, kurā ir 1115 stikla gabalu, un krīt uz pretējo sienu, tieši zem otras rozetes. Dažas minūtes abi apļi saskaras. Tad saule dodas tālāk.",
+      "donde": "La Seu, Palmas katedrāle.",
+      "antes": "Tas notiek agri no rīta. Noskaidro, kad laiž iekšā, un ceri uz skaidrām debesīm."
+    },
+    "el-dragon-era-un-cocodrilo": {
+      "titulo": "Pūķis bija krokodils",
+      "dato": "Saka, ka 17. gadsimtā no Palmas kanalizācijas naktīs līda ārā pūķis un aiznesa bērnus. To nogalināja kapteinis Bartomeu Coch.",
+      "historia": "Zvērs ir īsts: tas ir krokodila izbāzenis, un tas ir diecēzes muzejā pie katedrāles. Iespējams, tas atceļoja ar kuģi no Āfrikas. Stāsts vēsta, ka Coch to satika, kad gāja pie iemīļotās, un aiznesa viņai to kā dāvanu.",
+      "donde": "Museu Diocesà, aiz katedrāles.",
+      "antes": "Noskaidro muzeja darba laiku un pajautā, vai Drac de na Coca ir izstādīts."
+    }
+  }
+}

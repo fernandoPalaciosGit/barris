@@ -1,0 +1,29 @@
+{
+  "huella": "c8df3ba7a9b9",
+  "lema": "Die Ebene der Truthähne",
+  "parrafos": [
+    "Indiot heißt auf Mallorquinisch Truthahn. Man erzählt, dass auf dem Gut Son Arpina welche gezüchtet wurden, und die Ebene behielt den Namen. 1879 steht er schon geschrieben.",
+    "Es war Ackerland, bis in den sechziger Jahren das Gewerbegebiet Son Castelló kam und die Wohnungen für die, die dort arbeiteten."
+  ],
+  "visitas": {
+    "la-iglesia-de-las-murallas": {
+      "titulo": "Die Kirche aus Stadtmauer",
+      "dato": "Ein Teil der Mauern von Palma steht hier, als Kirche: Sant Josep del Terme wurde aus ihren Steinen gebaut.",
+      "historia": "Der erste wurde 1878 gelegt, geweiht wurde sie 1899. Sie ist neugotisch, von Joaquín Pavía, und blieb unvollendet.",
+      "donde": "Kirche Sant Josep del Terme."
+    },
+    "las-blancas-y-las-verdes": {
+      "titulo": "Die weißen und die grünen",
+      "dato": "Hier heißen die Häuser nach der Farbe. Die weißen entstanden zwischen 1969 und 1972, wo vorher ein Orangenhain war.",
+      "historia": "Es sind über 600 Wohnungen. Die grünen, 320, kamen 1974. Such sie zuerst von Weitem: Die Farbe taugt noch als Karte.",
+      "donde": "Vivendes blanques und verdes."
+    },
+    "la-estacion-del-tren-de-soller": {
+      "titulo": "Der Bahnhof zwischen den Feldern",
+      "dato": "Der Zug nach Sóller fährt hier seit 1912 vorbei. Der Bahnhof gehört zu Son Sardina, dem Dorf nebenan.",
+      "historia": "Bevor er ein Touristenzug war, brachte er Palma einem Dorf von Bauern und Müllern näher. Ihm zuzusehen kostet nichts.",
+      "donde": "Bahnhof Son Sardina.",
+      "antes": "Schau nach, ob der Zug an dem Tag hält."
+    }
+  }
+}

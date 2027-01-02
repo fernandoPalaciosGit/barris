@@ -1,0 +1,28 @@
+{
+  "huella": "a43ddf38a526",
+  "lema": "Das Dorf, das das Wasser brachte",
+  "parrafos": [
+    "Son Sardina war ein Gut der Grafen von Aiamans. Woher die Sardine kommt, so weit weg vom Meer, erklärt niemand. Son Espanyol war ein anderes Gut, weiter oben.",
+    "Es gab Wasser, Mühlen und Gärten, und ringsum blieben die Leute. Um 1880 kamen Sommerhäuser, 1888 eine Textilfabrik."
+  ],
+  "visitas": {
+    "el-rector-que-intervino": {
+      "titulo": "Der Pfarrer, der sich einsetzte",
+      "dato": "Im Bürgerkrieg wurden hier 13 Sozialisten verhaftet. Vermutlich wurde keiner getötet, und das rechnet man dem Pfarrer an.",
+      "historia": "Er hieß Gabriel Mairata und war ab 1913 der erste Pfarrer der Gemeinde. Die Kirche ist älter: Man begann sie 1708, als hier nur ein paar Häuser standen und sie zu Sant Jaume in Palma gehörte.",
+      "donde": "Kirche von Son Sardina."
+    },
+    "los-molinos-sin-viento": {
+      "titulo": "Mühlen ohne Wind",
+      "dato": "Die Mühlen von Son Sardina hatten keine Flügel: Wasser trieb sie an, und es gab sie schon in muslimischer Zeit.",
+      "historia": "Es kam aus drei Quellen, der Font de la Vila, der Font d’en Baster und der Font de Mestre Pere. Viele arbeiteten bis Mitte des 20. Jahrhunderts. Ihre Namen kennt man noch: dels Reis, d’en Palmer, de l’Alzina.",
+      "donde": "Son Sardina, an den alten Wassergräben entlang."
+    },
+    "el-claustro-de-la-universidad": {
+      "titulo": "Die Universität auf dem Gut",
+      "dato": "Das Rektorat ist ein Gutshaus, Son Lledó, von etwa 1880. Darin lagen 3.378 Papiere einer Adelsfamilie.",
+      "historia": "Die Universität digitalisierte sie und gab sie 2007 zurück. In einem anderen Gebäude des Campus, dem Ramon Llull, steht ein Teil des Kreuzgangs eines Klosters aus Palma, Santa Catalina de Sena.",
+      "donde": "Campus der Universitat de les Illes Balears."
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "huella": "c8df3ba7a9b9",
+  "lema": "The plain of the turkeys",
+  "parrafos": [
+    "Indiot is Mallorcan for turkey. They say turkeys were raised at the houses of Son Arpina, and the plain kept the name. It was already in writing in 1879.",
+    "It was farmland until the Son Castelló industrial estate came, in the sixties, and the flats for those who worked there."
+  ],
+  "visitas": {
+    "la-iglesia-de-las-murallas": {
+      "titulo": "The church made of city wall",
+      "dato": "Part of Palma’s walls is here, turned into a church: Sant Josep del Terme was built with their stones.",
+      "historia": "The first was laid in 1878 and the church was blessed in 1899. It is neo-Gothic, by Joaquín Pavía, and was never finished.",
+      "donde": "Church of Sant Josep del Terme."
+    },
+    "las-blancas-y-las-verdes": {
+      "titulo": "The white ones and the green ones",
+      "dato": "Here the housing goes by colour. The white blocks went up between 1969 and 1972, where there had been an orange grove.",
+      "historia": "There are more than 600 homes. The green ones, 320, came in 1974. Look for them from afar first: the colour still works as a map.",
+      "donde": "Vivendes blanques and verdes."
+    },
+    "la-estacion-del-tren-de-soller": {
+      "titulo": "The station among the fields",
+      "dato": "The Sóller train has come through here since 1912. The station is that of Son Sardina, the village next door.",
+      "historia": "Before it was a train for tourists it brought Palma closer to a village of farmers and millers. Watching it go by costs nothing.",
+      "donde": "Son Sardina station.",
+      "antes": "Check whether the train stops that day."
+    }
+  }
+}

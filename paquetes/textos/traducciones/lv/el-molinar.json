@@ -1,0 +1,28 @@
+{
+  "huella": "0cd34b82b45d",
+  "lema": "Astoņdesmit dzirnavu pret jūru",
+  "parrafos": [
+    "Vārds ir no miltu dzirnavām. 1906. gadā kāds rakstnieks šajā krastā atcerējās septiņdesmit vai astoņdesmit. Tagad tās gandrīz visas ir pazudušas.",
+    "Apkārt izauga zvejnieku mājas un vasaras mājas, pēc tam nāca gāze, nafta un elektrība. Zemās mājas ir no tiem laikiem. Cenas ir no šodienas."
+  ],
+  "visitas": {
+    "la-casa-roja-que-fue-iglesia": {
+      "titulo": "Sarkanā māja, kas bija baznīca",
+      "dato": "Es Portitxol ir sarkani krāsota māja ar apaļu logu. Tā bija Mare de Déu del Remei kapela, no 19. gadsimta.",
+      "historia": "Savu amatu tā zaudēja 1928. gadā, kad atvēra Guillem Forteza jauno baznīcu. Gadiem tā stāvēja pamesta un beigās kļuva par dzīvokli. To nodod apaļais logs.",
+      "donde": "Es Portitxol. Tā ir privātmāja: skaties no ielas."
+    },
+    "las-costureras-del-molinar": {
+      "titulo": "Šuvējas",
+      "dato": "Aurora Picornell te piedzima 1912. gadā. Viņa šuva un 1931. gadā noorganizēja Baleāru šuvēju arodbiedrību.",
+      "historia": "Viņu nogalināja 1937. gada janvārī kopā ar vēl četrām sievietēm. Viņai bija 24 gadi. Sala viņas sauc par les Roges des Molinar, Molinar sarkanajām, un viņu mirstīgās atliekas identificēja vairāk nekā astoņdesmit gadus vēlāk. Šurp nāk, lai nosauktu vārdus: Aurora, Catalina, Antònia, Maria, Belarmina.",
+      "donde": "Plaça del Remei un es Molinar ielas."
+    },
+    "el-tranvia-de-la-playa": {
+      "titulo": "Ar tramvaju uz krastu",
+      "dato": "No 1920. gada 14. augusta no Palmas uz es Molinar varēja braukt ar tramvaju. Te pilsēta pavadīja svētdienas.",
+      "historia": "Ne viss bija atpūta: blakus strādāja naftas pārstrādes rūpnīca un elektrostacija. Tagad šo ceļu noiet kājām, pie paša ūdens. Ej saulrietā, tas te vienmēr bijis par velti.",
+      "donde": "Piejūras pastaigu ceļš no es Portitxol."
+    }
+  }
+}

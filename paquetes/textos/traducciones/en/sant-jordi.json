@@ -1,0 +1,28 @@
+{
+  "huella": "c351ce48bcbe",
+  "lema": "A saint in the middle of the water",
+  "parrafos": [
+    "Around the 13th century an oratory to Saint George was raised on the plain of Catí, and the village took the name. Around it lay a marsh.",
+    "In the 19th century a Dutchman led the works to drain it. Fields remained, and overhead, since 1960, go the aeroplanes."
+  ],
+  "visitas": {
+    "el-holandes-que-seco-el-pantano": {
+      "titulo": "The Dutchman who drained the marsh",
+      "dato": "The windmills on this plain did not grind: they drew water. They began around 1845, when a Dutch engineer, Paul Bouvy, was draining the marsh.",
+      "historia": "The first ones were designed by a carpenter from es Molinar, Damià Reixac. In the whole of Palma 1,050 are counted. Some lie abandoned, and a few have been restored.",
+      "donde": "Lanes of the pla de Sant Jordi, from the village."
+    },
+    "una-muralla-entre-dos-casas": {
+      "titulo": "A wall on an empty plot",
+      "dato": "Between two homes there is a Talayotic wall, from the 8th or 7th century BC.",
+      "historia": "They built around it and left it a gap. The city cleaned it, and since 2019 the neighbours have held the keys.",
+      "donde": "Cas Quitxero, at the end of the street of the same name."
+    },
+    "el-oratorio-derribado": {
+      "titulo": "The oratory they pulled down",
+      "dato": "The village was born from an oratory of around the 13th century. It was pulled down in 1949.",
+      "historia": "Today’s church has the air of a Roman temple. Of the old oratory what remains is the hardest thing to pull down: the name.",
+      "donde": "Church of Sant Jordi."
+    }
+  }
+}

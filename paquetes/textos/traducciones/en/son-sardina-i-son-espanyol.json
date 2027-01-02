@@ -1,0 +1,28 @@
+{
+  "huella": "a43ddf38a526",
+  "lema": "The village the water brought",
+  "parrafos": [
+    "Son Sardina was an estate of the counts of Aiamans. Where that sardine came from, so far from the sea, nobody explains. Son Espanyol was another estate, further up.",
+    "There was water, and mills and market gardens, and people settled around them. Summer houses came around 1880, and in 1888 a textile mill."
+  ],
+  "visitas": {
+    "el-rector-que-intervino": {
+      "titulo": "The rector who spoke up",
+      "dato": "During the Civil War 13 socialists were arrested here. It is thought that none was killed, and the credit goes to the priest.",
+      "historia": "He was Gabriel Mairata, the parish’s first rector from 1913. The church is older: it was begun in 1708, when this was a handful of houses and answered to Sant Jaume, in Palma.",
+      "donde": "Church of Son Sardina."
+    },
+    "los-molinos-sin-viento": {
+      "titulo": "Mills without wind",
+      "dato": "Son Sardina’s mills had no sails: water drove them, and they were already here in Muslim times.",
+      "historia": "It came down from three springs, the Font de la Vila, the Font d’en Baster and the Font de Mestre Pere. Many worked until the middle of the 20th century. Their names are still remembered: dels Reis, d’en Palmer, de l’Alzina.",
+      "donde": "Son Sardina, along the old water channels."
+    },
+    "el-claustro-de-la-universidad": {
+      "titulo": "The university on a farm",
+      "dato": "The rector’s office is an estate house, Son Lledó, from around 1880. Inside were 3,378 papers belonging to a noble family.",
+      "historia": "The university digitised them and gave them back in 2007. In another campus building, the Ramon Llull, there is part of the cloister of a Palma convent, Santa Catalina de Sena.",
+      "donde": "Campus of the Universitat de les Illes Balears."
+    }
+  }
+}

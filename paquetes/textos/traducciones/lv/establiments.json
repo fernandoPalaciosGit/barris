@@ -1,0 +1,28 @@
+{
+  "huella": "c16233ab20a5",
+  "lema": "Zemes gabalu ciems",
+  "parrafos": [
+    "Establiment bija muižas gabals, ko īpašnieks nodeva apstrādāšanai. Šeit no 16. gadsimta sadalīja vairākas muižas, un ciemam palika šis vārds. 1584. gadā te bija 14 gabalu.",
+    "No 1837. gada tā bija pašvaldība ar savu rātsnamu, līdz 20. gadsimta sākumā to pārņēma Palma. Vēl 1992. gadā nodibināja biedrību, lai to atgūtu."
+  ],
+  "visitas": {
+    "la-casa-del-viento": {
+      "titulo": "Vēja māja",
+      "dato": "Šopēns un Žorža Sanda nesāka Valldemossā. Viņu pirmo māju salā 1838. gada novembrī sauca Son Vent, un tā bija šeit.",
+      "historia": "Sākās lietus, māja piesūcās ar mitrumu, un viņš saslima. Gómez kungs, kurš to izīrēja, baidoties no slimības, viņus izlika un lika samaksāt par balsināšanu. 9. decembrī viņu te vairs nebija.",
+      "donde": "Establiments, no baznīcas. Son Vent ir privātmāja un nav apmeklējama."
+    },
+    "un-tranvia-de-33-anos": {
+      "titulo": "Tramvajs uz laukiem",
+      "dato": "No 1926. līdz 1959. gadam elektriskais tramvajs brauca līdz šejienei no Carrer de Sant Miquel pašā Palmas centrā.",
+      "historia": "Tas gāja caur Secar de la Real, starp sakņu dārziem. Pēc tam nāca autobuss. Akmens krusts ceļa malā joprojām ir savā vietā un palīdz iztēloties ciema ieeju.",
+      "donde": "Creu d’Establiments, pie lielceļa."
+    },
+    "vells-i-nous": {
+      "titulo": "Vecie un jaunie",
+      "dato": "Ir divi Establiments, vecais un jaunais, un gadu starpība nav liela.",
+      "historia": "Vecais radās, sadalot Son Gual muižu, un sākumā to sauca par Rutló. Jaunais izauga no citas, Sarrià. 1685. gadā vecajam bija 69 gabali, bet jaunajam 33. Ciema teātra kopa 1979. gadā izglāba Rutló vārdu.",
+      "donde": "Pa Camí de Sarrià, virzienā uz sa Capelleta."
+    }
+  }
+}

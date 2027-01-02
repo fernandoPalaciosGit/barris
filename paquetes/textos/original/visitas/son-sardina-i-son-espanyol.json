@@ -1,0 +1,101 @@
+[
+  {
+    "id": "el-rector-que-intervino",
+    "titulo": "El rector que dio la cara",
+    "dato": "En la Guerra Civil detuvieron aquí a 13 socialistas. Se cree que no mataron a ninguno, y el mérito se lo lleva el cura.",
+    "historia": "Era Gabriel Mairata, primer rector de la parroquia desde 1913. La iglesia es más vieja: se empezó en 1708, cuando esto eran cuatro casas y dependía de Sant Jaume, en Palma.",
+    "temas": [
+      "Leyendas y lugares con nombre",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Església de Son Sardina.",
+    "lugar": [
+      39.6229,
+      2.653
+    ],
+    "fuentes": [
+      [
+        "Son Sardina i sa Garriga, Districte Nord",
+        "https://districtenord.wordpress.com/son-sardina-sa-garriga/"
+      ],
+      [
+        "Son Sardina, Mallorca Diario",
+        "https://www.mallorcadiario.com/son-sardina"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "los-molinos-sin-viento",
+    "titulo": "Molinos sin viento",
+    "dato": "Los molinos de Son Sardina no tenían aspas: los movía el agua, y ya estaban en época musulmana.",
+    "historia": "Bajaba de tres fuentes, la de la Vila, la d’en Baster y la de Mestre Pere. Muchos trabajaron hasta mediados del siglo XX. Aún se recuerdan sus nombres: el dels Reis, el d’en Palmer, el de l’Alzina.",
+    "temas": [
+      "Oficios y piedra",
+      "Naturaleza escondida"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Son Sardina, por el camino de las acequias.",
+    "lugar": [
+      39.6199,
+      2.6571
+    ],
+    "fuentes": [
+      [
+        "Son Sardina, Mallorca Diario",
+        "https://www.mallorcadiario.com/son-sardina"
+      ],
+      [
+        "Son Sardina i sa Garriga, Districte Nord",
+        "https://districtenord.wordpress.com/son-sardina-sa-garriga/"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "el-claustro-de-la-universidad",
+    "titulo": "La universidad en una finca",
+    "dato": "El rectorado es la casa de una finca, Son Lledó, de hacia 1880. Dentro había 3.378 papeles de una familia noble.",
+    "historia": "La universidad los pasó a digital y los devolvió en 2007. En otro edificio del campus, el Ramon Llull, hay parte del claustro de un convento de Palma, Santa Catalina de Siena.",
+    "temas": [
+      "Raíces y linajes",
+      "Oficios y piedra"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "En pareja",
+      "A mi aire",
+      "Con niños"
+    ],
+    "donde": "Campus de la Universitat de les Illes Balears.",
+    "lugar": [
+      39.6399,
+      2.6427
+    ],
+    "fuentes": [
+      [
+        "Son Espanyol, Districte Nord",
+        "https://districtenord.wordpress.com/son-espanyol/"
+      ],
+      [
+        "Son Lledó, El terme de Palma",
+        "https://eltermedepalma.net/2026/07/17/son-lledo/"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  }
+]

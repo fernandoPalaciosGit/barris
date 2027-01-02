@@ -1,0 +1,132 @@
+[
+  {
+    "id": "el-matadero-premiado",
+    "titulo": "El matadero con premio",
+    "dato": "En 1906 un matadero ganó un premio de bellas artes en Madrid. Era este, de Gaspar Bennàzar.",
+    "historia": "Se mataron reses hasta 1982. Hoy el conjunto de patios y naves de piedra es un centro cultural, y se entra a él por gusto.",
+    "temas": [
+      "Oficios y piedra",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "S’Escorxador.",
+    "lugar": [
+      39.585,
+      2.6498
+    ],
+    "fuentes": [
+      [
+        "Camp Redó, Districte Nord",
+        "https://districtenord.wordpress.com/camp-redo/"
+      ],
+      [
+        "Gaspar Bennazar, Wikipedia",
+        "https://es.wikipedia.org/wiki/Gaspar_Bennazar"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "el-mercado-de-las-plantas-vacias",
+    "titulo": "El mercado que nunca se llenó",
+    "dato": "El mercado del Camp Redó se hizo en 1969 con cuatro plantas. Solo se usaron dos.",
+    "historia": "Aguantó medio siglo y cerró en 2019. Después metieron dentro oficinas municipales. Es un buen sitio para ver lo que una ciudad esperaba de sí misma.",
+    "temas": [
+      "Mercado y mesa",
+      "Leyendas y lugares con nombre"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Antiguo mercado del Camp Redó. Se ve desde fuera.",
+    "lugar": [
+      39.5904,
+      2.6475
+    ],
+    "fuentes": [
+      [
+        "Camp Redó, Districte Nord",
+        "https://districtenord.wordpress.com/camp-redo/"
+      ],
+      [
+        "Es Camp Redó, Mallorca Diario",
+        "https://www.mallorcadiario.com/es-camp-redo"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "la-ultima-casa-de-finca",
+    "titulo": "La última casa de campo",
+    "dato": "Entre los pisos queda una casa de finca, Ca l’Ardiaca, del siglo XVII. Es la única del barrio.",
+    "historia": "Un ardiaca es un arcediano, un cargo de la catedral. La finca vecina, la que dio nombre al barrio, tenía pastos y derecho a una acequia. Cuesta imaginarlo, y por eso vale la pena acercarse.",
+    "temas": [
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Ca l’Ardiaca. Se mira desde fuera.",
+    "lugar": [
+      39.5939,
+      2.6418
+    ],
+    "fuentes": [
+      [
+        "Camp Redó, Districte Nord",
+        "https://districtenord.wordpress.com/camp-redo/"
+      ],
+      [
+        "Es Camp Redó, Mallorca Diario",
+        "https://www.mallorcadiario.com/es-camp-redo"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "un-barrio-llamado-corea",
+    "titulo": "El barrio que se llamó Corea",
+    "dato": "A estos bloques de 1954 les pusieron el nombre del dictador. La gente los llamó Corea, por la guerra que salía entonces en los periódicos.",
+    "historia": "Eran 568 pisos para trabajadores llegados de fuera. Alguno se ha arreglado y otros se han derribado. Ganó el nombre de la calle.",
+    "temas": [
+      "Leyendas y lugares con nombre",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "En pareja",
+      "A mi aire",
+      "Con mis padres"
+    ],
+    "donde": "Junto a la iglesia de Sant Francesc de Paula.",
+    "lugar": [
+      39.5881,
+      2.6455
+    ],
+    "fuentes": [
+      [
+        "Camp Redó, Districte Nord",
+        "https://districtenord.wordpress.com/camp-redo/"
+      ],
+      [
+        "Es Camp Redó, Mallorca Diario",
+        "https://www.mallorcadiario.com/es-camp-redo"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  }
+]

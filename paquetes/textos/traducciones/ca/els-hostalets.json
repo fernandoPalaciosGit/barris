@@ -1,0 +1,28 @@
+{
+  "huella": "19a60c0bb196",
+  "lema": "La posada abans de la ciutat",
+  "parrafos": [
+    "Un hostalet és un hostal petit. Aquí s’aturaven els pagesos que anaven a vendre a Palma i volien arribar al mercat descansats. Un d’ells era de la família Canyelles, ja al segle XVII.",
+    "Després vengueren les fàbriques, i amb elles les cases baixes de gent arribada dels pobles."
+  ],
+  "visitas": {
+    "donde-dormian-los-payeses": {
+      "titulo": "On dormien els pagesos",
+      "dato": "L’hostalet d’en Canyelles donava llit als que venien pel camí d’Inca. El 1685 el taxaren en 240 lliures.",
+      "historia": "Era just passada la franja on no es podia construir, davant les murades. De la posada en queda el nom. Fes el final d’aquell viatge a peu, cap al centre.",
+      "donde": "Els Hostalets, cap al centre."
+    },
+    "quinientas-mujeres-y-la-seda": {
+      "titulo": "Les dones de Ses Sedes",
+      "dato": "La fàbrica tèxtil de Can Ponsa, Ses Sedes, donà feina a unes 500 persones. Nou de cada deu eren dones.",
+      "historia": "Obrí el 1909 i tancà el 1978. Al seu solar hi ha des del 1996 l’Escola Oficial d’Idiomes. Del renou dels telers al dels verbs irregulars.",
+      "donde": "Escola Oficial d’Idiomes, al carrer d’Aragó."
+    },
+    "plantas-bajas-de-pueblo": {
+      "titulo": "Plantes baixes amb mig poble a dins",
+      "dato": "El 1945 una parella de Sant Joan comprà una planta baixa en aquest carrer. Ell era mecànic; ella, auxiliar d’infermeria.",
+      "historia": "Entre els veïns hi havia gent d’Andratx i de Muro, i el primer que vengué de la Península quedà amb el malnom d’el murcià. Cerca les cases baixes que aguanten.",
+      "donde": "Carrer de Jacint Verdaguer."
+    }
+  }
+}

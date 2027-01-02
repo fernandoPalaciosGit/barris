@@ -1,0 +1,101 @@
+[
+  {
+    "id": "la-torre-que-se-trago-la-tierra",
+    "titulo": "La torre que se metió bajo tierra",
+    "dato": "Donde había una torre de vigilancia hicieron, a finales del siglo XIX, una fortaleza hundida: foso, polvorín y cuartel subterráneo.",
+    "historia": "El nombre es de un torrero, Pau Roig. La torre vieja la tiraron en 1904. El Ayuntamiento compró la batería en 1975 y ahora es un parque con juegos infantiles. Un buen final para un cañón.",
+    "temas": [
+      "Raíces y linajes",
+      "Oficios y piedra"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Parc de la Torre d’en Pau.",
+    "lugar": [
+      39.5494,
+      2.6936
+    ],
+    "fuentes": [
+      [
+        "Així era es Coll d’en Rabassa, ARCA",
+        "https://arcapatrimoni.blogspot.com/2012/10/recorregut-embarcat-aixi-era-es-coll.html"
+      ],
+      [
+        "Torre d’en Pau, Última Hora",
+        "https://www.ultimahora.es/xaloc/historia/2023/05/22/1303011/historia-palma-torre-den-pau-baluarte-artillero-del-coll-den-rabassa.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "la-chimenea-del-yeso",
+    "titulo": "La chimenea del yeso",
+    "dato": "Cerca del mar hay una chimenea de unos 15 metros sin fábrica debajo. Era de un horno de yeso de finales del siglo XIX.",
+    "historia": "La piedra llegaba por mar, en barca, hasta un caló que se llama precisamente de la Barca Guixera, la barca del yeso. La chimenea es de marès del propio Coll.",
+    "temas": [
+      "Oficios y piedra",
+      "Naturaleza escondida"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Junto a la calle Arapiles, el antiguo camino de los carros.",
+    "lugar": [
+      39.5501,
+      2.6956
+    ],
+    "fuentes": [
+      [
+        "Així era es Coll d’en Rabassa, ARCA",
+        "https://arcapatrimoni.blogspot.com/2012/10/recorregut-embarcat-aixi-era-es-coll.html"
+      ],
+      [
+        "Ruta del Coll d’en Rabassa, CAIB",
+        "https://e-alvac.caib.es/es/rutas-ruta13.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "el-reloj-de-la-estacion",
+    "titulo": "El reloj que venía del tren",
+    "dato": "El reloj del campanario del Coll marcaba antes las horas de la antigua estación del tren.",
+    "historia": "La iglesia se empezó en 1884 y se bendijo en 1887, en un pueblo de canteros. Mira la hora y piensa en quien corría para no perder el tren.",
+    "temas": [
+      "Raíces y linajes",
+      "Oficios y piedra"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Plaça de l’Església.",
+    "lugar": [
+      39.5507,
+      2.6962
+    ],
+    "fuentes": [
+      [
+        "Així era es Coll d’en Rabassa, ARCA",
+        "https://arcapatrimoni.blogspot.com/2012/10/recorregut-embarcat-aixi-era-es-coll.html"
+      ],
+      [
+        "Ruta del Coll d’en Rabassa, CAIB",
+        "https://e-alvac.caib.es/es/rutas-ruta13.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  }
+]

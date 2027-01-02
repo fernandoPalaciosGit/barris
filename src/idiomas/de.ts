@@ -74,6 +74,7 @@ export const de: Textos = {
   areas: {
     lista: 'Bezirke von Palma',
     clase: 'Bezirk',
+    enMapa: 'Den Bezirk auf der Karte ansehen',
   },
 
   leyendas: {

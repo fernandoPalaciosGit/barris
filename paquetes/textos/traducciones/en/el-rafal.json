@@ -1,0 +1,28 @@
+{
+  "huella": "7dfd5cf8f529",
+  "lema": "The oldest word in the neighbourhood",
+  "parrafos": [
+    "Rafal comes from the Arabic rahl, a kind of country estate. The one here, es Rafal, stood where the Via de Cintura and the carrer d’Aragó now cross, and has gone.",
+    "When the island was shared out after the conquest, the city’s district alone counted 81 rafals. This one became a neighbourhood, twice over: the Old and the New."
+  ],
+  "visitas": {
+    "la-mujer-del-parque": {
+      "titulo": "A neighbour’s park",
+      "dato": "This park is named after a neighbour. Rosa Bueno came to live in the Rafal Nou in the seventies and ended up presiding over the residents of all Palma.",
+      "historia": "She asked for better services in the neighbourhoods and for people to be listened to. She died in 2009. A sculpture by Joan Costa remembers her in front of the park.",
+      "donde": "Parc de Rosa Bueno."
+    },
+    "el-seminario-en-el-campo": {
+      "titulo": "The seminary in the fields",
+      "dato": "When the Seminari Nou was built, begun in 1949, hardly anyone lived around it.",
+      "historia": "It trained priests until 1980. It is still used for teaching, and the city has closed in around it. From outside you can still see the idea: a large building, far from everything.",
+      "donde": "Seminari Nou, in Son Gibert. Look from outside."
+    },
+    "el-rafal-que-ya-no-esta": {
+      "titulo": "The rafal that is gone",
+      "dato": "The whole neighbourhood is named after a country house nobody can show you. It stood near the crossing of Aragó and the Via de Cintura.",
+      "historia": "The Rafal Vell park is a good place to think about it. In 1685 Palma’s countryside had some 700 properties, between estates, gardens and mills. Mostly the name is left.",
+      "donde": "Parc des Rafal Vell."
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "huella": "366adef78aec",
+  "lema": "Kuriornas torg",
+  "parrafos": [
+    "Cort kommer av kuriorna, kontoren där öns herrar skötte sina affärer. Alla låg vid det här torget. La Seu är katedralen: på katalanska sätet.",
+    "På torget såldes virke, tråd, bomull och siden. Det var mindre än nu: 1921 rev man kvarteret som trängde ihop det."
+  ],
+  "visitas": {
+    "la-campana-con-nombre": {
+      "titulo": "Klockan med efternamn",
+      "dato": "Rådhusets klocka heter en Figuera. Det är efternamnet på silversmeden som gjorde den 1386.",
+      "historia": "Länge fanns det en man som slog timmarna för hand. Klockan sprack, och Joan Cardell göt om den omkring 1680. Uret har också haft sitt: en gång stannade det för att någon hade hängt tvätt på axlarna.",
+      "donde": "Ajuntament de Palma, vid Plaça de Cort."
+    },
+    "el-olivo-que-se-mudo": {
+      "titulo": "Olivträdet som flyttade",
+      "dato": "Olivträdet på Plaça de Cort är ungefär 600 år gammalt, men har bara bott här sedan 1989.",
+      "historia": "Det hämtades från godset Pedruixella Petit i Pollença, där det redan stod modell för målare och fotografer. Året därpå sköt det nya skott. I en knöl på stammen ser en del ett öra.",
+      "donde": "Plaça de Cort."
+    },
+    "el-banco-de-las-excusas": {
+      "titulo": "Ursäkternas bänk",
+      "dato": "Stenbänken vid rådhuset har ett namn: banc des si no fos, ”om det inte vore”-bänken.",
+      "historia": "Här satt de som inte arbetade i solen, och de började alltid likadant: om det inte vore för det, om det inte vore för detta. Den kallas också dagdrivarnas bänk.",
+      "donde": "Vid foten av Ajuntaments fasad, på Plaça de Cort."
+    },
+    "un-ocho-de-luz": {
+      "titulo": "En åtta av ljus",
+      "dato": "Två morgnar om året, den 2 februari och den 11 november, ritar solen en åtta inne i katedralen.",
+      "historia": "Ljuset kommer in genom det stora rosettfönstret, som har 1 115 glasbitar, och faller på väggen mittemot, precis under det andra rosettfönstret. I några minuter rör cirklarna vid varandra. Sedan går solen vidare.",
+      "donde": "La Seu, Palmas katedral.",
+      "antes": "Det är tidigt på morgonen. Kolla när dörrarna öppnas, och hoppas på molnfritt."
+    },
+    "el-dragon-era-un-cocodrilo": {
+      "titulo": "Draken var en krokodil",
+      "dato": "Det sägs att en drake på 1600-talet kom upp ur Palmas kloaker om natten och tog barnen. Kapten Bartomeu Coch dödade den.",
+      "historia": "Djuret finns: det är en uppstoppad krokodil, och den står på stiftsmuseet intill katedralen. Den kan ha kommit med en båt från Afrika. Historien berättar att Coch stötte på den på väg till sin älskade och tog med kroppen till henne som present.",
+      "donde": "Museu Diocesà, bakom katedralen.",
+      "antes": "Kolla museets öppettider och fråga om Drac de na Coca är utställd."
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "huella": "3ed8549798b5",
+  "lema": "A tavern and smuggled tobacco",
+  "parrafos": [
+    "Pastilla, a tablet, was how smuggled tobacco came pressed, and it was sold in a tavern that stood here at the end of the 19th century. A map from 1905 already says C. Pastilla.",
+    "Those who developed the beach wanted to call it Sant Antoni de la Platja, which sounded more refined. The tavern won."
+  ],
+  "visitas": {
+    "la-plaza-de-la-taberna": {
+      "titulo": "The tavern square",
+      "dato": "The tobacco tavern stood more or less where this square is today. It belonged to a quarryman.",
+      "historia": "Now there is a market. Few can say that a whole neighbourhood is named after their goods.",
+      "donde": "Plaça de Pius IX.",
+      "antes": "Check the market days."
+    },
+    "la-higuera-de-los-canteros": {
+      "titulo": "The quarrymen’s fig tree",
+      "dato": "Among the quarries of es Carnatge grows a large fig tree. The workers planted it, for shade and food.",
+      "historia": "This is the last unbuilt stretch of Palma’s coast. In the cut walls you can see old dunes turned to stone, and in some, footprints of Myotragus, a mammal that lived in the Balearics.",
+      "donde": "Es Carnatge, on foot from Can Pastilla."
+    },
+    "un-nombre-que-no-engana": {
+      "titulo": "A name that hides nothing",
+      "dato": "Es Carnatge comes from carn, flesh. From 1890 to 1959 dead working animals were brought here, so they would not end up in the sea.",
+      "historia": "After the Civil War, coffee, tobacco and penicillin were smuggled among the rocks. And at the start of the 20th century the monk seal still lived in a cave. Today there are shags and people out running.",
+      "donde": "Es Carnatge, along the coast path."
+    }
+  }
+}

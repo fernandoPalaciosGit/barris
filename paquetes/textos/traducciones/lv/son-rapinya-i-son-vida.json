@@ -1,0 +1,29 @@
+{
+  "huella": "d6c04b00f0ed",
+  "lema": "Kur Palma brauca ieelpot",
+  "parrafos": [
+    "Neviens īsti nezina, no kurienes nāk Rapinya. Vietējiem ir savs joks: Palmas bagātnieki braukuši šurp rapinyar, sagrābt zemi savām vasaras mājām. Muižu sauca arī par Son Llull.",
+    "19. gadsimta otrajā pusē to sadalīja apbūves gabalos, un radās vasarnīcu ciems. Tramvajs to saistīja ar pilsētu līdz piecdesmitajiem gadiem."
+  ],
+  "visitas": {
+    "el-cristo-que-cambio-de-barrio": {
+      "titulo": "Septiņu stūru Kristus",
+      "dato": "Son Rapinya baznīca glabā gleznu, kas ir vecāka par pašu rajonu: 16. gadsimta Kristu.",
+      "historia": "To sauc par Sant Crist des Set Cantons, septiņu stūru Kristu. Agrāk tas atradās Palmas centrā. Baznīcu sāka celt ap 1880. gadu.",
+      "donde": "Son Rapinya baznīca."
+    },
+    "un-castillo-de-1900": {
+      "titulo": "Jaunākā pils",
+      "dato": "Son Vida pils nav redzējusi nevienu kauju. To no 1900. līdz 1905. gadam uzcēla kāds marķīzs.",
+      "historia": "Pēc pusgadsimta muižu kopā ar citiem nopirka amerikānis Steve Kusak un Maljorkas vīndaris José Luis Ferrer. Viesnīcu atvēra 1961. gadā, un Monako princis Renjē ieradās atklāt golfa laukumu.",
+      "donde": "Castell de Son Vida, tagad viesnīca. No augšas redzams līcis."
+    },
+    "el-bosque-que-se-salvo": {
+      "titulo": "Izcīnītais mežs",
+      "dato": "Son Quint vietā bija paredzēti dzīvokļi, golfs un tirdzniecības centrs. Iedzīvotāji protestēja gadu desmitiem.",
+      "historia": "Golfa laukumu uztaisīja. Pārējo apturēja, un 2024. gadā pašvaldība par pusotru miljonu eiro nopirka apmēram trīs miljonus kvadrātmetru muižas zemes. Iecere ir liels publisks mežs.",
+      "donde": "Parc de Son Quint, Son Rapinya malā.",
+      "antes": "Mežs vēl top. Skaties, kuras takas ir atvērtas."
+    }
+  }
+}

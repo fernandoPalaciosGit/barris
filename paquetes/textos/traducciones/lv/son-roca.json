@@ -1,0 +1,29 @@
+{
+  "huella": "9fbca41fdd17",
+  "lema": "Trīs muižas un strādnieku rajons",
+  "parrafos": [
+    "Te ir trīs uzvārdi. Roca bija zemnieku ģimene. Ximelis nāk no Ximénez de Aragüés, īpašniekiem 16. gadsimtā, ko ļaužu mute pamazām pārveidoja. Anglada bija dzimta, kas savu muižu nopirka 1449. gadā.",
+    "Te auga vīnogas un mandeles. Daudzdzīvokļu nami radās no 1969. līdz 1973. gadam tiem, kas strādāja celtniecībā un viesnīcās."
+  ],
+  "visitas": {
+    "calles-con-nombre-de-cabo": {
+      "titulo": "Zemesragu rajons",
+      "dato": "Jūras tuvumā nav, bet ielas te sauc Cap Blanc, Cap de Formentor vai Cap de ses Salines.",
+      "historia": "Tie ir Maljorkas zemesragi, kas devuši vārdus ielām ap 17 namiem ar 1 302 dzīvokļiem. Pa vidu joprojām stāv muižas māja, ko salaboja 2001. gadā.",
+      "donde": "Carrer del Cap Blanc un apkārtne, Son Ximelis."
+    },
+    "dos-almendros-por-arbol": {
+      "titulo": "Divi mandeļkoki par katru koku",
+      "dato": "Kas no 1838. gada Son Anglada pirka zemes gabalu, piekrita nosacījumam: par katru nocirstu koku divi mandeļkoki.",
+      "historia": "Savu stūri vajadzēja arī apjozt ar mūri. Tā īpašniece Maria Francisca Dameto pamazām izpārdeva muižu starp Esporles ceļu un Riera strautu.",
+      "donde": "Son Anglada, pie Puigpunyent ceļa."
+    },
+    "el-rey-de-las-cerillas": {
+      "titulo": "Sērkociņu fabrikants",
+      "dato": "La Vileta kapsēta ir no 1868. gada. Visā pilsētā ir vēl tikai viena draudzes kapsēta, Gènova.",
+      "historia": "Te guļ Ricard Roca, kurš ražoja sērkociņus un bija pirmais Tēlotājmākslas biedrības priekšsēdētājs. Viņa kapu zīmēja arhitekts Francesc Roca. Netālu ir Gabriel Ribas no tekstilfabrikas un dzejnieks Miquel Ferrà.",
+      "donde": "Cementiri de la Vileta.",
+      "antes": "Noskaidro kapsētas darba laiku."
+    }
+  }
+}

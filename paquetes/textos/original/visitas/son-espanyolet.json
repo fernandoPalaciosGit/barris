@@ -1,0 +1,100 @@
+[
+  {
+    "id": "casas-de-verano-casas-de-obrero",
+    "titulo": "Casas de verano, casas de obrero",
+    "dato": "En pocas calles conviven la segunda residencia de finales del siglo XIX y la casa del trabajador, y cuesta poco distinguirlas.",
+    "historia": "Mira puertas, molduras y jardines. Alguna fachada está catalogada, la mayoría no. Las casas de la finca, en cambio, se derribaron entre 1989 y 2005.",
+    "temas": [
+      "Raíces y linajes"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Calle Son Espanyolet y alrededores.",
+    "lugar": [
+      39.5747,
+      2.6302
+    ],
+    "fuentes": [
+      [
+        "Son Espanyolet, Última Hora",
+        "https://www.ultimahora.es/noticias/palma/2024/12/30/2294907/barrios-palma-son-espanyolet-lucha-diaria-por-encontrar-lugar-donde-aparcar.html"
+      ],
+      [
+        "Son Espanyolet, El terme de Palma",
+        "https://eltermedepalma.net/2021/11/06/son-espanyolet/"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "las-41-primeras-alumnas",
+    "titulo": "El colegio que estaba demasiado lejos",
+    "dato": "El Sagrat Cor empezó en una finca de Llucmajor con 18 niñas. Quedaba tan lejos que se mudó aquí.",
+    "historia": "Abrió en octubre de 1905 con 41 alumnas, y al año siguiente ya se trazaban calles alrededor. El edificio de hoy es el que sustituyó al primero, derribado a principios de los años setenta.",
+    "temas": [
+      "Raíces y linajes",
+      "Leyendas y lugares con nombre"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Col·legi Sagrat Cor. Se mira desde fuera.",
+    "lugar": [
+      39.5751,
+      2.6269
+    ],
+    "fuentes": [
+      [
+        "Son Espanyolet, El terme de Palma",
+        "https://eltermedepalma.net/2021/11/06/son-espanyolet/"
+      ],
+      [
+        "Colegio Sagrado Corazón, Wikipedia",
+        "https://es.wikipedia.org/wiki/Colegio_Sagrado_Coraz%C3%B3n_(Palma)"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "la-ventana-gotica-del-supermercado",
+    "titulo": "Una ventana gótica entre tiendas",
+    "dato": "La finca de los Cotoner acabó en centro comercial entre 1990 y 1992. Al hacer las obras apareció una ventana gótica.",
+    "historia": "La familia la tenía ya en el siglo XVI. Parte de las casas se salvó y quedó metida en el conjunto. Se viene a comprar y se puede mirar una pared de finca.",
+    "temas": [
+      "Raíces y linajes",
+      "Mercado y mesa"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Son Cotoner.",
+    "lugar": [
+      39.5819,
+      2.6331
+    ],
+    "fuentes": [
+      [
+        "Son Cotoner, El terme de Palma",
+        "https://eltermedepalma.net/2023/03/14/son-cotoner/"
+      ],
+      [
+        "Son Cotoner, Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/son-cotoner"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  }
+]

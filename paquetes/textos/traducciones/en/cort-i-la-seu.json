@@ -1,0 +1,42 @@
+{
+  "huella": "366adef78aec",
+  "lema": "The square of the curias",
+  "parrafos": [
+    "Cort comes from the curias, the offices where the lords of the island ran their affairs. All of them gave onto this square. La Seu is the cathedral: in Catalan, the seat.",
+    "Timber, thread, cotton and silk were sold in the square. It was smaller than it is now: in 1921 they pulled down the block that hemmed it in."
+  ],
+  "visitas": {
+    "la-campana-con-nombre": {
+      "titulo": "The bell with a surname",
+      "dato": "The town hall bell is called en Figuera. That is the surname of the silversmith who made it in 1386.",
+      "historia": "For a long time a man was employed to strike the hours by hand. The bell cracked, and Joan Cardell recast it around 1680. The clock has had its troubles too: it once stopped because someone had hung their washing on its shafts.",
+      "donde": "Ajuntament de Palma, in the plaça de Cort."
+    },
+    "el-olivo-que-se-mudo": {
+      "titulo": "The olive tree that moved house",
+      "dato": "The olive tree in the plaça de Cort is about 600 years old, but it has only lived here since 1989.",
+      "historia": "It came from the estate of Pedruixella Petit, in Pollença, where it already posed for painters and photographers. The next year it sprouted again. Some people see an ear in a knot of the trunk.",
+      "donde": "Plaça de Cort."
+    },
+    "el-banco-de-las-excusas": {
+      "titulo": "The bench of excuses",
+      "dato": "The stone bench at the town hall has a name: the banc des si no fos, the “if it weren’t” bench.",
+      "historia": "People who were not working sat there in the sun, and always began the same way: if it weren’t for this, if it weren’t for that. It is also called the idlers’ bench.",
+      "donde": "At the foot of the Ajuntament façade, in the plaça de Cort."
+    },
+    "un-ocho-de-luz": {
+      "titulo": "A figure of eight in light",
+      "dato": "On two mornings a year, 2 February and 11 November, the sun draws an eight inside the cathedral.",
+      "historia": "Light comes in through the great rose window, which has 1,115 pieces of glass, and falls on the opposite wall, just below the other rose window. The two circles touch for a few minutes. Then the sun moves on.",
+      "donde": "La Seu, Palma’s cathedral.",
+      "antes": "It is early in the morning. Check the time the doors open, and hope for no clouds."
+    },
+    "el-dragon-era-un-cocodrilo": {
+      "titulo": "The dragon was a crocodile",
+      "dato": "They say that in the 17th century a dragon came out of the sewers of Palma at night and carried off children. Captain Bartomeu Coch killed it.",
+      "historia": "The beast exists: it is a stuffed crocodile, and it is in the diocesan museum, beside the cathedral. It may have come on a ship from Africa. The story goes that Coch met it on his way to see his sweetheart, and took her the body as a present.",
+      "donde": "Museu Diocesà, behind the cathedral.",
+      "antes": "Check the museum’s hours and ask whether the Drac de na Coca is on display."
+    }
+  }
+}

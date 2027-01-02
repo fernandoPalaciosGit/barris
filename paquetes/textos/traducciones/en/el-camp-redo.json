@@ -1,0 +1,34 @@
+{
+  "huella": "ead602e9ccaa",
+  "lema": "Two neighbourhoods in one",
+  "parrafos": [
+    "It is the name of a 17th-century estate that had irrigation and livestock: camp redó, the round field.",
+    "The city arrived all at once in the fifties. There is a prize-winning slaughterhouse here, and some blocks that were named after a war."
+  ],
+  "visitas": {
+    "el-matadero-premiado": {
+      "titulo": "The prize-winning slaughterhouse",
+      "dato": "In 1906 a slaughterhouse won a fine arts prize in Madrid. It was this one, by Gaspar Bennàzar.",
+      "historia": "Animals were killed here until 1982. Today the group of yards and stone sheds is a cultural centre, and people come in by choice.",
+      "donde": "S’Escorxador."
+    },
+    "el-mercado-de-las-plantas-vacias": {
+      "titulo": "The market that never filled up",
+      "dato": "The Camp Redó market was built in 1969 with four floors. Only two were ever used.",
+      "historia": "It held on for half a century and closed in 2019. Then municipal offices moved in. It is a good place to see what a city expected of itself.",
+      "donde": "Former Camp Redó market. Seen from outside."
+    },
+    "la-ultima-casa-de-finca": {
+      "titulo": "The last farmhouse",
+      "dato": "Among the blocks one estate house is left, Ca l’Ardiaca, from the 17th century. It is the only one in the neighbourhood.",
+      "historia": "An ardiaca is an archdeacon, a post at the cathedral. The neighbouring estate, the one that named the area, had pasture and rights to a water channel. It is hard to picture, which is why it is worth a look.",
+      "donde": "Ca l’Ardiaca. Look from outside."
+    },
+    "un-barrio-llamado-corea": {
+      "titulo": "The neighbourhood called Korea",
+      "dato": "These blocks from 1954 were given the dictator’s name. People called them Korea, after the war that was in the papers then.",
+      "historia": "There were 568 flats for workers from elsewhere. One has been repaired, others pulled down. The people’s name won.",
+      "donde": "Next to the church of Sant Francesc de Paula."
+    }
+  }
+}

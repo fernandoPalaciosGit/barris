@@ -1,0 +1,28 @@
+{
+  "huella": "19a60c0bb196",
+  "lema": "Värdshuset före staden",
+  "parrafos": [
+    "En hostalet är ett litet värdshus. Här stannade bönderna som skulle sälja i Palma och ville komma utvilade till marknaden. Ett av dem tillhörde familjen Canyelles redan på 1600-talet.",
+    "Sedan kom fabrikerna, och med dem de låga husen för folk från byarna."
+  ],
+  "visitas": {
+    "donde-dormian-los-payeses": {
+      "titulo": "Där bönderna sov",
+      "dato": "Hostalet d’en Canyelles gav säng åt dem som kom längs vägen från Inca. 1685 värderades den till 240 pund.",
+      "historia": "Den låg strax bortom remsan framför murarna där det var förbjudet att bygga. Av värdshuset finns namnet kvar. Gå slutet av den resan till fots, in mot centrum.",
+      "donde": "Els Hostalets, mot centrum."
+    },
+    "quinientas-mujeres-y-la-seda": {
+      "titulo": "Kvinnorna på Ses Sedes",
+      "dato": "Textilfabriken Can Ponsa, Ses Sedes, gav arbete åt omkring 500 personer. Nio av tio var kvinnor.",
+      "historia": "Den öppnade 1909 och stängde 1978. På tomten ligger sedan 1996 den statliga språkskolan. Från vävstolarnas buller till de oregelbundna verbens.",
+      "donde": "Escola Oficial d’Idiomes, vid Carrer d’Aragó."
+    },
+    "plantas-bajas-de-pueblo": {
+      "titulo": "Låga hus med halva byn i",
+      "dato": "1945 köpte ett par från Sant Joan ett enplanshus på den här gatan. Han var mekaniker, hon sjukvårdsbiträde.",
+      "historia": "Bland grannarna fanns folk från Andratx och Muro, och den förste från fastlandet fick öknamnet murciern. Leta efter de låga husen som står kvar.",
+      "donde": "Carrer de Jacint Verdaguer."
+    }
+  }
+}

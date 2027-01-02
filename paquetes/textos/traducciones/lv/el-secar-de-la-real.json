@@ -1,0 +1,30 @@
+{
+  "huella": "0da050ed3a2b",
+  "lema": "Pārvaldnieka dārzs",
+  "parrafos": [
+    "Real nav saistīts ar karali. Visticamāk tas ir arābu arriat, dārzs: pilsētas musulmaņu pārvaldnieka dārzs.",
+    "Viss griezās ap klosteri, kam piederēja zeme un ūdens. Kad valsts to 19. gadsimtā pārdeva, lauki nonāca privātās rokās. 1887. gadā te bija 188 izkaisītas ēkas bez centra."
+  ],
+  "visitas": {
+    "un-campamento-en-un-jardin": {
+      "titulo": "Klosteris, kas pārcēlās divreiz",
+      "dato": "Mūki vispirms mēģināja Esporles, tad kādā muižā šeit tuvumā, un ap 1266. gadu palika la Real.",
+      "historia": "Nostāsts vēsta, ka pirms tam, 1229. gadā, šajā dārzā apmetās Jaume I karaspēks, kas aplenca pilsētu. Cistercieši aizgāja 1835. gadā. Kopš 1897. gada te dzīvo citi mūki.",
+      "donde": "Monestir de la Real.",
+      "antes": "Krusteja ne vienmēr ir atvērta. Pajautā iepriekš."
+    },
+    "los-libros-de-llull": {
+      "titulo": "Ramona Ljulja grāmatas",
+      "dato": "Ramon Llull mācījās šajos mūros un testamentā atstāja brāļiem savu bibliotēku.",
+      "historia": "Viņš bija bijis galma vīrs un gribēja iemācīties visu. No 1265. līdz 1269. gadam viņam te ieteica, ko lasīt, un vēlāk viņš atgriezās rakstīt. Grāmatas la Real ir joprojām: Biblioteca Balear.",
+      "donde": "Monestir de la Real.",
+      "antes": "Bibliotēka paredzēta pētniekiem. Noskaidro, vai var ieiet."
+    },
+    "el-reparto-del-agua": {
+      "titulo": "Vienošanās par ūdeni",
+      "dato": "1310. gadā abats un karalis Jaume II sadalīja divus avotus: Font de la Vila Palmai, Font d’en Baster klosterim.",
+      "historia": "Ar šo ūdeni kopš musulmaņu laikiem laistīja laukus un darbināja dzirnavas. En Baster ūdens lietotāji 1870. gadā apvienojās sindikātā. Staigāt pa Secar nozīmē sekot vecām ūdens teknēm.",
+      "donde": "Ceļi starp la Real un Son Espases."
+    }
+  }
+}

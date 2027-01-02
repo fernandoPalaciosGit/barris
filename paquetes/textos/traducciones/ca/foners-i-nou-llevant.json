@@ -1,0 +1,29 @@
+{
+  "huella": "107fceca44c4",
+  "lema": "Els foners, camí de Llucmajor",
+  "parrafos": [
+    "Un foner és qui tira pedres amb bassetja. Els de les Balears lluitaren amb Anníbal, i conten que de petits no menjaven fins que no encertaven el blanc. Per què aquest carrer du el seu nom no ho hem trobat escrit.",
+    "Era el començament del camí vell de Llucmajor. El Nou Llevant es digué Polígon de Llevant fins al 2014."
+  ],
+  "visitas": {
+    "el-edificio-que-no-cayo": {
+      "titulo": "L’edifici que no caigué",
+      "dato": "El compraren el 2005 per esbucar-lo i fer-hi pisos de luxe. El salvà que el declarassin protegit el 2007.",
+      "historia": "És l’antiga seu de la companyia elèctrica, de Josep Ferragut, que morí el 1968 sense veure-la oberta: s’inaugurà el 1977. Ara és de l’Ajuntament, que la vol omplir de llibres.",
+      "donde": "Edifici de Gesa. Es mira des de fora."
+    },
+    "las-casas-de-la-electrica": {
+      "titulo": "Les cases de l’elèctrica",
+      "dato": "Entre torres de luxe queden els pisos que la companyia elèctrica feu per als seus obrers, a la segona meitat del segle XX.",
+      "historia": "D’aquells veïns en queden vuit o nou. El llum de Palma començà a prop: la primera central s’obrí el 1903 a Can Pere Antoni.",
+      "donde": "Poblat de Gesa, a prop del Palau de Congressos. Hi viu gent: es mira des del carrer."
+    },
+    "el-refugio-bajo-la-casa": {
+      "titulo": "El refugi de davall la casa",
+      "dato": "Una dona de 97 anys recorda les sirenes i les corregudes cap al refugi. Diuen que és del 1937.",
+      "historia": "És davall un edifici del 1933 al cantó de Miquel Santandreu amb Joan Alcover. Cap tècnic no l’ha inspeccionat. L’esbucament s’aturà el novembre del 2026, de moment per tres mesos.",
+      "donde": "Miquel Santandreu amb Joan Alcover. Es mira des del carrer.",
+      "antes": "Comprova si l’edifici continua dret."
+    }
+  }
+}

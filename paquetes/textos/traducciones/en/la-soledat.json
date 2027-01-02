@@ -1,0 +1,28 @@
+{
+  "huella": "dba244214017",
+  "lema": "The Virgin on the Manacor road",
+  "parrafos": [
+    "The name is that of an oratory of Our Lady of Solitude kept here by Minim friars in the 16th century, outside the city.",
+    "In 1851 a market garden began to be split into plots, and then the factories came: blankets and shoes. During the Republic it swapped its name for la Llibertat, freedom."
+  ],
+  "visitas": {
+    "mantas-para-cuba": {
+      "titulo": "Blankets for Cuba",
+      "dato": "Wool blankets left Can Ribas for Cuba, Beirut and Damascus. At its height it gave work to hundreds of people.",
+      "historia": "It closed in 1960. What is left is a chimney of some 30 metres in the middle of a square, and a few sheds. Stand beneath it and look up.",
+      "donde": "Can Ribas, between the carrer de Brotad and the square."
+    },
+    "los-zapatos-del-gorila": {
+      "titulo": "The shoes that came with a ball",
+      "dato": "Gorila shoes began here in the forties. The name came from King Kong.",
+      "historia": "Jaume Salom made them, with rubber soles. Every pair came with a green ball. If you go with someone of a certain age, ask them: memory will do the rest.",
+      "donde": "La Soledat Nord. It is a walk through the streets, the brand is no longer here."
+    },
+    "el-barrio-que-se-llamo-libertad": {
+      "titulo": "The neighbourhood called Freedom",
+      "dato": "In 1931 la Soledat, solitude, became la Llibertat, freedom. In 1935 the anarchists opened a cultural club here.",
+      "historia": "The war cut it all short. The church, neo-Gothic, is from 1885, and the state school from 1933: read one after the other, they are two ways of wanting to mend the world.",
+      "donde": "The church and the school of la Soledat."
+    }
+  }
+}

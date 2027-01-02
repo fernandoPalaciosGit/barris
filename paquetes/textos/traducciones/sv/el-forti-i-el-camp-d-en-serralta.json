@@ -1,0 +1,36 @@
+{
+  "huella": "4d90fe1f7e04",
+  "lema": "Fortet som lämnade sitt namn",
+  "parrafos": [
+    "El Fortí var verkligen ett fort: ett hornverk, ett framskjutet försvar från slutet av 1600-talet. I årtionden hette torget just så, Hornabeque.",
+    "När stadsmuren revs i början av 1900-talet blev detta en av de första nya stadsdelarna. Hus, en velodrom och en fotbollsplan växte upp tillsammans."
+  ],
+  "visitas": {
+    "el-oval-vacio": {
+      "titulo": "Banan som väntade på träd",
+      "dato": "1903 öppnade en velodrom här, en av de bästa i Spanien. Den stängde 1973.",
+      "historia": "Långt tidigare, på 1300-talet, sträckte och torkade ullkardarna sina tyger här. 1917 uppträdde boxaren Jack Johnson på banan. Nu vill staden göra ovalen till park.",
+      "donde": "Velòdrom del Tirador, intill Riera. Ses utifrån.",
+      "antes": "Se hur långt arbetet med parken har kommit."
+    },
+    "una-puerta-sin-estadio": {
+      "titulo": "En port utan arena",
+      "dato": "Fotbollslaget Mallorca spelade här från 1945 till 1999. Av arenan återstår en bit fasad med sin port.",
+      "historia": "Först hette den es Fortí, som stadsdelen, och från 1960 Lluís Sitjar, efter en av klubbens ordförande. Den revs mellan 2014 och 2015.",
+      "donde": "Gamla Lluís Sitjar-arenan, nära Plaça Barcelona. Ses utifrån."
+    },
+    "el-obispo-de-los-patines": {
+      "titulo": "Biskopen på rullskridskor",
+      "dato": "Torget är uppkallat efter en biskop, Berenguer de Palou, som kom med Jaume I. Alla kallar det dels Patins, det med rullskridskorna.",
+      "historia": "1954 öppnade en rullskridskobana här med en hockeymatch mellan Balearerna och Uruguay. Uruguay vann. Dessförinnan låg den gamla tjurfäktningsarenan i samma hörn.",
+      "donde": "Plaça del Bisbe Berenguer de Palou."
+    },
+    "la-isla-en-postales": {
+      "titulo": "Ön på vykort",
+      "dato": "Josep Planas i Montanyà fotograferade Mallorca när ön fylldes av turister. Bara av vykorten finns omkring 30 000 kvar.",
+      "historia": "Han öppnade sin första butik i Palma 1947 och framkallade här, på Carrer de Sant Ferran. Barnbarnet Marina Planas vårdar arkivet. Sedan 2015 är det ett kulturhus.",
+      "donde": "Casa Planas, Carrer de Sant Ferran.",
+      "antes": "Öppet för aktiviteter och besök. Kontrollera när."
+    }
+  }
+}

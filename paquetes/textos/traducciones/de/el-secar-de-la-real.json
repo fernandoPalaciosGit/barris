@@ -1,0 +1,30 @@
+{
+  "huella": "0da050ed3a2b",
+  "lema": "Der Garten des Statthalters",
+  "parrafos": [
+    "Real hat nichts mit dem König zu tun. Es ist wohl das arabische arriat, Garten: der des muslimischen Statthalters der Stadt.",
+    "Alles drehte sich um ein Kloster, das Land und Wasser besaß. Als der Staat es im 19. Jahrhundert verkaufte, gingen seine Felder an Privatleute. 1887 waren das 188 verstreute Gebäude ohne Mittelpunkt."
+  ],
+  "visitas": {
+    "un-campamento-en-un-jardin": {
+      "titulo": "Das Kloster, das zweimal umzog",
+      "dato": "Die Mönche versuchten es zuerst in Esporles, dann auf einem Gut hier in der Nähe, und um 1266 blieben sie in la Real.",
+      "historia": "Der Überlieferung nach lagerten zuvor, 1229, die Truppen von Jaume I. in diesem Garten, während sie die Stadt belagerten. Die Zisterzienser gingen 1835. Seit 1897 leben andere Ordensleute hier.",
+      "donde": "Monestir de la Real.",
+      "antes": "Der Kreuzgang ist nicht immer zugänglich. Frag vorher."
+    },
+    "los-libros-de-llull": {
+      "titulo": "Die Bücher des Ramon Llull",
+      "dato": "Ramon Llull lernte in diesen Mauern, und in seinem Testament vermachte er den Brüdern seine Bibliothek.",
+      "historia": "Er war ein Mann des Hofes gewesen und wollte alles lernen. Zwischen 1265 und 1269 empfahl man ihm hier Bücher, und später kam er zum Schreiben wieder. Bücher gibt es in la Real noch immer: die Biblioteca Balear.",
+      "donde": "Monestir de la Real.",
+      "antes": "Die Bibliothek dient der Forschung. Frag, ob man hineindarf."
+    },
+    "el-reparto-del-agua": {
+      "titulo": "Der Handel ums Wasser",
+      "dato": "1310 teilten sich der Abt und König Jaume II. zwei Quellen: die Font de la Vila für Palma, die Font d’en Baster für das Kloster.",
+      "historia": "Dieses Wasser tränkte seit muslimischer Zeit die Felder und trieb Mühlen an. Die Wassergemeinschaft von en Baster schloss sich 1870 zu einem Syndikat zusammen. Wer durch den Secar geht, folgt alten Wassergräben.",
+      "donde": "Wege zwischen la Real und Son Espases."
+    }
+  }
+}

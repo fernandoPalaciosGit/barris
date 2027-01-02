@@ -1,0 +1,29 @@
+{
+  "huella": "e79f588e40cf",
+  "lema": "Byn med det gömda tyget",
+  "parrafos": [
+    "Gènova har kanske fått sitt namn av smuggling. I gömslen förvarades tyg från Genua, och namnet skulle ha blivit kvar. Det berättades 1921, och de boende har inget emot det: föreningens tidning heter ”Gènero de Gènova”, tyg från Genua.",
+    "1774 bodde 198 personer här. Byn låg utanför stadsmuren, vid vägen mot Andratx, vid foten av Serra de na Burguesa. Kyrkan är från 1860."
+  ],
+  "visitas": {
+    "buscaban-agua": {
+      "titulo": "De letade efter vatten",
+      "dato": "1906 grävde tomtens ägare för att göra en cistern. Då öppnade sig en grotta.",
+      "historia": "Den går 36 meter ner bland pelare av sten, under ett kvarter med helt vanliga hus. Därinne är det alltid lika varmt, omkring 18 grader, vare sig det regnar eller augusti glöder.",
+      "donde": "Coves de Gènova, i stadsdelen Gènova.",
+      "antes": "Man går in med guide. Kontrollera vilka dagar det är öppet."
+    },
+    "la-virgen-que-llego-en-grua": {
+      "titulo": "Madonnan som kom med lyftkran",
+      "dato": "Idén att ställa en figur på höjden är från 1924. Statyn kom 1985.",
+      "historia": "På sextiotalet beställde man en ängel på 17 meter och 70 ton och gav upp den 1969, för dyr. Till slut lyftes en madonna i rostfritt stål upp på ett 22 meter högt torn. Omkring 4 000 personer såg kranen ställa ner henne.",
+      "donde": "Mirador de na Burguesa, ovanför Gènova."
+    },
+    "la-de-las-buenas-noticias": {
+      "titulo": "Hon med de goda nyheterna",
+      "dato": "Bona nova betyder god nyhet. Sjömännen bad den här madonnan om den viktigaste: att komma hem.",
+      "historia": "Byn är belagd redan 1675. I slutet av 1700-talet höll kapellet på att falla ihop, och det byggdes upp för pengar från markisinnan av Solleric, vars man ägde handelsfartyg och kaparskepp. Sjöfolk hängde sina votivgåvor här.",
+      "donde": "Santuari de la Bonanova."
+    }
+  }
+}

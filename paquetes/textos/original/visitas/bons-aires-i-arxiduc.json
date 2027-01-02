@@ -1,0 +1,138 @@
+[
+  {
+    "id": "carreras-de-avestruces",
+    "titulo": "La plaza donde corrieron avestruces",
+    "dato": "El Coliseu Balear se levantó en unos diez meses y abrió el 21 de julio de 1929. Lo dibujó Gaspar Bennàzar.",
+    "historia": "Hubo toros, conciertos y hasta carreras de avestruces. En 1967 dio 33 corridas, más que Madrid, que dio 31. Por eso mucha gente llama al barrio Plaça de Toros.",
+    "temas": [
+      "Fiesta y tradición",
+      "Leyendas y lugares con nombre"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Coliseu Balear. Por fuera se ve siempre.",
+    "lugar": [
+      39.5836,
+      2.6587
+    ],
+    "antes": "Por dentro solo abre cuando hay acto.",
+    "fuentes": [
+      [
+        "95 años del Coliseo Balear, Mallorca Diario",
+        "https://www.mallorcadiario.com/coliseo-balear-95-anos-corridas-carreras-avestruces-conciertos"
+      ],
+      [
+        "Plaça de Toros, Mallorca Diario",
+        "https://www.mallorcadiario.com/placa-de-toros"
+      ],
+      [
+        "Plaça de Toros, Districte Nord",
+        "https://districtenord.wordpress.com/plaza-de-toros/"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "el-bosque-de-los-galgos",
+    "titulo": "El bosque de los galgos",
+    "dato": "Desde 1932 hasta 1999 aquí corrieron galgos. Ahora hay un bosque en mitad de la ciudad, abierto en 2022.",
+    "historia": "Al hacer las obras salieron unos 100 metros de la acequia de la Font de la Vila, la que traía el agua a la ciudad musulmana desde el siglo X. Los árboles son jóvenes: se vuelve cada año a ver cuánto han crecido.",
+    "temas": [
+      "Naturaleza escondida",
+      "Raíces y linajes"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Bosc urbà del Canòdrom.",
+    "lugar": [
+      39.5785,
+      2.6454
+    ],
+    "fuentes": [
+      [
+        "Canódromo Balear, Wikipedia",
+        "https://en.wikipedia.org/wiki/Can%C3%B3dromo_Balear"
+      ],
+      [
+        "De carreras de galgos a bosque urbano, Última Hora",
+        "https://www.ultimahora.es/noticias/palma/2021/04/30/1260119/canodromo-carreras-galgos-bosque-urbano.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "la-casa-de-la-esquina",
+    "titulo": "La casa de la esquina",
+    "dato": "Can Segura fue seguramente la casa particular más importante de las que se levantaron en las avenidas, donde antes estaba la muralla.",
+    "historia": "Es de 1907, modernista, de Francesc Roca. La cuarta planta no es suya: se añadió en 1945. Busca desde la acera de enfrente dónde cambia de mano.",
+    "temas": [
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Can Segura, en la avinguda del Comte de Sallent. Se mira desde la calle.",
+    "lugar": [
+      39.5778,
+      2.652
+    ],
+    "fuentes": [
+      [
+        "Bons Aires, Districte Nord",
+        "https://districtenord.wordpress.com/bons-aires/"
+      ],
+      [
+        "Els edificis modernistes a Palma, Ara Balears",
+        "https://www.arabalears.cat/societat/edificis-modernistes-palma_1_2623465.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "el-archiduque-en-relieve",
+    "titulo": "El archiduque, en relieve",
+    "dato": "El obelisco de esta plaza lleva relieves de Jaume Mir dedicados al archiduque, de los años cincuenta.",
+    "historia": "Cerca, en las Set Aigües, hubo desde hacia 1449 un hospital para leprosos, fuera de las murallas. No queda nada. Da que pensar lo que una ciudad esculpe y lo que olvida.",
+    "temas": [
+      "Raíces y linajes",
+      "Leyendas y lugares con nombre"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Plaça del Cardenal Reig.",
+    "lugar": [
+      39.5798,
+      2.6544
+    ],
+    "fuentes": [
+      [
+        "Arxiduc, Districte Nord",
+        "https://districtenord.wordpress.com/arxiduc/"
+      ],
+      [
+        "Arxiduc, Última Hora",
+        "https://www.ultimahora.es/noticias/palma/2025/05/05/2377225/palma-radiografia-del-barrio-arxiduc.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  }
+]

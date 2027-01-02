@@ -1,0 +1,102 @@
+[
+  {
+    "id": "la-iglesia-de-cristal",
+    "titulo": "La iglesia de cristal",
+    "dato": "Cerca de la playa hay una iglesia casi sin paredes: 37 nervios de hormigón, y entre ellos, vidrio de colores.",
+    "historia": "La hizo Josep Ferragut para los franciscanos. Se consagró en octubre de 1968. Él murió ese mismo año. Ve un día de sol.",
+    "temas": [
+      "Raíces y linajes",
+      "Oficios y piedra"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "La Porciúncula.",
+    "lugar": [
+      39.5194,
+      2.7504
+    ],
+    "antes": "Confirma el horario de visita.",
+    "fuentes": [
+      [
+        "50 años de la Porciúncula",
+        "https://joseferragutpou.com/2018/10/05/50-anos-de-la-porciuncula/"
+      ],
+      [
+        "La Porciúncula",
+        "https://accesmallorca.com/attractions/porciuncula/"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "los-trencadors",
+    "titulo": "Cortar la tierra a mano",
+    "dato": "Antes de los hoteles, aquí se cortaba piedra a mano. Un trencador sacaba bloques de marès de un hoyo en el suelo.",
+    "historia": "El tren, de 1916, hizo crecer las canteras. En 1958 se patentó una máquina, y el oficio se acabó en pocos años. Busca los cortes rectos en las rocas de la costa: no los hizo el mar.",
+    "temas": [
+      "Oficios y piedra",
+      "Naturaleza escondida"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "S’Arenal, por la orilla hacia el torrente.",
+    "lugar": [
+      39.5086,
+      2.7523
+    ],
+    "fuentes": [
+      [
+        "Trencadors and marès, Visit Llucmajor",
+        "https://visitllucmajor.com/en/trencadors-and-mares-identities-of-the-past-traces-of-the-present/"
+      ],
+      [
+        "S’Arenal, Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/sarenal"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "un-plano-sobre-el-pinar",
+    "titulo": "Un plano sobre el pinar",
+    "dato": "El 28 de julio de 1913 Gaspar Bennàzar firmó el plano para parcelar un pinar de la finca de Son Sunyer. El dueño había quebrado.",
+    "historia": "Hacia 1920 abrió el primer hotel, el Terminus. Les Meravelles se hizo entre 1934 y 1936. En el parque todavía se puede imaginar el bosque que había antes del turismo.",
+    "temas": [
+      "Raíces y linajes",
+      "Naturaleza escondida"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Parc de les Meravelles.",
+    "lugar": [
+      39.5182,
+      2.744
+    ],
+    "fuentes": [
+      [
+        "La ciutat turística pren forma, Palma XXI",
+        "https://palmaxxi.com/capitols/la-ciutat-turistica-pren-forma/"
+      ],
+      [
+        "Son Sunyer, Des del pinar",
+        "https://desdelpinar.wordpress.com/sonsunyer/"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "huella": "a832a2ff67a9",
+  "lema": "Das Viertel der Kriegermönche",
+  "parrafos": [
+    "Nach der Eroberung von 1229 bekamen die Ritter des Ordens von Calatrava hier Land, am äußersten Ende der Stadt. Von ihnen ist der Name geblieben.",
+    "Später war es das Viertel der Gerber. Daneben lag der Call, in dem die Juden leben mussten. 1391 wurde er überfallen, und etwa 300 Menschen starben."
+  ],
+  "visitas": {
+    "el-portero-santo": {
+      "titulo": "Der Pförtner, der heilig wurde",
+      "dato": "Die Kirche Monti-sion wurde dort gebaut, wo die große Synagoge gestanden hatte. Ihr Heiliger war weder Bischof noch Märtyrer: Er öffnete die Tür.",
+      "historia": "Die Jesuiten kamen 1561 und ließen sich hier nieder. Einer von ihnen, Alonso Rodríguez, war viele Jahre Pförtner des Hauses. Er liegt in der ersten Kapelle links begraben.",
+      "donde": "Església de Monti-sion, im Carrer de Monti-sion.",
+      "antes": "Erfrage, wann die Kirche geöffnet ist."
+    },
+    "el-mundo-en-seis-tablas": {
+      "titulo": "Die Welt, im Viertel gezeichnet",
+      "dato": "Um 1375 zeichneten ein Vater und sein Sohn in einem Haus des jüdischen Viertels die ganze Welt. Heute heißt das Werk Katalanischer Atlas und liegt in Paris.",
+      "historia": "Es waren Abraham Cresques und sein Sohn Jafudà. Prinz Johann von Aragón bestellte den Atlas als Geschenk für seinen Cousin, den späteren König von Frankreich. Jafudà hat hier eine Statue, mit seinen Karten und einem Zirkel.",
+      "donde": "Plaça del Temple, in la Calatrava."
+    },
+    "doce-columnas-de-segunda-mano": {
+      "titulo": "Zwölf Säulen aus zweiter Hand",
+      "dato": "Die Banys Àrabs sind Bäder aus dem muslimischen Palma, etwa tausend Jahre alt. Die Kuppel ruht auf zwölf Säulen, und keine zwei sind gleich.",
+      "historia": "Man glaubt, dass sie aus älteren Gebäuden stammen, vielleicht aus römischen. Das Licht fällt durch die runden Löcher der Kuppel. Draußen ist ein Garten, einst der Gemüsegarten des Hauses Can Fontirroig.",
+      "donde": "Banys Àrabs, in der Altstadt von Palma.",
+      "antes": "Der Eintritt ist kostenpflichtig. Prüfe die Öffnungszeiten."
+    }
+  }
+}

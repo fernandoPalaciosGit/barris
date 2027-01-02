@@ -1,0 +1,29 @@
+{
+  "huella": "47c1e4e81ff6",
+  "lema": "Armadans gods",
+  "parrafos": [
+    "Son betyder på Mallorca ungefär ”det som tillhör”: här familjen Armadans. Antoni Armadans slog ihop två jordstycken 1495 och skapade godset.",
+    "Joan March köpte alltihop 1920 och började sälja det tomt för tomt två år senare. Så kom gatorna med trädgårdar till, ett steg från staden och nedanför Bellver."
+  ],
+  "visitas": {
+    "la-torre-y-el-nino": {
+      "titulo": "Tornet och barnet",
+      "dato": "Det här är vad som återstår av godset som gav stadsdelen dess namn: ett medeltida torn bland villor.",
+      "historia": "Enligt legenden betalade en rivaliserande familj en slav för att kasta ner arvingen därifrån, och med honom tog Armadans slut. Om tornets ålder är man oense: några säger 1100-talet, andra 1400-talet.",
+      "donde": "Carrer de Pilar Juncosa. Det är ett privat hem: titta från gatan."
+    },
+    "espana-a-media-escala": {
+      "titulo": "Spanien i halv skala",
+      "dato": "Här ligger Alhambra två gator från El Grecos hus. Allt är hälften så stort som i verkligheten.",
+      "historia": "Det är en påhittad by med 15 gator och 12 torg som öppnade 1967. Den ritades av Fernando Chueca Goitia, som också arbetade med Almudenakatedralen i Madrid. Barcelona hade redan en, men den kom till för en utställning och den här för turisterna.",
+      "donde": "Poble Espanyol, intill Bellverskogen.",
+      "antes": "Kontrollera vilka dagar det är öppet."
+    },
+    "la-revista-del-barrio": {
+      "titulo": "Tidskriften som bar stadsdelen långt",
+      "dato": "Camilo José Cela hyrde en villa här i mitten av femtiotalet. 1956 grundade han en tidskrift och gav den stadsdelens namn.",
+      "historia": "Papeles de Son Armadans lästes långt från Mallorca och publicerade författare i exil mitt under diktaturen. Den kom ut till 1979. Skogsgatan, där han bodde, bär i dag Celas namn.",
+      "donde": "Carrer de Camilo José Cela."
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "huella": "247af8082324",
+  "lema": "Ett löfte och några tågstrån",
+  "parrafos": [
+    "Två namn på två platser som ligger intill varandra. El Jonquet är stället där tågen växer, en höjd ovanför bukten. Santa Catalina var ett fattighospital som köpmannen Ramon Salelles grundade omkring 1343. Det berättas att han hade lovat det under ett skeppsbrott, om han kom undan med livet.",
+    "Det låg utanför stadsmuren, och i närheten av den fick man knappt bygga. Här bodde fiskare, sjömän, mjölnare och repslagare. År 1865 fick markisen av la Romana tillstånd att bygga 60 hus, och då började kvarteren växa på allvar.",
+    "Havet nådde ända till foten av el Jonquet. I mitten av 1900-talet byggdes Passeig Marítim, och sedan dess går en bred gata mellan kvarnarna och vattnet."
+  ],
+  "visitas": {
+    "quedan-cinco-molinos": {
+      "titulo": "Fem är kvar",
+      "dato": "Uppe på el Jonquet stod det en gång sju väderkvarnar på rad mot havet. Fem är kvar.",
+      "historia": "De malde mjöl, och de första är från 1300-talet. Molí d’en Moll slutade med att krossa gamla takpannor. En storm fällde den den 20 november 1975, samma dag som Franco dog. Bara grunden finns kvar, i en trädgård.",
+      "donde": "Plaça del Vapor, i el Jonquet.",
+      "antes": "De syns från gatan. Molí d’en Garleta är museum och ska renoveras: fråga först om det är öppet."
+    },
+    "el-molino-del-contrabandista": {
+      "titulo": "Smugglarens kvarn",
+      "dato": "Molí de sa Garriguera var en gång nattklubb. Den hette Jack el Negro, som smugglaren i en film som spelades in på Mallorca.",
+      "historia": "Filmen är från 1950, och klubben öppnade strax därefter. På 1970-talet spelade Els Valldemossa där två gånger per kväll, mest för skandinaviska turister. Sedan stod den tom, och 2014 lät kommunen mura igen ingångarna.",
+      "donde": "Molí de sa Garriguera, uppe på el Jonquet.",
+      "antes": "Den är privat och i dåligt skick. Titta på den utifrån."
+    },
+    "el-teatro-de-las-palomas": {
+      "titulo": "Duvornas teater",
+      "dato": "Teatre Mar i Terra byggdes 1898 av en förening i stadsdelen. Folk här berättar att Jules Verne en dag satt i publiken.",
+      "historia": "Det där med Verne är en legend. Resten är belagt: här har funnits en hjälpkassa, ett hus för franciskannunnor och en skola, och till slut blev det duvslag. Kommunen köpte huset 2004 för att det inte skulle rasa, och 2010 öppnade det igen.",
+      "donde": "Teatre Mar i Terra, på Carrer de Sant Magí.",
+      "antes": "Insidan ser man bäst på en föreställning: kolla programmet."
+    },
+    "tres-generaciones-de-fruteros": {
+      "titulo": "Frukthandlare i tre generationer",
+      "dato": "Marknaden i Santa Catalina är den äldsta i Palma. Byggnaden är från omkring 1920, även om en del räknar från 1905.",
+      "historia": "Vid stånden syns det hur stadsdelen har förändrats. Det finns frukthandlare i tredje generationen, och i samma kö väntar kvinnan som alltid har bott här, kocken och någon från en yacht.",
+      "donde": "Plaça de la Navegació, i Santa Catalina.",
+      "antes": "Stängt på söndagar. Kolla om det är öppet på helgdagar."
+    }
+  }
+}

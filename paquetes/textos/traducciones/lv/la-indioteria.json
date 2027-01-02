@@ -1,0 +1,29 @@
+{
+  "huella": "c8df3ba7a9b9",
+  "lema": "Tītaru līdzenums",
+  "parrafos": [
+    "Indiot maljorkiešu valodā ir tītars. Stāsta, ka Son Arpina mājās tos audzēja, un līdzenumam palika šis vārds. 1879. gadā tas jau ir pierakstīts.",
+    "Te bija lauki, līdz sešdesmitajos gados parādījās Son Castelló rūpniecības rajons un dzīvokļi tiem, kas tur strādāja."
+  ],
+  "visitas": {
+    "la-iglesia-de-las-murallas": {
+      "titulo": "Baznīca no pilsētas mūra",
+      "dato": "Daļa Palmas mūru ir šeit, pārvērsta par baznīcu: Sant Josep del Terme uzcēla no to akmeņiem.",
+      "historia": "Pirmo ielika 1878. gadā, un baznīcu iesvētīja 1899. gadā. Tā ir neogotiska, arhitekts Joaquín Pavía, un palika nepabeigta.",
+      "donde": "Sant Josep del Terme baznīca."
+    },
+    "las-blancas-y-las-verdes": {
+      "titulo": "Baltās un zaļās",
+      "dato": "Te mājas sauc pēc krāsas. Baltās uzcēla no 1969. līdz 1972. gadam vietā, kur bija apelsīnu birzs.",
+      "historia": "Tajās ir vairāk nekā 600 dzīvokļu. Zaļās, 320, parādījās 1974. gadā. Vispirms meklē tās no tālienes: krāsa joprojām noder par karti.",
+      "donde": "Vivendes blanques un verdes."
+    },
+    "la-estacion-del-tren-de-soller": {
+      "titulo": "Stacija starp laukiem",
+      "dato": "Soljeras vilciens te brauc garām kopš 1912. gada. Stacija pieder Son Sardina, blakus ciemam.",
+      "historia": "Pirms tas kļuva par tūristu vilcienu, tas tuvināja Palmu zemnieku un dzirnavnieku ciemam. Skatīties, kā tas pabrauc, nemaksā neko.",
+      "donde": "Son Sardina stacija.",
+      "antes": "Pārbaudi, vai vilciens tajā dienā pietur."
+    }
+  }
+}

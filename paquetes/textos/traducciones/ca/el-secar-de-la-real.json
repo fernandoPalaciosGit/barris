@@ -1,0 +1,30 @@
+{
+  "huella": "0da050ed3a2b",
+  "lema": "L’hort del governador",
+  "parrafos": [
+    "Real no ve del rei. Probablement és l’àrab arriat, hort: el del governador musulmà de la ciutat.",
+    "Tot girà al voltant d’un monestir, amo de terres i d’aigua. Quan l’Estat el vengué, al segle XIX, els seus camps passaren a particulars. El 1887 eren 188 edificis escampats, sense un centre."
+  ],
+  "visitas": {
+    "un-campamento-en-un-jardin": {
+      "titulo": "El monestir que es mudà dues vegades",
+      "dato": "Els monjos provaren primer a Esporles, després en una possessió d’aquí a prop, i cap al 1266 quedaren a la Real.",
+      "historia": "Conta la tradició que abans, el 1229, acamparen en aquest jardí les tropes de Jaume I mentre assetjaven la ciutat. Els cistercencs se n’anaren el 1835. Des del 1897 hi viuen uns altres religiosos.",
+      "donde": "Monestir de la Real.",
+      "antes": "El claustre no sempre es pot veure. Demana-ho abans."
+    },
+    "los-libros-de-llull": {
+      "titulo": "Els llibres de Ramon Llull",
+      "dato": "Ramon Llull estudià entre aquests murs, i al testament deixà als frares la seva biblioteca.",
+      "historia": "Venia de ser home de cort i ho volia aprendre tot. Aquí li recomanaren lectures entre 1265 i 1269, i després hi tornà a escriure. A la Real hi continua havent llibres: la Biblioteca Balear.",
+      "donde": "Monestir de la Real.",
+      "antes": "La biblioteca és de consulta. Confirma si s’hi pot entrar."
+    },
+    "el-reparto-del-agua": {
+      "titulo": "El tracte de l’aigua",
+      "dato": "El 1310 l’abat i el rei Jaume II es repartiren dues fonts: la de la Vila per a Palma, la d’en Baster per al monestir.",
+      "historia": "Amb aquella aigua es regava i es movien molins des de temps musulmans. La comunitat de regants d’en Baster s’organitzà en sindicat el 1870. Caminar pel Secar és anar seguint síquies.",
+      "donde": "Camins entre la Real i Son Espases."
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "huella": "c16233ab20a5",
+  "lema": "Byn av jordlotter",
+  "parrafos": [
+    "Ett establiment var en bit av ett gods som ägaren lät andra bruka. Här delades flera från 1500-talet, och namnet fastnade på byn. 1584 fanns det 14 lotter.",
+    "Från 1837 var det en egen kommun med eget kommunhus, tills Palma slukade den i början av 1900-talet. Så sent som 1992 bildades en förening för att få den tillbaka."
+  ],
+  "visitas": {
+    "la-casa-del-viento": {
+      "titulo": "Vindens hus",
+      "dato": "Chopin och George Sand började inte i Valldemossa. Deras första hus på ön, i november 1838, hette Son Vent och låg här.",
+      "historia": "Regnet kom, huset blev fuktigt och han insjuknade. Herr Gómez, som hyrde ut det, kastade ut dem av rädsla för smitta och lät dem betala för kalkningen. Den 9 december var de borta.",
+      "donde": "Establiments, från kyrkan. Son Vent är ett privat hus och går inte att besöka."
+    },
+    "un-tranvia-de-33-anos": {
+      "titulo": "Spårvagnen ut på landet",
+      "dato": "Mellan 1926 och 1959 gick en elektrisk spårvagn ända hit från Carrer de Sant Miquel, mitt i Palma.",
+      "historia": "Den gick genom Secar de la Real, bland odlingar. Sedan kom bussen. Stenkorset vid vägen står kvar och hjälper en att föreställa sig infarten till byn.",
+      "donde": "Creu d’Establiments, vid landsvägen."
+    },
+    "vells-i-nous": {
+      "titulo": "De gamla och de nya",
+      "dato": "Det finns två Establiments, det gamla och det nya, och det skiljer inte många år.",
+      "historia": "Det gamla föddes när godset Son Gual delades och hette först Rutló. Det nya kom ur ett annat, Sarrià. 1685 hade det gamla 69 lotter och det nya 33. En teatergrupp i byn räddade 1979 namnet Rutló.",
+      "donde": "Längs Camí de Sarrià, mot sa Capelleta."
+    }
+  }
+}

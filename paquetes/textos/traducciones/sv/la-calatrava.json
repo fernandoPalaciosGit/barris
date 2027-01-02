@@ -1,0 +1,30 @@
+{
+  "huella": "a832a2ff67a9",
+  "lema": "Krigarmunkarnas kvarter",
+  "parrafos": [
+    "Efter erövringen 1229 fick riddarna av Calatravaorden mark här, längst ut i staden. Av dem finns namnet kvar.",
+    "Senare blev det garvarnas kvarter. Intill låg el Call, där judarna måste bo. År 1391 anfölls det och omkring 300 människor dog."
+  ],
+  "visitas": {
+    "el-portero-santo": {
+      "titulo": "Portvakten som blev helgon",
+      "dato": "Kyrkan Monti-sion byggdes där den stora synagogan hade stått. Dess helgon var varken biskop eller martyr: han öppnade dörren.",
+      "historia": "Jesuiterna kom 1561 och slog sig ner här. En av dem, Alonso Rodríguez, var portvakt i huset i många år. Han ligger begravd i första kapellet till vänster.",
+      "donde": "Església de Monti-sion, på Carrer de Monti-sion.",
+      "antes": "Kolla när kyrkan är öppen."
+    },
+    "el-mundo-en-seis-tablas": {
+      "titulo": "Världen, ritad i kvarteret",
+      "dato": "Omkring 1375, i ett hus i judiska kvarteret, ritade en far och hans son hela världen. I dag heter verket Katalanska atlasen och finns i Paris.",
+      "historia": "Det var Abraham Cresques och hans son Jafudà. Prins Johan av Aragonien beställde den som gåva till sin kusin, den blivande kungen av Frankrike. Jafudà har en staty här, med sina kartor och en passare.",
+      "donde": "Plaça del Temple, i la Calatrava."
+    },
+    "doce-columnas-de-segunda-mano": {
+      "titulo": "Tolv begagnade pelare",
+      "dato": "Banys Àrabs är ett badhus från det muslimska Palma, ungefär tusen år gammalt. Kupolen vilar på tolv pelare, och inga två är likadana.",
+      "historia": "Man tror att de togs från äldre byggnader, kanske romerska. Ljuset kommer in genom kupolens runda hål. Utanför finns en trädgård som var köksträdgård till huset Can Fontirroig.",
+      "donde": "Banys Àrabs, i gamla stan i Palma.",
+      "antes": "Det kostar inträde. Kolla öppettiderna."
+    }
+  }
+}

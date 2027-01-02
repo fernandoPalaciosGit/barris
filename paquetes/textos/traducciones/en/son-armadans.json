@@ -1,0 +1,29 @@
+{
+  "huella": "47c1e4e81ff6",
+  "lema": "The Armadans’ estate",
+  "parrafos": [
+    "Son, in Mallorca, means “what belongs to”: here, to the Armadans. Antoni Armadans joined two pieces of land in 1495 and made the estate.",
+    "Joan March bought the whole of it in 1920 and began selling it in plots two years later. That is where these streets with gardens came from, a step from the city and below Bellver."
+  ],
+  "visitas": {
+    "la-torre-y-el-nino": {
+      "titulo": "The tower and the child",
+      "dato": "This is what is left of the estate that named the neighbourhood: a medieval tower among villas.",
+      "historia": "Legend has it that a rival family paid a slave to throw the heir from the top, and that the Armadans ended with him. Nobody agrees on the tower’s age: some say 12th century, others 15th century.",
+      "donde": "Carrer de Pilar Juncosa. It is a private home: look from the street."
+    },
+    "espana-a-media-escala": {
+      "titulo": "Spain at half size",
+      "dato": "Here the Alhambra is two streets from El Greco’s house. Everything is half its real size.",
+      "historia": "It is an invented town, with 15 streets and 12 squares, that opened in 1967. Fernando Chueca Goitia drew it; he also worked on Madrid’s Almudena cathedral. Barcelona already had one, but that was born for an exhibition and this one for the tourists.",
+      "donde": "Poble Espanyol, beside the woods of Bellver.",
+      "antes": "Check the opening days."
+    },
+    "la-revista-del-barrio": {
+      "titulo": "The magazine that took the neighbourhood far",
+      "dato": "Camilo José Cela rented a villa here in the mid-fifties. In 1956 he founded a magazine and named it after the neighbourhood.",
+      "historia": "Papeles de Son Armadans was read far from Mallorca and published exiled writers in the thick of the dictatorship. It ran until 1979. The street of the Wood, where he lived, now bears Cela’s name.",
+      "donde": "Carrer de Camilo José Cela."
+    }
+  }
+}

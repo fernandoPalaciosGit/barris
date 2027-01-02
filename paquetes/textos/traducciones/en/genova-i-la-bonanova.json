@@ -1,0 +1,29 @@
+{
+  "huella": "e79f588e40cf",
+  "lema": "The village of hidden cloth",
+  "parrafos": [
+    "Gènova may owe its name to smuggling. Cloth brought from Genoa was kept in hiding places, and the name would have stuck. The story was told in 1921, and the residents do not mind it: their association’s magazine is called “Gènero de Gènova”, cloth from Genoa.",
+    "In 1774, 198 people lived here. It lay outside the city wall, on the road to Andratx, at the foot of the na Burguesa hills. The church dates from 1860."
+  ],
+  "visitas": {
+    "buscaban-agua": {
+      "titulo": "They were after water",
+      "dato": "In 1906 the owner of this plot dug down to make a cistern. A cave opened up.",
+      "historia": "It goes down 36 metres among columns of stone, beneath a neighbourhood of ordinary houses. Inside it is always the same temperature, about 18 degrees, in rain or in the blaze of August.",
+      "donde": "Coves de Gènova, in Gènova.",
+      "antes": "Visits are guided. Check which days they run."
+    },
+    "la-virgen-que-llego-en-grua": {
+      "titulo": "The Virgin who came by crane",
+      "dato": "The idea of putting a figure on this height dates from 1924. The statue arrived in 1985.",
+      "historia": "In the sixties they ordered an angel 17 metres tall and 70 tonnes in weight, and gave it up in 1969 as too dear. In the end a Virgin of stainless steel went up on a 22-metre tower. Some 4,000 people watched the crane set her down.",
+      "donde": "Mirador de na Burguesa, above Gènova."
+    },
+    "la-de-las-buenas-noticias": {
+      "titulo": "Our Lady of good news",
+      "dato": "Bona nova means good news. Sailors asked this Virgin for the piece of it that matters most: coming back.",
+      "historia": "The hamlet is on record by 1675. In the late 18th century the chapel was falling down, and it was rebuilt with money from the Marchioness of Solleric, whose husband owned merchant ships and privateers. Seafarers hung their votive offerings here.",
+      "donde": "Santuari de la Bonanova."
+    }
+  }
+}

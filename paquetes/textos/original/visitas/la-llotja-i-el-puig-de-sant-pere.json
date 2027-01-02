@@ -1,0 +1,107 @@
+[
+  {
+    "id": "la-gargola-que-tiene-frio",
+    "titulo": "La gárgola que tiene frío",
+    "dato": "Una gárgola de la Llotja lleva siglos quejándose del tiempo: «O com es fret», oh, qué frío.",
+    "historia": "Guillem Sagrera hizo la casa de los mercaderes entre 1426 y 1447. Dentro hay seis columnas en espiral, sin capitel, que se abren arriba como palmeras. Sobre la puerta, un ángel guarda la mercancía. Cuando el comercio decayó, sirvió de almacén y de fábrica de cañones.",
+    "temas": [
+      "Oficios y piedra",
+      "Leyendas y lugares con nombre"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "La Llotja, en la plaça de la Llotja.",
+    "lugar": [
+      39.5684,
+      2.6443
+    ],
+    "antes": "Por fuera se ve siempre. Para entrar, mira si hay exposición.",
+    "fuentes": [
+      [
+        "Llotja de Palma, Wikiwand",
+        "https://www.wikiwand.com/ca/Llotja_de_Palma"
+      ],
+      [
+        "Llotja de Mallorca, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/llotja-de-mallorca"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "la-muralla-que-quisieron-tirar",
+    "titulo": "La muralla que quisieron tirar",
+    "dato": "En 1963, los dueños del baluarte de Sant Pere derribaron parte de la muralla para poder construir.",
+    "historia": "El baluarte era de 1578 y había sido militar hasta 1952. La ciudad protestó, y al poco se anunció la cárcel para el propietario y el contratista. Lo que quedaba se protegió y se reconstruyó. Desde 2004 es un museo de arte, Es Baluard.",
+    "temas": [
+      "Raíces y linajes",
+      "Oficios y piedra"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Es Baluard, en la plaça de la Porta de Santa Catalina.",
+    "lugar": [
+      39.5702,
+      2.641
+    ],
+    "antes": "El museo se paga. Confirma el horario.",
+    "fuentes": [
+      [
+        "Baluard de Sant Pere, Wikiwand",
+        "https://wikiwand.com/ca/articles/Baluard_de_Sant_Pere"
+      ],
+      [
+        "Puig de Sant Pere, Ara Balears",
+        "https://en.arabalears.cat/society/puig-sant-pere-from-tragedy-to-gentrification_130_5441786.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "el-paseo-que-fue-rio",
+    "titulo": "El paseo que fue un río",
+    "dato": "Por el Born bajaba sa Riera hasta el mar. En octubre de 1403 creció de golpe y mató a unas 5.000 personas.",
+    "historia": "En 1613 empezaron a llevarla por fuera de la muralla y rellenaron el cauce. Quedó un llano largo, y de ahí salió el paseo. La fuente de las tortugas es de 1833 y se dedicó a una princesa, la que luego fue Isabel II.",
+    "temas": [
+      "Naturaleza escondida",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Passeig del Born, desde la font de les Tortugues.",
+    "lugar": [
+      39.5713,
+      2.6469
+    ],
+    "fuentes": [
+      [
+        "Cròniques de Palma, Ajuntament de Palma",
+        "https://cultura.palmademallorca.es/portal/PALMA/cultura/RecursosWeb/DOCUMENTOS/1/0_114761_1.pdf"
+      ],
+      [
+        "Història del Born, Ara Balears",
+        "https://en.arabalears.cat/misc/from-muddy-port-to-princess-s-salon-walk-through-the-history-of-the-born-and-the-riba-dock_3_5591347.html"
+      ],
+      [
+        "Als der Fluss noch mitten durch Palma floss, Mallorca Magazin",
+        "https://www.mallorcamagazin.com/nachrichten/gesellschaft/2013/12/20/39053/durch-die-mitte.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  }
+]

@@ -1,0 +1,42 @@
+{
+  "huella": "366adef78aec",
+  "lema": "Der Platz der Kurien",
+  "parrafos": [
+    "Cort kommt von den Kurien, den Kanzleien, in denen die Herren der Insel ihre Geschäfte führten. Sie lagen alle an diesem Platz. La Seu ist die Kathedrale: auf Katalanisch der Sitz.",
+    "Auf dem Platz verkaufte man Holz, Garn, Baumwolle und Seide. Er war kleiner als heute: 1921 riss man den Häuserblock ab, der ihn einengte."
+  ],
+  "visitas": {
+    "la-campana-con-nombre": {
+      "titulo": "Die Glocke mit Nachnamen",
+      "dato": "Die Glocke des Rathauses heißt en Figuera. So hieß der Silberschmied, der sie 1386 machte.",
+      "historia": "Lange Zeit gab es einen Mann, der die Stunden von Hand schlug. Die Glocke bekam Risse, und Joan Cardell goss sie um 1680 neu. Auch die Uhr hat einiges erlebt: Einmal blieb sie stehen, weil jemand Wäsche auf ihre Wellen gehängt hatte.",
+      "donde": "Ajuntament de Palma, an der Plaça de Cort."
+    },
+    "el-olivo-que-se-mudo": {
+      "titulo": "Der Ölbaum, der umzog",
+      "dato": "Der Ölbaum auf der Plaça de Cort ist etwa 600 Jahre alt, aber er lebt erst seit 1989 hier.",
+      "historia": "Man holte ihn vom Gut Pedruixella Petit in Pollença, wo er schon Malern und Fotografen Modell stand. Im Jahr darauf trieb er wieder aus. In einem Knoten des Stamms sehen manche ein Ohr.",
+      "donde": "Plaça de Cort."
+    },
+    "el-banco-de-las-excusas": {
+      "titulo": "Die Bank der Ausreden",
+      "dato": "Die Steinbank am Rathaus hat einen Namen: banc des si no fos, die Bank „Wenn nicht wäre“.",
+      "historia": "Hier saßen die in der Sonne, die nicht arbeiteten, und fingen immer gleich an: wenn dies nicht wäre, wenn das nicht wäre. Man nennt sie auch die Bank der Faulenzer.",
+      "donde": "Am Fuß der Fassade des Ajuntament, an der Plaça de Cort."
+    },
+    "un-ocho-de-luz": {
+      "titulo": "Eine Acht aus Licht",
+      "dato": "An zwei Morgen im Jahr, am 2. Februar und am 11. November, zeichnet die Sonne eine Acht in die Kathedrale.",
+      "historia": "Das Licht fällt durch die große Rosette mit ihren 1.115 Glasstücken auf die Wand gegenüber, genau unter die andere Rosette. Ein paar Minuten lang berühren sich die beiden Kreise. Dann zieht die Sonne weiter.",
+      "donde": "La Seu, die Kathedrale von Palma.",
+      "antes": "Es ist früh am Morgen. Erfrage die Einlasszeit, und hoffe auf einen Himmel ohne Wolken."
+    },
+    "el-dragon-era-un-cocodrilo": {
+      "titulo": "Der Drache war ein Krokodil",
+      "dato": "Man erzählt, im 17. Jahrhundert sei nachts ein Drache aus der Kanalisation von Palma gekommen und habe Kinder geraubt. Hauptmann Bartomeu Coch tötete ihn.",
+      "historia": "Das Tier gibt es: Es ist ein ausgestopftes Krokodil und steht im Diözesanmuseum neben der Kathedrale. Vielleicht kam es mit einem Schiff aus Afrika. Es heißt, Coch sei ihm auf dem Weg zu seiner Liebsten begegnet und habe ihr den Körper als Geschenk gebracht.",
+      "donde": "Museu Diocesà, hinter der Kathedrale.",
+      "antes": "Erfrage die Öffnungszeiten des Museums und ob der Drac de na Coca ausgestellt ist."
+    }
+  }
+}

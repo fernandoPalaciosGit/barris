@@ -1,0 +1,28 @@
+{
+  "huella": "248ca95033ba",
+  "lema": "Der kleine Espanyol",
+  "parrafos": [
+    "Espanyol hießen die Besitzer des Guts, das zwischen 1440 und 1472 entstand. Da es schon ein anderes Son Espanyol gab, bekam dieses wohl deshalb die Verkleinerungsform.",
+    "Zwischen 1872 und 1876 wurde es in Parzellen verkauft. Familien aus Palma kamen für den Sommer, Arbeiter für das ganze Jahr, und ihre Häuser stehen noch Wand an Wand."
+  ],
+  "visitas": {
+    "casas-de-verano-casas-de-obrero": {
+      "titulo": "Sommerhäuser, Arbeiterhäuser",
+      "dato": "In wenigen Straßen stehen das Ferienhaus vom Ende des 19. Jahrhunderts und das Arbeiterhaus beieinander, und man kann sie leicht unterscheiden.",
+      "historia": "Schau auf Türen, Gesimse und Gärten. Einige Fassaden stehen unter Schutz, die meisten nicht. Die Häuser des Guts dagegen wurden zwischen 1989 und 2005 abgerissen.",
+      "donde": "Carrer de Son Espanyolet und Umgebung."
+    },
+    "las-41-primeras-alumnas": {
+      "titulo": "Die Schule, die zu weit weg war",
+      "dato": "Das Sagrat Cor begann auf einem Gut in Llucmajor mit 18 Mädchen. Es lag so weit draußen, dass es hierher zog.",
+      "historia": "Im Oktober 1905 öffnete es mit 41 Schülerinnen, und im Jahr darauf wurden ringsum schon Straßen angelegt. Das heutige Gebäude ersetzte das erste, das Anfang der siebziger Jahre abgerissen wurde.",
+      "donde": "Col·legi Sagrat Cor. Man schaut von außen."
+    },
+    "la-ventana-gotica-del-supermercado": {
+      "titulo": "Ein gotisches Fenster zwischen Läden",
+      "dato": "Das Gut der Cotoner wurde zwischen 1990 und 1992 zum Einkaufszentrum. Bei den Arbeiten kam ein gotisches Fenster zum Vorschein.",
+      "historia": "Die Familie besaß das Gut schon im 16. Jahrhundert. Ein Teil der Häuser blieb erhalten und ging im Zentrum auf. Man kommt zum Einkaufen und kann eine alte Gutsmauer ansehen.",
+      "donde": "Son Cotoner."
+    }
+  }
+}

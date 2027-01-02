@@ -1,0 +1,101 @@
+[
+  {
+    "id": "buscaban-agua",
+    "titulo": "Buscaban agua",
+    "dato": "En 1906 el dueño de este terreno cavó para hacer un aljibe. Se le abrió una cueva.",
+    "historia": "Baja 36 metros entre columnas de piedra, debajo de un barrio de casas corrientes. Dentro hace siempre la misma temperatura, unos 18 grados, llueva o arda agosto.",
+    "temas": [
+      "Naturaleza escondida"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Coves de Gènova, en el barrio de Gènova.",
+    "lugar": [
+      39.5617,
+      2.5989
+    ],
+    "antes": "Se entra con guía. Confirma los días de visita.",
+    "fuentes": [
+      [
+        "Coves de Gènova, Mallorca.com",
+        "https://www.mallorca.com/es/guia/lugares-de-interes/coves-de-genova"
+      ],
+      [
+        "Coves de Gènova, Showcaves",
+        "https://showcaves.com/english/es/showcaves/Genova.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "la-virgen-que-llego-en-grua",
+    "titulo": "La Virgen que llegó en grúa",
+    "dato": "La idea de poner una figura en este alto es de 1924. La estatua llegó en 1985.",
+    "historia": "En los años sesenta encargaron un ángel de 17 metros y 70 toneladas, y lo dejaron en 1969 por caro. Al final subieron una Virgen de acero inoxidable sobre una torre de 22 metros. Unas 4.000 personas miraron cómo la posaba la grúa.",
+    "temas": [
+      "Oficios y piedra",
+      "Leyendas y lugares con nombre"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Mirador de na Burguesa, encima de Gènova.",
+    "lugar": [
+      39.5659,
+      2.5945
+    ],
+    "fuentes": [
+      [
+        "Kommt eine Jungfrau geflogen, Mallorca Magazin",
+        "https://www.mallorcamagazin.com/nachrichten/gesellschaft/2015/09/19/43546/kommt-eine-jungfrau-geflogen.html"
+      ],
+      [
+        "Monument a la Verge de la Pau, Mallorca.com",
+        "https://www.mallorca.com/es/guia/lugares-de-interes/monument-a-la-verge-de-la-pau"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "la-de-las-buenas-noticias",
+    "titulo": "La de las buenas noticias",
+    "dato": "Bona nova es buena noticia. A esta Virgen le pedían los marineros la que más importa: volver.",
+    "historia": "El caserío ya consta en 1675. A finales del siglo XVIII la ermita se caía, y la rehizo el dinero de la marquesa de Solleric, cuyo marido tenía barcos mercantes y corsarios. La gente de mar colgaba aquí sus exvotos.",
+    "temas": [
+      "Leyendas y lugares con nombre",
+      "Fiesta y tradición"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Santuari de la Bonanova.",
+    "lugar": [
+      39.5587,
+      2.6141
+    ],
+    "fuentes": [
+      [
+        "La Bonanova, Diari de Balears",
+        "https://www.dbalears.cat/balears/cultura/2007/03/04/143923/la-bonanova-1675.html"
+      ],
+      [
+        "Gènova, Toponímia de Mallorca",
+        "https://toponimiamallorca.net/index.php?Itemid=174&id=543%3Agenova&option=com_content&view=article"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  }
+]

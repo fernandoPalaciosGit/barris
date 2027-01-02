@@ -1,0 +1,30 @@
+{
+  "huella": "c6461272a6a6",
+  "lema": "Das Dorf der Gärten von Son Sunyer",
+  "parrafos": [
+    "Woher der Name kommt, haben wir nirgends geschrieben gefunden. Bekannt ist, dass das Land zum Gut Son Sunyer gehörte, das ab 1905 stückweise verkauft wurde.",
+    "Mit der Bahn entstand 1916 das Dorf, zwischen Gärten und Sandsteinbrüchen. Es ist ein Viertel von Palma, hat aber etwas Dörfliches behalten."
+  ],
+  "visitas": {
+    "las-cuevas-de-son-sunyer": {
+      "titulo": "Neun Höhlen für die Toten",
+      "dato": "Vor rund 3.500 Jahren grub hier jemand neun Höhlen in den Fels, um die Seinen zu bestatten.",
+      "historia": "Die neunte kam 2024 ans Licht, und noch wird daran gearbeitet: Steinbänke, eine Nische, vermischte Knochen, Keramik. Im 16. und 17. Jahrhundert zerstörte der Steinabbau einen Teil.",
+      "donde": "Son Sunyer, am Rand von es Pil·larí.",
+      "antes": "Es ist eine Ausgrabung. Frag, ob man sie sehen kann."
+    },
+    "la-feria-del-llonguet": {
+      "titulo": "Ein Fest für ein Brötchen",
+      "dato": "Am letzten Sonntag im April feiert es Pil·larí ein Brötchen. Das llonguet hat hier seit 2015 seinen eigenen Markt.",
+      "historia": "Es gehört zu Palma, und hier ist es der Star der Bäckereien und Bars. 2026 fand der Markt zum zehnten Mal statt.",
+      "donde": "Zentrum von es Pil·larí.",
+      "antes": "Prüf das Datum des Markts."
+    },
+    "una-semana-en-la-cantera": {
+      "titulo": "Eine Woche im Steinbruch",
+      "dato": "Die trencadors brachen am Montag vor Tagesanbruch mit dem Essen für die ganze Woche auf. Manche gingen 25 Kilometer.",
+      "historia": "Sie schliefen in Hütten ohne Tür, im Winter mit Kiefernzweigen, einem Tisch aus Sandstein und einer Öllampe. Sie jagten Drosseln, Kaninchen und Igel. Es Pil·larí wuchs mit diesem Beruf.",
+      "donde": "Umgebung von es Pil·larí. Kein eingezäuntes Land betreten."
+    }
+  }
+}

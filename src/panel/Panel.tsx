@@ -1,7 +1,8 @@
 import { Drawer } from '@base-ui/react/drawer'
-import { useRef, useState } from 'react'
+import { lazy, Suspense, useRef, useState } from 'react'
 import { avisoDe } from '../consulta/avisos.ts'
 import type { Gustos } from '../consulta/protocolo.ts'
+import { Cortafuegos } from '../fallos/Cortafuegos.tsx'
 import { useIdioma, useTextos } from '../idiomas/idioma.ts'
 import { pueblo } from '../pueblos/pueblos.ts'
 import { repartir } from '../visitas/visitas.ts'
@@ -18,6 +19,8 @@ import { Secreto } from './Secreto.tsx'
 import { useConsultas, type Consulta, type Paso } from './useConsultas.ts'
 import { useFrase } from './useFrase.ts'
 
+const Donde = lazy(() => import('../areas/Donde.tsx'))
+
 /** Fracción de la pantalla que ocupa el panel a medio abrir. */
 export const MEDIO = 0.5
 const ENTERO = 0.9
@@ -31,9 +34,10 @@ type Props = {
   onCerrar: () => void
   onPueblo: (id: string) => void
   onLanzar: () => void
+  onArea: (id: string) => void
 }
 
-export function Panel({ id, lateral, onCerrar, onPueblo, onLanzar }: Props) {
+export function Panel({ id, lateral, onCerrar, onPueblo, onLanzar, onArea }: Props) {
   const idioma = useIdioma()
   // Al cerrar, el panel se va con el último pueblo puesto.
   const [ultimo, setUltimo] = useState(id)
@@ -73,6 +77,10 @@ export function Panel({ id, lateral, onCerrar, onPueblo, onLanzar }: Props) {
                 conocida={conocida}
                 onGustos={cambiar}
                 onQuitar={quitar}
+                onArea={(area) => {
+                  setAlto(MEDIO)
+                  onArea(area)
+                }}
                 onDesplegar={() => setAlto(ENTERO)}
                 onLanzar={(paso) => {
                   onLanzar()
@@ -106,13 +114,14 @@ type ContenidoProps = {
   conocida: boolean
   onGustos: (cambio: Partial<Gustos>) => void
   onQuitar: () => void
+  onArea: (area: string) => void
   onDesplegar: () => void
   onLanzar: (paso: Paso) => void
   onOlvidar: (titulo: string) => void
   onPueblo: (id: string) => void
 }
 
-function Contenido({ id, lateral, hoy, gustos, ajustada, consulta, buscandoEn, conocida, onGustos, onQuitar, onDesplegar, onLanzar, onOlvidar, onPueblo }: ContenidoProps) {
+function Contenido({ id, lateral, hoy, gustos, ajustada, consulta, buscandoEn, conocida, onGustos, onQuitar, onDesplegar, onLanzar, onOlvidar, onPueblo, onArea }: ContenidoProps) {
   const idioma = useIdioma()
   const t = useTextos()
   const fallida = consulta?.error === 'codigo'
@@ -171,7 +180,7 @@ function Contenido({ id, lateral, hoy, gustos, ajustada, consulta, buscandoEn, c
               <p className="lema" lang={presentacion.idioma}>
                 {presentacion.lema}
               </p>
-              <Lectura nombre={nombre} lateral={lateral} {...presentacion} />
+              <Lectura nombre={nombre} id={id} lateral={lateral} onArea={onArea} {...presentacion} />
             </>
           )}
         </div>
@@ -270,10 +279,10 @@ function Contenido({ id, lateral, hoy, gustos, ajustada, consulta, buscandoEn, c
   )
 }
 
-type LecturaProps = NonNullable<Ficha['presentacion']> & { nombre: string; lateral: boolean }
+type LecturaProps = NonNullable<Ficha['presentacion']> & { id: string; nombre: string; lateral: boolean; onArea: (id: string) => void }
 
 /** Segundo panel, para leer con calma. */
-function Lectura({ nombre, lema, parrafos, idioma, lateral }: LecturaProps) {
+function Lectura({ id, nombre, lema, parrafos, idioma, lateral, onArea }: LecturaProps) {
   const t = useTextos()
   return (
     <Drawer.Root swipeDirection={lateral ? 'left' : 'down'}>
@@ -294,6 +303,11 @@ function Lectura({ nombre, lema, parrafos, idioma, lateral }: LecturaProps) {
               {parrafos.map((p) => (
                 <p key={p}>{p}</p>
               ))}
+              <Cortafuegos sitio="pantalla">
+                <Suspense fallback={null}>
+                  <Donde id={id} onArea={onArea} />
+                </Suspense>
+              </Cortafuegos>
             </Drawer.Content>
           </Drawer.Popup>
         </Drawer.Viewport>

@@ -1,0 +1,28 @@
+{
+  "huella": "c16233ab20a5",
+  "lema": "Das Dorf der Parzellen",
+  "parrafos": [
+    "Ein establiment war ein Stück Gut, das der Besitzer zur Bewirtschaftung abgab. Hier wurden seit dem 16. Jahrhundert mehrere Güter geteilt, und der Name blieb am Dorf hängen. 1584 waren es 14 Parzellen.",
+    "Ab 1837 war es eine eigene Gemeinde mit Rathaus, bis Palma es Anfang des 20. Jahrhunderts schluckte. Noch 1992 gründete sich ein Verein, um sie zurückzuholen."
+  ],
+  "visitas": {
+    "la-casa-del-viento": {
+      "titulo": "Das Haus des Windes",
+      "dato": "Chopin und George Sand fingen nicht in Valldemossa an. Ihr erstes Haus auf der Insel, im November 1838, hieß Son Vent und stand hier.",
+      "historia": "Der Regen kam, das Haus wurde feucht, und er erkrankte. Herr Gómez, der es ihnen vermietete, warf sie aus Angst vor Ansteckung hinaus und ließ sie das Weißen bezahlen. Am 9. Dezember waren sie fort.",
+      "donde": "Establiments, von der Kirche aus. Son Vent ist ein Privathaus und nicht zu besichtigen."
+    },
+    "un-tranvia-de-33-anos": {
+      "titulo": "Die Straßenbahn aufs Land",
+      "dato": "Zwischen 1926 und 1959 fuhr eine elektrische Straßenbahn vom Carrer de Sant Miquel mitten in Palma bis hierher.",
+      "historia": "Sie kam durch den Secar de la Real, zwischen Gärten hindurch. Dann kam der Bus. Das Steinkreuz an der Straße steht noch, und man kann sich die Einfahrt ins Dorf vorstellen.",
+      "donde": "Creu d’Establiments, an der Landstraße."
+    },
+    "vells-i-nous": {
+      "titulo": "Die Alten und die Neuen",
+      "dato": "Es gibt zwei Establiments, das Alte und das Neue, und sie sind kaum verschieden alt.",
+      "historia": "Das alte entstand, als man das Gut Son Gual teilte, und hieß zuerst Rutló. Das neue kam aus einem anderen, Sarrià. 1685 hatte das alte 69 Parzellen und das neue 33. Eine Theatergruppe des Dorfes holte 1979 den Namen Rutló zurück.",
+      "donde": "Auf dem Camí de Sarrià, Richtung sa Capelleta."
+    }
+  }
+}

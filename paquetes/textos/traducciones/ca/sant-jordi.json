@@ -1,0 +1,28 @@
+{
+  "huella": "c351ce48bcbe",
+  "lema": "Un sant enmig de l’aigua",
+  "parrafos": [
+    "Cap al segle XIII aixecaren un oratori a sant Jordi al pla de Catí, i el poble en prengué el nom. Al voltant hi havia un prat, una zona humida.",
+    "Al segle XIX un holandès dirigí les obres per eixugar-lo. En quedaren els camps, i per damunt, des del 1960, hi passen els avions."
+  ],
+  "visitas": {
+    "el-holandes-que-seco-el-pantano": {
+      "titulo": "L’holandès que eixugà el prat",
+      "dato": "Els molins d’aquest pla no molien: treien aigua. Començaren cap al 1845, quan un enginyer holandès, Paul Bouvy, eixugava el prat.",
+      "historia": "Els primers els dissenyà un fuster des Molinar, Damià Reixac. A tot Palma se’n compten 1.050. N’hi ha d’abandonats, i uns quants s’han restaurat.",
+      "donde": "Camins del pla de Sant Jordi, des del poble."
+    },
+    "una-muralla-entre-dos-casas": {
+      "titulo": "Una murada en un solar",
+      "dato": "Entre dos habitatges hi ha una murada talaiòtica, dels segles VIII o VII abans de Crist.",
+      "historia": "Li construïren al voltant i li deixaren un buit. L’Ajuntament la netejà, i des del 2019 les claus les tenen els veïns.",
+      "donde": "Cas Quitxero, al final del carrer del mateix nom."
+    },
+    "el-oratorio-derribado": {
+      "titulo": "L’oratori que esbucaren",
+      "dato": "El poble nasqué d’un oratori de cap al segle XIII. L’esbucaren el 1949.",
+      "historia": "L’església d’avui té un aire de temple romà. Del vell oratori en queda el més difícil d’esbucar: el nom.",
+      "donde": "Església de Sant Jordi."
+    }
+  }
+}

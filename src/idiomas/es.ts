@@ -85,6 +85,7 @@ export const es = {
   areas: {
     lista: 'Distritos de Palma',
     clase: 'Distrito',
+    enMapa: 'Ver el distrito en el mapa',
   },
 
   leyendas: {

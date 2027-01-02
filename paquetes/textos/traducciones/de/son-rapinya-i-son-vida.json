@@ -1,0 +1,29 @@
+{
+  "huella": "d6c04b00f0ed",
+  "lema": "Wo Palma Luft holte",
+  "parrafos": [
+    "Woher Rapinya kommt, weiß niemand genau. Die Nachbarn haben ihren Scherz: Die Reichen von Palma kamen zum rapinyar, zum Raffen, um Land für ihre Sommerhäuser zu kriegen. Das Gut hieß auch Son Llull.",
+    "In der zweiten Hälfte des 19. Jahrhunderts wurde es in Bauplätze geteilt, und ein Sommerdorf entstand. Die Straßenbahn verband es bis in die fünfziger Jahre mit der Stadt."
+  ],
+  "visitas": {
+    "el-cristo-que-cambio-de-barrio": {
+      "titulo": "Der Christus der sieben Ecken",
+      "dato": "Die Kirche von Son Rapinya bewahrt ein Bild, das älter ist als das Viertel: einen Christus aus dem 16. Jahrhundert.",
+      "historia": "Man nennt ihn Sant Crist des Set Cantons, den von den sieben Ecken. Früher hing er im Zentrum von Palma. Die Kirche wurde um 1880 begonnen.",
+      "donde": "Kirche von Son Rapinya."
+    },
+    "un-castillo-de-1900": {
+      "titulo": "Die jüngste Burg",
+      "dato": "Die Burg von Son Vida hat nie eine Schlacht gesehen. Ein Marquis baute sie zwischen 1900 und 1905.",
+      "historia": "Ein halbes Jahrhundert später kauften ein Amerikaner, Steve Kusak, und ein mallorquinischer Winzer, José Luis Ferrer, mit anderen Partnern das Gut. Das Hotel öffnete 1961, und Rainier von Monaco kam, um den Golfplatz einzuweihen.",
+      "donde": "Castell de Son Vida, heute ein Hotel. Von oben sieht man die Bucht."
+    },
+    "el-bosque-que-se-salvo": {
+      "titulo": "Der erkämpfte Wald",
+      "dato": "Son Quint sollte Wohnungen, Golf und Einkaufszentrum werden. Die Nachbarn protestierten jahrzehntelang.",
+      "historia": "Der Golfplatz kam. Der Rest wurde gestoppt, und 2024 kaufte die Stadt etwa drei Millionen Quadratmeter des Guts für anderthalb Millionen Euro. Geplant ist ein großer öffentlicher Wald.",
+      "donde": "Parc de Son Quint, am Rand von Son Rapinya.",
+      "antes": "Der Wald entsteht erst. Schau nach, welche Wege offen sind."
+    }
+  }
+}

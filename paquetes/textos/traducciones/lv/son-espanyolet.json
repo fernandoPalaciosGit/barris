@@ -1,0 +1,28 @@
+{
+  "huella": "248ca95033ba",
+  "lema": "Mazais Espanyol",
+  "parrafos": [
+    "Espanyol bija uzvārds muižas īpašniekiem; muiža izveidojās no 1440. līdz 1472. gadam. Tā kā cits Son Espanyol jau bija, šim, visticamāk, tāpēc deva pamazināmo formu.",
+    "No 1872. līdz 1876. gadam to pārdeva gabalos. Ģimenes no Palmas brauca uz vasaru, strādnieki palika visu gadu, un viņu mājas joprojām stāv siena pie sienas."
+  ],
+  "visitas": {
+    "casas-de-verano-casas-de-obrero": {
+      "titulo": "Vasarnīcas un strādnieku mājas",
+      "dato": "Dažās ielās blakus stāv 19. gadsimta beigu vasarnīca un strādnieka māja, un tās nav grūti atšķirt.",
+      "historia": "Skaties uz durvīm, dzegām un dārziem. Dažas fasādes ir aizsargātas, vairums nav. Pašas muižas ēkas gan nojauca no 1989. līdz 2005. gadam.",
+      "donde": "Carrer de Son Espanyolet un apkārtne."
+    },
+    "las-41-primeras-alumnas": {
+      "titulo": "Skola, kas bija par tālu",
+      "dato": "Sagrat Cor sākās kādā Llucmajor muižā ar 18 meitenēm. Tā bija tik tālu, ka pārcēlās šurp.",
+      "historia": "To atvēra 1905. gada oktobrī ar 41 skolnieci, un nākamajā gadā apkārt jau veidoja ielas. Tagadējā ēka aizstāja pirmo, ko nojauca septiņdesmito gadu sākumā.",
+      "donde": "Col·legi Sagrat Cor. Skaties no ārpuses."
+    },
+    "la-ventana-gotica-del-supermercado": {
+      "titulo": "Gotisks logs starp veikaliem",
+      "dato": "Cotoner dzimtas muiža no 1990. līdz 1992. gadam kļuva par tirdzniecības centru. Būvdarbos atklājās gotisks logs.",
+      "historia": "Dzimtai muiža piederēja jau 16. gadsimtā. Daļu ēku saglabāja un iekļāva centrā. Cilvēki nāk iepirkties un var apskatīt vecās muižas sienu.",
+      "donde": "Son Cotoner."
+    }
+  }
+}

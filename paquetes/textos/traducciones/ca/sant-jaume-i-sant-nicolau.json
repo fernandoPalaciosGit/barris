@@ -1,0 +1,37 @@
+{
+  "huella": "54aa21d61956",
+  "lema": "Dues parròquies i un torrent",
+  "parrafos": [
+    "Els dos noms són d’esglésies. La parròquia de Sant Nicolau es fundà el 1302, perquè la de Santa Eulàlia no donava abast.",
+    "Sa Riera travessava el barri per la Rambla, fins que al segle XVII la tragueren fora de la murada. L’avinguda de Jaume III és molt més jove: la traçà Gabriel Alomar a mitjan segle XX."
+  ],
+  "visitas": {
+    "la-piedra-de-la-espera": {
+      "titulo": "La pedra de l’espera",
+      "dato": "Devora la paret de Sant Nicolau hi ha una pedra. Diu la tradició que allà seia santa Catalina Tomàs a esperar.",
+      "historia": "Era una al·lota de Valldemossa que servia en una casa de Palma i volia ser monja. Esperava que l’admetessin al convent de Santa Magdalena. Hi entrà el 1552, i allà es guarda el seu cos.",
+      "donde": "Església de Sant Nicolau, per fora, a la part de l’absis."
+    },
+    "el-primer-telefono": {
+      "titulo": "El primer telèfon de l’illa",
+      "dato": "El Gran Hotel obrí el 1903. Fou el primer hotel de Mallorca amb llum elèctrica i telèfon.",
+      "historia": "El dissenyà Lluís Domènech i Montaner, i és un dels primers edificis modernistes de Palma. Tancà el 1941 i acabà d’oficines de l’Estat, que li llevaren arcs i columnes. Avui, restaurat, és un centre d’art.",
+      "donde": "Gran Hotel, CaixaForum, a la plaça de Weyler.",
+      "antes": "La façana es veu sempre. Les exposicions es paguen."
+    },
+    "el-belen-del-naufragio": {
+      "titulo": "El betlem de la tempesta",
+      "dato": "A l’església de la Sang hi ha un betlem napolità del segle XV. Diuen que és el més antic d’Europa que encara s’empra.",
+      "historia": "La llegenda conta que cap al 1536 un capità italià, sorprès per un temporal prop de la badia, el regalà a uns frares quan arribà sa i estalvi. La Mare de Déu té vestits que li envià la reina Isabel II el 1858. S’ha tornat a veure el 2026, després de més de deu anys.",
+      "donde": "Església de l’Anunciació, la Sang, a la plaça de l’Hospital.",
+      "antes": "Confirma l’horari de l’església."
+    },
+    "el-rio-de-las-flores": {
+      "titulo": "Flors dins el llit",
+      "dato": "Rambla ve de l’àrab ramla, llit d’arena. Per aquí baixava l’aigua de sa Riera; ara hi ha parades de flors.",
+      "historia": "El torrent es desvià el 1613 i el llit s’omplí. Queden uns deu quioscos, i en alguns hi despatxa la mateixa família des de fa generacions.",
+      "donde": "La Rambla.",
+      "antes": "Les parades obrin el matí."
+    }
+  }
+}

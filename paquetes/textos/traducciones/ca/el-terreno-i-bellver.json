@@ -1,0 +1,29 @@
+{
+  "huella": "66d06042602e",
+  "lema": "El barri que començà amb un canonge",
+  "parrafos": [
+    "El Terreno es diu com una casa de camp que un canonge de la Seu, Jaume Oliver, aixecà el 1769 al peu del bosc de Bellver.",
+    "El 1821 la febre groga tragué la gent de Palma, i aquest vessant s’omplí de barraques. Després hi tornaren, ja per gust. El 1887 hi havia més de 300 cases, i llavors arribaren els estrangers."
+  ],
+  "visitas": {
+    "el-castillo-redondo": {
+      "titulo": "El castell rodó",
+      "dato": "La presó de Bellver es deia l’Olla. Era al soterrani de la torre grossa, separada del castell per un pont.",
+      "historia": "El castell es començà cap al 1300 com a casa del rei Jaume II. És rodó, i una guia diu que no n’hi ha cap altre d’igual a Espanya. Després fou presó: Jovellanos hi passà sis anys, fins al 1808. A la terrassa de dalt queden dibuixos i lletres dels presos. Tot al voltant és un bosc de pins.",
+      "donde": "Castell de Bellver, enmig del Bosc de Bellver.",
+      "antes": "El bosc és lliure. Per entrar al castell cal entrada."
+    },
+    "cuarenta-dias-de-espera": {
+      "titulo": "El parc on s’esperava",
+      "dato": "Aquest jardí fou un llatzeret. Aquí esperaven els sospitosos de dur la pesta, sense poder trepitjar la ciutat.",
+      "historia": "S’aixecà a mitjan segle XVII, per una epidèmia que assolà la Mediterrània. En queden els arcs de l’entrada i part del mur. El parc és del 1970.",
+      "donde": "Parc de la Quarentena, entre El Terreno i el passeig marítim."
+    },
+    "la-plaza-que-no-dormia": {
+      "titulo": "La plaça que no dormia",
+      "dato": "Als anys cinquanta i seixanta, la plaça Gomila es coneixia a mig món per les terrasses i les sales de festa.",
+      "historia": "El barri ja venia animat: el 1936 tenia 15 hotels. Després el passeig marítim li prengué els banys de mar, i la nit se n’anà a una altra banda.",
+      "donde": "Plaça Gomila, a El Terreno."
+    }
+  }
+}

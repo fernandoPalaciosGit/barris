@@ -1,0 +1,140 @@
+[
+  {
+    "id": "el-oval-vacio",
+    "titulo": "La pista que esperó a los árboles",
+    "dato": "En 1903 se abrió aquí un velódromo que fue de los mejores de España. Cerró en 1973.",
+    "historia": "Mucho antes, en el siglo XIV, los cardadores estiraban y secaban aquí sus paños. En 1917 pasó por la pista el boxeador Jack Johnson. Ahora la ciudad quiere convertir el óvalo en parque.",
+    "temas": [
+      "Leyendas y lugares con nombre",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Velòdrom del Tirador, junto a la Riera. Se ve desde fuera.",
+    "lugar": [
+      39.5787,
+      2.6443
+    ],
+    "antes": "Mira cómo van las obras del parque.",
+    "fuentes": [
+      [
+        "Es Fortí, Mallorca Diario",
+        "https://www.mallorcadiario.com/es-forti-en-la-frontera-del-eixample"
+      ],
+      [
+        "Tirador, Wikipedia",
+        "https://en.wikipedia.org/wiki/Tirador_(velodrome)"
+      ],
+      [
+        "Grüne Lunge mit Vergangenheit, Mallorca Magazin",
+        "https://www.mallorcamagazin.com/nachrichten/lokales/2025/05/19/137077/grune-lunge-mit-vergangenheit-die-stadt-hat-bereits-ein-architektenburo-mit-der-planung-des-parks-beauftragt.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "una-puerta-sin-estadio",
+    "titulo": "Una puerta sin estadio",
+    "dato": "El Mallorca jugó aquí desde 1945 hasta 1999. Del campo queda un trozo de fachada con su puerta.",
+    "historia": "Se llamó primero es Fortí, como el barrio, y desde 1960 Lluís Sitjar, por un presidente del club. Lo derribaron entre 2014 y 2015.",
+    "temas": [
+      "Leyendas y lugares con nombre",
+      "Fiesta y tradición"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Antiguo estadio Lluís Sitjar, cerca de la plaça Barcelona. Se ve desde fuera.",
+    "lugar": [
+      39.5807,
+      2.6407
+    ],
+    "fuentes": [
+      [
+        "Es Fortí, Mallorca Diario",
+        "https://www.mallorcadiario.com/es-forti-en-la-frontera-del-eixample"
+      ],
+      [
+        "Lluís Sitjar Stadium, Wikipedia",
+        "https://en.wikipedia.org/wiki/Llu%C3%ADs_Sitjar_Stadium"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "el-obispo-de-los-patines",
+    "titulo": "El obispo de los patines",
+    "dato": "La plaza tiene nombre de obispo, Berenguer de Palou, que vino con Jaume I. Todos la llaman dels Patins.",
+    "historia": "En 1954 abrieron aquí una pista de patinaje, y se estrenó con un partido de hockey entre Baleares y Uruguay. Ganó Uruguay. Antes, en este mismo rincón, estuvo la plaza de toros vieja.",
+    "temas": [
+      "Leyendas y lugares con nombre",
+      "Fiesta y tradición"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Plaça del Bisbe Berenguer de Palou.",
+    "lugar": [
+      39.5758,
+      2.6491
+    ],
+    "fuentes": [
+      [
+        "Plaça dels Patins, Mallorca Diario",
+        "https://www.mallorcadiario.com/placa-dels-patins"
+      ],
+      [
+        "Plaza de los Patines, Wikipedia",
+        "https://es.wikipedia.org/wiki/Plaza_de_los_Patines"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "la-isla-en-postales",
+    "titulo": "La isla en postales",
+    "dato": "Josep Planas i Montanyà fotografió la Mallorca que se llenaba de turistas. Solo de postales quedan unas 30.000.",
+    "historia": "Abrió su primera tienda en Palma en 1947 y revelaba aquí, en la calle Sant Ferran. Su nieta, Marina Planas, cuida el archivo. Desde 2015 es un centro de cultura.",
+    "temas": [
+      "Oficios y piedra",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Casa Planas, carrer de Sant Ferran.",
+    "lugar": [
+      39.5795,
+      2.6371
+    ],
+    "antes": "Abre para actividades y visitas. Confirma cuándo.",
+    "fuentes": [
+      [
+        "Es Fortí, Mallorca Diario",
+        "https://www.mallorcadiario.com/es-forti-en-la-frontera-del-eixample"
+      ],
+      [
+        "Archivo de Casa Planas, Última Hora",
+        "https://www.ultimahora.es/noticias/local/2019/11/17/1121593/archivo-casa-planas-memoria-viva.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "huella": "a43ddf38a526",
+  "lema": "Ciems, ko atnesa ūdens",
+  "parrafos": [
+    "Son Sardina bija Aiamans grāfu muiža. No kurienes tāda sardīne, tik tālu no jūras, neviens nepaskaidro. Son Espanyol bija cita muiža, augstāk.",
+    "Te bija ūdens, dzirnavas un sakņu dārzi, un cilvēki apmetās apkārt. Ap 1880. gadu parādījās vasarnīcas, bet 1888. gadā tekstilfabrika."
+  ],
+  "visitas": {
+    "el-rector-que-intervino": {
+      "titulo": "Priesteris, kas iestājās",
+      "dato": "Pilsoņu kara laikā te arestēja 13 sociālistu. Domājams, ka nevienu nenogalināja, un nopelns ir priesterim.",
+      "historia": "Tas bija Gabriel Mairata, draudzes pirmais prāvests kopš 1913. gada. Baznīca ir vecāka: to sāka celt 1708. gadā, kad te bija dažas mājas un tā bija pakļauta Sant Jaume Palmā.",
+      "donde": "Son Sardina baznīca."
+    },
+    "los-molinos-sin-viento": {
+      "titulo": "Dzirnavas bez vēja",
+      "dato": "Son Sardina dzirnavām nebija spārnu: tās darbināja ūdens, un tās te bija jau musulmaņu laikos.",
+      "historia": "Tas nāca no trim avotiem: Font de la Vila, Font d’en Baster un Font de Mestre Pere. Daudzas strādāja līdz 20. gadsimta vidum. To vārdus vēl atceras: dels Reis, d’en Palmer, de l’Alzina.",
+      "donde": "Son Sardina, gar vecajām ūdens teknēm."
+    },
+    "el-claustro-de-la-universidad": {
+      "titulo": "Universitāte muižā",
+      "dato": "Rektorāts ir muižas māja, Son Lledó, celta ap 1880. gadu. Iekšā glabājās 3 378 kādas dižciltīgas ģimenes papīri.",
+      "historia": "Universitāte tos digitalizēja un 2007. gadā atdeva. Citā pilsētiņas ēkā, Ramon Llull, ir daļa no Palmas klostera Santa Catalina de Sena krustejas.",
+      "donde": "Universitat de les Illes Balears pilsētiņa."
+    }
+  }
+}

@@ -1,4 +1,5 @@
 import { Color, DataTexture, DoubleSide, ShaderMaterial, Vector2, Vector3, Vector4, type IUniform, type Texture } from 'three'
+import { ALCANCE_ORLA, COLOR_ORLA } from '../areas/orla.ts'
 import { ALTO, ANCHO } from './marco.ts'
 import type { Caja } from '../pueblos/pueblos.ts'
 import { EXAGERACION } from './relieve.ts'
@@ -60,6 +61,9 @@ export const uniformes = {
   uCalma: { value: 0 },
   /** Cuánto mandan las áreas: las juntas entre pueblos se borran. */
   uAreas: { value: 0 },
+  /** Distancia a los límites entre distritos, y el trozo del mapa que cubre. */
+  uOrla: { value: null as Texture | null },
+  uOrlaCaja: { value: new Vector4(0, 0, 1, 1) },
   uSombra: { value: null as Texture | null },
   uSombraCaja: { value: new Vector4() },
   uLindes: { value: null as Texture | null },
@@ -136,6 +140,7 @@ export const materialPieza = (relieve: Texture, [x0, z0, x1, z1]: Caja) =>
       uOrigen: { value: new Vector2() },
       uMarca: { value: new Vector2() },
       uLuz: { value: color('#2f97a0') },
+      uTintaOrla: { value: color(COLOR_ORLA) },
       uMapa: { value: new Vector2(ANCHO, ALTO) },
       uMares: { value: color('#f3dfb0') },
       uMaresHondo: { value: color('#b98f58') },
@@ -165,11 +170,12 @@ export const materialPieza = (relieve: Texture, [x0, z0, x1, z1]: Caja) =>
     fragmentShader: /* glsl */ `
       ${comun}
       ${pintado}
-      uniform sampler2D uRelieve, uLindes;
+      uniform sampler2D uRelieve, uLindes, uOrla;
+      uniform vec4 uOrlaCaja;
       uniform vec4 uCaja;
       uniform float uDibujo;
       uniform vec2 uMapa;
-      uniform vec3 uMares, uMaresHondo, uPapel, uLuz;
+      uniform vec3 uMares, uMaresHondo, uPapel, uLuz, uTintaOrla;
       uniform vec2 uOrigen, uMarca;
       uniform float uElegido, uVuela, uCalma;
       uniform vec2 uCallada;
@@ -209,6 +215,14 @@ export const materialPieza = (relieve: Texture, [x0, z0, x1, z1]: Caja) =>
         float alLinde = (1.0 - texture2D(uLindes, enRelieve).r) * 16.0 / (uGrano * 5.0);
         float junta = pow(max(0.0, 1.0 - alLinde), 1.6) * (1.0 - uVuela) * (1.0 - 0.85 * uAreas);
         c *= 1.0 - junta * vec3(0.46, 0.38, 0.40);
+        // Orla de los distritos: del mismo grosor en pantalla, salvo muy cerca, donde se queda en una calle y se aclara.
+        vec2 enOrla = (vSitio.xz - uOrlaCaja.xy) / (uOrlaCaja.zw - uOrlaCaja.xy);
+        if (enOrla == clamp(enOrla, 0.0, 1.0)) {
+          float alLimite = (1.0 - texture2D(uOrla, enOrla).r) * ${ALCANCE_ORLA}.0;
+          float banda = 1.0 - smoothstep(0.25, 1.0, alLimite / clamp(uGrano * 9.0, 1.1, ${(ALCANCE_ORLA * 0.92).toFixed(1)}));
+          vec3 tinta = uTintaOrla * (0.55 + 0.6 * dot(c, vec3(0.3, 0.59, 0.11)));
+          c = mix(c, tinta, banda * mix(0.4, 0.74, smoothstep(0.02, 0.12, uGrano)));
+        }
         c = mix(c, c * vec3(0.38, 0.48, 0.52), sombra(vSitio.xz) * (1.0 - uVuela));
         float gris = dot(c, vec3(0.3, 0.59, 0.11));
         float apagado = uCalma * (1.0 - uElegido);

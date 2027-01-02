@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { encuadrar } from '../mapa/camara.ts'
 import { pueblo, PUEBLOS } from '../pueblos/pueblos.ts'
 import { nucleosVisibles, rotularNucleos, visibles, enPlano } from '../mapa/rotulos.ts'
-import { entreZonas } from '../mapa/Nucleos.ts'
+import { entreZonas } from './entreZonas.ts'
 import { centroDe, esCabeza, nucleosDe } from './nucleos.ts'
 
 const lienzo = { ancho: 390, alto: 844 }

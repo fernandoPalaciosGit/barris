@@ -9,7 +9,7 @@ import type { Carga } from '../nucleos/useNucleos.ts'
 import { isla } from './carga.ts'
 import type { Volumen } from './relieve.ts'
 
-export type Pulso = { camara: Camara; alza: number; levantado: (id: string) => number; volumen: (id: string) => Volumen; quieto: boolean; guia: Dedo | null }
+export type Pulso = { camara: Camara; alza: number; levantado: (id: string) => number; volumen: (id: string) => Volumen; quieto: boolean; guia: Dedo | null; fronteras: Float32Array }
 export type ManejoEscena = {
   puebloEn: (punto: Punto) => string | null
   ondaEn: (sitio: { x: number; z: number }) => void
@@ -101,7 +101,7 @@ export function Escena({ ref, nav, elegido, area, nucleos, dianas, onPulso }: Pr
     lente.updateMatrixWorld()
 
     const quieto = !navega && !anima
-    onPulso({ camara: nav.camara, alza: maqueta.alza, levantado: (id) => maqueta.altura(id), volumen: (id) => maqueta.volumen(id), quieto, guia: maqueta.guia.dedo })
+    onPulso({ camara: nav.camara, alza: maqueta.alza, levantado: (id) => maqueta.altura(id), volumen: (id) => maqueta.volumen(id), quieto, guia: maqueta.guia.dedo, fronteras: datos[0].fronteras })
     clearTimeout(despertador.current)
     if (!quieto) return invalidate()
     const esperas = [maqueta.guia.espera(ahora), maqueta.oleaje.espera()].filter((ms) => ms !== null)

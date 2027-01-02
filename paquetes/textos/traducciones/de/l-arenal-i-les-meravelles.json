@@ -1,0 +1,29 @@
+{
+  "huella": "1c99a5191274",
+  "lema": "Einundzwanzig Einwohner und viel Sand",
+  "parrafos": [
+    "Der Torrent dels Jueus teilt s’Arenal zwischen Palma und Llucmajor. 1887 hatte es 21 Einwohner, alle auf der Seite von Llucmajor: Fischer und Steinbrecher, neben dem Sand, der dem Ort den Namen gibt.",
+    "1913 zeichnete Gaspar Bennàzar eine Sommerstadt auf den Kiefernwald. Sie füllte sich langsam, aber sie füllte sich. Les Meravelles entstand in den dreißiger Jahren."
+  ],
+  "visitas": {
+    "la-iglesia-de-cristal": {
+      "titulo": "Die Kirche aus Glas",
+      "dato": "Nahe beim Strand steht eine Kirche fast ohne Wände: 37 Betonrippen und dazwischen farbiges Glas.",
+      "historia": "Josep Ferragut baute sie für die Franziskaner. Geweiht wurde sie im Oktober 1968. Er starb im selben Jahr. Geh bei Sonne hin.",
+      "donde": "La Porciúncula.",
+      "antes": "Prüf die Besuchszeiten."
+    },
+    "los-trencadors": {
+      "titulo": "Den Boden von Hand schneiden",
+      "dato": "Vor den Hotels schnitt man hier Stein von Hand. Ein trencador holte Blöcke aus Sandstein, marès, aus einer Grube im Boden.",
+      "historia": "Die Bahn von 1916 ließ die Steinbrüche wachsen. 1958 wurde eine Maschine patentiert, und in wenigen Jahren war der Beruf verschwunden. Such die geraden Schnitte in den Felsen der Küste: Das Meer hat sie nicht gemacht.",
+      "donde": "S’Arenal, am Ufer Richtung Sturzbach."
+    },
+    "un-plano-sobre-el-pinar": {
+      "titulo": "Ein Plan über dem Kiefernwald",
+      "dato": "Am 28. Juli 1913 zeichnete Gaspar Bennàzar den Plan, um einen Kiefernwald des Guts Son Sunyer in Parzellen zu teilen. Der Besitzer war bankrott.",
+      "historia": "Um 1920 öffnete das erste Hotel, das Terminus. Les Meravelles entstand zwischen 1934 und 1936. Im Park kann man sich den Wald vor dem Tourismus noch vorstellen.",
+      "donde": "Parc de les Meravelles."
+    }
+  }
+}

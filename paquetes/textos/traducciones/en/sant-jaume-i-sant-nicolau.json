@@ -1,0 +1,37 @@
+{
+  "huella": "54aa21d61956",
+  "lema": "Two parishes and a torrent",
+  "parrafos": [
+    "Both names come from churches. The parish of Sant Nicolau was founded in 1302, because Santa Eulàlia could not cope.",
+    "Sa Riera crossed the neighbourhood along the Rambla, until in the 17th century it was taken outside the city wall. The avenue of Jaume III is much younger: Gabriel Alomar laid it out in the mid-20th century."
+  ],
+  "visitas": {
+    "la-piedra-de-la-espera": {
+      "titulo": "The waiting stone",
+      "dato": "Beside the wall of Sant Nicolau there is a stone. Tradition says that Saint Catalina Tomàs used to sit there and wait.",
+      "historia": "She was a girl from Valldemossa who worked as a servant in a house in Palma and wanted to be a nun. She was waiting to be accepted at the convent of Santa Magdalena. She entered in 1552, and her body is kept there.",
+      "donde": "Església de Sant Nicolau, outside, by the apse."
+    },
+    "el-primer-telefono": {
+      "titulo": "The island’s first telephone",
+      "dato": "The Gran Hotel opened in 1903. It was the first hotel in Mallorca with electric light and a telephone.",
+      "historia": "Lluís Domènech i Montaner designed it, and it is one of the first Modernista buildings in Palma. It closed in 1941 and ended up as government offices, which stripped out arches and columns. Today, restored, it is an art centre.",
+      "donde": "Gran Hotel, CaixaForum, in the plaça de Weyler.",
+      "antes": "You can always see the façade. There is a charge for exhibitions."
+    },
+    "el-belen-del-naufragio": {
+      "titulo": "The crib from the storm",
+      "dato": "In the church of la Sang there is a Neapolitan nativity scene from the 15th century. It is said to be the oldest in Europe still in use.",
+      "historia": "Legend has it that around 1536 an Italian captain, caught in a storm near the bay, gave it to some friars when he came in safe. The Virgin has robes sent by Queen Isabel II in 1858. It went back on view in 2026, after more than ten years.",
+      "donde": "Església de l’Anunciació, la Sang, in the plaça de l’Hospital.",
+      "antes": "Check the church’s opening hours."
+    },
+    "el-rio-de-las-flores": {
+      "titulo": "Flowers in the riverbed",
+      "dato": "Rambla comes from the Arabic ramla, a bed of sand. The water of sa Riera used to come down here; now there are flower stalls.",
+      "historia": "The torrent was diverted in 1613 and its bed filled in. Some ten kiosks remain, and in several the same family has been serving for generations.",
+      "donde": "La Rambla.",
+      "antes": "The stalls open in the morning."
+    }
+  }
+}

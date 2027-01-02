@@ -1,0 +1,29 @@
+{
+  "huella": "ea86b89ff176",
+  "lema": "Järnvägens ingenjör",
+  "parrafos": [
+    "Pere Garau var väg- och vattenbyggare och drog upp linjen för tåget till Sóller. Han dog 1919, och stadsdelen som då höll på att födas behöll hans namn.",
+    "Förut låg här godset Son Coc, som började delas 1910, och la Paloma, uppkallad efter ett anisbränneri. En ingenjör och en likör: det finns sämre grundare."
+  ],
+  "visitas": {
+    "el-mercado-de-los-coches-funebres": {
+      "titulo": "Saluhallen som kunde ha blivit något annat",
+      "dato": "Den här tomten skulle bli garage för likbilarna. Grannarna protesterade och fick en saluhall.",
+      "historia": "Guillem Forteza ritade den 1934 och den öppnade i början av fyrtiotalet. Här handlar man medan man pratar, och på fler än ett språk.",
+      "donde": "Mercat de Pere Garau.",
+      "antes": "Kolla vilka dagar det är stånd på gatan."
+    },
+    "ses-cent-cases": {
+      "titulo": "De hundra husen, som är 102",
+      "dato": "Ett brevbärarkooperativ ville ha anständiga hus åt arbetare. Det hette La Redención del Hogar, och det lyckades.",
+      "historia": "De byggdes mellan tjugotalet och 1934 av Carles Garau, ingenjörens son. Varje hus hade bottenvåning, övervåning, gård och cistern. Alla säger Ses Cent Cases, de hundra husen, och de är 102.",
+      "donde": "Ses Cent Cases, vid Carrer de l’Arquebisbe Aspàreg. Här bor folk: titta från gatan."
+    },
+    "una-rueda-de-columnas": {
+      "titulo": "Ett hjul av kolonner",
+      "dato": "Officiellt bär torget namnet på en republikansk politiker, Francesc Garcia Orell. Folk kallar det Kolonntorget.",
+      "historia": "Kolonnerna står två och två i en cirkel och bär upp en pergola. Guillem Forteza ritade det, samme man som saluhallen, och det byggdes på trettiotalet. Gå ett helt varv på insidan.",
+      "donde": "Plaça de les Columnes."
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "huella": "aa5e16fe424d",
+  "lema": "Rabassa dzimtas pāreja",
+  "parrafos": [
+    "Coll ir pāreja starp augstienēm. Šī minēta jau 14. gadsimtā, un visticamāk Rabassa bija dzimta, kas saņēma zemi pēc 1230. gada iekarošanas.",
+    "Te dzīvoja no akmens. No Coll nāca smilšakmens marès mūriem, katedrālei un daudzām Palmas mājām. Ja pilsēta saulrietā ir zeltaina, daļa vainas ir šim rajonam."
+  ],
+  "visitas": {
+    "la-torre-que-se-trago-la-tierra": {
+      "titulo": "Tornis, kas nogāja pazemē",
+      "dato": "Kur bija sargtornis, 19. gadsimta beigās uzcēla zemē iegremdētu cietoksni: grāvis, pulvera noliktava un pazemes kazarmas.",
+      "historia": "Vārds ir torņa sargam Pau Roig. Veco torni nojauca 1904. gadā. 1975. gadā pilsēta bateriju nopirka, un tagad tur ir parks ar rotaļlaukumu. Labas beigas lielgabalam.",
+      "donde": "Parc de la Torre d’en Pau."
+    },
+    "la-chimenea-del-yeso": {
+      "titulo": "Ģipša skurstenis",
+      "dato": "Netālu no jūras stāv ap 15 metru augsts skurstenis bez fabrikas apakšā. Tas piederēja 19. gadsimta beigu ģipša krāsnij.",
+      "historia": "Akmens nāca pa jūru, laivā, uz līcīti, ko tā arī sauc: sa Barca Guixera, ģipša laiva. Skurstenis ir no paša Coll smilšakmens.",
+      "donde": "Pie Carrer Arapiles, vecā ratu ceļa."
+    },
+    "el-reloj-de-la-estacion": {
+      "titulo": "Pulkstenis, kas nāca no dzelzceļa",
+      "dato": "Coll zvanu torņa pulkstenis agrāk rādīja laiku vecajā dzelzceļa stacijā.",
+      "historia": "Baznīcu sāka celt 1884. gadā un iesvētīja 1887. gadā, ciemā, kas dzīvoja no akmens. Paskaties, cik pulkstenis, un padomā par tiem, kas skrēja uz vilcienu.",
+      "donde": "Plaça de l’Església."
+    }
+  }
+}

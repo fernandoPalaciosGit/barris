@@ -45,7 +45,7 @@ export const en: Textos = {
   buscarPueblo: 'Find a neighbourhood',
   ningunPueblo: 'No neighbourhood has that name.',
   creditos:
-    'Neighbourhoods: our own grouping of the statistical areas of Ajuntament de Palma (IMI, 2018). Streets, blocks and shading: work derived from BTIB 2021 and the LIDAR model, CC BY icgib.org. Buildings, paths and parks: © OpenStreetMap contributors and others, via Overture Maps, ODbL. Trees and roof colours: measured on the PNOA 2024 orthophoto, CC BY 4.0 scne.es. EU-DEM relief: Copernicus data funded by the European Union. Windows and façade colours are invented. Districts: Ajuntament de Palma (BOIB, 21-11-2015).',
+    'Neighbourhoods: our own grouping of the statistical areas of Ajuntament de Palma (IMI, 2018). Streets, blocks and shading: work derived from BTIB 2021 and the LIDAR model, CC BY icgib.org. Buildings, paths, parks and street names: © OpenStreetMap contributors and others, via Overture Maps, ODbL. Trees and roof colours: measured on the PNOA 2024 orthophoto, CC BY 4.0 scne.es. EU-DEM relief: Copernicus data funded by the European Union. Windows and façade colours are invented. Districts: Ajuntament de Palma (BOIB, 21-11-2015).',
 
   mapa: {
     pueblos: 'Neighbourhoods of Palma',
@@ -72,6 +72,7 @@ export const en: Textos = {
   areas: {
     lista: 'Districts of Palma',
     clase: 'District',
+    enMapa: 'See the district on the map',
   },
 
   leyendas: {

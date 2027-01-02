@@ -1,0 +1,34 @@
+{
+  "huella": "ead602e9ccaa",
+  "lema": "Zwei Viertel in einem",
+  "parrafos": [
+    "So hieß ein Gut aus dem 17. Jahrhundert mit Bewässerung und Vieh: camp redó, das runde Feld.",
+    "Die Stadt kam in den fünfziger Jahren auf einen Schlag. Hier stehen ein preisgekrönter Schlachthof und Wohnblocks, die nach einem Krieg benannt wurden."
+  ],
+  "visitas": {
+    "el-matadero-premiado": {
+      "titulo": "Der preisgekrönte Schlachthof",
+      "dato": "1906 gewann ein Schlachthof in Madrid einen Preis der schönen Künste. Es war dieser, von Gaspar Bennàzar.",
+      "historia": "Bis 1982 wurde hier geschlachtet. Heute sind die Höfe und Steinhallen ein Kulturzentrum, und man geht gern hinein.",
+      "donde": "S’Escorxador."
+    },
+    "el-mercado-de-las-plantas-vacias": {
+      "titulo": "Der Markt, der nie voll wurde",
+      "dato": "Der Markt von Camp Redó entstand 1969 mit vier Stockwerken. Genutzt wurden nur zwei.",
+      "historia": "Ein halbes Jahrhundert hielt er durch, 2019 schloss er. Danach zogen städtische Büros ein. Ein guter Ort, um zu sehen, was eine Stadt von sich selbst erwartete.",
+      "donde": "Ehemaliger Markt von Camp Redó. Von außen zu sehen."
+    },
+    "la-ultima-casa-de-finca": {
+      "titulo": "Das letzte Gutshaus",
+      "dato": "Zwischen den Blocks steht noch ein Gutshaus, Ca l’Ardiaca, aus dem 17. Jahrhundert. Es ist das einzige im Viertel.",
+      "historia": "Ein ardiaca ist ein Erzdiakon, ein Amt an der Kathedrale. Das Nachbargut, das dem Viertel den Namen gab, hatte Weiden und Rechte an einem Wassergraben. Das kann man sich kaum vorstellen, und darum lohnt der Weg.",
+      "donde": "Ca l’Ardiaca. Man schaut von außen."
+    },
+    "un-barrio-llamado-corea": {
+      "titulo": "Das Viertel, das Korea hieß",
+      "dato": "Diese Blocks von 1954 bekamen den Namen des Diktators. Die Leute nannten sie Korea, nach dem Krieg, der damals in den Zeitungen stand.",
+      "historia": "Es waren 568 Wohnungen für zugezogene Arbeiter. Einer wurde saniert, andere abgerissen. Gewonnen hat der Name der Leute.",
+      "donde": "Neben der Kirche Sant Francesc de Paula."
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "huella": "aa5e16fe424d",
+  "lema": "Familjen Rabassas pass",
+  "parrafos": [
+    "En coll är ett pass mellan höjder. Det här nämns redan på 1300-talet, och troligen var Rabassa familjen som fick marken efter erövringen 1230.",
+    "Man levde av sten. Från Coll kom sandstenen marès till murarna, katedralen och många hus i Palma. Om staden är gyllene i solnedgången är det delvis den här stadsdelens fel."
+  ],
+  "visitas": {
+    "la-torre-que-se-trago-la-tierra": {
+      "titulo": "Tornet som gick under jorden",
+      "dato": "Där det stod ett vakttorn byggdes i slutet av 1800-talet en nedsänkt fästning: vallgrav, krutförråd och underjordisk kasern.",
+      "historia": "Namnet är en tornväktares, Pau Roig. Det gamla tornet revs 1904. Staden köpte batteriet 1975, och nu är det en park med lekplats. Ett bra slut för en kanon.",
+      "donde": "Parc de la Torre d’en Pau."
+    },
+    "la-chimenea-del-yeso": {
+      "titulo": "Gipsskorstenen",
+      "dato": "Nära havet står en skorsten på omkring 15 meter utan fabrik under. Den hörde till en gipsugn från slutet av 1800-talet.",
+      "historia": "Stenen kom sjövägen, med båt, till en vik som heter just det: sa Barca Guixera, gipsbåten. Skorstenen är byggd av Colls egen sandsten.",
+      "donde": "Vid Carrer Arapiles, den gamla kärrvägen."
+    },
+    "el-reloj-de-la-estacion": {
+      "titulo": "Klockan som kom från järnvägen",
+      "dato": "Uret i Colls klocktorn visade förr tiden på den gamla järnvägsstationen.",
+      "historia": "Kyrkan påbörjades 1884 och välsignades 1887, i en by som levde av sten. Titta på klockan och tänk på dem som sprang för att hinna med tåget.",
+      "donde": "Plaça de l’Església."
+    }
+  }
+}

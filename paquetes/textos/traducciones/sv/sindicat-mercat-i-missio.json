@@ -1,0 +1,31 @@
+{
+  "huella": "ff83735f2735",
+  "lema": "Byarnas hus i staden",
+  "parrafos": [
+    "Sindicat de Fora var rådet för Mallorcas byar. Från 1315 hade det sina ombud här, som talade för landsbygdens folk inför staden. Gatan fick namn efter deras hus, och kvarteret efter gatan.",
+    "La Missió heter så efter ett kloster från 1600-talet, som i dag är hotell."
+  ],
+  "visitas": {
+    "la-iglesia-que-fue-mezquita": {
+      "titulo": "Första mässan hölls i en moské",
+      "dato": "Traditionen berättar att första mässan hölls här, inne i en moské, samma dag som Jaume I:s trupper gick in i staden.",
+      "historia": "Moskén användes som kyrka tills man omkring 1390 började på en ny. Om klocktornet sägs ofta att det var minareten. Inne finns en madonna av sten som enligt legenden reste med på kungens galär.",
+      "donde": "Església de Sant Miquel, på Carrer de Sant Miquel.",
+      "antes": "Kolla när kyrkan är öppen."
+    },
+    "el-convento-que-fue-carcel": {
+      "titulo": "Från korsgång till kasern",
+      "dato": "Klostret Sant Francesc har haft många liv: det var också kasern och fängelse.",
+      "historia": "Franciskanerna började bygga det omkring 1281. I ett kapell finns Ramon Llulls grav, från 1487. På 1800-talet kördes de ut och kom inte tillbaka förrän 1906. Kvar finns en korsgång med mycket smala pelare, av så mjuk sten att bågarnas spetsverk vittrar.",
+      "donde": "Basílica de Sant Francesc, vid Plaça de Sant Francesc.",
+      "antes": "Korsgången kostar inträde. Kolla öppettiderna."
+    },
+    "el-mercado-de-los-vendedores": {
+      "titulo": "Marknaden som handlarna driver",
+      "dato": "Mercat de l’Olivar öppnade 1951, efter fem års bygge. Något stånd har funnits där sedan första dagen.",
+      "historia": "1998 bildade handlarna själva ett bolag, tog över driften och byggde om alltihop. De blev klara 2003.",
+      "donde": "Mercat de l’Olivar, vid Plaça de l’Olivar.",
+      "antes": "Bäst på förmiddagen. Kolla vilka dagar det är öppet."
+    }
+  }
+}

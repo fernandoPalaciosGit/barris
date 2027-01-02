@@ -1,0 +1,103 @@
+[
+  {
+    "id": "la-iglesia-que-fue-mezquita",
+    "titulo": "La primera misa fue en una mezquita",
+    "dato": "Cuenta la tradición que, el día en que las tropas de Jaume I entraron en la ciudad, la primera misa se dijo aquí, dentro de una mezquita.",
+    "historia": "La mezquita sirvió de iglesia hasta que hacia 1390 empezaron otra. Del campanario se dice a menudo que era el alminar. Dentro hay una Virgen de piedra que, según la leyenda, viajó en la galera del rey.",
+    "temas": [
+      "Raíces y linajes",
+      "Leyendas y lugares con nombre"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Església de Sant Miquel, en el carrer de Sant Miquel.",
+    "lugar": [
+      39.5729,
+      2.6519
+    ],
+    "antes": "Confirma a qué horas abre la iglesia.",
+    "fuentes": [
+      [
+        "Església de Sant Miquel, Illes Balears",
+        "https://illesbalears.travel/en/mallorca/church-sant-miquel"
+      ],
+      [
+        "Iglesia de Sant Miquel, Visit Palma",
+        "https://visitpalma.com/en/discover/what-to-see-and-what-to-do/culture/pln515/iglesia-de-sant-miquel-saint-michael-s-parish-church"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "el-convento-que-fue-carcel",
+    "titulo": "Del claustro al cuartel",
+    "dato": "El convento de Sant Francesc ha tenido muchas vidas: también fue cuartel y cárcel.",
+    "historia": "Lo empezaron los franciscanos hacia 1281. En una capilla está la tumba de Ramon Llull, de 1487. Los echaron en el siglo XIX, y no volvieron hasta 1906. Queda un claustro de columnas muy finas, de piedra tan floja que el encaje de los arcos se deshace.",
+    "temas": [
+      "Raíces y linajes",
+      "Oficios y piedra"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Basílica de Sant Francesc, en la plaça de Sant Francesc.",
+    "lugar": [
+      39.569,
+      2.6531
+    ],
+    "antes": "El claustro se paga. Confirma el horario.",
+    "fuentes": [
+      [
+        "Sant Francesc de Mallorca, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/sant-francesc-de-mallorca"
+      ],
+      [
+        "Basílica de Sant Francesc, Illes Balears",
+        "https://www.illesbalears.travel/en/mallorca/church-basilica-sant-francesc"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "el-mercado-de-los-vendedores",
+    "titulo": "El mercado que llevan sus tenderos",
+    "dato": "El mercado de l’Olivar abrió en 1951, después de cinco años de obras. Alguna parada sigue ahí desde el primer día.",
+    "historia": "En 1998 los propios vendedores formaron una sociedad, se quedaron con la concesión y lo reformaron entero. Acabaron en 2003.",
+    "temas": [
+      "Mercado y mesa"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Mercat de l’Olivar, en la plaça de l’Olivar.",
+    "lugar": [
+      39.5739,
+      2.6535
+    ],
+    "antes": "Mejor por la mañana. Confirma qué días abre.",
+    "fuentes": [
+      [
+        "Mercado del Olivar, Mercasa",
+        "https://www.mercasa.es/wp-content/uploads/2023/02/13_Mercado-del-Olivar_Palma-de-Mallorca.pdf"
+      ],
+      [
+        "Mercado Olivar, Mallorca Magazin",
+        "https://www.mallorcamagazin.com/nachrichten/leben-und-stil/2022/01/12/96891/die-markthalle-mercado-olivar-auf-mallorca-wurde-jahre-alt.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  }
+]

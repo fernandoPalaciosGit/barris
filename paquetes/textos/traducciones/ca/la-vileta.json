@@ -1,0 +1,28 @@
+{
+  "huella": "a1fbed91d0fe",
+  "lema": "La vila petita",
+  "parrafos": [
+    "Vileta és vila petita. Nasqué dins una possessió, Son Palmer, quan entre 1740 i 1742 l’amo l’anà repartint en solars. La gent digué al lloc el Patatí.",
+    "Hi vivien pagesos i homes que treien guix de les mines properes. Més tard arribaren famílies de Palma a passar-hi l’estiu. Son Serra, la possessió del costat, s’omplí de carrers drets des del 1820."
+  ],
+  "visitas": {
+    "un-barrio-dentro-de-una-finca": {
+      "titulo": "Carrerons i carrers drets",
+      "dato": "Al nucli vell queden carrerons. És el primer que es construí, des del 1740.",
+      "historia": "Basta passar a Son Serra per notar el canvi: allà, des del 1820, ja els traçaren drets. En una passejada curta es veu com canvià la manera de fer un barri en vuitanta anys.",
+      "donde": "Al voltant del carrer del Comte, a la Vileta."
+    },
+    "una-iglesia-con-prisa": {
+      "titulo": "L’església que quedà petita",
+      "dato": "La Vileta tengué església el 1802. Onze anys després ja en començaven una altra.",
+      "historia": "La nova, del 1813, és la que es veu. Tardà un segle a ser parròquia: fins al 1913 depengué de la de Santa Creu, al centre de Palma.",
+      "donde": "Església de la Immaculada Concepció, a la Vileta."
+    },
+    "la-casa-con-la-fecha-en-romano": {
+      "titulo": "La casa que espera",
+      "dato": "Damunt el portal de Son Peretó hi posa MDCCCLV: l’any que renovaren les cases.",
+      "historia": "Eren terres d’ametlers. L’Ajuntament es quedà les cases als anys noranta, i els veïnats fa més de trenta anys que demanen que les arregli i els doni ús. Ningú no sap qui fou en Peretó.",
+      "donde": "Cases de Son Peretó, devora el parc del mateix nom. Es veuen des de fora."
+    }
+  }
+}

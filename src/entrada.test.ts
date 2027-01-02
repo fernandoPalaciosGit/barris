@@ -2,9 +2,10 @@ import { readFileSync } from 'node:fs'
 import { expect, it } from 'vitest'
 import { ENTRADA } from './entrada.ts'
 
-it('la entrada para buscadores nombra las 36 barriadas', () => {
+it('la entrada para buscadores nombra las 36 barriadas, cada una con su lema', () => {
   expect(ENTRADA.match(/<li>/g)).toHaveLength(36)
-  expect(ENTRADA).not.toMatch(/undefined|<li><\/li>|Aeroport/)
+  expect(ENTRADA.match(/<\/strong> \S/g)).toHaveLength(36)
+  expect(ENTRADA).not.toMatch(/undefined|Aeroport/)
 })
 
 it('la entrada no descubre la búsqueda', () => {

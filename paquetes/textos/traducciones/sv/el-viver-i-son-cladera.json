@@ -1,0 +1,29 @@
+{
+  "huella": "50c2f35d2d9d",
+  "lema": "Grusgator och en förening",
+  "parrafos": [
+    "En viver är en plantskola. Vilken som gav namnet har vi inte hittat nedskrivet. 1965 var det här en nästan tom stadsdel med gator av jord.",
+    "Son Cladera kom två år senare och Verge de Lluc 1957. Alla tre växte fram genom grannar som krävde: en bro, trottoarer, en läkare."
+  ],
+  "visitas": {
+    "el-gigante-de-son-cladera": {
+      "titulo": "Jätten i Son Cladera",
+      "dato": "Grannarna har en egen festjätte som heter Jaume, från 1986. Skulptören Mateu Forteza gjorde honom, och lagningen betalades med försäljning av munkar.",
+      "historia": "Föreningen började 1976, ovanför en biograf. 1980 fick den igenom en gångbro över motorvägen. Skyddshelgonet är Sankt Jakob, i juli.",
+      "donde": "Plaça de Nostra Senyora del Roser.",
+      "antes": "Kolla festprogrammet."
+    },
+    "los-que-llegaron-en-1965": {
+      "titulo": "De som kom 1965",
+      "dato": "Joan och Francisca, från Ruberts och Lloret, gifte sig och kom till es Viver. Gatorna var av jord, och grannar fanns det knappt.",
+      "historia": "Han körde åt hotell och sedan taxi. Fler kom från byarna, från sa Pobla, från Muro, och de bildade en förening. En stadsdel börjar när någon knackar på intill.",
+      "donde": "Es Viver, längs gatorna."
+    },
+    "las-casas-del-obispado": {
+      "titulo": "Ett välsignat kvarter",
+      "dato": "Den 2 april 1957 välsignades ett helt kvarter. Det fick namn efter öns skyddshelgon, Jungfrun av Lluc.",
+      "historia": "Det var subventionerade bostäder, av arkitekten Antoni Roca Cabanellas. Järnvägen delar det i två. Börja på kyrktorget.",
+      "donde": "Plaça de la Mare de Déu de Lluc."
+    }
+  }
+}

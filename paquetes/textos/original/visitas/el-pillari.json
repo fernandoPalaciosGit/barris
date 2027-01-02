@@ -1,0 +1,109 @@
+[
+  {
+    "id": "las-cuevas-de-son-sunyer",
+    "titulo": "Nueve cuevas para los muertos",
+    "dato": "Hace unos 3.500 años alguien excavó aquí nueve cuevas en la roca para enterrar a los suyos.",
+    "historia": "La novena apareció en 2024, y todavía se trabaja en ella: bancos de piedra, un nicho, huesos mezclados, cerámica. En los siglos XVI y XVII, la extracción de marès destruyó una parte.",
+    "temas": [
+      "Raíces y linajes",
+      "Leyendas y lugares con nombre"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Son Sunyer, a las afueras de es Pil·larí.",
+    "lugar": [
+      39.5353,
+      2.7599
+    ],
+    "antes": "Es una excavación. Pregunta si se puede ver.",
+    "fuentes": [
+      [
+        "Rituales funerarios en es Pil·larí, Mallorca Diario",
+        "https://www.mallorcadiario.com/rituales-funerarios-de-la-edad-del-bronce-emergen-en-es-pil%C2%B7lari-3-500-anos-despues"
+      ],
+      [
+        "Es Pil·larí, Última Hora",
+        "https://www.ultimahora.es/noticias/palma/2024/02/05/2095971/palma-pil-lari-barrio-palma-alma-pueblo.html"
+      ],
+      [
+        "El pla de Sant Jordi, Ara Balears",
+        "https://www.arabalears.cat/esports/pla-sant-jordi-palma-deixada_1_1689571.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "la-feria-del-llonguet",
+    "titulo": "Una fiesta para un panecillo",
+    "dato": "El último domingo de abril, es Pil·larí celebra un panecillo. El llonguet tiene aquí feria propia desde 2015.",
+    "historia": "Es un pan de Palma, y aquí es la estrella de hornos y bares. En 2026 se hizo la décima edición.",
+    "temas": [
+      "Mercado y mesa",
+      "Fiesta y tradición"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "meses": [
+      4
+    ],
+    "donde": "Centro de es Pil·larí.",
+    "lugar": [
+      39.5281,
+      2.7552
+    ],
+    "antes": "Confirma la fecha de la feria.",
+    "fuentes": [
+      [
+        "Es Pil·larí, Última Hora",
+        "https://www.ultimahora.es/noticias/palma/2024/02/05/2095971/palma-pil-lari-barrio-palma-alma-pueblo.html"
+      ],
+      [
+        "Décima Fira del Llonguet, Forbes",
+        "https://forbes.es/baleares/actualidad-baleares/914835/es-pil%C2%B7lari-acoge-la-decima-edicion-de-la-fira-del-llonguet/"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "una-semana-en-la-cantera",
+    "titulo": "Una semana en la cantera",
+    "dato": "Los trencadors salían el lunes de madrugada con la comida de toda la semana. Algunos caminaban 25 kilómetros.",
+    "historia": "Dormían en barracas sin puerta, con ramas de pino en invierno, una mesa de marès y un candil. Cazaban tordos, conejos y erizos. Es Pil·larí creció con ese oficio.",
+    "temas": [
+      "Oficios y piedra"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Alrededores de es Pil·larí. No entres en fincas cerradas.",
+    "lugar": [
+      39.5313,
+      2.7531
+    ],
+    "fuentes": [
+      [
+        "Trencadors dels segles XIX i XX",
+        "https://llucmajor.org/sites/cilma_llucmajor/files/2019-03/VICH%20VERGER,%20Francisco.%20Trencadors%20dels%20segles%20XIX%20i%20XX.pdf"
+      ],
+      [
+        "Es Pil·larí, Última Hora",
+        "https://www.ultimahora.es/noticias/palma/2024/02/05/2095971/palma-pil-lari-barrio-palma-alma-pueblo.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  }
+]

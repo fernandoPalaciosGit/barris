@@ -1,0 +1,29 @@
+{
+  "huella": "d6c04b00f0ed",
+  "lema": "Where Palma went to breathe",
+  "parrafos": [
+    "Nobody is sure where Rapinya comes from. The locals have a joke: that the rich of Palma came to rapinyar, to snatch, land for their summer houses. The estate was also called Son Llull.",
+    "It was cut into plots in the second half of the 19th century, and a summer village was born. The tram tied it to the city until the fifties."
+  ],
+  "visitas": {
+    "el-cristo-que-cambio-de-barrio": {
+      "titulo": "The Christ of the seven corners",
+      "dato": "Son Rapinya’s church keeps a painting older than the neighbourhood: a Christ from the 16th century.",
+      "historia": "It is called the Sant Crist des Set Cantons, the one of the seven corners. It used to be in Palma proper. The church was begun around 1880.",
+      "donde": "Church of Son Rapinya."
+    },
+    "un-castillo-de-1900": {
+      "titulo": "The youngest castle",
+      "dato": "The castle of Son Vida never saw a battle. A marquis built it between 1900 and 1905.",
+      "historia": "Half a century later the estate was bought by an American, Steve Kusak, and a Mallorcan winemaker, José Luis Ferrer, with other partners. The hotel opened in 1961, and Rainier of Monaco came to open the golf course.",
+      "donde": "Castell de Son Vida, now a hotel. You can see the bay from the top."
+    },
+    "el-bosque-que-se-salvo": {
+      "titulo": "The wood they fought for",
+      "dato": "Son Quint was going to be flats, golf and a shopping centre. The residents protested for decades.",
+      "historia": "The golf course was built. The rest was stopped, and in 2024 the town hall bought some three million square metres of the estate for one and a half million euros. The plan is a great public wood.",
+      "donde": "Parc de Son Quint, on the edge of Son Rapinya.",
+      "antes": "The wood is a work in progress. Check which paths are open."
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "huella": "66d06042602e",
+  "lema": "The neighbourhood a canon began",
+  "parrafos": [
+    "El Terreno takes its name from a country house that a canon of the cathedral, Jaime Oliver, built in 1769 below the woods of Bellver.",
+    "In 1821 yellow fever drove people out of Palma, and this slope filled with huts. Later they came back for pleasure. By 1887 there were more than 300 houses, and then the foreigners arrived."
+  ],
+  "visitas": {
+    "el-castillo-redondo": {
+      "titulo": "The round castle",
+      "dato": "The prison of Bellver was called l’Olla, the Pot. It was in the basement of the great tower, separated from the castle by a bridge.",
+      "historia": "The castle was begun around 1300 as a house for King Jaume II. It is round, and one guide says there is no other like it in Spain. Later it was a prison: Jovellanos spent six years there, until 1808. On the upper terrace there are still drawings and lettering left by prisoners. All around is a pine wood.",
+      "donde": "Castell de Bellver, in the middle of the Bosc de Bellver.",
+      "antes": "The wood is open to all. You need a ticket for the castle."
+    },
+    "cuarenta-dias-de-espera": {
+      "titulo": "The park for waiting in",
+      "dato": "This garden was a lazaretto. People suspected of carrying the plague waited here, barred from the city.",
+      "historia": "It was built in the mid-17th century, because of an epidemic that swept the Mediterranean. The entrance arches and part of the wall remain. The park dates from 1970.",
+      "donde": "Parc de la Quarentena, between El Terreno and the seafront."
+    },
+    "la-plaza-que-no-dormia": {
+      "titulo": "The square that never slept",
+      "dato": "In the fifties and sixties, the plaça Gomila was known halfway round the world for its terraces and nightclubs.",
+      "historia": "The neighbourhood was lively already: in 1936 it had 15 hotels. Then the new seafront road took away its sea bathing, and the night went elsewhere.",
+      "donde": "Plaça Gomila, in El Terreno."
+    }
+  }
+}

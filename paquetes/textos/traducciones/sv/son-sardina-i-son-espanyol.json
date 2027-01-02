@@ -1,0 +1,28 @@
+{
+  "huella": "a43ddf38a526",
+  "lema": "Byn som vattnet förde med sig",
+  "parrafos": [
+    "Son Sardina var ett gods som tillhörde grevarna av Aiamans. Var sardinen kom ifrån, så långt från havet, är det ingen som förklarar. Son Espanyol var ett annat gods, längre upp.",
+    "Här fanns vatten, kvarnar och odlingar, och folk slog sig ner runt omkring. Omkring 1880 kom sommarhusen, och 1888 en textilfabrik."
+  ],
+  "visitas": {
+    "el-rector-que-intervino": {
+      "titulo": "Prästen som sa ifrån",
+      "dato": "Under inbördeskriget greps 13 socialister här. Man tror att ingen av dem dödades, och äran får prästen.",
+      "historia": "Han hette Gabriel Mairata och var församlingens förste kyrkoherde från 1913. Kyrkan är äldre: den påbörjades 1708, när här bara fanns några hus och den hörde till Sant Jaume i Palma.",
+      "donde": "Kyrkan i Son Sardina."
+    },
+    "los-molinos-sin-viento": {
+      "titulo": "Kvarnar utan vind",
+      "dato": "Kvarnarna i Son Sardina hade inga vingar: de drevs av vatten och fanns redan på muslimsk tid.",
+      "historia": "Det kom från tre källor, Font de la Vila, Font d’en Baster och Font de Mestre Pere. Många var i gång till mitten av 1900-talet. Namnen minns man än: dels Reis, d’en Palmer, de l’Alzina.",
+      "donde": "Son Sardina, längs de gamla vattenrännorna."
+    },
+    "el-claustro-de-la-universidad": {
+      "titulo": "Universitetet på godset",
+      "dato": "Rektorsämbetet är ett gårdshus, Son Lledó, från omkring 1880. Där inne låg 3 378 papper från en adelsfamilj.",
+      "historia": "Universitetet digitaliserade dem och lämnade tillbaka dem 2007. I en annan byggnad på campus, Ramon Llull, står en del av korsgången från ett kloster i Palma, Santa Catalina de Sena.",
+      "donde": "Campus vid Universitat de les Illes Balears."
+    }
+  }
+}

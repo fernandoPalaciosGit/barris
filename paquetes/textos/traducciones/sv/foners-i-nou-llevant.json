@@ -1,0 +1,29 @@
+{
+  "huella": "107fceca44c4",
+  "lema": "Slungkastarna, på väg mot Llucmajor",
+  "parrafos": [
+    "En foner är en slungkastare. De från Balearerna stred för Hannibal, och det sägs att de som barn inte fick äta förrän de träffade målet. Varför den här gatan bär deras namn har vi inte hittat nedskrivet.",
+    "Här började den gamla vägen till Llucmajor. Nou Llevant hette Polígono de Levante fram till 2014."
+  ],
+  "visitas": {
+    "el-edificio-que-no-cayo": {
+      "titulo": "Huset som inte föll",
+      "dato": "Det köptes 2005 för att rivas och ge plats åt lyxlägenheter. Räddningen blev att det skyddades 2007.",
+      "historia": "Det är elbolagets gamla huvudkontor, av Josep Ferragut, som dog 1968 och aldrig såg det öppna: det invigdes 1977. Nu äger staden det och vill fylla det med böcker.",
+      "donde": "Edifici de Gesa. Titta utifrån."
+    },
+    "las-casas-de-la-electrica": {
+      "titulo": "Elbolagets hus",
+      "dato": "Bland lyxtornen finns lägenheterna kvar som elbolaget byggde åt sina arbetare under andra hälften av 1900-talet.",
+      "historia": "Av de första grannarna är åtta eller nio kvar. Palmas elektriska ljus började i närheten: det första kraftverket öppnade 1903 vid Can Pere Antoni.",
+      "donde": "Poblat de Gesa, nära Palau de Congressos. Här bor folk: titta från gatan."
+    },
+    "el-refugio-bajo-la-casa": {
+      "titulo": "Skyddsrummet under huset",
+      "dato": "En kvinna på 97 år minns sirenerna och språngmarschen till skyddsrummet. Det sägs vara från 1937.",
+      "historia": "Det ligger under ett hus från 1933 i hörnet av Miquel Santandreu och Joan Alcover. Ingen expert har undersökt det. Rivningen stoppades i november 2026, tills vidare i tre månader.",
+      "donde": "Miquel Santandreu och Joan Alcover. Titta från gatan.",
+      "antes": "Kolla om huset står kvar."
+    }
+  }
+}

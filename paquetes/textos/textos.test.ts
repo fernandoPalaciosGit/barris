@@ -42,7 +42,7 @@ it('el original cumple las reglas', async () => {
   const fallos: string[] = []
   for (const id of PUEBLOS) {
     const { lema, parrafos, figuras, fuentes } = ESCRITAS[id]
-    if (!parrafos.length || ![lema, figuras, ...parrafos].every(lleno) || !sonWeb(fuentes)) fallos.push(`${id}: presentación`)
+    if (!parrafos.length || ![lema, figuras ?? 'sin escudo', ...parrafos].every(lleno) || !sonWeb(fuentes)) fallos.push(`${id}: presentación`)
     const visitas = await visitasDe(id)
     if (visitas.length < 3 || visitas.length > 6) fallos.push(`${id}: ${visitas.length} visitas, deben ser de 3 a 6`)
     if (new Set(visitas.flatMap((v) => v.temas)).size < 2) fallos.push(`${id}: un solo tema`)
@@ -90,7 +90,7 @@ it.each(IDIOMAS.filter((i) => i !== 'es'))('las traducciones a %s están complet
       fallos.push(`${id}: no tiene las mismas partes`)
       continue
     }
-    if (![suya.lema, suya.figuras, ...suya.parrafos].every(lleno)) fallos.push(`${id}: textos vacíos`)
+    if (![suya.lema, suya.figuras ?? 'sin escudo', ...suya.parrafos].every(lleno) || !suya.figuras !== !original.figuras) fallos.push(`${id}: textos vacíos`)
     const comparar = (donde: string, es: (string | undefined)[], otra: (string | undefined)[]) => {
       if (es.some((x, i) => !x !== !otra[i]?.trim())) fallos.push(`${id}${donde}: falta o sobra un texto`)
       if (cifras(es).join() !== cifras(otra).join()) fallos.push(`${id}${donde}: cifras ${cifras(es)} y ${cifras(otra)}`)

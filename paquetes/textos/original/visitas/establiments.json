@@ -1,0 +1,109 @@
+[
+  {
+    "id": "la-casa-del-viento",
+    "titulo": "La casa del viento",
+    "dato": "Chopin y George Sand no empezaron en Valldemossa. Su primera casa de la isla, en noviembre de 1838, se llamaba Son Vent y estaba aquí.",
+    "historia": "Llegaron las lluvias, la casa se llenó de humedad y él enfermó. El señor Gómez, que se la alquilaba, los echó por miedo al contagio y les hizo pagar el encalado. El 9 de diciembre ya no estaban.",
+    "temas": [
+      "Leyendas y lugares con nombre",
+      "Raíces y linajes"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Establiments, desde la iglesia. Son Vent es una casa particular y no se visita.",
+    "lugar": [
+      39.6286,
+      2.5959
+    ],
+    "fuentes": [
+      [
+        "Chopin, desnonat a Mallorca, Ara Balears",
+        "https://www.arabalears.cat/cultura/chopin-desnonat-mallorca-por-contagi_1_1162609.html"
+      ],
+      [
+        "Chopin in Majorca, chopin.pl",
+        "https://www.chopin.pl/majorca.en.html"
+      ],
+      [
+        "Establiments, Districte Nord",
+        "https://districtenord.wordpress.com/26-2/"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "un-tranvia-de-33-anos",
+    "titulo": "El tranvía que subía al campo",
+    "dato": "Entre 1926 y 1959 un tranvía eléctrico llegaba hasta aquí desde la calle Sant Miquel, en pleno centro.",
+    "historia": "Pasaba por el Secar de la Real, entre huertas. Luego vino el autobús. La cruz de piedra del camino sigue en su sitio y sirve para imaginar la entrada del pueblo.",
+    "temas": [
+      "Leyendas y lugares con nombre",
+      "Oficios y piedra"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Creu d’Establiments, en la carretera.",
+    "lugar": [
+      39.6153,
+      2.63
+    ],
+    "fuentes": [
+      [
+        "Establiments, Districte Nord",
+        "https://districtenord.wordpress.com/26-2/"
+      ],
+      [
+        "Establiments, Wikipedia",
+        "https://en.wikipedia.org/wiki/Establiments"
+      ],
+      [
+        "Secar de la Real, Districte Nord",
+        "https://districtenord.wordpress.com/secar-de-la-real/"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "vells-i-nous",
+    "titulo": "Los viejos y los nuevos",
+    "dato": "Hay dos Establiments, el Vell y el Nou, y se llevan pocos años.",
+    "historia": "El viejo nació de partir la finca de Son Gual y se llamó primero Rutló. El nuevo salió de otra, Sarrià. En 1685 el viejo tenía 69 parcelas y el nuevo, 33. Un grupo de teatro del pueblo rescató en 1979 el nombre de Rutló.",
+    "temas": [
+      "Raíces y linajes",
+      "Leyendas y lugares con nombre"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Por el camí de Sarrià, hacia sa Capelleta.",
+    "lugar": [
+      39.6373,
+      2.6152
+    ],
+    "fuentes": [
+      [
+        "Establiments, Districte Nord",
+        "https://districtenord.wordpress.com/26-2/"
+      ],
+      [
+        "Establiments, Wikipedia",
+        "https://en.wikipedia.org/wiki/Establiments"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  }
+]

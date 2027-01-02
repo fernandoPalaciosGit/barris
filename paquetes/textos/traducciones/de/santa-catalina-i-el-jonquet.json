@@ -1,0 +1,39 @@
+{
+  "huella": "247af8082324",
+  "lema": "Ein Versprechen und ein paar Binsen",
+  "parrafos": [
+    "Zwei Namen für zwei Orte, die aneinanderstoßen. El Jonquet ist die Stelle, wo die Binsen wachsen, eine Anhöhe über der Bucht. Santa Catalina war ein Armenhospital, das der Kaufmann Ramon Salelles um 1343 gründete. Man erzählt, er habe es bei einem Schiffbruch versprochen, falls er mit dem Leben davonkäme.",
+    "Das Viertel lag vor der Stadtmauer, und in ihrer Nähe durfte man kaum bauen. Hier lebten Fischer, Seeleute, Müller und Seiler. 1865 erhielt der Marquis de la Romana die Erlaubnis, 60 Häuser zu errichten, und das Viertel begann richtig zu wachsen.",
+    "Das Meer reichte bis an den Fuß des Jonquet. Mitte des 20. Jahrhunderts wurde der Passeig Marítim gebaut, und seither verläuft zwischen den Mühlen und dem Wasser eine breite Straße."
+  ],
+  "visitas": {
+    "quedan-cinco-molinos": {
+      "titulo": "Fünf sind geblieben",
+      "dato": "Oben auf dem Jonquet standen einst sieben Windmühlen in einer Reihe, dem Meer zugewandt. Fünf sind geblieben.",
+      "historia": "Sie mahlten Mehl, und die ersten stammen aus dem 14. Jahrhundert. Die Molí d’en Moll zerkleinerte am Ende alte Dachziegel. Ein Sturm riss sie am 20. November 1975 um, an dem Tag, als Franco starb. Von ihr ist nur der Sockel übrig, in einem Garten.",
+      "donde": "Plaça del Vapor, im Jonquet.",
+      "antes": "Man sieht sie von der Straße aus. Die Molí d’en Garleta ist ein Museum, und dort sind Bauarbeiten geplant: Frag vorher, ob es geöffnet ist."
+    },
+    "el-molino-del-contrabandista": {
+      "titulo": "Die Mühle des Schmugglers",
+      "dato": "Die Molí de sa Garriguera war einmal ein Nachtlokal. Es hieß Jack el Negro, wie der Schmuggler in einem Film, der auf Mallorca gedreht wurde.",
+      "historia": "Der Film ist von 1950, und das Lokal öffnete bald darauf. In den siebziger Jahren spielten dort Els Valldemossa, zweimal pro Abend, vor allem für Touristen aus Skandinavien. Danach stand es leer, und 2014 ließ die Stadt die Eingänge zumauern.",
+      "donde": "Molí de sa Garriguera, oben auf dem Jonquet.",
+      "antes": "Sie ist in Privatbesitz und in schlechtem Zustand. Man schaut sie von außen an."
+    },
+    "el-teatro-de-las-palomas": {
+      "titulo": "Das Theater der Tauben",
+      "dato": "Das Teatre Mar i Terra wurde 1898 von einem Verein des Viertels gebaut. Die Leute hier erzählen, eines Tages habe Jules Verne im Publikum gesessen.",
+      "historia": "Das mit Verne ist eine Legende. Der Rest ist belegt: Es war Hilfsverein, Haus von Franziskanerinnen und Schule, und am Ende ein Taubenschlag. 2004 kaufte es die Stadt, damit es nicht einstürzte, und 2010 öffnete es wieder.",
+      "donde": "Teatre Mar i Terra, im Carrer de Sant Magí.",
+      "antes": "Von innen sieht man es am besten bei einer Vorstellung: Schau ins Programm."
+    },
+    "tres-generaciones-de-fruteros": {
+      "titulo": "Obsthändler in dritter Generation",
+      "dato": "Der Markt von Santa Catalina ist der älteste in Palma. Das Gebäude ist von etwa 1920, auch wenn manche ab 1905 zählen.",
+      "historia": "An den Ständen sieht man, wie sich das Viertel verändert hat. Manche Obsthändler sind schon die dritte Generation, und in derselben Schlange warten die Frau, die immer hier gewohnt hat, der Koch und jemand von einer Yacht.",
+      "donde": "Plaça de la Navegació, in Santa Catalina.",
+      "antes": "Sonntags geschlossen. An Feiertagen frag nach, ob geöffnet ist."
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "huella": "aaec47345401",
+  "lema": "Die Neustadt des Erzherzogs",
+  "parrafos": [
+    "Als Palma seine Mauern abriss, wuchs es hierher. Den Plan zeichnete Bernat Calvet 1901, im Halbkreis um die Altstadt.",
+    "Eine Straße wurde Erzherzog Ludwig Salvator gewidmet, dem Österreicher, der die Insel bereiste und beschrieb, und der Name ging auf das Viertel über. Woher die guten Lüfte von Bons Aires kommen, haben wir nirgends geschrieben gefunden."
+  ],
+  "visitas": {
+    "carreras-de-avestruces": {
+      "titulo": "Die Arena, in der Strauße liefen",
+      "dato": "Das Coliseu Balear entstand in rund zehn Monaten und öffnete am 21. Juli 1929. Entworfen hat es Gaspar Bennàzar.",
+      "historia": "Es gab Stiere, Konzerte und sogar Straußenrennen. 1967 fanden hier 33 Stierkämpfe statt, mehr als in Madrid mit 31. Darum nennen viele das Viertel Plaça de Toros.",
+      "donde": "Coliseu Balear. Von außen immer zu sehen.",
+      "antes": "Innen nur bei Veranstaltungen geöffnet."
+    },
+    "el-bosque-de-los-galgos": {
+      "titulo": "Der Wald der Windhunde",
+      "dato": "Von 1932 bis 1999 liefen hier Windhunde. Heute ist da ein Wald mitten in der Stadt, 2022 eröffnet.",
+      "historia": "Bei den Arbeiten kamen rund 100 Meter des Kanals der Font de la Vila zum Vorschein, der seit dem 10. Jahrhundert Wasser in die muslimische Stadt brachte. Die Bäume sind jung: Man kommt jedes Jahr wieder und schaut, wie weit sie sind.",
+      "donde": "Bosc urbà del Canòdrom."
+    },
+    "la-casa-de-la-esquina": {
+      "titulo": "Das Haus an der Ecke",
+      "dato": "Can Segura war wohl das bedeutendste Privathaus an den Avenidas, wo früher die Stadtmauer stand.",
+      "historia": "Es ist von 1907, im Stil des Modernisme, von Francesc Roca. Das vierte Stockwerk ist nicht von ihm: Es kam 1945 dazu. Such von gegenüber, wo die Handschrift wechselt.",
+      "donde": "Can Segura, an der Avinguda del Comte de Sallent. Von der Straße aus zu sehen."
+    },
+    "el-archiduque-en-relieve": {
+      "titulo": "Der Erzherzog im Relief",
+      "dato": "Der Obelisk auf diesem Platz trägt Reliefs von Jaume Mir über den Erzherzog, aus den fünfziger Jahren.",
+      "historia": "In der Nähe, bei den Set Aigües, lag ab etwa 1449 ein Hospital für Leprakranke, vor den Mauern. Nichts ist geblieben. Es gibt zu denken, was eine Stadt in Stein haut und was sie vergisst.",
+      "donde": "Plaça del Cardenal Reig."
+    }
+  }
+}

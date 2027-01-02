@@ -1,0 +1,35 @@
+{
+  "huella": "aaec47345401",
+  "lema": "Ärkehertigens nya stad",
+  "parrafos": [
+    "När Palma rev sina murar växte staden hitåt. Bernat Calvet ritade planen 1901, i en halvcirkel runt den gamla staden.",
+    "En gata tillägnades ärkehertig Ludwig Salvator, österrikaren som reste runt på ön och beskrev den, och namnet gick över till stadsdelen. Varifrån Bons Aires fått sin goda luft har vi inte hittat nedskrivet."
+  ],
+  "visitas": {
+    "carreras-de-avestruces": {
+      "titulo": "Arenan där strutsar sprang",
+      "dato": "Coliseu Balear byggdes på omkring tio månader och öppnade den 21 juli 1929. Gaspar Bennàzar ritade det.",
+      "historia": "Här har det varit tjurar, konserter och till och med strutslopp. 1967 hölls här 33 tjurfäktningar, fler än Madrids 31. Därför kallar många stadsdelen Plaça de Toros.",
+      "donde": "Coliseu Balear. Utsidan kan alltid ses.",
+      "antes": "Inuti är det bara öppet vid evenemang."
+    },
+    "el-bosque-de-los-galgos": {
+      "titulo": "Vinthundarnas skog",
+      "dato": "Från 1932 till 1999 sprang vinthundar här. Nu ligger här en skog mitt i staden, öppnad 2022.",
+      "historia": "Vid arbetena kom omkring 100 meter av Font de la Vilas kanal fram, den som förde vatten till den muslimska staden från 900-talet. Träden är unga: kom tillbaka varje år och se hur mycket de vuxit.",
+      "donde": "Bosc urbà del Canòdrom."
+    },
+    "la-casa-de-la-esquina": {
+      "titulo": "Huset i hörnet",
+      "dato": "Can Segura var troligen det viktigaste privathuset längs avenyerna, där stadsmuren förr stod.",
+      "historia": "Det är från 1907, i modernistisk stil, av Francesc Roca. Den fjärde våningen är inte hans: den kom till 1945. Leta från andra sidan gatan efter var handstilen byts.",
+      "donde": "Can Segura, vid Avinguda del Comte de Sallent. Ses från gatan."
+    },
+    "el-archiduque-en-relieve": {
+      "titulo": "Ärkehertigen i relief",
+      "dato": "Obelisken på det här torget bär reliefer av Jaume Mir om ärkehertigen, från femtiotalet.",
+      "historia": "I närheten, vid Set Aigües, låg från omkring 1449 ett hospital för spetälska, utanför murarna. Inget finns kvar. Man kan fundera på vad en stad hugger i sten och vad den glömmer.",
+      "donde": "Plaça del Cardenal Reig."
+    }
+  }
+}

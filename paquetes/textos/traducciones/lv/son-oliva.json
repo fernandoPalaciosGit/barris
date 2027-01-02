@@ -1,0 +1,28 @@
+{
+  "huella": "12349eafff6d",
+  "lema": "Pere Oliva saimniecība",
+  "parrafos": [
+    "Vārds ir no zemnieka Pere Oliva, kuram 1632. gadā te bija saimniecība ar tiesībām uz pilsētas avota ūdeni. Olīvkoku meklēt nevajag.",
+    "No 1931. gada to sāka dalīt apbūves gabalos, un gandrīz viss redzamais ir jaunāks par 1965. gadu. Blakus s’Olivera bija cita muiža, un tās pirmās mājas ir no četrdesmitajiem gadiem."
+  ],
+  "visitas": {
+    "el-parque-que-fue-fabrica": {
+      "titulo": "Parks, kas bija rūpnīca",
+      "dato": "Te stāvēja metālapstrādes rūpnīca Femu. Ap 1922. gadu tā sāka ar skrūvēm, bet Pilsoņu karā ražoja ieročus.",
+      "historia": "Vēlāk tā taisīja urbjus, tik labus, ka tos pirka britu uzņēmumi. Uzvarēja tūrisms, kas aizvilināja strādniekus. 2006. gadā to nojauca, un vārds palika parkam.",
+      "donde": "Parc de la Femu."
+    },
+    "cincuenta-casas-y-almendros": {
+      "titulo": "Piecdesmit māju un mandeļkoki",
+      "dato": "Kāds iedzīvotājs, kurš te ieradās trīs gadu vecumā, atceras s’Olivera ar knapi piecdesmit mājām starp mandeļkokiem un ceratonijām.",
+      "historia": "Tagad te dzīvo ap 5 000 cilvēku. Pastaigā jāmeklē zemās mājas, kas palikušas starp daudzstāvu namiem. Katra ir lappuse no vecā rajona.",
+      "donde": "S’Olivera ielas pie Carrer de l’Olivera."
+    },
+    "el-amanecer-de-los-anos-treinta": {
+      "titulo": "Rajons vārdā Rītausma",
+      "dato": "Trīsdesmitajos gados lauku gabalu pie Soljeras ceļa apbūvēja un nosauca par Amanecer, rītausmu.",
+      "historia": "Blakus bija Femu rūpnīca. Draudzes baznīca Cor de Maria parādījās 1954. gadā. Vārds kā solījums, agram apmeklējumam.",
+      "donde": "Església del Cor de Maria."
+    }
+  }
+}

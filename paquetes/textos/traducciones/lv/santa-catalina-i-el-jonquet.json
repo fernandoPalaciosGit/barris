@@ -1,0 +1,39 @@
+{
+  "huella": "247af8082324",
+  "lema": "Solījums un daži doņi",
+  "parrafos": [
+    "Divi vārdi divām vietām, kas ir cieši blakus. El Jonquet ir vieta, kur aug doņi, paaugstinājums virs līča. Santa Catalina bija nabagu hospitālis, ko ap 1343. gadu nodibināja tirgotājs Ramon Salelles. Stāsta, ka viņš to apsolījis kuģa avārijā, ja paliks dzīvs.",
+    "Tas bija ārpus pilsētas mūra, un mūra tuvumā būvēt gandrīz neļāva. Te dzīvoja zvejnieki, jūrnieki, dzirnavnieki un virvju vijēji. 1865. gadā marķīzs de la Romana dabūja atļauju uzcelt 60 māju, un apkaime sāka augt pa īstam.",
+    "Jūra sniedzās līdz el Jonquet pakājei. 20. gadsimta vidū uzbūvēja Passeig Marítim, un kopš tā laika starp dzirnavām un ūdeni ir plata iela."
+  ],
+  "visitas": {
+    "quedan-cinco-molinos": {
+      "titulo": "Palikušas piecas",
+      "dato": "Augšā el Jonquet reiz rindā pret jūru stāvēja septiņas vējdzirnavas. Palikušas piecas.",
+      "historia": "Tās mala miltus, un pirmās ir no 14. gadsimta. Molí d’en Moll beigās drupināja vecus dakstiņus. Vētra tās nogāza 1975. gada 20. novembrī, dienā, kad nomira Franko. No tām palicis tikai pamats kādā dārzā.",
+      "donde": "Plaça del Vapor, el Jonquet.",
+      "antes": "Tās var redzēt no ielas. Molí d’en Garleta ir muzejs, un tur plānoti remontdarbi: vispirms pajautā, vai tas ir atvērts."
+    },
+    "el-molino-del-contrabandista": {
+      "titulo": "Kontrabandista dzirnavas",
+      "dato": "Molí de sa Garriguera reiz bija naktsklubs. To sauca Jack el Negro, tāpat kā kontrabandistu filmā, ko uzņēma Maljorkā.",
+      "historia": "Filma ir no 1950. gada, un klubu atvēra drīz pēc tam. Septiņdesmitajos gados tur spēlēja Els Valldemossa, divreiz vakarā, galvenokārt skandināvu tūristiem. Vēlāk tas stāvēja tukšs, un 2014. gadā pašvaldība aizmūrēja ieejas.",
+      "donde": "Molí de sa Garriguera, augšā el Jonquet.",
+      "antes": "Tās ir privātas un sliktā stāvoklī. Apskati no ārpuses."
+    },
+    "el-teatro-de-las-palomas": {
+      "titulo": "Baložu teātris",
+      "dato": "Teatre Mar i Terra 1898. gadā uzcēla apkaimes biedrība. Vietējie stāsta, ka reiz skatītāju vidū sēdējis Žils Verns.",
+      "historia": "Par Vernu ir leģenda. Pārējais ir pierakstīts: te bija palīdzības biedrība, franciskāņu māsu nams un skola, bet beigās baložu būda. 2004. gadā pašvaldība ēku nopirka, lai tā nesabruktu, un 2010. gadā tā atkal tika atvērta.",
+      "donde": "Teatre Mar i Terra, Carrer de Sant Magí.",
+      "antes": "Iekšpusi vislabāk redzēt izrādē: ieskaties programmā."
+    },
+    "tres-generaciones-de-fruteros": {
+      "titulo": "Augļu tirgotāji trešajā paaudzē",
+      "dato": "Santa Catalina tirgus ir vecākais Palmā. Ēka ir no aptuveni 1920. gada, lai gan daži skaita no 1905. gada.",
+      "historia": "Pie letēm var redzēt, kā apkaime mainījusies. Daži augļu tirgotāji ir jau trešajā paaudzē, un vienā rindā gaida kaimiņiene, kas te dzīvojusi vienmēr, pavārs un kāds no jahtas.",
+      "donde": "Plaça de la Navegació, Santa Catalina.",
+      "antes": "Svētdienās slēgts. Svētku dienās noskaidro, vai ir atvērts."
+    }
+  }
+}

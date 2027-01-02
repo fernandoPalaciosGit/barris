@@ -1,0 +1,29 @@
+{
+  "huella": "107fceca44c4",
+  "lema": "Lingotāji ceļā uz Ļukmažoru",
+  "parrafos": [
+    "Foner ir lingotājs. Baleāru lingotāji karoja Hannibāla pusē, un stāsta, ka bērnībā viņi nedabūja ēst, kamēr netrāpīja mērķī. Kāpēc šī iela nes viņu vārdu, rakstītu neesam atraduši.",
+    "Te sākās vecais ceļš uz Ļukmažoru. Nou Llevant līdz 2014. gadam sauca par Polígono de Levante."
+  ],
+  "visitas": {
+    "el-edificio-que-no-cayo": {
+      "titulo": "Ēka, kas nesabruka",
+      "dato": "To 2005. gadā nopirka, lai nojauktu un celtu luksusa dzīvokļus. Izglāba tas, ka 2007. gadā to ņēma aizsardzībā.",
+      "historia": "Tā ir bijusī elektrības uzņēmuma mītne, arhitekts Josep Ferragut, kurš nomira 1968. gadā un atklāšanu 1977. gadā nepieredzēja. Tagad tā pieder pilsētai, kas grib to piepildīt ar grāmatām.",
+      "donde": "Edifici de Gesa. Skaties no ārpuses."
+    },
+    "las-casas-de-la-electrica": {
+      "titulo": "Elektrības uzņēmuma mājas",
+      "dato": "Starp luksusa torņiem palikuši dzīvokļi, ko elektrības uzņēmums 20. gadsimta otrajā pusē cēla saviem strādniekiem.",
+      "historia": "No pirmajiem kaimiņiem palikuši astoņi vai deviņi. Palmas elektriskā gaisma sākās netālu: pirmo spēkstaciju atvēra 1903. gadā Can Pere Antoni.",
+      "donde": "Poblat de Gesa, netālu no Palau de Congressos. Te dzīvo cilvēki: skaties no ielas."
+    },
+    "el-refugio-bajo-la-casa": {
+      "titulo": "Patvertne zem mājas",
+      "dato": "Kāda 97 gadus veca sieviete atceras sirēnas un skriešanu uz patvertni. Stāsta, ka tā ir no 1937. gada.",
+      "historia": "Tā atrodas zem 1933. gada ēkas Miquel Santandreu un Joan Alcover ielu stūrī. Neviens speciālists to nav pārbaudījis. Nojaukšanu apturēja 2026. gada novembrī, pagaidām uz trim mēnešiem.",
+      "donde": "Miquel Santandreu un Joan Alcover stūris. Skaties no ielas.",
+      "antes": "Pārbaudi, vai ēka vēl stāv."
+    }
+  }
+}

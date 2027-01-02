@@ -1,0 +1,104 @@
+[
+  {
+    "id": "la-mujer-del-parque",
+    "titulo": "El parque de una vecina",
+    "dato": "Este parque lleva el nombre de una vecina. Rosa Bueno vino a vivir al Rafal Nou en los años setenta y acabó presidiendo a los vecinos de toda Palma.",
+    "historia": "Pidió mejores servicios en los barrios y que se contara con la gente. Murió en 2009. Una escultura de Joan Costa la recuerda delante del parque.",
+    "temas": [
+      "Leyendas y lugares con nombre",
+      "Naturaleza escondida"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Parc de Rosa Bueno.",
+    "lugar": [
+      39.5825,
+      2.6793
+    ],
+    "fuentes": [
+      [
+        "Homenaje a Rosa Bueno, Última Hora",
+        "https://www.ultimahora.es/noticias/palma/2023/12/17/2070205/rosa-bueno-homenaje-federacio-veins-historica-lider-vecinal.html"
+      ],
+      [
+        "Rosa Bueno, hija adoptiva, Mallorca Diario",
+        "https://www.mallorcadiario.com/palma-distingue-a-la-historica-dirigente-vecinal-rosa-bueno-como-hija-adoptiva"
+      ],
+      [
+        "La democràcia que construïren els veïns, Ara Balears",
+        "https://www.arabalears.cat/societat/democracia-construiren-veins-palma_130_4983020.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "el-seminario-en-el-campo",
+    "titulo": "El seminario en medio del campo",
+    "dato": "Cuando se hizo el Seminari Nou, empezado en 1949, alrededor casi no vivía nadie.",
+    "historia": "Formó curas hasta 1980. Hoy sigue dedicado a la enseñanza, y la ciudad lo ha rodeado. Desde fuera todavía se entiende la idea: un edificio grande, lejos de todo.",
+    "temas": [
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Seminari Nou, en Son Gibert. Se mira desde fuera.",
+    "lugar": [
+      39.5857,
+      2.6828
+    ],
+    "fuentes": [
+      [
+        "Seminari Nou, WoW Mallorca",
+        "https://wowmallorca.com/ca/etnos/2110"
+      ],
+      [
+        "La Part Forana que emigrà a Palma, Ara Balears",
+        "https://www.arabalears.cat/societat/part-forana-emigra-palma_130_5381506.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "el-rafal-que-ya-no-esta",
+    "titulo": "El rafal que ya no está",
+    "dato": "Todo el barrio se llama como una casa de campo que nadie puede enseñarte. Estaba cerca del cruce de Aragó con la Via de Cintura.",
+    "historia": "El parque del Rafal Vell es un buen sitio para pensar en ella. En 1685 el término de Palma tenía unas 700 propiedades, entre fincas, huertos y molinos. Queda sobre todo el nombre.",
+    "temas": [
+      "Raíces y linajes",
+      "Naturaleza escondida"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Parc des Rafal Vell.",
+    "lugar": [
+      39.582,
+      2.6773
+    ],
+    "fuentes": [
+      [
+        "Rafal, Toponímia de Mallorca",
+        "https://toponimiamallorca.net/index.php?Itemid=61&catid=35&id=40%3Arafal&option=com_content&view=article"
+      ],
+      [
+        "Palma, envoltada de possessions, Ara Balears",
+        "https://www.arabalears.cat/cultura/palma-envoltada-possessions_1_2677078.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  }
+]

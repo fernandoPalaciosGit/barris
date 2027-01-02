@@ -1,0 +1,30 @@
+{
+  "huella": "3d15559a4db9",
+  "lema": "The merchants and the fishermen",
+  "parrafos": [
+    "Below, the Llotja, where merchants closed their deals. Above, the Puig, named after Saint Peter: the fishermen’s guild dedicated to him already existed in 1576.",
+    "In 1943 a plan set out to demolish the whole of the Puig. In 1975 two houses collapsed and a mother and her small son died. Residents asked for the neighbourhood to be repaired rather than knocked down, and in 1980 came the plan to do it."
+  ],
+  "visitas": {
+    "la-gargola-que-tiene-frio": {
+      "titulo": "The gargoyle that feels the cold",
+      "dato": "A gargoyle on the Llotja has been complaining about the weather for centuries: “O com es fret”, oh, how cold it is.",
+      "historia": "Guillem Sagrera built the merchants’ house between 1426 and 1447. Inside are six spiral columns, without capitals, that open out at the top like palm trees. Over the door an angel guards the goods. When trade declined, it served as a warehouse and a cannon factory.",
+      "donde": "La Llotja, in the plaça de la Llotja.",
+      "antes": "You can always see the outside. To go in, check whether there is an exhibition."
+    },
+    "la-muralla-que-quisieron-tirar": {
+      "titulo": "The wall they tried to knock down",
+      "dato": "In 1963 the owners of the Sant Pere bastion pulled down part of the city wall so that they could build.",
+      "historia": "The bastion dated from 1578 and had been military until 1952. The city protested, and soon afterwards prison was announced for the owner and the contractor. What was left was protected and rebuilt. Since 2004 it has been an art museum, Es Baluard.",
+      "donde": "Es Baluard, in the plaça de la Porta de Santa Catalina.",
+      "antes": "The museum charges admission. Check the opening hours."
+    },
+    "el-paseo-que-fue-rio": {
+      "titulo": "The promenade that was a river",
+      "dato": "Sa Riera used to run down the Born to the sea. In October 1403 it rose suddenly and killed some 5,000 people.",
+      "historia": "In 1613 they began to take it outside the city wall, and filled in the bed. That left a long flat stretch, and it became the promenade. The fountain of the turtles is from 1833 and was dedicated to a princess, the future Isabel II.",
+      "donde": "Passeig del Born, from the font de les Tortugues."
+    }
+  }
+}

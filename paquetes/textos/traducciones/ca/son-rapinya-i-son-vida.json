@@ -1,0 +1,29 @@
+{
+  "huella": "d6c04b00f0ed",
+  "lema": "On Palma sortia a respirar",
+  "parrafos": [
+    "Ningú no sap bé d’on surt Rapinya. Els veïnats en tenen la broma: que els rics de Palma venien a rapinyar terreny per a les seves cases d’estiu. La possessió es deia també Son Llull.",
+    "Es partí en solars a la segona meitat del segle XIX i en nasqué un poble d’estiueig. El tramvia l’uní a la ciutat fins als anys cinquanta."
+  ],
+  "visitas": {
+    "el-cristo-que-cambio-de-barrio": {
+      "titulo": "El Crist dels set cantons",
+      "dato": "L’església de Son Rapinya guarda un quadre més vell que el barri: un Crist del segle XVI.",
+      "historia": "Li diuen el Sant Crist des Set Cantons. Abans era al centre de Palma. L’església es començà cap al 1880.",
+      "donde": "Església de Son Rapinya."
+    },
+    "un-castillo-de-1900": {
+      "titulo": "El castell més jove",
+      "dato": "El castell de Son Vida no veié cap batalla. L’aixecà un marquès entre 1900 i 1905.",
+      "historia": "Mig segle després compraren la finca un americà, Steve Kusak, i un vinater mallorquí, José Luis Ferrer, amb altres socis. L’hotel obrí el 1961, i Rainier de Mònaco vengué a estrenar el golf.",
+      "donde": "Castell de Son Vida, avui hotel. Des de dalt es veu la badia."
+    },
+    "el-bosque-que-se-salvo": {
+      "titulo": "El bosc que es lluità",
+      "dato": "Son Quint havia de ser pisos, golf i centre comercial. Els veïnats protestaren durant dècades.",
+      "historia": "El golf es feu. La resta es frenà, i el 2024 l’Ajuntament comprà uns tres milions de metres quadrats de finca per milió i mig d’euros. La idea és un gran bosc públic.",
+      "donde": "Parc de Son Quint, a la vorera de Son Rapinya.",
+      "antes": "El bosc està en marxa. Mira quins camins són oberts."
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "huella": "248ca95033ba",
+  "lema": "El petit dels Espanyol",
+  "parrafos": [
+    "Espanyol era el llinatge dels amos de la possessió, que es formà entre 1440 i 1472. Com que ja hi havia un altre Son Espanyol, a aquest probablement li posaren per això el diminutiu.",
+    "Es vengué en solars entre 1872 i 1876. Vengueren famílies de Palma a passar l’estiu i obrers a viure-hi tot l’any, i les seves cases continuen paret amb paret."
+  ],
+  "visitas": {
+    "casas-de-verano-casas-de-obrero": {
+      "titulo": "Cases d’estiu, cases d’obrer",
+      "dato": "En pocs carrers conviuen la segona residència de finals del segle XIX i la casa del treballador, i costa poc distingir-les.",
+      "historia": "Mira portes, motllures i jardins. Alguna façana està catalogada, la majoria no. Les cases de la possessió, en canvi, s’esbucaren entre 1989 i 2005.",
+      "donde": "Carrer de Son Espanyolet i voltants."
+    },
+    "las-41-primeras-alumnas": {
+      "titulo": "L’escola que era massa enfora",
+      "dato": "El Sagrat Cor començà en una possessió de Llucmajor amb 18 nines. Quedava tan enfora que es mudà aquí.",
+      "historia": "Obrí l’octubre del 1905 amb 41 alumnes, i l’any següent ja s’hi feien carrers al voltant. L’edifici d’avui és el que substituí el primer, esbucat a principis dels anys setanta.",
+      "donde": "Col·legi Sagrat Cor. Es mira des de fora."
+    },
+    "la-ventana-gotica-del-supermercado": {
+      "titulo": "Una finestra gòtica entre botigues",
+      "dato": "La possessió dels Cotoner acabà en centre comercial entre 1990 i 1992. En fer les obres aparegué una finestra gòtica.",
+      "historia": "La família la tenia ja al segle XVI. Una part de les cases se salvà i quedà dins el conjunt. S’hi ve a comprar i s’hi pot mirar una paret de possessió.",
+      "donde": "Son Cotoner."
+    }
+  }
+}

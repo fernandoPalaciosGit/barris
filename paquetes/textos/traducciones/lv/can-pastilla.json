@@ -1,0 +1,29 @@
+{
+  "huella": "3ed8549798b5",
+  "lema": "Krogs un kontrabandas tabaka",
+  "parrafos": [
+    "Pastilla, tāfelīte, tā presētu veda kontrabandas tabaku, un to pārdeva krogā, kas te stāvēja 19. gadsimta beigās. 1905. gada plānā jau rakstīts C. Pastilla.",
+    "Pludmales apbūvētāji gribēja to saukt par Sant Antoni de la Platja, tas skanēja smalkāk. Uzvarēja krogs."
+  ],
+  "visitas": {
+    "la-plaza-de-la-taberna": {
+      "titulo": "Kroga laukums",
+      "dato": "Tabakas krogs stāvēja apmēram tur, kur tagad ir šis laukums. Tas piederēja akmeņlauzim.",
+      "historia": "Tagad te ir tirgus. Reti kurš var teikt, ka vesels rajons nosaukts viņa preces vārdā.",
+      "donde": "Plaça de Pius IX.",
+      "antes": "Noskaidro tirgus dienas."
+    },
+    "la-higuera-de-los-canteros": {
+      "titulo": "Akmeņlaužu vīģeskoks",
+      "dato": "Starp es Carnatge akmeņlauztuvēm aug liels vīģeskoks. To iestādīja strādnieki, lai būtu ēna un ēdamais.",
+      "historia": "Šis ir pēdējais neapbūvētais Palmas krasta posms. Izcirstajās sienās redzamas senas kāpas, kas pārvērtušās akmenī, un dažās ir Myotragus pēdas, tas bija zīdītājs, kas dzīvoja Baleāru salās.",
+      "donde": "Es Carnatge, kājām no Can Pastilla."
+    },
+    "un-nombre-que-no-engana": {
+      "titulo": "Vārds, kas neko neslēpj",
+      "dato": "Es Carnatge nāk no carn, gaļa. No 1890. līdz 1959. gadam šurp veda beigtos darba dzīvniekus, lai tie nenonāktu jūrā.",
+      "historia": "Pēc Pilsoņu kara starp klintīm gāja kafija, tabaka un penicilīns. Un 20. gadsimta sākumā kādā alā vēl dzīvoja mūkronis. Tagad te ir jūraskraukļi un skrējēji.",
+      "donde": "Es Carnatge, pa krasta ceļu."
+    }
+  }
+}

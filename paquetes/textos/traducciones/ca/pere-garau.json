@@ -1,0 +1,29 @@
+{
+  "huella": "ea86b89ff176",
+  "lema": "L’enginyer del tren",
+  "parrafos": [
+    "Pere Garau fou enginyer de camins i traçà el tren de Sóller. Morí el 1919, i el barri que naixia llavors quedà amb el seu nom.",
+    "Abans això era la finca de Son Coc, que es començà a partir el 1910, i la Paloma, que es deia així per una fàbrica d’anís. Un enginyer i un licor: n’hi ha de pitjors, de fundadors."
+  ],
+  "visitas": {
+    "el-mercado-de-los-coches-funebres": {
+      "titulo": "El mercat que pogué ser una altra cosa",
+      "dato": "Aquest solar havia de ser el garatge dels cotxes fúnebres. Els veïns protestaren, i tengueren mercat.",
+      "historia": "El projectà Guillem Forteza el 1934 i obrí a principis dels anys quaranta. Aquí la compra es fa xerrant, i en més d’un idioma.",
+      "donde": "Mercat de Pere Garau.",
+      "antes": "Mira quins dies hi ha parades al carrer."
+    },
+    "ses-cent-cases": {
+      "titulo": "Les cent cases, que són 102",
+      "dato": "Una cooperativa de carters volgué cases dignes per a obrers. Es digué La Redención del Hogar, i ho aconseguí.",
+      "historia": "Les aixecà entre els anys vint i el 1934 Carles Garau, el fill de l’enginyer. Cada una tenia planta baixa, pis, corral i cisterna. Tothom els diu Ses Cent Cases, i n’hi ha 102.",
+      "donde": "Ses Cent Cases, al carrer de l’Arquebisbe Aspàreg. Hi viu gent: es mira des del carrer."
+    },
+    "una-rueda-de-columnas": {
+      "titulo": "Una roda de columnes",
+      "dato": "Oficialment du el nom d’un polític republicà, Francesc Garcia Orell. La gent en diu plaça de les Columnes.",
+      "historia": "Les columnes van de dues en dues, en cercle, i aguanten una pèrgola. La dibuixà Guillem Forteza, el mateix del mercat, i es feu als anys trenta. Fes-hi una volta sencera per dins.",
+      "donde": "Plaça de les Columnes."
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "huella": "ead602e9ccaa",
+  "lema": "Två stadsdelar i en",
+  "parrafos": [
+    "Så hette ett gods från 1600-talet med bevattning och boskap: camp redó, det runda fältet.",
+    "Staden kom i ett enda svep på femtiotalet. Här finns ett prisbelönt slakthus och några hus som fick namn efter ett krig."
+  ],
+  "visitas": {
+    "el-matadero-premiado": {
+      "titulo": "Slakthuset som fick pris",
+      "dato": "1906 vann ett slakthus ett konstpris i Madrid. Det var det här, av Gaspar Bennàzar.",
+      "historia": "Här slaktades det till 1982. I dag är gårdarna och stenhallarna ett kulturcentrum, och man går in frivilligt.",
+      "donde": "S’Escorxador."
+    },
+    "el-mercado-de-las-plantas-vacias": {
+      "titulo": "Saluhallen som aldrig blev full",
+      "dato": "Saluhallen i Camp Redó byggdes 1969 med fyra våningar. Bara två användes.",
+      "historia": "Den höll ut i ett halvt sekel och stängde 2019. Sedan flyttade kommunala kontor in. Ett bra ställe att se vad en stad väntade sig av sig själv.",
+      "donde": "Gamla saluhallen i Camp Redó. Ses utifrån."
+    },
+    "la-ultima-casa-de-finca": {
+      "titulo": "Det sista gårdshuset",
+      "dato": "Bland hyreshusen finns ett gårdshus kvar, Ca l’Ardiaca, från 1600-talet. Det är det enda i stadsdelen.",
+      "historia": "En ardiaca är en ärkediakon, ett ämbete vid katedralen. Granngodset, det som gav stadsdelen dess namn, hade betesmarker och rätt till en vattenränna. Det är svårt att föreställa sig, och därför värt en titt.",
+      "donde": "Ca l’Ardiaca. Titta utifrån."
+    },
+    "un-barrio-llamado-corea": {
+      "titulo": "Kvarteret som kallades Korea",
+      "dato": "De här husen från 1954 fick diktatorns namn. Folk kallade dem Korea, efter kriget som stod i tidningarna.",
+      "historia": "Det var 568 lägenheter för inflyttade arbetare. Något har rustats upp, andra har rivits. Folkets namn vann.",
+      "donde": "Intill kyrkan Sant Francesc de Paula."
+    }
+  }
+}

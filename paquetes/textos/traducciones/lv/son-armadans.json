@@ -1,0 +1,29 @@
+{
+  "huella": "47c1e4e81ff6",
+  "lema": "Armadans muiža",
+  "parrafos": [
+    "Son Maljorkā nozīmē „tas, kas pieder”: šeit Armadans dzimtai. Antoni Armadans 1495. gadā apvienoja divus zemesgabalus un izveidoja muižu.",
+    "Joan March to visu nopirka 1920. gadā un pēc diviem gadiem sāka pārdot pa gabaliem. Tā radās ielas ar dārziem, soli no pilsētas un Bellver pakājē."
+  ],
+  "visitas": {
+    "la-torre-y-el-nino": {
+      "titulo": "Tornis un bērns",
+      "dato": "Tas ir viss, kas palicis no muižas, kura rajonam deva vārdu: viduslaiku tornis starp savrupmājām.",
+      "historia": "Leģenda stāsta, ka naidīga ģimene samaksājusi vergam, lai tas no augšas nomet mantinieku, un ar viņu Armadans dzimta beigusies. Par torņa vecumu vienprātības nav: vieni saka 12. gadsimts, citi 15. gadsimts.",
+      "donde": "Carrer de Pilar Juncosa. Tā ir privātmāja: skaties no ielas."
+    },
+    "espana-a-media-escala": {
+      "titulo": "Spānija pusizmērā",
+      "dato": "Te Alhambra ir divu ielu attālumā no El Greko mājas. Viss ir uz pusi mazāks nekā īstenībā.",
+      "historia": "Tas ir izdomāts ciems ar 15 ielām un 12 laukumiem, atvērts 1967. gadā. To uzzīmēja Fernando Chueca Goitia, kurš strādāja arī pie Madrides Almudenas katedrāles. Barselonai tāds jau bija, bet tas radās izstādei, bet šis tūristiem.",
+      "donde": "Poble Espanyol, blakus Bellver mežam.",
+      "antes": "Noskaidro darba dienas."
+    },
+    "la-revista-del-barrio": {
+      "titulo": "Žurnāls, kas rajonu aiznesa tālu",
+      "dato": "Camilo José Cela piecdesmito gadu vidū te īrēja villu. 1956. gadā viņš nodibināja žurnālu un nosauca to rajona vārdā.",
+      "historia": "Papeles de Son Armadans lasīja tālu no Maljorkas, un diktatūras laikā tas publicēja trimdas rakstniekus. Tas iznāca līdz 1979. gadam. Meža ielai, kur viņš dzīvoja, tagad ir Cela vārds.",
+      "donde": "Carrer de Camilo José Cela."
+    }
+  }
+}

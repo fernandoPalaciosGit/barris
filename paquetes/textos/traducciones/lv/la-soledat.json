@@ -1,0 +1,28 @@
+{
+  "huella": "dba244214017",
+  "lema": "Dievmāte pie Manakoras ceļa",
+  "parrafos": [
+    "Vārds ir no Vientulības Dievmātes kapelas, kas 16. gadsimtā te, ārpus pilsētas, piederēja minimu brāļiem.",
+    "1851. gadā kādu sakņu dārzu sāka dalīt apbūves gabalos, un pēc tam nāca fabrikas: segas un kurpes. Republikas laikā rajons nomainīja vārdu uz la Llibertat, brīvība."
+  ],
+  "visitas": {
+    "mantas-para-cuba": {
+      "titulo": "Segas Kubai",
+      "dato": "No Can Ribas vilnas segas ceļoja uz Kubu, Beirūtu un Damasku. Ziedu laikos te strādāja simtiem cilvēku.",
+      "historia": "Fabriku slēdza 1960. gadā. Palicis ap 30 metru augsts skurstenis laukuma vidū un dažas ēkas. Nostājies zem tā un paskaties augšup.",
+      "donde": "Can Ribas, starp Carrer de Brotad un laukumu."
+    },
+    "los-zapatos-del-gorila": {
+      "titulo": "Kurpes, kurām līdzi deva bumbu",
+      "dato": "Gorila kurpes sākās te četrdesmitajos gados. Vārds nāca no King Kong.",
+      "historia": "Tās taisīja Jaume Salom, ar gumijas zoli. Pie katra pāra dāvināja zaļu bumbu. Ja ej ar kādu spāni gados, pajautā: pārējo izdarīs atmiņa.",
+      "donde": "La Soledat Nord. Tā ir pastaiga pa ielām, zīmola te vairs nav."
+    },
+    "el-barrio-que-se-llamo-libertad": {
+      "titulo": "Rajons, ko sauca par Brīvību",
+      "dato": "1931. gadā la Soledat, vientulība, kļuva par la Llibertat, brīvību. 1935. gadā anarhisti te atvēra kultūras namu.",
+      "historia": "Karš visu pārtrauca. Neogotiskā baznīca ir no 1885. gada, valsts skola no 1933. gada: lasot pēc kārtas, tie ir divi veidi, kā gribēt salabot pasauli.",
+      "donde": "La Soledat baznīca un skola."
+    }
+  }
+}

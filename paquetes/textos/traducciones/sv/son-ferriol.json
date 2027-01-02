@@ -1,0 +1,30 @@
+{
+  "huella": "3ff2c03ec31f",
+  "lema": "Byn som en präst ritade",
+  "parrafos": [
+    "Joan Ferriol ägde godset 1713. Två sekler senare delade prästen Bartomeu Font upp det i tomter så att fattigt folk skulle kunna köpa en.",
+    "De kostade en peseta metern. I åratal sa en del Can Tunis, efter värdshuset, och andra la Creu Vermella. 1957 enades man om Son Ferriol."
+  ],
+  "visitas": {
+    "un-campamento-romano": {
+      "titulo": "Gator som i ett romerskt läger",
+      "dato": "Gatorna i Son Ferriol är raka för att prästen som ritade dem tog ett romerskt läger som förebild.",
+      "historia": "Han började sälja tomter 1918. Kriget stoppade allt, och många fick sälja igen. Gå från Manacorvägen till Sineuvägen, planens kanter, så går du inte vilse.",
+      "donde": "Mellan vägarna mot Manacor och Sineu."
+    },
+    "el-hostal-de-can-tunis": {
+      "titulo": "Värdshuset som var en by",
+      "dato": "Före byn fanns ett värdshus. Bartomeu Oliver öppnade Can Tunis 1898, vid vägen mot Manacor.",
+      "historia": "Där fanns också barberare, butik, smedja och snickeri. Fram till 1957 stod det Can Tunis på vägskyltarna för hela byn.",
+      "donde": "Can Tunis, vid vägen mot Manacor.",
+      "antes": "Kolla att det är öppet."
+    },
+    "el-campanario-de-sant-antoni": {
+      "titulo": "Djurens helgon",
+      "dato": "I en bondby måste skyddshelgonet bli Antonius eremiten, djurens helgon.",
+      "historia": "Hans kyrka påbörjades 1955, och tornet välsignades den 4 juni 1961. Till Sant Antoni, i januari, firar byn.",
+      "donde": "Kyrkan Sant Antoni Abat.",
+      "antes": "Kolla om den är öppen."
+    }
+  }
+}

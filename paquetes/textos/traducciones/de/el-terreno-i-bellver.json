@@ -1,0 +1,29 @@
+{
+  "huella": "66d06042602e",
+  "lema": "Das Viertel, das mit einem Domherrn begann",
+  "parrafos": [
+    "El Terreno heißt nach einem Landhaus, das ein Domherr der Kathedrale, Jaime Oliver, 1769 unterhalb des Waldes von Bellver baute.",
+    "1821 trieb das Gelbfieber die Leute aus Palma, und dieser Hang füllte sich mit Hütten. Später kamen sie zum Vergnügen wieder. 1887 standen hier mehr als 300 Häuser, und dann kamen die Ausländer."
+  ],
+  "visitas": {
+    "el-castillo-redondo": {
+      "titulo": "Die runde Burg",
+      "dato": "Das Gefängnis von Bellver hieß l’Olla, der Topf. Es lag im Keller des großen Turms, den eine Brücke von der Burg trennt.",
+      "historia": "Die Burg wurde um 1300 als Haus für König Jaume II. begonnen. Sie ist rund, und ein Führer sagt, in Spanien gebe es keine zweite wie sie. Später war sie Gefängnis: Jovellanos verbrachte hier sechs Jahre, bis 1808. Auf der oberen Terrasse sind noch Zeichnungen und Schriftzüge der Gefangenen. Ringsum liegt ein Kiefernwald.",
+      "donde": "Castell de Bellver, mitten im Bosc de Bellver.",
+      "antes": "Der Wald ist frei zugänglich. Für die Burg braucht man eine Eintrittskarte."
+    },
+    "cuarenta-dias-de-espera": {
+      "titulo": "Der Park, in dem man wartete",
+      "dato": "Dieser Garten war ein Lazarett. Hier wartete, wer im Verdacht stand, die Pest mitzubringen, und durfte nicht in die Stadt.",
+      "historia": "Gebaut wurde es Mitte des 17. Jahrhunderts wegen einer Seuche, die durch den Mittelmeerraum zog. Die Bögen des Eingangs und ein Teil der Mauer stehen noch. Der Park ist von 1970.",
+      "donde": "Parc de la Quarentena, zwischen El Terreno und der Uferpromenade."
+    },
+    "la-plaza-que-no-dormia": {
+      "titulo": "Der Platz, der nie schlief",
+      "dato": "In den fünfziger und sechziger Jahren kannte die halbe Welt die Plaça Gomila, wegen ihrer Terrassen und Nachtlokale.",
+      "historia": "Lebhaft war das Viertel schon vorher: 1936 hatte es 15 Hotels. Dann nahm ihm die Uferstraße die Badeplätze, und die Nacht zog woandershin.",
+      "donde": "Plaça Gomila, in El Terreno."
+    }
+  }
+}

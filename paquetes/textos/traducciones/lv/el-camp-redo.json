@@ -1,0 +1,34 @@
+{
+  "huella": "ead602e9ccaa",
+  "lema": "Divi rajoni vienā",
+  "parrafos": [
+    "Tā sauca 17. gadsimta muižu ar apūdeņotiem laukiem un lopiem: camp redó, apaļais lauks.",
+    "Pilsēta atnāca piecdesmitajos gados vienā rāvienā. Te ir godalgota lopkautuve un nami, kurus nosauca kara vārdā."
+  ],
+  "visitas": {
+    "el-matadero-premiado": {
+      "titulo": "Lopkautuve ar balvu",
+      "dato": "1906. gadā kāda lopkautuve Madridē ieguva tēlotājmākslas balvu. Tā bija šī, arhitekta Gaspar Bennàzar darbs.",
+      "historia": "Lopus te kāva līdz 1982. gadam. Tagad pagalmi un akmens ēkas ir kultūras centrs, un šurp nāk labprāt.",
+      "donde": "S’Escorxador."
+    },
+    "el-mercado-de-las-plantas-vacias": {
+      "titulo": "Tirgus, kas nekad nepiepildījās",
+      "dato": "Camp Redó tirgu uzcēla 1969. gadā ar četriem stāviem. Izmantoja tikai divus.",
+      "historia": "Tas turējās pusgadsimtu un 2019. gadā tika slēgts. Pēc tam tajā iekārtoja pašvaldības birojus. Laba vieta, kur redzēt, ko pilsēta no sevis gaidīja.",
+      "donde": "Bijušais Camp Redó tirgus. Apskatāms no ārpuses."
+    },
+    "la-ultima-casa-de-finca": {
+      "titulo": "Pēdējā lauku māja",
+      "dato": "Starp daudzstāvu namiem palikusi viena muižas māja, Ca l’Ardiaca, no 17. gadsimta. Tā ir vienīgā rajonā.",
+      "historia": "Ardiaca ir arhidiakons, amats katedrālē. Kaimiņu muižai, kas rajonam deva vārdu, bija ganības un tiesības uz ūdens tekni. To grūti iedomāties, un tāpēc ir vērts pienākt tuvāk.",
+      "donde": "Ca l’Ardiaca. Skaties no ārpuses."
+    },
+    "un-barrio-llamado-corea": {
+      "titulo": "Rajons, ko sauca par Koreju",
+      "dato": "Šiem 1954. gada namiem deva diktatora vārdu. Ļaudis tos nosauca par Koreju, pēc kara, par kuru toreiz rakstīja avīzes.",
+      "historia": "Tie bija 568 dzīvokļi iebraukušiem strādniekiem. Kāds ir salabots, citi nojaukti. Uzvarēja ļaužu dotais vārds.",
+      "donde": "Blakus Sant Francesc de Paula baznīcai."
+    }
+  }
+}

@@ -47,7 +47,7 @@ export const de: Textos = {
   buscarPueblo: 'Viertel suchen',
   ningunPueblo: 'Kein Viertel heißt so.',
   creditos:
-    'Viertel: eigene Zusammenstellung der statistischen Zonen des Ajuntament de Palma (IMI, 2018). Straßen, Häuserblocks und Schatten: abgeleitet von BTIB 2021 und dem LIDAR-Modell, CC BY icgib.org. Gebäude, Wege und Parks: © OpenStreetMap-Mitwirkende und andere, über Overture Maps, ODbL. Bäume und Dachfarben: gemessen im Orthofoto PNOA 2024, CC BY 4.0 scne.es. Relief EU-DEM: Copernicus-Daten, finanziert von der Europäischen Union. Fenster und Fassadenfarben sind erfunden. Bezirke: Ajuntament de Palma (BOIB, 21-11-2015).',
+    'Viertel: eigene Zusammenstellung der statistischen Zonen des Ajuntament de Palma (IMI, 2018). Straßen, Häuserblocks und Schatten: abgeleitet von BTIB 2021 und dem LIDAR-Modell, CC BY icgib.org. Gebäude, Wege, Parks und Straßennamen: © OpenStreetMap-Mitwirkende und andere, über Overture Maps, ODbL. Bäume und Dachfarben: gemessen im Orthofoto PNOA 2024, CC BY 4.0 scne.es. Relief EU-DEM: Copernicus-Daten, finanziert von der Europäischen Union. Fenster und Fassadenfarben sind erfunden. Bezirke: Ajuntament de Palma (BOIB, 21-11-2015).',
 
   mapa: {
     pueblos: 'Viertel von Palma',
@@ -74,6 +74,7 @@ export const de: Textos = {
   areas: {
     lista: 'Bezirke von Palma',
     clase: 'Bezirk',
+    enMapa: 'Den Bezirk auf der Karte ansehen',
   },
 
   leyendas: {

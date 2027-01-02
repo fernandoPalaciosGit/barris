@@ -1,0 +1,136 @@
+[
+  {
+    "id": "el-faro-que-cambio-de-sitio",
+    "titulo": "El faro que cambió de sitio",
+    "dato": "El faro de Portopí ya aparece en un papel del año 1300, el testamento del rey Jaume II. Es uno de los más antiguos del mundo que siguen encendidos.",
+    "historia": "Antes estaba donde ahora está el castillo de Sant Carles. Los cañonazos del castillo le rompían los cristales, y lo pasaron a la torre de señales. Desde allí, unos vigías avisaban con bolas y banderas de los barcos que llegaban. Lo hicieron hasta 1971.",
+    "temas": [
+      "Oficios y piedra",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Faro de Portopí, en el puerto de Palma.",
+    "lugar": [
+      39.5486,
+      2.6235
+    ],
+    "antes": "Está en zona portuaria: confirma antes cómo se visita.",
+    "fuentes": [
+      [
+        "Faro de Portopí, Fars de Balears",
+        "https://farsdebalears.com/en/node/146"
+      ],
+      [
+        "Cinco secretos de Palma, Forbes",
+        "https://forbes.es/en/balearic/909205/discover-five-secrets-hidden-in-the-streets-of-palma-de-mallorca/"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "el-taller-que-espero-media-vida",
+    "titulo": "El taller que se hizo esperar",
+    "dato": "Joan Miró soñó durante años con un taller grande. Se lo dibujó un amigo, el arquitecto Josep Lluís Sert.",
+    "historia": "Miró se instaló en la isla en 1956. Después compró la casa de al lado, Son Boter, del siglo XVIII, y allí dibujó directamente en las paredes.",
+    "temas": [
+      "Oficios y piedra"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Fundació Miró Mallorca, en Cala Major.",
+    "lugar": [
+      39.5553,
+      2.6091
+    ],
+    "antes": "Son Boter cierra a veces por obras. Mira en la web de la fundación qué espacios están abiertos.",
+    "fuentes": [
+      [
+        "Fundació Miró, Mallorca.com",
+        "https://www.mallorca.com/es/guia/lugares-de-interes/fundacio-pilar-i-joan-miro"
+      ],
+      [
+        "Miró Mallorca, Palma Virtual",
+        "https://palmavirtual.palma.es/-/pilar-and-joan-mir%C3%B3-foundation-on-mallorca-"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "el-jardin-de-mar-y-viento",
+    "titulo": "El jardín de mar y viento",
+    "dato": "Marivent es justo lo que suena: mar y viento. La casa se hizo entre 1923 y 1925 para un pintor, Joan de Saridakis.",
+    "historia": "Su viuda la regaló con una condición: que fuera un museo abierto a todos. En 1973 pasó a ser la casa de verano de la familia real, y los herederos pleitearon. Hoy se puede entrar en una parte del jardín, entre doce bronces de Miró.",
+    "temas": [
+      "Naturaleza escondida",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Jardines de Marivent, en Cala Major.",
+    "lugar": [
+      39.5501,
+      2.6115
+    ],
+    "antes": "El jardín cierra cuando la familia real está en la isla. Confirma las fechas.",
+    "fuentes": [
+      [
+        "Marivent, xMallorca",
+        "https://xmallorca.com/museums-heritage-in-mallorca/marivent"
+      ],
+      [
+        "Marivent Palace, Wikipedia",
+        "https://en.wikipedia.org/wiki/Marivent_Palace"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "la-capilla-que-estorbaba",
+    "titulo": "La capilla que estorbaba",
+    "dato": "El rey Jaime I regaló la capilla de Sant Nicolau a la ciudad en 1249. Seis siglos después estorbaba a una cantera.",
+    "historia": "Se cuenta que entre 1880 y 1890 la derribaron para seguir sacando piedra y levantaron otra. Sobre eso no hay acuerdo: otros dicen que la antigua sigue en pie. Durante un tiempo todo este rincón se conoció como Sant Nicolau.",
+    "temas": [
+      "Leyendas y lugares con nombre",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Capilla de Sant Nicolau, en Portopí.",
+    "lugar": [
+      39.5523,
+      2.6223
+    ],
+    "fuentes": [
+      [
+        "Portopí, Wikipedia",
+        "https://es.wikipedia.org/wiki/Portop%C3%AD"
+      ],
+      [
+        "El barrio de Portopí, Última Hora",
+        "https://www.ultimahora.es/noticias/palma/2024/12/23/2294229/palma-barrio-portopi-puerta-entrada-palma.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  }
+]

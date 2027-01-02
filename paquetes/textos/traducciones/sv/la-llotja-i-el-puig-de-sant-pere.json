@@ -1,0 +1,30 @@
+{
+  "huella": "3d15559a4db9",
+  "lema": "Köpmännen och fiskarna",
+  "parrafos": [
+    "Nedanför ligger la Llotja, där köpmännen gjorde upp sina affärer. Ovanför ligger el Puig, som har sitt namn efter Sankt Petrus: fiskarbrödraskapet som var helgat åt honom fanns redan 1576.",
+    "1943 ville en plan riva hela el Puig. 1975 rasade två hus, och en mor och hennes lille son dog. De boende krävde att kvarteret skulle rustas upp i stället för att rivas, och 1980 kom planen för det."
+  ],
+  "visitas": {
+    "la-gargola-que-tiene-frio": {
+      "titulo": "Vattenkastaren som fryser",
+      "dato": "En vattenkastare på la Llotja har klagat på vädret i århundraden: ”O com es fret”, åh, så kallt det är.",
+      "historia": "Guillem Sagrera byggde köpmännens hus mellan 1426 och 1447. Inuti står sex vridna pelare utan kapitäl, som öppnar sig upptill som palmer. Över porten vaktar en ängel varorna. När handeln avtog blev huset lager och kanonfabrik.",
+      "donde": "La Llotja, vid Plaça de la Llotja.",
+      "antes": "Utsidan går alltid att se. För att komma in, kolla om det är någon utställning."
+    },
+    "la-muralla-que-quisieron-tirar": {
+      "titulo": "Muren de ville riva",
+      "dato": "1963 rev ägarna till bastionen Sant Pere en del av stadsmuren för att kunna bygga.",
+      "historia": "Bastionen var från 1578 och hade varit militär fram till 1952. Staden protesterade, och strax därefter meddelades fängelse för ägaren och entreprenören. Det som var kvar skyddades och byggdes upp igen. Sedan 2004 är det ett konstmuseum, Es Baluard.",
+      "donde": "Es Baluard, vid Plaça de la Porta de Santa Catalina.",
+      "antes": "Museet kostar inträde. Kolla öppettiderna."
+    },
+    "el-paseo-que-fue-rio": {
+      "titulo": "Promenaden som var en flod",
+      "dato": "Genom Born rann sa Riera ner till havet. I oktober 1403 steg den plötsligt och dödade omkring 5 000 människor.",
+      "historia": "1613 började man leda den utanför stadsmuren och fyllde igen fåran. Kvar blev en lång plan yta, och av den blev det en promenad. Sköldpaddsfontänen är från 1833 och tillägnades en prinsessa, den som senare blev Isabel II.",
+      "donde": "Passeig del Born, från Font de les Tortugues."
+    }
+  }
+}

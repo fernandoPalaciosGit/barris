@@ -58,7 +58,7 @@ export const es = {
   buscarPueblo: 'Buscar un barrio',
   ningunPueblo: 'Ningún barrio se llama así.',
   creditos:
-    'Barriadas: elaboración propia con las zonas estadísticas del Ajuntament de Palma (IMI, 2018). Calles, manzanas y sombras: obra derivada de BTIB 2021 y del modelo LIDAR, CC BY icgib.org. Edificios, caminos y parques: © colaboradores de OpenStreetMap y otros, a través de Overture Maps, ODbL. Árboles y color de los tejados: medidos en la ortofoto PNOA 2024, CC BY 4.0 scne.es. Relieve EU-DEM: datos de Copernicus financiados por la Unión Europea. Ventanas y colores de fachada, inventados. Distritos: Ajuntament de Palma (BOIB, 21-11-2015).',
+    'Barriadas: elaboración propia con las zonas estadísticas del Ajuntament de Palma (IMI, 2018). Calles, manzanas y sombras: obra derivada de BTIB 2021 y del modelo LIDAR, CC BY icgib.org. Edificios, caminos, parques y nombres de las calles: © colaboradores de OpenStreetMap y otros, a través de Overture Maps, ODbL. Árboles y color de los tejados: medidos en la ortofoto PNOA 2024, CC BY 4.0 scne.es. Relieve EU-DEM: datos de Copernicus financiados por la Unión Europea. Ventanas y colores de fachada, inventados. Distritos: Ajuntament de Palma (BOIB, 21-11-2015).',
 
   mapa: {
     pueblos: 'Barrios de Palma',
@@ -85,6 +85,7 @@ export const es = {
   areas: {
     lista: 'Distritos de Palma',
     clase: 'Distrito',
+    enMapa: 'Ver el distrito en el mapa',
   },
 
   leyendas: {

@@ -1,0 +1,29 @@
+{
+  "huella": "e79f588e40cf",
+  "lema": "Das Dorf der versteckten Stoffe",
+  "parrafos": [
+    "Gènova verdankt seinen Namen vielleicht dem Schmuggel. In Verstecken lagerten Stoffe aus Genua, und der Name wäre geblieben. Erzählt wurde das 1921, und den Bewohnern gefällt es: Die Zeitschrift ihres Vereins heißt „Gènero de Gènova“, Stoff aus Genua.",
+    "1774 lebten hier 198 Menschen. Der Ort lag vor der Stadtmauer, am Weg nach Andratx, am Fuß der Serra de na Burguesa. Die Kirche stammt von 1860."
+  ],
+  "visitas": {
+    "buscaban-agua": {
+      "titulo": "Sie suchten Wasser",
+      "dato": "1906 grub der Besitzer dieses Grundstücks, um eine Zisterne anzulegen. Da öffnete sich eine Höhle.",
+      "historia": "Sie führt 36 Meter hinab, zwischen Säulen aus Stein, unter einem Viertel mit ganz normalen Häusern. Drinnen ist es immer gleich warm, etwa 18 Grad, ob es regnet oder der August glüht.",
+      "donde": "Coves de Gènova, im Viertel Gènova.",
+      "antes": "Man geht mit Führung hinein. Frag nach den Besuchstagen."
+    },
+    "la-virgen-que-llego-en-grua": {
+      "titulo": "Die Madonna, die mit dem Kran kam",
+      "dato": "Die Idee, auf diese Höhe eine Figur zu stellen, ist von 1924. Die Statue kam 1985.",
+      "historia": "In den sechziger Jahren bestellte man einen Engel von 17 Metern und 70 Tonnen und gab ihn 1969 auf, zu teuer. Am Ende kam eine Madonna aus Edelstahl auf einen Turm von 22 Metern. Rund 4.000 Menschen sahen zu, wie der Kran sie absetzte.",
+      "donde": "Mirador de na Burguesa, oberhalb von Gènova."
+    },
+    "la-de-las-buenas-noticias": {
+      "titulo": "Die mit der guten Nachricht",
+      "dato": "Bona nova heißt gute Nachricht. Die Seeleute baten diese Madonna um die wichtigste: heimzukehren.",
+      "historia": "Der Weiler ist schon 1675 belegt. Ende des 18. Jahrhunderts verfiel die Kapelle, und das Geld der Marquise von Solleric baute sie neu; ihr Mann besaß Handels- und Kaperschiffe. Die Seeleute hängten hier ihre Votivgaben auf.",
+      "donde": "Santuari de la Bonanova."
+    }
+  }
+}

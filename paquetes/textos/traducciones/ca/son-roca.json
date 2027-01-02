@@ -1,0 +1,29 @@
+{
+  "huella": "9fbca41fdd17",
+  "lema": "Tres possessions i un barri obrer",
+  "parrafos": [
+    "Aquí hi ha tres llinatges. Roca és el d’una família de pagesos. Ximelis ve dels Ximénez de Aragüés, amos al segle XVI, i la boca de la gent l’anà canviant. Anglada, el d’una nissaga que comprà la possessió el 1449.",
+    "Eren vinyes i ametlers. Els blocs arribaren entre 1969 i 1973, per als qui feien feina a la construcció i als hotels."
+  ],
+  "visitas": {
+    "calles-con-nombre-de-cabo": {
+      "titulo": "El barri dels caps",
+      "dato": "No hi ha mar a la vista, però aquí els carrers es diuen Cap Blanc, Cap de Formentor o Cap de ses Salines.",
+      "historia": "Són els caps de Mallorca, posats a 17 blocs amb 1.302 habitatges. Enmig hi continua la casa de la possessió, que s’arreglà el 2001.",
+      "donde": "Carrer del Cap Blanc i voltants, a Son Ximelis."
+    },
+    "dos-almendros-por-arbol": {
+      "titulo": "Dos ametlers per cada arbre",
+      "dato": "Qui comprava una parcel·la a Son Anglada, des del 1838, firmava un tracte: per cada arbre que tallàs, dos ametlers.",
+      "historia": "També havia de tancar el seu tros amb una paret. La senyora, Maria Francisca Dameto, anà venent així la possessió, entre el camí d’Esporles i el torrent de la Riera.",
+      "donde": "Son Anglada, a la carretera de Puigpunyent."
+    },
+    "el-rey-de-las-cerillas": {
+      "titulo": "El fabricant de mistos",
+      "dato": "El cementiri de la Vileta és del 1868. Només n’hi ha un altre de parròquia a tota la ciutat, el de Gènova.",
+      "historia": "Aquí hi ha Ricard Roca, que fabricava mistos i presidí el primer Cercle de Belles Arts. La seva tomba la dibuixà l’arquitecte Francesc Roca. A prop hi ha Gabriel Ribas, el de la fàbrica tèxtil, i el poeta Miquel Ferrà.",
+      "donde": "Cementiri de la Vileta.",
+      "antes": "Confirma l’horari del cementiri."
+    }
+  }
+}

@@ -1,0 +1,102 @@
+[
+  {
+    "id": "la-iglesia-de-las-murallas",
+    "titulo": "La iglesia hecha de muralla",
+    "dato": "Parte de las murallas de Palma está aquí, convertida en iglesia: Sant Josep del Terme se hizo con sus piedras.",
+    "historia": "La primera piedra se puso en 1878 y la iglesia se bendijo en 1899. Es neogótica, de Joaquín Pavía, y quedó sin terminar.",
+    "temas": [
+      "Raíces y linajes",
+      "Oficios y piedra"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Església de Sant Josep del Terme.",
+    "lugar": [
+      39.6055,
+      2.6787
+    ],
+    "fuentes": [
+      [
+        "Sa Indioteria, Districte Nord",
+        "https://districtenord.wordpress.com/sa-indioteria/"
+      ],
+      [
+        "La Indioteria, Última Hora",
+        "https://www.ultimahora.es/noticias/palma/2024/02/19/2105559/palma-indioteria-barrio-emblema-periferia.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "las-blancas-y-las-verdes",
+    "titulo": "Las blancas y las verdes",
+    "dato": "Aquí las casas se llaman por el color. Las blancas se levantaron entre 1969 y 1972 donde había un naranjal.",
+    "historia": "Son más de 600 viviendas. Las verdes, 320, llegaron en 1974. Búscalas primero de lejos: el color todavía hace de mapa.",
+    "temas": [
+      "Raíces y linajes",
+      "Leyendas y lugares con nombre"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Vivendes blanques i verdes.",
+    "lugar": [
+      39.6077,
+      2.6754
+    ],
+    "fuentes": [
+      [
+        "Sa Indioteria, Districte Nord",
+        "https://districtenord.wordpress.com/sa-indioteria/"
+      ],
+      [
+        "La Indioteria, Última Hora",
+        "https://www.ultimahora.es/noticias/palma/2024/02/19/2105559/palma-indioteria-barrio-emblema-periferia.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "la-estacion-del-tren-de-soller",
+    "titulo": "La estación entre huertas",
+    "dato": "El tren de Sóller pasa por aquí desde 1912. La estación es de Son Sardina, el pueblo de al lado.",
+    "historia": "Antes de ser un tren de turistas acercó Palma a un pueblo de labradores y molineros. Verlo pasar no cuesta nada.",
+    "temas": [
+      "Oficios y piedra",
+      "Raíces y linajes"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Estació de Son Sardina.",
+    "lugar": [
+      39.6203,
+      2.6609
+    ],
+    "antes": "Mira si el tren para ese día.",
+    "fuentes": [
+      [
+        "Son Sardina, Mallorca Diario",
+        "https://www.mallorcadiario.com/son-sardina"
+      ],
+      [
+        "Son Sardina i sa Garriga, Districte Nord",
+        "https://districtenord.wordpress.com/son-sardina-sa-garriga/"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  }
+]

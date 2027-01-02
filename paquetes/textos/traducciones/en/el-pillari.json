@@ -1,0 +1,30 @@
+{
+  "huella": "c6461272a6a6",
+  "lema": "The village of the Son Sunyer gardens",
+  "parrafos": [
+    "Where the name comes from, we have not found written down. What is known is that this was land of the Son Sunyer estate, which began to be sold off in pieces in 1905.",
+    "With the railway, in 1916, the village took shape, among market gardens and sandstone quarries. It is a district of Palma, but it keeps the air of a village."
+  ],
+  "visitas": {
+    "las-cuevas-de-son-sunyer": {
+      "titulo": "Nine caves for the dead",
+      "dato": "Some 3,500 years ago someone cut nine caves into the rock here to bury their own.",
+      "historia": "The ninth came to light in 2024, and work on it goes on: stone benches, a niche, mixed bones, pottery. In the 16th and 17th centuries, quarrying destroyed part of them.",
+      "donde": "Son Sunyer, on the edge of es Pil·larí.",
+      "antes": "It is an excavation. Ask whether it can be seen."
+    },
+    "la-feria-del-llonguet": {
+      "titulo": "A party for a bread roll",
+      "dato": "On the last Sunday of April, es Pil·larí celebrates a bread roll. The llonguet has had its own fair here since 2015.",
+      "historia": "It is a Palma bread, and here it is the star of bakeries and bars. The tenth fair was held in 2026.",
+      "donde": "Centre of es Pil·larí.",
+      "antes": "Check the date of the fair."
+    },
+    "una-semana-en-la-cantera": {
+      "titulo": "A week in the quarry",
+      "dato": "The trencadors set out before dawn on Monday with food for the whole week. Some walked 25 kilometres.",
+      "historia": "They slept in huts with no door, with pine branches in winter, a sandstone table and an oil lamp. They hunted thrushes, rabbits and hedgehogs. Es Pil·larí grew up with that trade.",
+      "donde": "Around es Pil·larí. Do not enter fenced land."
+    }
+  }
+}

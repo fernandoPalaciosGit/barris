@@ -1,0 +1,28 @@
+{
+  "huella": "19a60c0bb196",
+  "lema": "The inn before the city",
+  "parrafos": [
+    "A hostalet is a small inn. Farmers on their way to sell in Palma stopped here, to reach the market rested. One of the inns belonged to the Canyelles family, as early as the 17th century.",
+    "Then came the factories, and with them the low houses of people arriving from the villages."
+  ],
+  "visitas": {
+    "donde-dormian-los-payeses": {
+      "titulo": "Where the farmers slept",
+      "dato": "The hostalet d’en Canyelles gave a bed to those coming along the Inca road. In 1685 it was valued at 240 pounds.",
+      "historia": "It stood just beyond the strip in front of the walls where building was forbidden. The name is what is left of the inn. Walk the end of that journey, towards the centre.",
+      "donde": "Els Hostalets, towards the centre."
+    },
+    "quinientas-mujeres-y-la-seda": {
+      "titulo": "The women of Ses Sedes",
+      "dato": "The Can Ponsa textile mill, Ses Sedes, gave work to some 500 people. Nine in every ten were women.",
+      "historia": "It opened in 1909 and closed in 1978. Since 1996 the official language school has stood on its site. From the noise of looms to that of irregular verbs.",
+      "donde": "Escola Oficial d’Idiomes, on the carrer d’Aragó."
+    },
+    "plantas-bajas-de-pueblo": {
+      "titulo": "Ground-floor houses with half a village inside",
+      "dato": "In 1945 a couple from Sant Joan bought a ground-floor house in this street. He was a mechanic, she a nursing assistant.",
+      "historia": "Among the neighbours were people from Andratx and Muro, and the first to come from the mainland was nicknamed the Murcian. Look for the low houses still holding on.",
+      "donde": "Carrer de Jacint Verdaguer."
+    }
+  }
+}

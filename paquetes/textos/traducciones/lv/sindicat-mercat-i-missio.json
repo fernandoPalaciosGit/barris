@@ -1,0 +1,31 @@
+{
+  "huella": "ff83735f2735",
+  "lema": "Ciemu nams pilsētā",
+  "parrafos": [
+    "Sindicat de Fora bija Maljorkas ciemu padome. Kopš 1315. gada te uzturējās tās pārstāvji, kas aizstāvēja lauku ļaudis pilsētas priekšā. No viņu nama vārdu ieguva iela, bet no ielas rajons.",
+    "La Missió nosaukta pēc 17. gadsimta klostera, kas tagad ir viesnīca."
+  ],
+  "visitas": {
+    "la-iglesia-que-fue-mezquita": {
+      "titulo": "Pirmā mise notika mošejā",
+      "dato": "Nostāsts vēsta, ka dienā, kad Jaume I karaspēks ienāca pilsētā, pirmo misi noturēja te, mošejā.",
+      "historia": "Mošeja kalpoja par baznīcu, līdz ap 1390. gadu sāka celt citu. Par zvanu torni bieži saka, ka tas bijis minarets. Iekšā ir akmens Dievmāte, kas, kā vēsta leģenda, ceļojusi karaļa galerā.",
+      "donde": "Església de Sant Miquel, Carrer de Sant Miquel.",
+      "antes": "Noskaidro, kad baznīca ir atvērta."
+    },
+    "el-convento-que-fue-carcel": {
+      "titulo": "No krustejas par kazarmām",
+      "dato": "Sant Francesc klosterim bijis daudz dzīvju: tas bija arī kazarmas un cietums.",
+      "historia": "Franciskāņi to sāka celt ap 1281. gadu. Kādā kapelā ir Ramon Llull kaps no 1487. gada. 19. gadsimtā viņus padzina, un viņi atgriezās tikai 1906. gadā. Palikusi krusteja ar ļoti slaidām kolonnām no tik mīksta akmens, ka arku mežģīnes drūp.",
+      "donde": "Basílica de Sant Francesc, Plaça de Sant Francesc.",
+      "antes": "Krustejā ieeja ir par maksu. Noskaidro darba laiku."
+    },
+    "el-mercado-de-los-vendedores": {
+      "titulo": "Tirgus, ko vada paši tirgotāji",
+      "dato": "Olivar tirgu atvēra 1951. gadā pēc piecu gadu būvdarbiem. Kāds stends tur ir kopš pirmās dienas.",
+      "historia": "1998. gadā tirgotāji paši izveidoja sabiedrību, pārņēma koncesiju un visu pārbūvēja. Pabeidza 2003. gadā.",
+      "donde": "Mercat de l’Olivar, Plaça de l’Olivar.",
+      "antes": "Vislabāk no rīta. Noskaidro, kurās dienās ir atvērts."
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "huella": "12349eafff6d",
+  "lema": "Pere Olivas gård",
+  "parrafos": [
+    "Namnet kommer från en bonde, Pere Oliva, som hade en gård här 1632 med rätt till stadens källvatten. Man behöver inte leta efter något olivträd.",
+    "Från 1931 delades den upp i tomter, och nästan allt man ser är yngre än 1965. Intill låg s’Olivera, en annan gård, med sina första hus från fyrtiotalet."
+  ],
+  "visitas": {
+    "el-parque-que-fue-fabrica": {
+      "titulo": "Parken som var en fabrik",
+      "dato": "Här låg en metallfabrik, Femu. Den började med skruvar omkring 1922 och gjorde vapen under inbördeskriget.",
+      "historia": "Sedan gjorde den borrar, så bra att brittiska företag köpte dem. Turismen vann, för den tog arbetarna. Fabriken revs 2006 och namnet blev kvar på en park.",
+      "donde": "Parc de la Femu."
+    },
+    "cincuenta-casas-y-almendros": {
+      "titulo": "Femtio hus och mandelträd",
+      "dato": "En invånare som kom hit som treåring minns s’Olivera med knappt femtio hus, bland mandelträd och johannesbrödträd.",
+      "historia": "I dag bor här omkring 5 000 personer. Promenaden går ut på att hitta de låga husen som finns kvar mellan hyreshusen. Varje hus är en sida ur det gamla kvarteret.",
+      "donde": "Gatorna i s’Olivera, vid Carrer de l’Olivera."
+    },
+    "el-amanecer-de-los-anos-treinta": {
+      "titulo": "Ett kvarter som heter Gryning",
+      "dato": "På trettiotalet bebyggdes en bit åker vid vägen mot Sóller och fick namnet Amanecer, gryning.",
+      "historia": "Fabriken Femu låg intill. Församlingskyrkan, Cor de Maria, kom 1954. Ett namn som ett löfte, för ett tidigt besök.",
+      "donde": "Església del Cor de Maria."
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "huella": "66d06042602e",
+  "lema": "Rajons, ko iesāka kanoniķis",
+  "parrafos": [
+    "El Terreno nosaukts pēc lauku mājas, ko katedrāles kanoniķis Jaime Oliver 1769. gadā uzcēla Bellver meža pakājē.",
+    "1821. gadā dzeltenais drudzis izdzina ļaudis no Palmas, un šī nogāze piepildījās ar būdām. Vēlāk viņi atgriezās, nu jau prieka pēc. 1887. gadā te bija vairāk nekā 300 māju, un tad ieradās ārzemnieki."
+  ],
+  "visitas": {
+    "el-castillo-redondo": {
+      "titulo": "Apaļā pils",
+      "dato": "Bellver cietumu sauca par l’Olla, katlu. Tas bija lielā torņa pagrabā, ko no pils šķir tilts.",
+      "historia": "Pili sāka celt ap 1300. gadu kā karaļa Jaume II māju. Tā ir apaļa, un kāds ceļvedis saka, ka Spānijā citas tādas nav. Vēlāk tā bija cietums: Jovellanos te pavadīja sešus gadus, līdz 1808. gadam. Augšējā terasē palikuši ieslodzīto zīmējumi un burti. Visapkārt ir priežu mežs.",
+      "donde": "Castell de Bellver, Bosc de Bellver meža vidū.",
+      "antes": "Mežā var ieiet brīvi. Lai tiktu pilī, vajadzīga biļete."
+    },
+    "cuarenta-dias-de-espera": {
+      "titulo": "Parks, kur gaidīja",
+      "dato": "Šis dārzs reiz bija lazarete. Te gaidīja tie, kurus turēja aizdomās par mēra atvešanu, un pilsētā viņi spert kāju nedrīkstēja.",
+      "historia": "To uzcēla 17. gadsimta vidū epidēmijas dēļ, kas pārstaigāja Vidusjūru. Palikušas ieejas arkas un daļa mūra. Parks ir no 1970. gada.",
+      "donde": "Parc de la Quarentena, starp El Terreno un jūras promenādi."
+    },
+    "la-plaza-que-no-dormia": {
+      "titulo": "Laukums, kas negulēja",
+      "dato": "Piecdesmitajos un sešdesmitajos gados Plaça Gomila pazina puspasaule, pateicoties terasēm un naktsklubiem.",
+      "historia": "Rajons bija dzīvs jau agrāk: 1936. gadā te bija 15 viesnīcu. Tad piekrastes ceļš tam atņēma jūras peldes, un nakts aizgāja citur.",
+      "donde": "Plaça Gomila, El Terreno."
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "huella": "0da050ed3a2b",
+  "lema": "Ståthållarens trädgård",
+  "parrafos": [
+    "Real har inget med kungen att göra. Det är troligen arabiskans arriat, trädgård: den som tillhörde stadens muslimske ståthållare.",
+    "Allt kretsade kring ett kloster som ägde både jord och vatten. När staten sålde det på 1800-talet gick markerna till privatpersoner. 1887 var det här 188 spridda byggnader utan något centrum."
+  ],
+  "visitas": {
+    "un-campamento-en-un-jardin": {
+      "titulo": "Klostret som flyttade två gånger",
+      "dato": "Munkarna försökte först i Esporles, sedan på ett gods här i närheten, och omkring 1266 stannade de i la Real.",
+      "historia": "Enligt traditionen slog Jaume I:s trupper tidigare, 1229, läger i den här trädgården medan de belägrade staden. Cistercienserna gav sig av 1835. Sedan 1897 bor andra ordensbröder här.",
+      "donde": "Monestir de la Real.",
+      "antes": "Klostergången är inte alltid öppen. Fråga först."
+    },
+    "los-libros-de-llull": {
+      "titulo": "Ramon Llulls böcker",
+      "dato": "Ramon Llull studerade inom dessa murar, och i sitt testamente lämnade han sitt bibliotek till bröderna.",
+      "historia": "Han hade varit hovman och ville lära sig allt. Här fick han lästips mellan 1265 och 1269, och senare kom han tillbaka för att skriva. Böcker finns det fortfarande i la Real: Biblioteca Balear.",
+      "donde": "Monestir de la Real.",
+      "antes": "Biblioteket är till för forskning. Fråga om man får gå in."
+    },
+    "el-reparto-del-agua": {
+      "titulo": "Uppgörelsen om vattnet",
+      "dato": "1310 delade abboten och kung Jaume II upp två källor: Font de la Vila till Palma, Font d’en Baster till klostret.",
+      "historia": "Det vattnet hade bevattnat fält och drivit kvarnar sedan muslimsk tid. Bevattnarna vid en Baster bildade ett syndikat 1870. Att gå i Secar är att följa gamla vattenrännor.",
+      "donde": "Stigar mellan la Real och Son Espases."
+    }
+  }
+}

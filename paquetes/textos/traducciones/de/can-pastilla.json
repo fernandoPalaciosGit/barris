@@ -1,0 +1,29 @@
+{
+  "huella": "3ed8549798b5",
+  "lema": "Eine Schenke und Schmuggeltabak",
+  "parrafos": [
+    "Als pastilla, als Tafel, kam der Schmuggeltabak gepresst, und verkauft wurde er in einer Schenke, die hier Ende des 19. Jahrhunderts stand. Auf einem Plan von 1905 steht schon C. Pastilla.",
+    "Die den Strand bebauten, wollten ihn Sant Antoni de la Platja nennen, das klang feiner. Gewonnen hat die Schenke."
+  ],
+  "visitas": {
+    "la-plaza-de-la-taberna": {
+      "titulo": "Der Platz der Schenke",
+      "dato": "Die Tabakschenke stand ungefähr dort, wo heute dieser Platz ist. Sie gehörte einem Steinbrecher.",
+      "historia": "Heute ist hier Markt. Nur wenige können sagen, dass ein ganzes Viertel nach ihrer Ware heißt.",
+      "donde": "Plaça de Pius IX.",
+      "antes": "Schau nach, wann Markt ist."
+    },
+    "la-higuera-de-los-canteros": {
+      "titulo": "Der Feigenbaum der Steinbrecher",
+      "dato": "Zwischen den Steinbrüchen von es Carnatge wächst ein großer Feigenbaum. Die Arbeiter pflanzten ihn, für Schatten und Essen.",
+      "historia": "Es ist das letzte unbebaute Stück Küste von Palma. In den Schnittwänden sieht man alte Dünen, zu Stein geworden, und in manchen Spuren von Myotragus, einem Säugetier, das auf den Balearen lebte.",
+      "donde": "Es Carnatge, zu Fuß ab Can Pastilla."
+    },
+    "un-nombre-que-no-engana": {
+      "titulo": "Ein Name, der nichts verschweigt",
+      "dato": "Es Carnatge kommt von carn, Fleisch. Von 1890 bis 1959 brachte man tote Arbeitstiere hierher, damit sie nicht im Meer landeten.",
+      "historia": "Nach dem Bürgerkrieg kamen zwischen den Felsen Kaffee, Tabak und Penicillin durch. Und Anfang des 20. Jahrhunderts lebte in einer Höhle noch die Mönchsrobbe. Heute gibt es Krähenscharben und Leute, die laufen.",
+      "donde": "Es Carnatge, auf dem Küstenweg."
+    }
+  }
+}

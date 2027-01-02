@@ -1,0 +1,28 @@
+{
+  "huella": "7dfd5cf8f529",
+  "lema": "Stadsdelens äldsta ord",
+  "parrafos": [
+    "Rafal kommer av arabiskans rahl, ett slags lantegendom. Den här, es Rafal, låg där Via de Cintura och Carrer d’Aragó korsas i dag, och är borta.",
+    "När ön delades upp efter erövringen räknades 81 rafals bara i stadens distrikt. Den här blev stadsdel, och dessutom två: den gamla och den nya."
+  ],
+  "visitas": {
+    "la-mujer-del-parque": {
+      "titulo": "En grannes park",
+      "dato": "Den här parken är uppkallad efter en granne. Rosa Bueno flyttade till Rafal Nou på sjuttiotalet och blev till slut ordförande för hela Palmas boende.",
+      "historia": "Hon krävde bättre service i stadsdelarna och att man skulle lyssna på folk. Hon dog 2009. En skulptur av Joan Costa minner om henne framför parken.",
+      "donde": "Parc de Rosa Bueno."
+    },
+    "el-seminario-en-el-campo": {
+      "titulo": "Prästseminariet ute på fälten",
+      "dato": "När Seminari Nou började byggas 1949 bodde nästan ingen i närheten.",
+      "historia": "Det utbildade präster till 1980. Än i dag undervisas det här, och staden har omringat det. Utifrån förstår man fortfarande tanken: ett stort hus, långt från allt.",
+      "donde": "Seminari Nou, i Son Gibert. Titta utifrån."
+    },
+    "el-rafal-que-ya-no-esta": {
+      "titulo": "Rafalen som inte finns",
+      "dato": "Hela stadsdelen heter efter en lantgård som ingen kan visa dig. Den låg nära korsningen mellan Aragó och Via de Cintura.",
+      "historia": "Parken i Rafal Vell är ett bra ställe att tänka på den. 1685 hade Palmas omland omkring 700 egendomar, gårdar, odlingar och kvarnar. Kvar är mest namnet.",
+      "donde": "Parc des Rafal Vell."
+    }
+  }
+}

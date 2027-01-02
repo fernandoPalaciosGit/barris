@@ -1,0 +1,42 @@
+{
+  "huella": "366adef78aec",
+  "lema": "La plaça de les cúries",
+  "parrafos": [
+    "Cort ve de les cúries, les oficines amb què els senyors de l’illa duien els seus afers. Totes donaven a aquesta plaça. La Seu és la catedral, la seu del bisbe.",
+    "A la plaça es venien fusta, fil, cotó i seda. Era més petita que ara: el 1921 esbucaren l’illeta que l’estrenyia."
+  ],
+  "visitas": {
+    "la-campana-con-nombre": {
+      "titulo": "La campana amb llinatge",
+      "dato": "La campana de l’Ajuntament es diu en Figuera. És el llinatge de l’argenter que la feu el 1386.",
+      "historia": "Durant molt de temps hi hagué un home per tocar les hores a mà. La campana es clivellà, i Joan Cardell la fongué de nou cap al 1680. El rellotge també n’ha passades: una vegada s’aturà perquè algú havia estès la roba als seus eixos.",
+      "donde": "Ajuntament de Palma, a la plaça de Cort."
+    },
+    "el-olivo-que-se-mudo": {
+      "titulo": "L’olivera que es mudà",
+      "dato": "L’olivera de la plaça de Cort té uns 600 anys, però només viu aquí des del 1989.",
+      "historia": "La dugueren de la possessió de Pedruixella Petit, a Pollença, on ja posava per a pintors i fotògrafs. L’any següent rebrotà. En un nus de la soca hi ha qui hi veu una orella.",
+      "donde": "Plaça de Cort."
+    },
+    "el-banco-de-las-excusas": {
+      "titulo": "El banc de les excuses",
+      "dato": "El banc de pedra de l’Ajuntament té nom: el banc des si no fos.",
+      "historia": "Hi prenien el sol els qui no feien feina, i sempre començaven igual: si no fos per això, si no fos per allò. També li diuen el banc dels vagos.",
+      "donde": "Al peu de la façana de l’Ajuntament, a la plaça de Cort."
+    },
+    "un-ocho-de-luz": {
+      "titulo": "Un vuit de llum",
+      "dato": "Dos matins l’any, el 2 de febrer i l’11 de novembre, el sol dibuixa un vuit dins la catedral.",
+      "historia": "La llum entra per la rosassa major, que té 1.115 vidres, i cau a la paret del davant, just davall l’altra rosassa. Els dos cercles es toquen uns minuts. Després el sol segueix el seu camí.",
+      "donde": "La Seu, la catedral de Palma.",
+      "antes": "És el matí d’hora. Confirma l’hora d’entrada, i que no hi hagi niguls."
+    },
+    "el-dragon-era-un-cocodrilo": {
+      "titulo": "El drac era un cocodril",
+      "dato": "Diuen que al segle XVII un drac sortia de nit de les clavegueres de Palma i s’enduia els infants. El matà el capità Bartomeu Coch.",
+      "historia": "La bèstia existeix: és un cocodril dissecat, i és al museu de la diòcesi, devora la catedral. Pogué arribar en un vaixell des d’Àfrica. La història conta que en Coch el trobà quan anava a veure la seva estimada, i li’n dugué el cos com a regal.",
+      "donde": "Museu Diocesà, darrere la catedral.",
+      "antes": "Confirma l’horari del museu i demana si el Drac de na Coca està exposat."
+    }
+  }
+}

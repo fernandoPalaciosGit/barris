@@ -1,0 +1,31 @@
+{
+  "huella": "ff83735f2735",
+  "lema": "La casa dels pobles a la ciutat",
+  "parrafos": [
+    "El Sindicat de Fora era el consell dels pobles de Mallorca. Des del 1315 tenia aquí els seus síndics, que defensaven la gent de fora davant la ciutat. De casa seva prengué nom el carrer, i del carrer, el barri.",
+    "La Missió es diu així per un convent del segle XVII, que avui és un hotel."
+  ],
+  "visitas": {
+    "la-iglesia-que-fue-mezquita": {
+      "titulo": "La primera missa fou en una mesquita",
+      "dato": "Conta la tradició que, el dia que les tropes de Jaume I entraren a la ciutat, la primera missa es digué aquí, dins una mesquita.",
+      "historia": "La mesquita serví d’església fins que cap al 1390 en començaren una altra. Del campanar sovint es diu que era el minaret. A dins hi ha una Mare de Déu de pedra que, segons la llegenda, viatjà a la galera del rei.",
+      "donde": "Església de Sant Miquel, al carrer de Sant Miquel.",
+      "antes": "Confirma a quines hores obre l’església."
+    },
+    "el-convento-que-fue-carcel": {
+      "titulo": "Del claustre a la caserna",
+      "dato": "El convent de Sant Francesc ha tengut moltes vides: també fou caserna i presó.",
+      "historia": "El començaren els franciscans cap al 1281. En una capella hi ha la tomba de Ramon Llull, de 1487. Els en tragueren al segle XIX, i no hi tornaren fins al 1906. Queda un claustre de columnes molt primes, de pedra tan fluixa que la randa dels arcs es desfà.",
+      "donde": "Basílica de Sant Francesc, a la plaça de Sant Francesc.",
+      "antes": "El claustre es paga. Confirma l’horari."
+    },
+    "el-mercado-de-los-vendedores": {
+      "titulo": "El mercat que duen els seus venedors",
+      "dato": "El mercat de l’Olivar obrí el 1951, després de cinc anys d’obres. Qualque parada hi és des del primer dia.",
+      "historia": "El 1998 els mateixos venedors formaren una societat, es quedaren amb la concessió i el reformaren tot. Acabaren el 2003.",
+      "donde": "Mercat de l’Olivar, a la plaça de l’Olivar.",
+      "antes": "Millor el matí. Confirma quins dies obre."
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "huella": "47c1e4e81ff6",
+  "lema": "Das Gut der Armadans",
+  "parrafos": [
+    "Son heißt auf Mallorca so viel wie „das von“: hier das der Armadans. Antoni Armadans legte 1495 zwei Ländereien zusammen und schuf das Gut.",
+    "Joan March kaufte es 1920 ganz und begann zwei Jahre später, es in Parzellen zu verkaufen. So entstanden die Straßen mit Gärten, einen Schritt von der Stadt und unterhalb von Bellver."
+  ],
+  "visitas": {
+    "la-torre-y-el-nino": {
+      "titulo": "Der Turm und das Kind",
+      "dato": "Das ist übrig von dem Gut, das dem Viertel den Namen gab: ein mittelalterlicher Turm zwischen Villen.",
+      "historia": "Der Legende nach bezahlte eine verfeindete Familie einen Sklaven dafür, dass er den Erben von oben hinabwarf, und mit ihm endeten die Armadans. Über das Alter des Turms ist man sich uneinig: Die einen sagen 12. Jahrhundert, die anderen 15. Jahrhundert.",
+      "donde": "Carrer de Pilar Juncosa. Es ist ein Privathaus: Man schaut von der Straße."
+    },
+    "espana-a-media-escala": {
+      "titulo": "Spanien in halber Größe",
+      "dato": "Hier liegt die Alhambra zwei Straßen vom Haus El Grecos. Alles in halber Größe.",
+      "historia": "Es ist ein erfundenes Dorf mit 15 Straßen und 12 Plätzen, eröffnet 1967. Gezeichnet hat es Fernando Chueca Goitia, der auch an der Madrider Almudena-Kathedrale arbeitete. Barcelona hatte schon eines, aber das entstand für eine Ausstellung und dieses für die Touristen.",
+      "donde": "Poble Espanyol, am Wald von Bellver.",
+      "antes": "Frag nach den Öffnungstagen."
+    },
+    "la-revista-del-barrio": {
+      "titulo": "Die Zeitschrift, die das Viertel bekannt machte",
+      "dato": "Camilo José Cela mietete hier Mitte der fünfziger Jahre eine Villa. 1956 gründete er eine Zeitschrift und gab ihr den Namen des Viertels.",
+      "historia": "Papeles de Son Armadans wurde weit weg von Mallorca gelesen und druckte mitten in der Diktatur Schriftsteller aus dem Exil. Sie erschien bis 1979. Die Straße des Waldes, in der er wohnte, trägt heute Celas Namen.",
+      "donde": "Carrer de Camilo José Cela."
+    }
+  }
+}

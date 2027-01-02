@@ -1,6 +1,6 @@
 # barris
 
-La app de los barrios de Palma. Nace de una copia de [pobles](https://github.com/fernandoPalaciosGit/pobles) (f2acb08). El mapa ya es el de las 36 barriadas; la consulta ya pregunta por barriadas; los textos están por escribir.
+La app de los barrios de Palma. Nace de una copia de [pobles](https://github.com/fernandoPalaciosGit/pobles) (f2acb08). El mapa ya es el de las 36 barriadas; la consulta ya pregunta por barriadas; las 36 barriadas tienen presentación y visitas en los seis idiomas.
 
 Mapa en relieve de Palma que se recorre barrio a barrio, hasta sus calles. React, TypeScript, three.js y Vite, con un Worker de Cloudflare que pregunta a Claude.
 
@@ -31,7 +31,7 @@ Para probar las consultas, copia `.dev.vars.example` como `.dev.vars`. Viene con
 - `src/panel/`: panel del pueblo, que se abre con las visitas; las preguntas sobre la salida, que las ordenan y se recogen en etiquetas (`Preguntas.tsx`); brújula y resultados.
 - `src/idiomas/`: el idioma elegido y las frases de la app. `es.ts` es el original y `ca.ts` y las demás, sus traducciones: si falta una, no compila. Las palabras que cambian con un número pasan por `enPlural`.
 - `src/leyendas/`: las figuras del mar. Se empieza con dos, y con cada una que se descubre asoma otra. Todas responden a un toque. `leyendas.ts` dice cuáles, dónde, de qué tamaño y con qué gesto propio; `gestos.ts` lee el dedo; los textos y sus fuentes están en `@pobles/textos/leyendas`.
-- `src/areas/`: los distritos, que salen al alejar el mapa entre los nombres de siempre y «sa Roqueta». `areas.ts` dice qué hay en cada uno y a qué distancia se ven (`nitidezPueblos`, `fuerzaAreas`); `Areas.tsx` pone los nombres y el pergamino. Dos barriadas caen en dos distritos: `PARTIDAS` dice por qué zona se cortan. Los lindes entre distritos son las `fronteras` de `relieve.ts`; los textos y sus fuentes están en `@pobles/textos/areas`.
+- `src/areas/`: los distritos, que salen al alejar el mapa entre los nombres de siempre y «sa Roqueta». `areas.ts` dice qué hay en cada uno y a qué distancia se ven (`nitidezPueblos`, `fuerzaAreas`); `Areas.tsx` pone los nombres y el pergamino. Dos barriadas caen en dos distritos: `PARTIDAS` dice por qué zona se cortan. Los lindes entre distritos son las `fronteras` de `relieve.ts`; se ven siempre, con una orla de color que mide `orla.ts` al abrir y pinta `materialPieza`. `vecinos.ts` busca sitio, a media altura y de cerca, para el nombre de los dos distritos que separa cada límite; al tocarlo, el mapa se aleja hasta él. los textos y sus fuentes están en `@pobles/textos/areas`.
 - Los valores de los filtros («Con mis padres»…) son claves: se guardan en los móviles y en D1. No se traducen; lo que se lee está en `opciones`.
 - `src/buscador/`: encuentra un pueblo por su nombre, también en castellano o con erratas. Los nombres en castellano están en `parecidos.ts`.
 - `src/enlace.ts`: `/?ver=son-armadans` abre la app con esa barriada ya elegida. Lo usan los enlaces de fuera: si cambia, dejan de llevar a su sitio.
@@ -54,6 +54,7 @@ Para probar las consultas, copia `.dev.vars.example` como `.dev.vars`. Viene con
 - `src/mapa/teselas.ts` y `Detalle.ts`: el dibujo que aparece al acercarse. El primero elige qué teselas hacen falta y el segundo las pasa a la gráfica. Todo lo que se ve tiene que caber en los huecos: si no, el mapa parpadea al arrastrar, y hay una prueba que lo vigila.
 - `scripts/palma/`: contornos de las barriadas y las zonas, y `celdas.py`, que junta calles, edificios y árboles en `public/mapa/celdas/` (los datos de origen se bajan con `datos/`).
 - `src/mapa/Ciudad.ts`: carga las celdas cercanas y levanta edificios y árboles (`levantar.ts`). `dibujo.ts` pinta el suelo: lo usan las teselas al generarse y el móvil de cerca, en `suelo.worker.ts`.
+- `src/calles/`: los nombres de las calles. `calles.ts` decide cuáles caben (`ASOMAN`: desde qué distancia, según su importancia) y en qué calle se está; `Calles.tsx` los escribe. Salen de `public/mapa/calles.bin`, que prepara `scripts/palma/calles.py`. Es un solo archivo para toda la ciudad a propósito: así, bajarlo no dice por dónde anda quien lo pide.
 - `scripts/traer-limites.mjs`: aligera los límites de las barriadas.
 - `scripts/generar-teselas.mjs`: dibuja las teselas y la hoja de fondo. Va después de `celdas.py`.
 - `scripts/generar-mapa.mjs`: genera el relieve, la costa, la distancia a los lindes (`lindes.webp`, para la sombra de las juntas) y `pueblos.json` (`pnpm geo`). Solo hace falta si cambian los datos de origen.

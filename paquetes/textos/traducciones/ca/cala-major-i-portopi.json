@@ -1,0 +1,37 @@
+{
+  "huella": "be6d192e58bd",
+  "lema": "El port del pi",
+  "parrafos": [
+    "Cala Major és la cala gran. Portopí ve de port del pi: una crònica de la croada pisana de 1113 a 1115 ja l’anomena així en llatí.",
+    "Cinc torres guardaren l’entrada d’aquell port. En queden dues. Al segle XIX la gent acomodada de Palma venia a banyar-se aquí amb tramvia."
+  ],
+  "visitas": {
+    "el-faro-que-cambio-de-sitio": {
+      "titulo": "El far que canvià de lloc",
+      "dato": "El far de Portopí ja surt en un paper de l’any 1300, el testament del rei Jaume II. És un dels més antics del món que encara estan encesos.",
+      "historia": "Abans era on ara hi ha el castell de Sant Carles. Les canonades del castell li rompien els vidres, i el passaren a la torre de senyals. Des d’allà, uns guaites avisaven amb bolles i banderes dels vaixells que arribaven. Ho feren fins al 1971.",
+      "donde": "Far de Portopí, al port de Palma.",
+      "antes": "És en zona portuària: confirma abans com es visita."
+    },
+    "el-taller-que-espero-media-vida": {
+      "titulo": "El taller que es feu esperar",
+      "dato": "Joan Miró somià durant anys un taller gran. L’hi dibuixà un amic, l’arquitecte Josep Lluís Sert.",
+      "historia": "Miró s’instal·là a l’illa el 1956. Després comprà la casa del costat, Son Boter, del segle XVIII, i allà dibuixà directament a les parets.",
+      "donde": "Fundació Miró Mallorca, a Cala Major.",
+      "antes": "Son Boter tanca de vegades per obres. Mira al web de la fundació quins espais són oberts."
+    },
+    "el-jardin-de-mar-y-viento": {
+      "titulo": "El jardí de mar i vent",
+      "dato": "Marivent és just el que sona: mar i vent. La casa es feu entre 1923 i 1925 per a un pintor, Joan de Saridakis.",
+      "historia": "La seva viuda la regalà amb una condició: que fos un museu obert a tothom. El 1973 passà a ser la casa d’estiu de la família reial, i els hereus pledejaren. Avui es pot entrar en una part del jardí, entre dotze bronzes de Miró.",
+      "donde": "Jardins de Marivent, a Cala Major.",
+      "antes": "El jardí tanca quan la família reial és a l’illa. Confirma’n les dates."
+    },
+    "la-capilla-que-estorbaba": {
+      "titulo": "La capella que feia nosa",
+      "dato": "El rei Jaume I donà la capella de Sant Nicolau a la ciutat el 1249. Sis segles després feia nosa a una pedrera.",
+      "historia": "Es conta que entre 1880 i 1890 l’esbucaren per continuar traient pedra i n’aixecaren una altra. No hi ha acord: d’altres diuen que l’antiga encara està dreta. Durant un temps tot aquest racó es conegué com a Sant Nicolau.",
+      "donde": "Capella de Sant Nicolau, a Portopí."
+    }
+  }
+}

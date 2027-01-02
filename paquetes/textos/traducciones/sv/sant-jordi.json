@@ -1,0 +1,28 @@
+{
+  "huella": "c351ce48bcbe",
+  "lema": "Ett helgon mitt i vattnet",
+  "parrafos": [
+    "Omkring 1200-talet restes ett oratorium åt Sankt Göran på Catíslätten, och byn tog namnet. Runt om låg ett träsk.",
+    "På 1800-talet ledde en holländare arbetet med att torrlägga det. Kvar blev åkrarna, och ovanför går sedan 1960 flygplanen."
+  ],
+  "visitas": {
+    "el-holandes-que-seco-el-pantano": {
+      "titulo": "Holländaren som torrlade träsket",
+      "dato": "Väderkvarnarna på den här slätten malde inte: de pumpade vatten. Det började omkring 1845, när en holländsk ingenjör, Paul Bouvy, torrlade träsket.",
+      "historia": "De första ritades av en snickare från es Molinar, Damià Reixac. I hela Palma räknar man till 1 050. Några står övergivna, och några har restaurerats.",
+      "donde": "Vägarna på Pla de Sant Jordi, från byn."
+    },
+    "una-muralla-entre-dos-casas": {
+      "titulo": "En mur på en tomt",
+      "dato": "Mellan två bostadshus finns en talayotisk mur, från 700- eller 600-talet före Kristus.",
+      "historia": "Man byggde runt den och lämnade en lucka. Staden lät rensa den, och sedan 2019 har grannarna nycklarna.",
+      "donde": "Cas Quitxero, i slutet av gatan med samma namn."
+    },
+    "el-oratorio-derribado": {
+      "titulo": "Oratoriet som revs",
+      "dato": "Byn föddes ur ett oratorium från omkring 1200-talet. Det revs 1949.",
+      "historia": "Dagens kyrka påminner om ett romerskt tempel. Av det gamla oratoriet återstår det som är svårast att riva: namnet.",
+      "donde": "Kyrkan i Sant Jordi."
+    }
+  }
+}

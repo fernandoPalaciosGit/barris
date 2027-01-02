@@ -1,14 +1,14 @@
-import { BufferAttribute, Mesh, PlaneGeometry, Raycaster, Vector2, Vector3, type Camera, type Texture, type WebGLRenderer } from 'three'
+import { BufferAttribute, DataTexture, LinearFilter, Mesh, PlaneGeometry, Raycaster, RedFormat, Vector2, Vector3, type Camera, type Texture, type WebGLRenderer } from 'three'
 import { LineMaterial } from 'three/addons/lines/LineMaterial.js'
 import { LineSegments2 } from 'three/addons/lines/LineSegments2.js'
 import { LineSegmentsGeometry } from 'three/addons/lines/LineSegmentsGeometry.js'
-import { areaDe, areaEn, fuerzaAreas, PARTIDAS } from '../areas/areas.ts'
+import { areaDe, areaEn, CORTES, fuerzaAreas, PARTIDAS } from '../areas/areas.ts'
 import { DE_LEJOS, grano, type Lienzo, type Punto } from './camara.ts'
 import { Guia, type Parada } from './Guia.ts'
 import { materialHueco, materialMar, materialPieza, uniformes } from './materiales.ts'
 import type { Navegador } from './Navegador.ts'
 import { Oleaje } from './Oleaje.ts'
-import { entreZonas, Nucleos } from './Nucleos.ts'
+import { Nucleos } from './Nucleos.ts'
 import type { Nucleo } from '../nucleos/nucleos.ts'
 import type { Isla } from './piezas.ts'
 import { aUnidades, type Volumen } from './relieve.ts'
@@ -78,9 +78,15 @@ export class Maqueta {
   private inicio = 0
   private onda = 0
 
-  constructor({ formas, interiores, fronteras, orilla }: Isla, relieve: Texture, costa: Texture, lindes: Texture, entorno: Texture, ladera: Texture, avisar: () => void) {
+  constructor({ formas, interiores, fronteras, orilla, orla }: Isla, relieve: Texture, costa: Texture, lindes: Texture, entorno: Texture, ladera: Texture, avisar: () => void) {
     uniformes.uLindes.value = lindes
     uniformes.uLadera.value = ladera
+    const distancias = new DataTexture(orla.datos, orla.ancho, orla.alto, RedFormat)
+    distancias.unpackAlignment = 1
+    distancias.minFilter = distancias.magFilter = LinearFilter
+    distancias.needsUpdate = true
+    uniformes.uOrla.value = distancias
+    uniformes.uOrlaCaja.value.set(...orla.caja)
     this.piezas = formas.map(({ id, malla, linde }) => {
       const pieza = new Mesh(malla, materialPieza(relieve, pueblo(id).caja))
       const contorno = new LineSegments2(linde, this.realce)
@@ -102,8 +108,7 @@ export class Maqueta {
     this.lindes = lineas(interiores, trazo('#ffffff', LINDE))
     this.fronteras = lineas(fronteras, trazo('#ffffff', LINDE))
     this.lindes.add(this.fronteras)
-    const cortes = PARTIDAS.flatMap(({ aparte, resto }) => entreZonas([aparte, { ...resto[0], anillos: resto.flatMap((z) => z.anillos) }]))
-    this.cortes = lineas(new Float32Array(cortes.flat().flatMap(([x, z, y]) => [x / 100, aUnidades(y), z / 100])), trazo('#ffffff', LINDE + REFUERZO))
+    this.cortes = lineas(Float32Array.from(CORTES, (n, i) => (i % 3 === 1 ? aUnidades(n) : n)), trazo('#ffffff', LINDE + REFUERZO))
     this.cortes.material.transparent = true
     this.cortes.visible = false
     this.lindes.add(this.cortes)

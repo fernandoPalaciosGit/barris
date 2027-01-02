@@ -1,0 +1,159 @@
+[
+  {
+    "id": "quedan-cinco-molinos",
+    "titulo": "Quedan cinco",
+    "dato": "En el alto del Jonquet llegó a haber siete molinos de viento, en fila frente al mar. Quedan cinco.",
+    "historia": "Molían harina, y los primeros son del siglo XIV. El molí d’en Moll acabó triturando tejas viejas. Lo tumbó una tormenta el 20 de noviembre de 1975, el día en que murió Franco. De él solo queda la base, en un jardín.",
+    "temas": [
+      "Oficios y piedra",
+      "Raíces y linajes"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Plaça del Vapor, en el Jonquet.",
+    "lugar": [
+      39.5699,
+      2.6374
+    ],
+    "antes": "Se ven desde la calle. El molí d’en Garleta es museo y tiene obras previstas: pregunta antes si abre.",
+    "fuentes": [
+      [
+        "Molinos de es Jonquet, un patrimonio en peligro, Última Hora",
+        "https://www.ultimahora.es/noticias/palma/2020/05/31/1169483/molinos-jonquet-patrimonio-peligro.html"
+      ],
+      [
+        "Cròniques de Palma, Ajuntament de Palma",
+        "https://cultura.palmademallorca.es/portal/PALMA/cultura/RecursosWeb/DOCUMENTOS/1/0_114761_1.pdf"
+      ],
+      [
+        "Trabajo de fin de grado sobre Santa Catalina, UIB",
+        "https://dspace.uib.es/xmlui/bitstream/handle/11201/2063/Llu+%C2%A1s%20Urgell%20Daviu_259091_assignsubmission_file_TFG.pdf?sequence=1"
+      ],
+      [
+        "Palma rehabilitará el Molí d’en Garleta, Forbes",
+        "https://forbes.es/baleares/actualidad-baleares/1092899/palma-rehabilitara-el-moli-den-garleta-en-el-barrio-de-es-jonquet/"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "el-molino-del-contrabandista",
+    "titulo": "El molino del contrabandista",
+    "dato": "El molí de sa Garriguera fue sala de fiestas. Se llamaba Jack el Negro, como el contrabandista de una película que se rodó en Mallorca.",
+    "historia": "La película es de 1950, y la sala abrió poco después. En los años setenta tocaban allí Els Valldemossa, dos veces cada noche, sobre todo para turistas escandinavos. Luego quedó vacío, y en 2014 el Ayuntamiento tapió las entradas.",
+    "temas": [
+      "Leyendas y lugares con nombre",
+      "Oficios y piedra"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Molí de sa Garriguera, en el alto del Jonquet.",
+    "lugar": [
+      39.5698,
+      2.6381
+    ],
+    "antes": "Es privado y está en mal estado. Se mira desde fuera.",
+    "fuentes": [
+      [
+        "Die verfallene Mühle des Schmugglers, Mallorca Magazin",
+        "https://www.mallorcamagazin.com/nachrichten/gesellschaft/2016/03/15/45266/die-verfallene-muhle-des-schmugglers.html"
+      ],
+      [
+        "Molinos de es Jonquet, un patrimonio en peligro, Última Hora",
+        "https://www.ultimahora.es/noticias/palma/2020/05/31/1169483/molinos-jonquet-patrimonio-peligro.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "el-teatro-de-las-palomas",
+    "titulo": "El teatro de las palomas",
+    "dato": "El Teatre Mar i Terra lo levantó en 1898 una sociedad del barrio. Cuentan los vecinos que un día Julio Verne se sentó entre el público.",
+    "historia": "Lo de Verne es leyenda. Lo demás está escrito: fue sociedad de socorros, casa de monjas franciscanas y escuela, y acabó de palomar. El Ayuntamiento lo compró en 2004 para que no se cayera, y volvió a abrir en 2010.",
+    "temas": [
+      "Leyendas y lugares con nombre",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Teatre Mar i Terra, en el carrer de Sant Magí.",
+    "lugar": [
+      39.5702,
+      2.6349
+    ],
+    "antes": "Por dentro, mejor con una función: mira la programación.",
+    "fuentes": [
+      [
+        "Cròniques de Palma, Ajuntament de Palma",
+        "https://cultura.palmademallorca.es/portal/PALMA/cultura/RecursosWeb/DOCUMENTOS/1/0_114761_1.pdf"
+      ],
+      [
+        "El Teatre Mar i Terra volverá a subir el telón, Última Hora",
+        "https://www.ultimahora.es/noticias/cultura/2010/06/14/12799/el-teatre-mar-i-terra-de-santa-catalina-volvera-a-subir-el-telon-en-octubre.html"
+      ],
+      [
+        "Orígens del Mar i Terra, Ajuntament de Palma",
+        "https://cultura.palma.es/en/qui-som-1"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "tres-generaciones-de-fruteros",
+    "titulo": "Tres generaciones de fruteros",
+    "dato": "El mercado de Santa Catalina es el más antiguo de Palma. El edificio es de hacia 1920, aunque hay quien lo cuenta desde 1905.",
+    "historia": "En los puestos se ve cómo ha cambiado el barrio. Hay fruteros que van por la tercera generación, y en la misma cola esperan la vecina de siempre, el cocinero y quien viene de un yate.",
+    "temas": [
+      "Mercado y mesa"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "dias": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "donde": "Plaça de la Navegació, en Santa Catalina.",
+    "lugar": [
+      39.5712,
+      2.6383
+    ],
+    "antes": "Cierra los domingos. Si es festivo, confirma si abre.",
+    "fuentes": [
+      [
+        "Santa Catalina market reaches nearly 100 years, The Olive Press",
+        "https://theolivepress.es/spain-news/2018/03/07/as-the-santa-catalina-market-reaches-nearly-100-years-old-it-is-as-strong-as-ever"
+      ],
+      [
+        "Mercado de Santa Catalina, Cafès Ca’n Joan",
+        "https://www.cafescanjoan.com/mercado-de-santa-catalina/"
+      ],
+      [
+        "Mercat de Santa Catalina, Mallorca.com",
+        "https://www.mallorca.com/ca/agenda/mercats/mercat-de-santa-catalina"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  }
+]

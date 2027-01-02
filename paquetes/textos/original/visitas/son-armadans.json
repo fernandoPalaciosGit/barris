@@ -1,0 +1,102 @@
+[
+  {
+    "id": "la-torre-y-el-nino",
+    "titulo": "La torre y el niño",
+    "dato": "Es lo que queda de la finca que dio nombre al barrio: una torre medieval entre chalets.",
+    "historia": "Cuenta la leyenda que una familia rival pagó a un esclavo para que tirara desde arriba al heredero, y que con él se acabaron los Armadans. Los expertos no se ponen de acuerdo en la edad de la torre: unos dicen siglo XII, otros siglo XV.",
+    "temas": [
+      "Leyendas y lugares con nombre",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Carrer de Pilar Juncosa. Es una casa particular: se mira desde la calle.",
+    "lugar": [
+      39.5693,
+      2.6274
+    ],
+    "fuentes": [
+      [
+        "La Torre de Son Armadans, Última Hora",
+        "https://www.ultimahora.es/noticias/local/2020/11/14/1214345/torre-son-armadam-sale-venta.html"
+      ],
+      [
+        "Son Armadans, Mallorca Diario",
+        "https://www.mallorcadiario.com/son-armadams-memoria-medieval"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "espana-a-media-escala",
+    "titulo": "España a media escala",
+    "dato": "Aquí la Alhambra está a dos calles de la casa de El Greco. Todo a la mitad de su tamaño.",
+    "historia": "Es un pueblo inventado, con 15 calles y 12 plazas, que abrió en 1967. Lo dibujó Fernando Chueca Goitia, que también trabajó en la catedral de la Almudena de Madrid. Barcelona ya tenía uno, pero aquel nació para una exposición y este, para los turistas.",
+    "temas": [
+      "Oficios y piedra",
+      "Leyendas y lugares con nombre"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Poble Espanyol, junto al bosque de Bellver.",
+    "lugar": [
+      39.5723,
+      2.6273
+    ],
+    "antes": "Confirma los días de apertura.",
+    "fuentes": [
+      [
+        "Pueblo Español de Mallorca, Barceló",
+        "https://www.barcelo.com/guia-turismo/es/espana/mallorca/que-ver/pueblo-espanol-mallorca/"
+      ],
+      [
+        "El Pueblo Español, Última Hora",
+        "https://www.ultimahora.es/noticias/local/2023/11/19/2053033/palma-pueblo-espanol-recinto-acogio-boda-real.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "la-revista-del-barrio",
+    "titulo": "La revista que llevó lejos el barrio",
+    "dato": "Camilo José Cela alquiló aquí un chalet a mediados de los cincuenta. En 1956 fundó una revista y le puso el nombre del barrio.",
+    "historia": "Papeles de Son Armadans se leyó lejos de Mallorca y publicó a escritores exiliados en plena dictadura. Duró hasta 1979. La calle del Bosque, donde vivía, lleva hoy el nombre de Cela.",
+    "temas": [
+      "Leyendas y lugares con nombre",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Carrer de Camilo José Cela.",
+    "lugar": [
+      39.567,
+      2.6261
+    ],
+    "fuentes": [
+      [
+        "Son Armadans, Mallorca Diario",
+        "https://www.mallorcadiario.com/son-armadams-memoria-medieval"
+      ],
+      [
+        "Papeles de Son Armadans, Wikipedia",
+        "https://en.wikipedia.org/wiki/Papeles_de_Son_Armadans"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  }
+]

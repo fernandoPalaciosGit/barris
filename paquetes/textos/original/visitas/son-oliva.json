@@ -1,0 +1,105 @@
+[
+  {
+    "id": "el-parque-que-fue-fabrica",
+    "titulo": "El parque que fue fábrica",
+    "dato": "Aquí hubo una fábrica metalúrgica, la Femu. Empezó con tornillos hacia 1922 y durante la Guerra Civil hizo armas.",
+    "historia": "Después hizo brocas, y tan buenas que las compraban empresas británicas. Le ganó el turismo, que se llevaba a los obreros. La derribaron en 2006 y quedó el nombre en un parque.",
+    "temas": [
+      "Oficios y piedra",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Parc de la Femu.",
+    "lugar": [
+      39.5878,
+      2.6565
+    ],
+    "fuentes": [
+      [
+        "Armamento «made in Mallorca», Última Hora",
+        "https://www.ultimahora.es/noticias/local/2025/01/28/2313707/armamento-made-mallorca-auge-caida-del-sector-industrial.html"
+      ],
+      [
+        "S’Olivera, Mallorca Diario",
+        "https://www.mallorcadiario.com/solivera-la-nueva-palma"
+      ],
+      [
+        "L’Olivera, Districte Nord",
+        "https://districtenord.wordpress.com/lolivera/"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "cincuenta-casas-y-almendros",
+    "titulo": "Cincuenta casas y almendros",
+    "dato": "Un vecino que llegó con tres años recuerda s’Olivera con apenas cincuenta casas, entre almendros y algarrobos.",
+    "historia": "Hoy viven unas 5.000 personas. El paseo es buscar las casas bajas que quedan entre los pisos. Cada una es una página del barrio de antes.",
+    "temas": [
+      "Raíces y linajes",
+      "Naturaleza escondida"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Calles de s’Olivera, junto al carrer de l’Olivera.",
+    "lugar": [
+      39.5866,
+      2.654
+    ],
+    "fuentes": [
+      [
+        "S’Olivera, Mallorca Diario",
+        "https://www.mallorcadiario.com/solivera-la-nueva-palma"
+      ],
+      [
+        "L’Olivera, Districte Nord",
+        "https://districtenord.wordpress.com/lolivera/"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "el-amanecer-de-los-anos-treinta",
+    "titulo": "Un barrio llamado Amanecer",
+    "dato": "En los años treinta se urbanizó un trozo de campo junto al camino de Sóller y le pusieron Amanecer.",
+    "historia": "Tenía la fábrica Femu al lado. La parroquia, Cor de Maria, llegó en 1954. Un nombre de promesa, para venir temprano.",
+    "temas": [
+      "Raíces y linajes",
+      "Oficios y piedra"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Església del Cor de Maria.",
+    "lugar": [
+      39.5865,
+      2.6575
+    ],
+    "fuentes": [
+      [
+        "Amanecer, Districte Nord",
+        "https://districtenord.wordpress.com/amanecer/"
+      ],
+      [
+        "Armamento «made in Mallorca», Última Hora",
+        "https://www.ultimahora.es/noticias/local/2025/01/28/2313707/armamento-made-mallorca-auge-caida-del-sector-industrial.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  }
+]

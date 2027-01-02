@@ -1,0 +1,28 @@
+{
+  "huella": "0cd34b82b45d",
+  "lema": "Achtzig Mühlen am Meer",
+  "parrafos": [
+    "Der Name kommt von den Getreidemühlen. 1906 erinnerte sich ein Schriftsteller an siebzig oder achtzig an dieser Küste. Heute sind sie fast alle verschwunden.",
+    "Ringsum wuchsen Fischerhäuser und Sommerhäuser, dann kamen Gas, Öl und Strom. Die niedrigen Häuser sind von damals. Die Preise von heute."
+  ],
+  "visitas": {
+    "la-casa-roja-que-fue-iglesia": {
+      "titulo": "Das rote Haus, das eine Kirche war",
+      "dato": "In es Portitxol steht ein rot gestrichenes Haus mit einem runden Fenster. Es war das Oratorium der Mare de Déu del Remei, aus dem 19. Jahrhundert.",
+      "historia": "1928 verlor es sein Amt, als die neue Kirche von Guillem Forteza öffnete. Jahrelang stand es leer, dann wurde es ein Wohnhaus. Das runde Fenster verrät es.",
+      "donde": "Es Portitxol. Ein Privathaus: Man schaut von der Straße."
+    },
+    "las-costureras-del-molinar": {
+      "titulo": "Die Näherinnen",
+      "dato": "Aurora Picornell wurde hier 1912 geboren. Sie nähte, und 1931 organisierte sie die Gewerkschaft der Näherinnen der Balearen.",
+      "historia": "Im Januar 1937 wurde sie ermordet, mit vier anderen Frauen. Sie war 24. Die Insel nennt sie les Roges des Molinar, die Roten von es Molinar, und ihre Überreste wurden mehr als achtzig Jahre später identifiziert. Man kommt her, um die Namen zu sagen: Aurora, Catalina, Antònia, Maria, Belarmina.",
+      "donde": "Plaça del Remei und die Straßen von es Molinar."
+    },
+    "el-tranvia-de-la-playa": {
+      "titulo": "Mit der Straßenbahn ans Ufer",
+      "dato": "Ab dem 14. August 1920 fuhr man von Palma mit der Straßenbahn nach es Molinar. Hier verbrachte die Stadt ihre Sonntage.",
+      "historia": "Es war nicht alles Vergnügen: Nebenan arbeiteten eine Ölraffinerie und das Elektrizitätswerk. Heute geht man den Weg zu Fuß, dicht am Wasser. Komm zum Sonnenuntergang, der war hier immer umsonst.",
+      "donde": "Uferweg, ab es Portitxol."
+    }
+  }
+}

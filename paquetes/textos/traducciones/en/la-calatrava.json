@@ -1,0 +1,30 @@
+{
+  "huella": "a832a2ff67a9",
+  "lema": "The quarter of some warrior monks",
+  "parrafos": [
+    "After the conquest of 1229, the knights of the Order of Calatrava were given land here, at the far end of the city. Their name is what remains of them.",
+    "Later it was the tanners’ quarter. Beside it was the Call, where the Jews had to live. In 1391 it was attacked and some 300 people died."
+  ],
+  "visitas": {
+    "el-portero-santo": {
+      "titulo": "The doorkeeper who became a saint",
+      "dato": "The church of Monti-sion was built where the main synagogue had stood. Its saint was neither bishop nor martyr: he opened the door.",
+      "historia": "The Jesuits arrived in 1561 and settled here. One of them, Alonso Rodríguez, was the doorkeeper of the house for many years. He is buried in the first chapel on the left.",
+      "donde": "Església de Monti-sion, in the carrer de Monti-sion.",
+      "antes": "Check when the church is open."
+    },
+    "el-mundo-en-seis-tablas": {
+      "titulo": "The world, drawn in the neighbourhood",
+      "dato": "Around 1375, in a house in the Jewish quarter, a father and son drew the whole world. Today it is called the Catalan Atlas, and it is in Paris.",
+      "historia": "They were Abraham Cresques and his son Jafudà. Prince John of Aragon ordered it as a gift for his cousin, the future king of France. Jafudà has a statue here, with his maps and a pair of compasses.",
+      "donde": "Plaça del Temple, in la Calatrava."
+    },
+    "doce-columnas-de-segunda-mano": {
+      "titulo": "Twelve second-hand columns",
+      "dato": "The Banys Àrabs are baths from Muslim Palma, about a thousand years old. The dome rests on twelve columns, and no two are alike.",
+      "historia": "It is thought they were taken from older buildings, perhaps Roman. Light comes in through the round holes in the dome. Outside there is a garden, once the vegetable garden of the house of Can Fontirroig.",
+      "donde": "Banys Àrabs, in the old quarter of Palma.",
+      "antes": "There is an entrance fee. Check the opening hours."
+    }
+  }
+}

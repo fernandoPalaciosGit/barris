@@ -1,0 +1,29 @@
+{
+  "huella": "9fbca41fdd17",
+  "lema": "Three estates and a workers’ quarter",
+  "parrafos": [
+    "There are three surnames here. Roca was a farming family. Ximelis comes from the Ximénez de Aragüés, owners in the 16th century, worn down by people’s tongues. Anglada was a lineage that bought its estate in 1449.",
+    "This was land of vines and almonds. The blocks came between 1969 and 1973, for people who worked in building and in the hotels."
+  ],
+  "visitas": {
+    "calles-con-nombre-de-cabo": {
+      "titulo": "The neighbourhood of capes",
+      "dato": "There is no sea in sight, but the streets here are called Cap Blanc, Cap de Formentor or Cap de ses Salines.",
+      "historia": "They are the capes of Mallorca, given to 17 blocks with 1,302 homes. The estate house is still here too, repaired in 2001.",
+      "donde": "Carrer del Cap Blanc and around, in Son Ximelis."
+    },
+    "dos-almendros-por-arbol": {
+      "titulo": "Two almond trees for every tree",
+      "dato": "Anyone buying a plot at Son Anglada, from 1838, signed a deal: for every tree cut down, two almond trees.",
+      "historia": "They also had to wall in their piece. That is how the owner, Maria Francisca Dameto, sold off the estate, between the Esporles road and the Riera stream.",
+      "donde": "Son Anglada, on the Puigpunyent road."
+    },
+    "el-rey-de-las-cerillas": {
+      "titulo": "The match maker",
+      "dato": "La Vileta cemetery dates from 1868. There is only one other parish cemetery in the whole city, in Gènova.",
+      "historia": "Ricard Roca lies here; he made matches and was the first president of the Fine Arts Circle. The architect Francesc Roca designed his tomb. Nearby are Gabriel Ribas, of the textile mill, and the poet Miquel Ferrà.",
+      "donde": "Cementiri de la Vileta.",
+      "antes": "Check the cemetery’s opening hours."
+    }
+  }
+}

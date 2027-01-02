@@ -1,0 +1,29 @@
+{
+  "huella": "9fbca41fdd17",
+  "lema": "Tre gods och ett arbetarkvarter",
+  "parrafos": [
+    "Här finns tre efternamn. Roca var en bondefamilj. Ximelis kommer av Ximénez de Aragüés, ägare på 1500-talet, avslipat i folkmun. Anglada var en släkt som köpte sitt gods 1449.",
+    "Det var mark för vin och mandel. Husen kom mellan 1969 och 1973, för dem som arbetade med bygge och på hotellen."
+  ],
+  "visitas": {
+    "calles-con-nombre-de-cabo": {
+      "titulo": "Uddarnas kvarter",
+      "dato": "Inget hav i sikte, men gatorna här heter Cap Blanc, Cap de Formentor eller Cap de ses Salines.",
+      "historia": "Det är Mallorcas uddar, som fick ge namn åt 17 hus med 1 302 bostäder. Mitt ibland dem står godsets hus kvar, upprustat 2001.",
+      "donde": "Carrer del Cap Blanc med omnejd, i Son Ximelis."
+    },
+    "dos-almendros-por-arbol": {
+      "titulo": "Två mandelträd för varje träd",
+      "dato": "Den som köpte en tomt i Son Anglada från 1838 gick med på ett villkor: för varje träd som fälldes, två mandelträd.",
+      "historia": "Man måste också mura in sin bit. Så sålde ägarinnan, Maria Francisca Dameto, godset lite i taget, mellan vägen till Esporles och bäcken Riera.",
+      "donde": "Son Anglada, vid vägen mot Puigpunyent."
+    },
+    "el-rey-de-las-cerillas": {
+      "titulo": "Tändsticksfabrikören",
+      "dato": "Kyrkogården i la Vileta är från 1868. I hela staden finns bara en församlingskyrkogård till, den i Gènova.",
+      "historia": "Här ligger Ricard Roca, som tillverkade tändstickor och var konstföreningens förste ordförande. Arkitekten Francesc Roca ritade hans grav. I närheten ligger Gabriel Ribas från textilfabriken och poeten Miquel Ferrà.",
+      "donde": "Cementiri de la Vileta.",
+      "antes": "Kontrollera kyrkogårdens öppettider."
+    }
+  }
+}

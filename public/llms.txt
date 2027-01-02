@@ -1,9 +1,11 @@
 # Barris de Palma
 
-> Mapa en relieve de Palma que se recorre con el dedo, barrio a barrio, hasta sus calles, casas y árboles.
+> Mapa en relieve de Palma que se recorre con el dedo, hasta sus calles, casas y árboles: se toca un barrio y se lee su historia y qué se puede hacer allí todo el año.
 
-- [Abrir el mapa](https://barris.estoyenello.app/): 36 barriadas, cada una con sus zonas.
+- [Abrir el mapa](https://barris.estoyenello.app/): 36 barriadas, cada una con su lectura y sus visitas.
 - [Estoy en ello](https://estoyenello.app/): la portada, con el resto de herramientas.
+
+Las leyendas se cuentan como leyendas. Conviene confirmar horarios antes de una visita.
 
 Los edificios tienen su planta y el color de su tejado; las ventanas y el color de las fachadas son inventados, y algunas alturas, aproximadas.
 

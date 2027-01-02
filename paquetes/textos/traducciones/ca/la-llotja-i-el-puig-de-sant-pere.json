@@ -1,0 +1,30 @@
+{
+  "huella": "3d15559a4db9",
+  "lema": "Els mercaders i els pescadors",
+  "parrafos": [
+    "A baix, la Llotja, on els mercaders tancaven els tractes. A dalt, el Puig, que pren el nom de sant Pere: la confraria de pescadors que hi estava dedicada ja existia el 1576.",
+    "El 1943 un pla volgué esbucar el Puig sencer. El 1975 s’esfondraren dues cases i moriren una mare i el seu fill petit. Els veïns demanaren que el barri s’arreglàs en lloc de tomar-lo, i el 1980 arribà el pla per fer-ho."
+  ],
+  "visitas": {
+    "la-gargola-que-tiene-frio": {
+      "titulo": "La gàrgola que té fred",
+      "dato": "Una gàrgola de la Llotja fa segles que es queixa del temps: «O com es fret».",
+      "historia": "Guillem Sagrera feu la casa dels mercaders entre el 1426 i el 1447. A dins hi ha sis columnes en espiral, sense capitell, que s’obrin a dalt com palmeres. Damunt la porta, un àngel guarda la mercaderia. Quan el comerç decaigué, serví de magatzem i de fàbrica de canons.",
+      "donde": "La Llotja, a la plaça de la Llotja.",
+      "antes": "Per fora es veu sempre. Per entrar-hi, mira si hi ha exposició."
+    },
+    "la-muralla-que-quisieron-tirar": {
+      "titulo": "La murada que volgueren tomar",
+      "dato": "El 1963, els amos del baluard de Sant Pere esbucaren part de la murada per poder construir.",
+      "historia": "El baluard era de 1578 i havia estat militar fins al 1952. La ciutat protestà, i al cap de poc s’anuncià presó per al propietari i el contractista. El que quedava es protegí i es reconstruí. Des del 2004 és un museu d’art, Es Baluard.",
+      "donde": "Es Baluard, a la plaça de la Porta de Santa Catalina.",
+      "antes": "El museu es paga. Confirma l’horari."
+    },
+    "el-paseo-que-fue-rio": {
+      "titulo": "El passeig que fou un torrent",
+      "dato": "Pel Born baixava sa Riera fins a la mar. L’octubre de 1403 vengué de cop i matà unes 5.000 persones.",
+      "historia": "El 1613 començaren a dur-la per fora de la murada i ompliren el llit. Quedà un pla llarg, i d’allà sortí el passeig. La font de les Tortugues és de 1833 i es dedicà a una princesa, la que després fou Isabel II.",
+      "donde": "Passeig del Born, des de la font de les Tortugues."
+    }
+  }
+}

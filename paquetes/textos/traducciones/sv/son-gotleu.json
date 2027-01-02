@@ -1,0 +1,28 @@
+{
+  "huella": "c916ab916165",
+  "lema": "Det som fanns före husen",
+  "parrafos": [
+    "Son Gotleu var ett gods med andra omkring sig: Son Negre, la Rafalera, Ses Sorts.",
+    "De första hyreshusen är från 1962. Palmas befolkning fördubblades på tjugo år, och många som kom hit fick sin första nyckel här."
+  ],
+  "visitas": {
+    "una-plaza-para-orson-welles": {
+      "titulo": "Godset under torget",
+      "dato": "Under Plaça d’Orson Welles låg Son Negre, ett av slättens gods.",
+      "historia": "Tomten var nära att fyllas med lägenheter. Den förblev öppen, och 1993 tog en förening i stadsdelen filmarens namn. Sätt dig på en bänk och tänk bort husen: då kommer åkrarna fram.",
+      "donde": "Plaça d’Orson Welles."
+    },
+    "la-banda-de-la-parroquia": {
+      "titulo": "Orkestern som kom ur församlingen",
+      "dato": "I församlingen Corpus Christi, byggd 1967, föddes tio år senare en musikkår.",
+      "historia": "1995 hade den 72 musiker och var störst på Mallorca. Det är svårt att komma på ett bättre sätt för en ny stadsdel att göra sig hörd.",
+      "donde": "Församlingskyrkan Corpus Christi."
+    },
+    "los-edificios-blancos": {
+      "titulo": "De vita husen",
+      "dato": "Nitton fristående hus på fem våningar, mellan Carrer d’Indalecio Prieto och torget. Här kallas de för de vita husen.",
+      "historia": "Stadsdelen hade till och med en biograf, Novedades, med 400 platser, öppnad 1968. Nu är den en lokal för äldre, kanske samma personer som köpte biljetterna då.",
+      "donde": "Mellan Carrer d’Indalecio Prieto och Plaça d’Orson Welles."
+    }
+  }
+}

@@ -1,0 +1,107 @@
+[
+  {
+    "id": "un-campamento-en-un-jardin",
+    "titulo": "El monasterio que se mudó dos veces",
+    "dato": "Los monjes probaron primero en Esporles, luego en una finca de aquí cerca, y hacia 1266 se quedaron en la Real.",
+    "historia": "Cuenta la tradición que antes, en 1229, acamparon en este jardín las tropas de Jaume I mientras cercaban la ciudad. Los cistercienses se fueron en 1835. Desde 1897 viven aquí otros religiosos.",
+    "temas": [
+      "Raíces y linajes",
+      "Leyendas y lugares con nombre"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Monestir de la Real.",
+    "lugar": [
+      39.6023,
+      2.6417
+    ],
+    "antes": "El claustro no siempre se puede ver. Pregunta antes.",
+    "fuentes": [
+      [
+        "Monestir de la Real, Illes Balears",
+        "https://www.illesbalears.travel/en/mallorca/convent-or-monastery-monasterio-de-santa-maria-de-la-real"
+      ],
+      [
+        "Es Secar de la Real, Mallorca Diario",
+        "https://www.mallorcadiario.com/es-secar"
+      ],
+      [
+        "Secar de la Real, Districte Nord",
+        "https://districtenord.wordpress.com/secar-de-la-real/"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "los-libros-de-llull",
+    "titulo": "Los libros de Ramon Llull",
+    "dato": "Ramon Llull estudió entre estos muros, y en su testamento dejó a los frailes su biblioteca.",
+    "historia": "Venía de ser hombre de corte y quería aprenderlo todo. Aquí le recomendaron lecturas entre 1265 y 1269, y después volvió a escribir. En la Real sigue habiendo libros: la Biblioteca Balear.",
+    "temas": [
+      "Raíces y linajes",
+      "Leyendas y lugares con nombre"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Monestir de la Real.",
+    "lugar": [
+      39.6023,
+      2.6417
+    ],
+    "antes": "La biblioteca es de consulta. Confirma si se puede entrar.",
+    "fuentes": [
+      [
+        "Es Secar de la Real, Mallorca Diario",
+        "https://www.mallorcadiario.com/es-secar"
+      ],
+      [
+        "Monestir de la Real, Illes Balears",
+        "https://www.illesbalears.travel/en/mallorca/convent-or-monastery-monasterio-de-santa-maria-de-la-real"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "el-reparto-del-agua",
+    "titulo": "El trato del agua",
+    "dato": "En 1310 el abad y el rey Jaume II se repartieron dos fuentes: la de la Vila para Palma, la d’en Baster para el monasterio.",
+    "historia": "Con esa agua se regaba y se movían molinos desde tiempos musulmanes. La comunidad de regantes de en Baster se organizó en sindicato en 1870. Caminar por el Secar es ir siguiendo acequias.",
+    "temas": [
+      "Naturaleza escondida",
+      "Oficios y piedra"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Caminos entre la Real y Son Espases.",
+    "lugar": [
+      39.607,
+      2.64
+    ],
+    "fuentes": [
+      [
+        "Secar de la Real, Districte Nord",
+        "https://districtenord.wordpress.com/secar-de-la-real/"
+      ],
+      [
+        "Son Sardina, Mallorca Diario",
+        "https://www.mallorcadiario.com/son-sardina"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "huella": "3ff2c03ec31f",
+  "lema": "Das Dorf, das ein Priester zeichnete",
+  "parrafos": [
+    "Joan Ferriol gehörte das Gut 1713. Zwei Jahrhunderte später teilte es der Priester Bartomeu Font in Parzellen, damit arme Leute eine kaufen konnten.",
+    "Sie kosteten eine Pesete pro Meter. Jahrelang sagten die einen Can Tunis, nach dem Gasthaus, und die anderen la Creu Vermella. 1957 einigte man sich auf Son Ferriol."
+  ],
+  "visitas": {
+    "un-campamento-romano": {
+      "titulo": "Straßen wie im Römerlager",
+      "dato": "Die Straßen von Son Ferriol sind gerade, weil der Priester, der sie zeichnete, ein Römerlager zum Vorbild nahm.",
+      "historia": "1918 begann er, Parzellen zu verkaufen. Der Krieg hielt alles an, und viele mussten wieder verkaufen. Geh von der Straße nach Manacor zu der nach Sineu, den Rändern des Plans, und du verläufst dich nicht.",
+      "donde": "Zwischen den Straßen nach Manacor und nach Sineu."
+    },
+    "el-hostal-de-can-tunis": {
+      "titulo": "Das Gasthaus, das ein Dorf war",
+      "dato": "Vor dem Dorf gab es ein Gasthaus. Bartomeu Oliver eröffnete Can Tunis 1898 an der Straße nach Manacor.",
+      "historia": "Dazu gehörten auch Barbier, Laden, Schmiede und Tischlerei. Bis 1957 stand auf den Straßenschildern für das ganze Dorf Can Tunis.",
+      "donde": "Can Tunis, an der Straße nach Manacor.",
+      "antes": "Prüf, ob es geöffnet ist."
+    },
+    "el-campanario-de-sant-antoni": {
+      "titulo": "Der Heilige der Tiere",
+      "dato": "In einem Bauerndorf musste der Patron der heilige Antonius der Einsiedler sein, der für die Tiere.",
+      "historia": "Seine Kirche wurde 1955 begonnen, der Turm wurde am 4. Juni 1961 geweiht. Zu Sant Antoni, im Januar, feiert das Dorf.",
+      "donde": "Kirche Sant Antoni Abat.",
+      "antes": "Prüf, ob sie offen ist."
+    }
+  }
+}

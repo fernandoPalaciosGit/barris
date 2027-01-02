@@ -1,0 +1,39 @@
+{
+  "huella": "247af8082324",
+  "lema": "A promise and some rushes",
+  "parrafos": [
+    "Two names for two places side by side. El Jonquet is where the rushes grow, a rise above the bay. Santa Catalina was a hospital for the poor, founded around 1343 by the merchant Ramon Salelles. The story goes that he had promised it during a shipwreck, if he came out alive.",
+    "It lay outside the city wall, and close to the wall hardly any building was allowed. Fishermen, sailors, millers and ropemakers lived here. In 1865 the Marquis of la Romana got permission to put up 60 houses, and the neighbourhood began to grow in earnest.",
+    "The sea used to reach the foot of el Jonquet. In the mid-20th century the Passeig Marítim was built, and ever since, an avenue has run between the windmills and the water."
+  ],
+  "visitas": {
+    "quedan-cinco-molinos": {
+      "titulo": "Five are left",
+      "dato": "There were once seven windmills up on el Jonquet, in a row facing the sea. Five are left.",
+      "historia": "They ground flour, and the first ones date from the 14th century. The molí d’en Moll ended its days crushing old roof tiles. A storm brought it down on 20 November 1975, the day Franco died. Only its base remains, in a garden.",
+      "donde": "Plaça del Vapor, in el Jonquet.",
+      "antes": "You can see them from the street. The molí d’en Garleta is a museum and has building work planned: ask first whether it is open."
+    },
+    "el-molino-del-contrabandista": {
+      "titulo": "The smuggler’s windmill",
+      "dato": "The molí de sa Garriguera was once a nightclub. It was called Jack el Negro, after the smuggler in a film shot in Mallorca.",
+      "historia": "The film is from 1950, and the club opened soon after. In the seventies Els Valldemossa played there twice a night, mostly for Scandinavian tourists. Later it stood empty, and in 2014 the city council walled up the entrances.",
+      "donde": "Molí de sa Garriguera, up on el Jonquet.",
+      "antes": "It is private and in poor condition. Look at it from outside."
+    },
+    "el-teatro-de-las-palomas": {
+      "titulo": "The pigeons’ theatre",
+      "dato": "The Teatre Mar i Terra was built in 1898 by a neighbourhood society. Local people say that Jules Verne once sat in the audience.",
+      "historia": "The Verne part is legend. The rest is on record: it was a mutual aid society, a house of Franciscan nuns and a school, and it ended up as a pigeon loft. The city council bought it in 2004 to stop it falling down, and it opened again in 2010.",
+      "donde": "Teatre Mar i Terra, on the carrer de Sant Magí.",
+      "antes": "The best way to see inside is to go to a show: check the programme."
+    },
+    "tres-generaciones-de-fruteros": {
+      "titulo": "Three generations of greengrocers",
+      "dato": "The Santa Catalina market is the oldest in Palma. The building dates from around 1920, though some count from 1905.",
+      "historia": "The stalls show how the neighbourhood has changed. Some greengrocers are in their third generation, and the same queue holds the woman who has always lived here, the chef and someone off a yacht.",
+      "donde": "Plaça de la Navegació, in Santa Catalina.",
+      "antes": "Closed on Sundays. On a public holiday, check whether it is open."
+    }
+  }
+}

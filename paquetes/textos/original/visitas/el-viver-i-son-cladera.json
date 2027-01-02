@@ -1,0 +1,101 @@
+[
+  {
+    "id": "el-gigante-de-son-cladera",
+    "titulo": "El gigante de Son Cladera",
+    "dato": "Los vecinos tienen gigante propio, se llama Jaume y es de 1986. Lo hizo el escultor Mateu Forteza y lo arreglaron vendiendo buñuelos.",
+    "historia": "La asociación empezó en 1976, encima de un cine. En 1980 consiguió un puente para cruzar la autopista a pie. El patrón es Sant Jaume, en julio.",
+    "temas": [
+      "Leyendas y lugares con nombre",
+      "Fiesta y tradición"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Plaça de Nostra Senyora del Roser.",
+    "lugar": [
+      39.5959,
+      2.6786
+    ],
+    "antes": "Confirma el programa de las fiestas.",
+    "fuentes": [
+      [
+        "Associació de Veïns de Son Cladera",
+        "https://avsoncladera.blogspot.com/2009/"
+      ],
+      [
+        "Son Cladera, Última Hora",
+        "https://www.ultimahora.es/noticias/palma/2024/09/23/2244999/barrios-palma-son-cladera-barrio-marcado-por-problemas-movilidad.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "los-que-llegaron-en-1965",
+    "titulo": "Los que llegaron en 1965",
+    "dato": "Joan y Francisca, de Ruberts y de Lloret, se casaron y vinieron al Viver. Las calles eran de tierra, y vecinos casi no había.",
+    "historia": "Él condujo para hoteles y luego un taxi. Llegó más gente de los pueblos, de sa Pobla, de Muro, y montaron una asociación. Un barrio empieza cuando alguien llama a la puerta de al lado.",
+    "temas": [
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Es Viver, por sus calles.",
+    "lugar": [
+      39.5906,
+      2.6847
+    ],
+    "fuentes": [
+      [
+        "La Part Forana que emigrà a Palma, Ara Balears",
+        "https://www.arabalears.cat/societat/part-forana-emigra-palma_130_5381506.html"
+      ],
+      [
+        "Associació de Veïns de Son Cladera",
+        "https://avsoncladera.blogspot.com/2009/"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "las-casas-del-obispado",
+    "titulo": "Un barrio bendecido",
+    "dato": "El 2 de abril de 1957 bendijeron un barrio entero. Le pusieron el nombre de la patrona de la isla, la Virgen de Lluc.",
+    "historia": "Eran viviendas protegidas, del arquitecto Antoni Roca Cabanellas. La vía del tren lo parte en dos. Empieza por la plaza de la iglesia.",
+    "temas": [
+      "Raíces y linajes",
+      "Oficios y piedra"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Plaça de la Mare de Déu de Lluc.",
+    "lugar": [
+      39.5966,
+      2.6877
+    ],
+    "fuentes": [
+      [
+        "Verge de Lluc, Última Hora",
+        "https://www.ultimahora.es/noticias/palma/2024/04/08/2131737/palma-verge-lluc-barrio-olvidado-periferia-palma.html"
+      ],
+      [
+        "Virgen de Lluc, Wikipedia",
+        "https://es.wikipedia.org/wiki/Virgen_de_Lluch_(Palma_de_Mallorca)"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  }
+]

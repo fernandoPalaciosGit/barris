@@ -1,0 +1,10 @@
+/* Más discretos que las barriadas: letra pequeña, tinta tostada y un halo del color de la calle. Medidas en calles.ts. */
+.calles { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.calle {
+  position: absolute; left: 0; top: 0; transform-origin: 0 0; white-space: nowrap; line-height: 1; opacity: 0; transition: opacity 0.22s; will-change: transform;
+  font-size: 0.75rem; font-weight: 600; color: #4a3b2a;
+  text-shadow: 0 0 1px #fffaf0, 0 0 2px #fffaf0, 0 0 2px #fffaf0, 0 0 3px #fffaf0, 0 0 4px #fffaf0, 0 0 7px #fffaf0;
+}
+.calle.visible { opacity: 1; }
+.calle.r0, .calle.r1 { font-weight: 700; color: #6b4410; }
+.calle.r4 { font-weight: 550; color: #5c5140; }

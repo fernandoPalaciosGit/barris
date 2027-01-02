@@ -1,0 +1,37 @@
+{
+  "huella": "be6d192e58bd",
+  "lema": "Tallens hamn",
+  "parrafos": [
+    "Cala Major är den stora viken. Portopí kommer av port del pi, tallens hamn: en krönika om det pisanska korståget 1113 till 1115 kallar den redan så på latin.",
+    "Fem torn vaktade en gång inloppet till hamnen. Två finns kvar. På 1800-talet kom välbärgat folk från Palma hit med spårvagn för att bada."
+  ],
+  "visitas": {
+    "el-faro-que-cambio-de-sitio": {
+      "titulo": "Fyren som bytte plats",
+      "dato": "Fyren i Portopí nämns redan i ett papper från år 1300, kung Jaume II:s testamente. Den är en av världens äldsta fyrar som fortfarande lyser.",
+      "historia": "Tidigare stod den där fästningen Sant Carles nu ligger. Kanonskotten från fästningen krossade rutorna, så den flyttades till signaltornet. Därifrån signalerade utkikar med klot och flaggor vilka båtar som kom. Det gjorde de fram till 1971.",
+      "donde": "Fyren i Portopí, i Palmas hamn.",
+      "antes": "Den ligger på hamnområde: kolla först hur man besöker den."
+    },
+    "el-taller-que-espero-media-vida": {
+      "titulo": "Ateljén som lät vänta på sig",
+      "dato": "Joan Miró drömde i åratal om en stor ateljé. En vän ritade den åt honom, arkitekten Josep Lluís Sert.",
+      "historia": "Miró slog sig ner på ön 1956. Senare köpte han huset intill, Son Boter från 1700-talet, och där ritade han direkt på väggarna.",
+      "donde": "Fundació Miró Mallorca, i Cala Major.",
+      "antes": "Son Boter håller ibland stängt för ombyggnad. Se på stiftelsens webbplats vilka delar som är öppna."
+    },
+    "el-jardin-de-mar-y-viento": {
+      "titulo": "Trädgården av hav och vind",
+      "dato": "Marivent betyder på katalanska precis vad det låter som: hav och vind. Huset byggdes mellan 1923 och 1925 åt en målare, Joan de Saridakis.",
+      "historia": "Hans änka skänkte bort det på ett villkor: att det blev ett museum öppet för alla. 1973 blev det kungafamiljens sommarhus, och arvingarna gick till domstol. I dag får man gå in i en del av trädgården, bland tolv bronser av Miró.",
+      "donde": "Jardins de Marivent, i Cala Major.",
+      "antes": "Trädgården stänger när kungafamiljen är på ön. Kontrollera datumen."
+    },
+    "la-capilla-que-estorbaba": {
+      "titulo": "Kapellet som var i vägen",
+      "dato": "Kung Jaume I skänkte kapellet Sant Nicolau till staden 1249. Sex sekel senare var det i vägen för ett stenbrott.",
+      "historia": "Det berättas att man mellan 1880 och 1890 rev det för att kunna bryta mer sten och byggde ett nytt. Alla är inte överens: andra säger att det gamla står kvar. En tid kallades hela hörnet Sant Nicolau.",
+      "donde": "Kapellet Sant Nicolau, i Portopí."
+    }
+  }
+}

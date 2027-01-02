@@ -1,7 +1,10 @@
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore, type PointerEvent } from 'react'
 import type { ManejoAreas } from '../areas/Areas.tsx'
+import type { Recuadro } from '../areas/vecinos.ts'
 import { areaEn, fuerzaAreas, MIRADOR, nitidezPueblos } from '../areas/areas.ts'
-import { DE_LEJOS, encuadrar, MAR_ADENTRO, proyectar, sinAlejarse, suelo, type Lienzo, type Zona } from './camara.ts'
+import { Calles, type ManejoCalles } from '../calles/Calles.tsx'
+import { calleEn, traerCalles } from '../calles/calles.ts'
+import { DE_LEJOS, encuadrar, MAR_ADENTRO, proyectar, sinAlejarse, suelo, type Lienzo, type Punto, type Zona } from './camara.ts'
 import { ErrorDeCarga, olvidarCarga } from './carga.ts'
 import { Escena, type ManejoEscena, type Pulso } from './Escena.tsx'
 import { NoLlega } from '../fallos/Avisos.tsx'
@@ -16,7 +19,7 @@ import { pueblo, PUEBLOS, type Caja } from '../pueblos/pueblos.ts'
 import { useTextos } from '../idiomas/idioma.ts'
 import { Ubicacion, type ManejoUbicacion } from '../ubicacion/Ubicacion.tsx'
 import { useNucleos } from '../nucleos/useNucleos.ts'
-import { centrada, enPlano, GRANDES, nombreEn, nucleosVisibles, pisados, rotularNucleos, situar, visibles, type Rotulo, type Vistos } from './rotulos.ts'
+import { centrada, enPlano, GRANDES, nombreEn, nucleosVisibles, ocupadas, pisados, rotularNucleos, situar, visibles, type Rotulo, type Vistos } from './rotulos.ts'
 
 type Props = {
   lienzo: Lienzo
@@ -46,6 +49,9 @@ const Areas = lazy(() => import('../areas/Areas.tsx'))
 /** Píxeles entre el centro de un nombre y la punta del dedo que guía. */
 const BAJO_NOMBRE = 14
 
+/** Esquina de abajo que ocupan el botón de la ubicación y la pegatina. */
+const BOTONES = { ancho: 84, alto: 140 }
+
 /** Parte del ancho que la isla puede salirse por cada lado al abrir: en un móvil de pie es lo único que la frena. */
 const ASOMA = 0.03
 
@@ -71,6 +77,7 @@ export function Mapa({ lienzo, zona, elegido, area, latido, onElegir, onArea }: 
   /** El área abierta ya se ha llegado a ver: al alejarse o acercarse de más, se cierra. */
   const areaVista = useRef(false)
   const ubicacion = useRef<ManejoUbicacion>(null)
+  const calles = useRef<ManejoCalles>(null)
   const alListo = useCallback(() => escena.current?.repintar(), [])
   /** El dedo que está usando una figura del mar, y los que mueven el mapa. */
   const enFigura = useRef<number | null>(null)
@@ -99,7 +106,7 @@ export function Mapa({ lienzo, zona, elegido, area, latido, onElegir, onArea }: 
   }, [sinMapa, recargar])
 
   /** Lo último que se pintó. `d` y `de` dicen con qué distancia y elegido se decidieron los `vistos`. */
-  const memoria = useRef({ rotulos: [] as Rotulo[], vistos: new Set() as Vistos, t: 0, d: 0, de: '' })
+  const memoria = useRef({ rotulos: [] as Rotulo[], vistos: new Set() as Vistos, t: 0, d: 0, de: '', aqui: '' })
 
   const isla = encuadrar(ISLA, lienzo, zona)
   const limites = { caja: MAPA, entera: isla.d * 1.05, lejos: isla.d * 1.05 * MAR_ADENTRO, lienzo, zona }
@@ -107,6 +114,14 @@ export function Mapa({ lienzo, zona, elegido, area, latido, onElegir, onArea }: 
     const sale = lienzo.ancho * ASOMA
     return new Navegador(encuadrar(ISLA, lienzo, { ...zona, x0: zona.x0 - sale, x1: zona.x1 + sale }), limites)
   })
+  const areaBajo = useCallback(
+    (punto: Punto) => {
+      const debajo = escena.current?.puebloEn(punto)
+      const { x, z } = suelo(nav.camara, nav.limites.lienzo, punto)
+      return debajo ? areaEn(debajo, x, z) : null
+    },
+    [nav],
+  )
   useEffect(() => {
     if (import.meta.env.DEV) Object.assign(window, { __nav: nav, __pinta: () => escena.current?.repintar() })
     nav.conectar({
@@ -116,12 +131,15 @@ export function Mapa({ lienzo, zona, elegido, area, latido, onElegir, onArea }: 
       onToque: (punto) => {
         if (mar.current?.cerrar()) return
         if (!elegido && fuerzaAreas(nav.camara.d / nav.limites.entera) > 0.5) {
-          const debajo = escena.current?.puebloEn(punto)
-          const sitio = suelo(nav.camara, nav.limites.lienzo, punto)
-          const suya = areas.current?.en(punto) ?? (debajo ? areaEn(debajo, sitio.x, sitio.z) : null)
+          const suya = areas.current?.en(punto) ?? areaBajo(punto)
           escena.current?.ondaEn(nav.dedo)
           if (suya) navigator.vibrate?.(12)
           return onArea(suya === area ? null : suya)
+        }
+        const vecino = elegido ? null : areas.current?.vecino(punto)
+        if (vecino) {
+          navigator.vibrate?.(12)
+          return onArea(vecino)
         }
         const { rotulos, vistos } = memoria.current
         const id = nombreEn(rotulos, vistos, nav.camara.d, elegido, punto) ?? escena.current?.puebloEn(punto)
@@ -179,7 +197,7 @@ export function Mapa({ lienzo, zona, elegido, area, latido, onElegir, onArea }: 
       .filter(({ x, y }) => x > zona.x0 + 20 && x < zona.x1 - 20 && y > zona.y0 && y < zona.y1)
   }, [nav])
   const alPulso = useCallback(
-    ({ camara, alza, levantado, volumen, quieto: parado, guia }: Pulso) => {
+    ({ camara, alza, levantado, volumen, quieto: parado, guia, fronteras }: Pulso) => {
       const rotulos = situar(camara, nav.limites.lienzo, alza, levantado)
       for (const { id, x, y } of rotulos) {
         const boton = nombres.current.get(id)
@@ -209,12 +227,24 @@ export function Mapa({ lienzo, zona, elegido, area, latido, onElegir, onArea }: 
       const actual = marco.current?.dataset.elegido || null
       const suyos = listaNucleos.current?.children as HTMLCollectionOf<HTMLElement> | undefined
       const alto = actual ? levantado(actual) : 0
-      rotulados?.forEach(({ x, y, z }, i) => {
-        const p = proyectar(camara, nav.limites.lienzo, x, y + alto, z)
+      const sitios = rotulados?.map(({ x, y, z }) => proyectar(camara, nav.limites.lienzo, x, y + alto, z))
+      sitios?.forEach((p, i) => {
         suyos?.[i]?.style.setProperty('transform', `translate(${p.x.toFixed(1)}px, ${p.y.toFixed(1)}px)`)
       })
+      // Las calles escriben al final, donde los demás nombres dejan sitio.
+      const rotularCalles = () => calles.current?.mover(camara, nav.limites.lienzo, parado, levantado, () => [
+        ...(areas.current?.ocupado() ?? []),
+        ...[ubicacion.current?.tapa() ?? []].filter((r): r is Recuadro => r.length > 0),
+        ...ocupadas(rotulos, memoria.current.vistos, camara.d, actual),
+        ...(sitios ?? []).flatMap(({ x, y }, i): Recuadro[] => {
+          if (!suyos?.[i]?.classList.contains('visible')) return []
+          const { nombre, cabeza } = rotulados![i]
+          const medio = (nombre.length * (cabeza ? 10.5 : 7.4)) / 2 + 4
+          return [[x - medio, y - 11, x + medio, y + 11]]
+        }),
+      ])
       const ahora = performance.now()
-      if (!parado && ahora - memoria.current.t < 110) return
+      if (!parado && ahora - memoria.current.t < 110) return rotularCalles()
       const deCerca = camara.d < GRANDES
       // Los nombres que caben dependen del zoom y del elegido, no de por dónde se va: arrastrar no los cambia.
       const { d, de } = memoria.current
@@ -235,11 +265,20 @@ export function Mapa({ lienzo, zona, elegido, area, latido, onElegir, onArea }: 
         Object.assign(memoria.current, { vistos, d: camara.d, de: clave })
       }
       const { vistos } = memoria.current
+      const { lienzo, entera } = nav.limites
       nombresCaja.current?.classList.toggle('de-cerca', deCerca)
       for (const [id, boton] of nombres.current) boton.classList.toggle('visible', vistos.has(id))
       setCerca(camara.d < nav.limites.entera * DE_LEJOS)
+      // Basta con que nadie mueva el mapa: las calles y las casas pueden seguir llegando.
+      const aqui = [camara.x, camara.z, camara.d, lienzo.ancho, lienzo.alto].join()
+      const firme = aqui === memoria.current.aqui
+      memoria.current.aqui = aqui
+      if (actual || !(parado || firme)) return rotularCalles()
+      const ocupado = (): Recuadro[] => [...ocupadas(rotulos, vistos, camara.d, null), [lienzo.ancho - BOTONES.ancho, lienzo.alto - BOTONES.alto, lienzo.ancho, lienzo.alto]]
+      areas.current?.nombrar(`${aqui} ${[...vistos].join()}`, camara, lienzo, entera, fronteras, ocupado, areaBajo)
+      rotularCalles()
     },
-    [nav, rotulados, onArea],
+    [nav, rotulados, onArea, areaBajo],
   )
 
   const punto = (e: PointerEvent) => ({ x: e.clientX, y: e.clientY })
@@ -306,6 +345,11 @@ export function Mapa({ lienzo, zona, elegido, area, latido, onElegir, onArea }: 
           </Lienzo3D>
         )}
       </div>
+      {!sinMapa && (
+        <Cortafuegos sitio="pantalla">
+          <Calles ref={calles} sueloEn={(sitio) => escena.current?.sueloEn(sitio) ?? null} pintar={() => escena.current?.pintar()} />
+        </Cortafuegos>
+      )}
       <nav className="nombres" ref={nombresCaja} aria-label={t.mapa.pueblos}>
         {sinMapa === 'sin-relieve' && <NoLlega texto={t.mapa.sinRelieve} onReintentar={recargar} />}
         {sinMapa === 'sin-grafica' && <p className="aviso">{t.mapa.sinGrafica}</p>}
@@ -357,6 +401,7 @@ export function Mapa({ lienzo, zona, elegido, area, latido, onElegir, onArea }: 
             quieto={quieto}
             nombre={(id) => pueblo(id).nombre}
             sueloEn={(sitio) => escena.current?.sueloEn(sitio) ?? null}
+            calleEn={async (sitio, antes) => calleEn(await traerCalles(), sitio, antes)}
             pintar={() => escena.current?.pintar()}
           />
         </Cortafuegos>

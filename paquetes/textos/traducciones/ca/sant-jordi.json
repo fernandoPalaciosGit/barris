@@ -1,21 +1,21 @@
 {
-  "huella": "d9929a309518",
+  "huella": "c351ce48bcbe",
   "lema": "Un sant enmig de l’aigua",
   "parrafos": [
-    "Cap al segle XIII aixecaren un oratori a sant Jordi al pla de Catí, i el poble en prengué el nom. Al voltant hi havia una albufera.",
-    "Al segle XIX un holandès l’eixugà. Els camps són el que queda de davall l’aigua, i per damunt, des del 1960, hi passen els avions."
+    "Cap al segle XIII aixecaren un oratori a sant Jordi al pla de Catí, i el poble en prengué el nom. Al voltant hi havia un prat, una zona humida.",
+    "Al segle XIX un holandès dirigí les obres per eixugar-lo. En quedaren els camps, i per damunt, des del 1960, hi passen els avions."
   ],
   "visitas": {
-    "el-holandes-que-seco-la-laguna": {
-      "titulo": "L’holandès que eixugà la llacuna",
-      "dato": "Els molins d’aquest pla no molien: treien aigua. El primer el dugué un enginyer holandès, Paul Bouvy, cap al 1845.",
-      "historia": "Vengué a eixugar un pantà. El model el dissenyà un fuster des Molinar, Damià Reixac. A tot Palma se’n compten 1.050. N’hi ha d’abandonats, i uns quants s’han restaurat.",
+    "el-holandes-que-seco-el-pantano": {
+      "titulo": "L’holandès que eixugà el prat",
+      "dato": "Els molins d’aquest pla no molien: treien aigua. Començaren cap al 1845, quan un enginyer holandès, Paul Bouvy, eixugava el prat.",
+      "historia": "Els primers els dissenyà un fuster des Molinar, Damià Reixac. A tot Palma se’n compten 1.050. N’hi ha d’abandonats, i uns quants s’han restaurat.",
       "donde": "Camins del pla de Sant Jordi, des del poble."
     },
     "una-muralla-entre-dos-casas": {
       "titulo": "Una murada en un solar",
-      "dato": "Entre dos blocs de pisos hi ha una murada talaiòtica, dels segles VIII o VII abans de Crist.",
-      "historia": "Li construïren al voltant i li deixaren un buit. Els veïns la netejaren i des del 2019 en tenen les claus.",
+      "dato": "Entre dos habitatges hi ha una murada talaiòtica, dels segles VIII o VII abans de Crist.",
+      "historia": "Li construïren al voltant i li deixaren un buit. L’Ajuntament la netejà, i des del 2019 les claus les tenen els veïns.",
       "donde": "Cas Quitxero, al final del carrer del mateix nom."
     },
     "el-oratorio-derribado": {

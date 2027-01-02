@@ -1,9 +1,9 @@
 {
-  "huella": "985853df758f",
+  "huella": "3ff2c03ec31f",
   "lema": "El poble que traçà un capellà",
   "parrafos": [
     "Joan Ferriol era l’amo de la possessió el 1713. Dos segles després, el capellà Bartomeu Font la partí en solars perquè la gent pobra se’n pogués comprar un.",
-    "Costaven una pesseta el metre. Durant anys uns deien Can Tunis, pel cafè, i d’altres la Creu Vermella. El 1957 s’acordà que es diria Son Ferriol."
+    "Costaven una pesseta el metre. Durant anys uns deien Can Tunis, per l’hostal, i d’altres la Creu Vermella. El 1957 s’acordà que es diria Son Ferriol."
   ],
   "visitas": {
     "un-campamento-romano": {
@@ -12,17 +12,17 @@
       "historia": "Començà a vendre solars el 1918. La guerra ho aturà tot, i molts hagueren de revendre. Camina de la carretera de Manacor a la de Sineu, que són les vores del plànol, i no et perdràs.",
       "donde": "Entre la carretera de Manacor i la de Sineu."
     },
-    "el-cafe-de-can-tunis": {
-      "titulo": "El cafè que fou un poble",
-      "dato": "Abans del poble hi hagué un cafè. Bartomeu Oliver obrí el de Can Tunis el 1898, a la carretera de Manacor.",
-      "historia": "Al costat sortiren una botiga, una barberia, un ferrer i un fuster. Aquí començà tot, i durant anys el lloc sencer es digué com el cafè.",
+    "el-hostal-de-can-tunis": {
+      "titulo": "L’hostal que fou un poble",
+      "dato": "Abans del poble hi hagué un hostal. Bartomeu Oliver obrí el de Can Tunis el 1898, a la carretera de Manacor.",
+      "historia": "Tenia també barberia, botiga, ferreria i fusteria. Fins al 1957, els rètols de la carretera deien Can Tunis al poble sencer.",
       "donde": "Can Tunis, a la carretera de Manacor.",
       "antes": "Confirma que és obert."
     },
     "el-campanario-de-sant-antoni": {
       "titulo": "El sant dels animals",
       "dato": "En un poble de pagesos, el patró havia de ser sant Antoni Abat, el dels animals.",
-      "historia": "La seva església es feu als anys cinquanta, i la torre es beneí el 4 de juny de 1961. Per Sant Antoni, al gener, el poble fa festa.",
+      "historia": "La seva església es començà el 1955, i la torre es beneí el 4 de juny de 1961. Per Sant Antoni, al gener, el poble fa festa.",
       "donde": "Església de Sant Antoni Abat.",
       "antes": "Confirma si és oberta."
     }

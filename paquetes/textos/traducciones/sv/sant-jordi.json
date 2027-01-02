@@ -1,21 +1,21 @@
 {
-  "huella": "d9929a309518",
+  "huella": "c351ce48bcbe",
   "lema": "Ett helgon mitt i vattnet",
   "parrafos": [
-    "Omkring 1200-talet restes ett oratorium åt Sankt Göran på Catíslätten, och byn tog namnet. Runt om låg en lagun.",
-    "På 1800-talet torrlade en holländare den. Åkrarna är det som låg under vattnet, och ovanför går sedan 1960 flygplanen."
+    "Omkring 1200-talet restes ett oratorium åt Sankt Göran på Catíslätten, och byn tog namnet. Runt om låg ett träsk.",
+    "På 1800-talet ledde en holländare arbetet med att torrlägga det. Kvar blev åkrarna, och ovanför går sedan 1960 flygplanen."
   ],
   "visitas": {
-    "el-holandes-que-seco-la-laguna": {
-      "titulo": "Holländaren som torrlade lagunen",
-      "dato": "Väderkvarnarna på den här slätten malde inte: de pumpade vatten. Den första kom med en holländsk ingenjör, Paul Bouvy, omkring 1845.",
-      "historia": "Han kom för att torrlägga ett träsk. Modellen ritades av en snickare från es Molinar, Damià Reixac. I hela Palma räknar man till 1 050. Några står övergivna, och några har restaurerats.",
+    "el-holandes-que-seco-el-pantano": {
+      "titulo": "Holländaren som torrlade träsket",
+      "dato": "Väderkvarnarna på den här slätten malde inte: de pumpade vatten. Det började omkring 1845, när en holländsk ingenjör, Paul Bouvy, torrlade träsket.",
+      "historia": "De första ritades av en snickare från es Molinar, Damià Reixac. I hela Palma räknar man till 1 050. Några står övergivna, och några har restaurerats.",
       "donde": "Vägarna på Pla de Sant Jordi, från byn."
     },
     "una-muralla-entre-dos-casas": {
       "titulo": "En mur på en tomt",
-      "dato": "Mellan två hyreshus finns en talayotisk mur, från 700- eller 600-talet före Kristus.",
-      "historia": "Man byggde runt den och lämnade en lucka. Grannarna städade den, och sedan 2019 har de nycklarna.",
+      "dato": "Mellan två bostadshus finns en talayotisk mur, från 700- eller 600-talet före Kristus.",
+      "historia": "Man byggde runt den och lämnade en lucka. Staden lät rensa den, och sedan 2019 har grannarna nycklarna.",
       "donde": "Cas Quitxero, i slutet av gatan med samma namn."
     },
     "el-oratorio-derribado": {

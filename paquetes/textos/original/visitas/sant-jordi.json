@@ -1,9 +1,9 @@
 [
   {
-    "id": "el-holandes-que-seco-la-laguna",
-    "titulo": "El holandés que secó la laguna",
-    "dato": "Los molinos de este llano no molían: sacaban agua. El primero lo trajo un ingeniero holandés, Paul Bouvy, hacia 1845.",
-    "historia": "Vino a secar un pantano. El modelo lo diseñó un carpintero del Molinar, Damià Reixac. En todo Palma se cuentan 1.050. Los hay abandonados, y unos cuantos se han restaurado.",
+    "id": "el-holandes-que-seco-el-pantano",
+    "titulo": "El holandés que secó el pantano",
+    "dato": "Los molinos de este llano no molían: sacaban agua. Empezaron hacia 1845, cuando un ingeniero holandés, Paul Bouvy, secaba el pantano.",
+    "historia": "Los primeros los diseñó un carpintero del Molinar, Damià Reixac. En todo Palma se cuentan 1.050. Los hay abandonados, y unos cuantos se han restaurado.",
     "temas": [
       "Oficios y piedra",
       "Naturaleza escondida"
@@ -39,8 +39,8 @@
   {
     "id": "una-muralla-entre-dos-casas",
     "titulo": "Una muralla en un solar",
-    "dato": "Entre dos bloques de pisos hay una muralla talayótica, de los siglos VIII o VII antes de Cristo.",
-    "historia": "Le construyeron alrededor y le dejaron un hueco. Los vecinos la limpiaron y desde 2019 tienen las llaves.",
+    "dato": "Entre dos viviendas hay una muralla talayótica, de los siglos VIII o VII antes de Cristo.",
+    "historia": "Le construyeron alrededor y le dejaron un hueco. El Ayuntamiento la limpió, y desde 2019 las llaves las tienen los vecinos.",
     "temas": [
       "Raíces y linajes"
     ],

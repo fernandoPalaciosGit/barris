@@ -1,7 +1,10 @@
 import { TEXTOS_LEYENDAS } from '@pobles/textos/leyendas'
+import sharp from 'sharp'
 import { describe, expect, it } from 'vitest'
+import { encuadrar, grano, MAR_ADENTRO, proyectar, suelo } from '../mapa/camara.ts'
+import { ANCHO, ISLA } from '../mapa/marco.ts'
 import { Gesto, pararRosa, type TipoGesto } from './gestos.ts'
-import { aLaVista, escalaFigura, leerHalladas, LEYENDAS } from './leyendas.ts'
+import { aLaVista, escalaFigura, leerHalladas, LEYENDAS, sitioRoqueta } from './leyendas.ts'
 
 it('hay una figura para cada leyenda', () => {
   expect(LEYENDAS.map(({ id }) => id).sort()).toEqual(Object.keys(TEXTOS_LEYENDAS.es.leyendas).sort())
@@ -24,6 +27,48 @@ describe('las que hay en el mar', () => {
   })
   it('lo que no se entiende vale por nada', () => {
     for (const roto of [null, '', '{', '{"halladas":3}', 'null']) expect(leerHalladas(roto)).toEqual([])
+  })
+})
+
+describe('sobre el mar', async () => {
+  // La tierra de alrededor, que cubre 1200 unidades más que el mapa por cada lado.
+  const [lado, margen] = [850, 1200]
+  const alfa = await sharp('public/mapa/entorno.webp').extractChannel('alpha').resize(lado, lado).raw().toBuffer()
+  const casilla = (n: number) => Math.floor(((n + margen) * lado) / (ANCHO + margen * 2))
+  const hayTierra = ({ x, z }: { x: number; z: number }) => {
+    const [i, j] = [casilla(x), casilla(z)]
+    return i >= 0 && j >= 0 && i < lado && j < lado && alfa[j * lado + i] > 40
+  }
+  /** Lo que pisa tierra de un recuadro de la pantalla. */
+  const pisa = (camara: Parameters<typeof suelo>[0], lienzo: Parameters<typeof suelo>[1], [x0, y0, x1, y1]: number[]) => {
+    for (let i = 0; i <= 8; i++) for (let j = 0; j <= 8; j++) if (hayTierra(suelo(camara, lienzo, { x: x0 + ((x1 - x0) * i) / 8, y: y0 + ((y1 - y0) * j) / 8 }))) return true
+    return false
+  }
+
+  it('la bahía es mar y la sierra es tierra', () => {
+    expect(hayTierra({ x: 350, z: 720 })).toBe(false)
+    expect(hayTierra({ x: 640, z: -330 })).toBe(true)
+  })
+  it.each([[393, 852], [375, 667], [430, 932], [768, 1024], [1280, 800], [1920, 950], [852, 393]])('a %i × %i ninguna figura ni «sa Roqueta» pisan tierra', (ancho, alto) => {
+    const lienzo = { ancho, alto }
+    const vista = encuadrar(ISLA, lienzo, { x0: 0, y0: 84, x1: ancho, y1: alto - 24 })
+    const entera = vista.d * 1.05
+    for (const k of [0.65, 1, 1.4, 1.9]) {
+      const camara = { ...vista, d: entera * k }
+      const talla = escalaFigura(ANCHO / grano(entera, lienzo), k)
+      for (const l of LEYENDAS) {
+        const [x, z] = ancho > alto ? l.tumbada : l.dePie
+        const p = proyectar(camara, lienzo, x, 0, z)
+        const [w, h] = [(l.ancho * talla) / 2, (l.ancho * talla) / 2.4]
+        expect(pisa(camara, lienzo, [p.x - w, p.y - h, p.x + w, p.y + h]), `${l.id} a ${k}`).toBe(false)
+      }
+    }
+    const camara = { ...vista, d: entera * MAR_ADENTRO }
+    const [x, z] = sitioRoqueta(lienzo)
+    const p = proyectar(camara, lienzo, x, 0, z)
+    // Lo que mide el texto, según mar.css.
+    const [w, h] = ancho <= alto ? [92, 190] : alto <= 500 ? [85, 110] : [120, 140]
+    expect(pisa(camara, lienzo, [p.x - w, p.y, p.x + w, p.y + h]), 'sa Roqueta').toBe(false)
   })
 })
 

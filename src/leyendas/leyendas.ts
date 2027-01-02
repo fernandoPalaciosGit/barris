@@ -1,4 +1,5 @@
 import type { IdLeyenda } from '@pobles/textos/leyendas'
+import type { Lienzo } from '../mapa/camara.ts'
 import type { TipoGesto } from './gestos.ts'
 
 type Sitio = [x: number, z: number]
@@ -9,7 +10,10 @@ export type Leyenda = {
   gesto: TipoGesto
   /** Ancho en píxeles del dibujo a tamaño completo. */
   ancho: number
-  /** Dónde está, en unidades del mapa: con la pantalla de pie, el mar libre queda arriba y abajo; tumbada, a los lados. */
+  /**
+   * Dónde está, en unidades del mapa. Palma no es una isla: alrededor sigue Mallorca, y solo hay mar libre en la bahía,
+   * al sur de ella y detrás de la sierra. Hay una prueba que mira que ninguna pise tierra.
+   */
   dePie: Sitio
   tumbada: Sitio
   /** Sitio del mapa hacia el que hay que empujarla. */
@@ -21,15 +25,22 @@ const SON_SUNYER: Sitio = [375, 500]
 
 /** Por orden de aparición: la primera solo pide un toque y se ve nada más abrir. */
 export const LEYENDAS: Leyenda[] = [
-  { id: 'vapor', clase: 'historia', gesto: 'tocar', ancho: 138, dePie: [330, 640], tumbada: [360, 560] },
-  { id: 'dragon', clase: 'dicho', gesto: 'frotar', ancho: 126, dePie: [120, 860], tumbada: [130, 640] },
-  { id: 'capa', clase: 'leyenda', gesto: 'empujar', ancho: 120, dePie: [640, -330], tumbada: [270, -60], hacia: BARCELONA },
-  { id: 'hondero', clase: 'historia', gesto: 'tensar', ancho: 136, dePie: [400, 1120], tumbada: [1080, 660] },
-  { id: 'avion', clase: 'historia', gesto: 'empujar', ancho: 128, dePie: [240, -520], tumbada: [-330, 330], hacia: SON_SUNYER },
-  { id: 'rosa', clase: 'historia', gesto: 'girar', ancho: 124, dePie: [840, 1030], tumbada: [1310, 400] },
-  { id: 'invisible', clase: 'leyenda', gesto: 'esperar', ancho: 134, dePie: [700, -650], tumbada: [1080, 0] },
+  { id: 'vapor', clase: 'historia', gesto: 'tocar', ancho: 138, dePie: [350, 720], tumbada: [390, 700] },
+  { id: 'dragon', clase: 'dicho', gesto: 'frotar', ancho: 126, dePie: [130, 930], tumbada: [160, 700] },
+  { id: 'capa', clase: 'leyenda', gesto: 'empujar', ancho: 120, dePie: [250, -830], tumbada: [-330, -330], hacia: BARCELONA },
+  { id: 'hondero', clase: 'historia', gesto: 'tensar', ancho: 136, dePie: [400, 960], tumbada: [380, 900] },
+  { id: 'avion', clase: 'historia', gesto: 'empujar', ancho: 128, dePie: [60, -620], tumbada: [-570, -170], hacia: SON_SUNYER },
+  { id: 'rosa', clase: 'historia', gesto: 'girar', ancho: 124, dePie: [260, 1260], tumbada: [170, 1070] },
+  { id: 'invisible', clase: 'leyenda', gesto: 'esperar', ancho: 134, dePie: [-130, -900], tumbada: [-640, -420] },
 ]
 export const leyenda = (id: IdLeyenda) => LEYENDAS.find((l) => l.id === id)!
+
+/** Dónde va «sa Roqueta», que se lee en lo más lejano: el centro de su primera línea. */
+export const sitioRoqueta = ({ ancho, alto }: Lienzo): Sitio => {
+  if (ancho <= alto) return [5, 1030]
+  // En un móvil tumbado no cabe en la bahía: va a poniente.
+  return alto <= 500 ? [-1020, 640] : [50, 920]
+}
 
 /** Cuántas por descubrir hay a la vez en el mar. */
 const PENDIENTES = 2

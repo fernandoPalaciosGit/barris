@@ -1,0 +1,172 @@
+[
+  {
+    "id": "la-campana-con-nombre",
+    "titulo": "La campana con apellido",
+    "dato": "La campana del Ayuntamiento se llama en Figuera. Es el apellido del platero que la hizo en 1386.",
+    "historia": "Durante mucho tiempo hubo un hombre para tocar las horas a mano. La campana se agrietó, y Joan Cardell la fundió de nuevo hacia 1680. El reloj también ha tenido lo suyo: una vez se paró porque alguien había tendido la ropa en sus ejes.",
+    "temas": [
+      "Oficios y piedra",
+      "Leyendas y lugares con nombre"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Ajuntament de Palma, en la plaça de Cort.",
+    "lugar": [
+      39.5696,
+      2.6502
+    ],
+    "fuentes": [
+      [
+        "En Figuera, Ara Balears",
+        "https://en.arabalears.cat/culture/in-figuera-the-time-machine_130_5603373.html"
+      ],
+      [
+        "En Figuera, Mallorca.com",
+        "https://www.mallorca.com/es/guia/lugares-de-interes/en-figuera"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "el-olivo-que-se-mudo",
+    "titulo": "El olivo que se mudó",
+    "dato": "El olivo de la plaza de Cort tiene unos 600 años, pero solo vive aquí desde 1989.",
+    "historia": "Lo trajeron de la finca de Pedruixella Petit, en Pollença, donde ya posaba para pintores y fotógrafos. Al año siguiente rebrotó. En un nudo del tronco hay quien ve una oreja.",
+    "temas": [
+      "Naturaleza escondida",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Plaça de Cort.",
+    "lugar": [
+      39.5696,
+      2.65
+    ],
+    "fuentes": [
+      [
+        "Olivera de Cort, Govern de les Illes Balears",
+        "https://www.caib.es/sites/proteccioespecies/ca/n/olivera_de_cort-21560"
+      ],
+      [
+        "Plaça de Cort, Mallorca.com",
+        "https://www.mallorca.com/es/guia/lugares-de-interes/placa-cort"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "el-banco-de-las-excusas",
+    "titulo": "El banco de las excusas",
+    "dato": "El banco de piedra del Ayuntamiento tiene nombre: el banc des si no fos, el de «si no fuera».",
+    "historia": "Allí tomaban el sol los que no trabajaban, y siempre empezaban igual: si no fuera por esto, si no fuera por lo otro. También lo llaman el banco de los vagos.",
+    "temas": [
+      "Leyendas y lugares con nombre"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Al pie de la fachada del Ajuntament, en la plaça de Cort.",
+    "lugar": [
+      39.5695,
+      2.6502
+    ],
+    "fuentes": [
+      [
+        "Plaça de Cort, Mallorca.com",
+        "https://www.mallorca.com/es/guia/lugares-de-interes/placa-cort"
+      ],
+      [
+        "Cròniques de Palma, Ajuntament de Palma",
+        "https://cultura.palmademallorca.es/portal/PALMA/cultura/RecursosWeb/DOCUMENTOS/1/0_114761_1.pdf"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "un-ocho-de-luz",
+    "titulo": "Un ocho de luz",
+    "dato": "Dos mañanas al año, el 2 de febrero y el 11 de noviembre, el sol dibuja un ocho dentro de la catedral.",
+    "historia": "La luz entra por el rosetón mayor, que tiene 1.115 cristales, y cae en la pared de enfrente, justo debajo del otro rosetón. Los dos círculos se tocan unos minutos. Después el sol sigue su camino.",
+    "temas": [
+      "Fiesta y tradición",
+      "Naturaleza escondida"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "meses": [
+      2,
+      11
+    ],
+    "donde": "La Seu, la catedral de Palma.",
+    "lugar": [
+      39.5675,
+      2.6483
+    ],
+    "antes": "Es por la mañana temprano. Confirma la hora de entrada, y que no haya nubes.",
+    "fuentes": [
+      [
+        "El vuit de la Seu, Mallorca Diario",
+        "https://www.mallorcadiario.com/festa-llum-vuit-seu-catedral-palma-noviembre-2025"
+      ],
+      [
+        "Un fenómeno lumínico en la catedral, The Objective",
+        "https://theobjective.com/cultura/2018-11-11/cientos-de-personas-presencian-un-fenomeno-luminico-unico-en-la-catedral-de-mallorca/"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "el-dragon-era-un-cocodrilo",
+    "titulo": "El dragón era un cocodrilo",
+    "dato": "Dicen que en el siglo XVII un dragón salía de noche de las alcantarillas de Palma y se llevaba a los niños. Lo mató el capitán Bartomeu Coch.",
+    "historia": "El bicho existe: es un cocodrilo disecado, y está en el museo de la diócesis, junto a la catedral. Pudo llegar en un barco desde África. La historia cuenta que Coch lo encontró cuando iba a ver a su amada, y le llevó el cuerpo como regalo.",
+    "temas": [
+      "Leyendas y lugares con nombre",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Museu Diocesà, detrás de la catedral.",
+    "lugar": [
+      39.5676,
+      2.6479
+    ],
+    "antes": "Confirma el horario del museo y pregunta si el Drac de na Coca está expuesto.",
+    "fuentes": [
+      [
+        "El cocodrilo de Palma, Diari Ara Balears",
+        "https://en.arabalears.cat/society/crocodile-in-palma-surprises-tourists_1_5453712.html"
+      ],
+      [
+        "Cinco secretos de Palma, Forbes",
+        "https://forbes.es/en/balearic/909205/discover-five-secrets-hidden-in-the-streets-of-palma-de-mallorca/"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  }
+]

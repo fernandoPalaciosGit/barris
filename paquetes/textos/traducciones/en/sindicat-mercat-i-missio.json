@@ -1,0 +1,31 @@
+{
+  "huella": "ff83735f2735",
+  "lema": "The villages’ house in the city",
+  "parrafos": [
+    "The Sindicat de Fora was the council of Mallorca’s villages. From 1315 it kept its syndics here, to speak up for country people before the city. The street took its name from their house, and the neighbourhood from the street.",
+    "La Missió is named after a 17th-century convent, which is now a hotel."
+  ],
+  "visitas": {
+    "la-iglesia-que-fue-mezquita": {
+      "titulo": "The first mass was in a mosque",
+      "dato": "Tradition says that on the day the troops of Jaume I entered the city, the first mass was said here, inside a mosque.",
+      "historia": "The mosque served as a church until another was begun around 1390. The bell tower is often said to have been the minaret. Inside is a stone Virgin that, according to legend, travelled in the king’s galley.",
+      "donde": "Església de Sant Miquel, in the carrer de Sant Miquel.",
+      "antes": "Check when the church is open."
+    },
+    "el-convento-que-fue-carcel": {
+      "titulo": "From cloister to barracks",
+      "dato": "The convent of Sant Francesc has had many lives: it was also a barracks and a prison.",
+      "historia": "The Franciscans began it around 1281. In one chapel is the tomb of Ramon Llull, from 1487. They were turned out in the 19th century and did not return until 1906. There is a cloister of very slender columns, in stone so soft that the tracery of the arches is crumbling.",
+      "donde": "Basílica de Sant Francesc, in the plaça de Sant Francesc.",
+      "antes": "There is a charge for the cloister. Check the opening hours."
+    },
+    "el-mercado-de-los-vendedores": {
+      "titulo": "The market run by its stallholders",
+      "dato": "The Olivar market opened in 1951, after five years of building work. At least one stall has been there since the first day.",
+      "historia": "In 1998 the stallholders themselves formed a company, took on the concession and refurbished the whole place. They finished in 2003.",
+      "donde": "Mercat de l’Olivar, in the plaça de l’Olivar.",
+      "antes": "Mornings are best. Check which days it is open."
+    }
+  }
+}

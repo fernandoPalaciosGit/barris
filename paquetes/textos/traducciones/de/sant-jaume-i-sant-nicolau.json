@@ -1,0 +1,37 @@
+{
+  "huella": "54aa21d61956",
+  "lema": "Zwei Pfarreien und ein Sturzbach",
+  "parrafos": [
+    "Beide Namen stammen von Kirchen. Die Pfarrei Sant Nicolau wurde 1302 gegründet, weil Santa Eulàlia überlastet war.",
+    "Sa Riera floss über die Rambla durch das Viertel, bis man sie im 17. Jahrhundert vor die Stadtmauer verlegte. Die Avinguda de Jaume III ist viel jünger: Gabriel Alomar plante sie Mitte des 20. Jahrhunderts."
+  ],
+  "visitas": {
+    "la-piedra-de-la-espera": {
+      "titulo": "Der Stein des Wartens",
+      "dato": "An der Mauer von Sant Nicolau liegt ein Stein. Der Überlieferung nach saß dort die heilige Catalina Tomàs und wartete.",
+      "historia": "Sie war ein Mädchen aus Valldemossa, diente in einem Haus in Palma und wollte Nonne werden. Sie wartete darauf, im Kloster Santa Magdalena aufgenommen zu werden. 1552 trat sie ein, und dort wird ihr Leichnam aufbewahrt.",
+      "donde": "Església de Sant Nicolau, außen, an der Apsis."
+    },
+    "el-primer-telefono": {
+      "titulo": "Das erste Telefon der Insel",
+      "dato": "Das Gran Hotel öffnete 1903. Es war das erste Hotel Mallorcas mit elektrischem Licht und Telefon.",
+      "historia": "Lluís Domènech i Montaner entwarf es, und es ist eines der ersten Gebäude des Modernisme in Palma. 1941 schloss es und wurde zu Büros des Staates, die Bögen und Säulen entfernten. Heute ist es restauriert und ein Kunstzentrum.",
+      "donde": "Gran Hotel, CaixaForum, an der Plaça de Weyler.",
+      "antes": "Die Fassade sieht man immer. Die Ausstellungen kosten Eintritt."
+    },
+    "el-belen-del-naufragio": {
+      "titulo": "Die Krippe aus dem Sturm",
+      "dato": "In der Kirche la Sang steht eine neapolitanische Krippe aus dem 15. Jahrhundert. Sie gilt als die älteste in Europa, die noch benutzt wird.",
+      "historia": "Der Legende nach geriet um 1536 ein italienischer Kapitän nahe der Bucht in einen Sturm und schenkte sie einigen Mönchen, als er heil ankam. Die Madonna hat Gewänder, die ihr Königin Isabel II. 1858 schenkte. Seit 2026 ist die Krippe wieder zu sehen, nach mehr als zehn Jahren.",
+      "donde": "Església de l’Anunciació, la Sang, an der Plaça de l’Hospital.",
+      "antes": "Erfrage die Öffnungszeiten der Kirche."
+    },
+    "el-rio-de-las-flores": {
+      "titulo": "Blumen im Flussbett",
+      "dato": "Rambla kommt vom arabischen ramla, Sandbett. Hier floss einst das Wasser von sa Riera; heute stehen hier Blumenstände.",
+      "historia": "1613 wurde der Sturzbach umgeleitet und sein Bett zugeschüttet. Es gibt noch etwa zehn Kioske, und an mehreren bedient seit Generationen dieselbe Familie.",
+      "donde": "La Rambla.",
+      "antes": "Die Stände öffnen am Vormittag."
+    }
+  }
+}

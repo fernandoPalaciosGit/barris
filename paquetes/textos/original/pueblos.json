@@ -906,5 +906,102 @@
         "https://dspace.uib.es/xmlui/bitstream/handle/11201/2063/Llu+%C2%A1s%20Urgell%20Daviu_259091_assignsubmission_file_TFG.pdf?sequence=1"
       ]
     ]
+  },
+  "cort-i-la-seu": {
+    "lema": "La plaza de las curias",
+    "parrafos": [
+      "Cort viene de las curias, las oficinas con que los señores de la isla llevaban sus asuntos. Todas daban a esta plaza. La Seu es la catedral: en catalán, la sede.",
+      "En la plaza se vendían madera, hilo, algodón y seda. Era más pequeña que ahora: en 1921 derribaron la manzana que la estrechaba."
+    ],
+    "fuentes": [
+      [
+        "Cròniques de Palma, Ajuntament de Palma",
+        "https://cultura.palmademallorca.es/portal/PALMA/cultura/RecursosWeb/DOCUMENTOS/1/0_114761_1.pdf"
+      ],
+      [
+        "Plaça de Cort, Mallorca.com",
+        "https://www.mallorca.com/es/guia/lugares-de-interes/placa-cort"
+      ]
+    ]
+  },
+  "la-calatrava": {
+    "lema": "El barrio de unos monjes guerreros",
+    "parrafos": [
+      "Después de la conquista de 1229, los caballeros de la orden de Calatrava recibieron tierras aquí, en la punta de la ciudad. De ellos queda el nombre.",
+      "Luego fue barrio de curtidores. Al lado estaba el Call, donde tenían que vivir los judíos. En 1391 lo asaltaron y murieron unas 300 personas."
+    ],
+    "fuentes": [
+      [
+        "La Calatrava, Ara Balears",
+        "https://en.arabalears.cat/culture/history/calatrava-the-neighborhood-that-brought-freedom-to-mallorca_130_5789151.html"
+      ],
+      [
+        "Palma’s Jewish quarter, Illes Balears",
+        "https://illesbalears.travel/en/mallorca/delve-into-palmas-jewish-quarter-and-find-out-its-secrets"
+      ]
+    ]
+  },
+  "la-llotja-i-el-puig-de-sant-pere": {
+    "lema": "Los mercaderes y los pescadores",
+    "parrafos": [
+      "Abajo, la Llotja, donde los mercaderes cerraban sus tratos. Arriba, el Puig, que toma el nombre de san Pedro: la cofradía de pescadores dedicada a él ya existía en 1576.",
+      "En 1943 un plan quiso derribar el Puig entero. En 1975 se hundieron dos casas y murieron una madre y su hijo pequeño. Los vecinos pidieron que el barrio se arreglara en vez de tirarlo, y en 1980 llegó el plan para hacerlo."
+    ],
+    "fuentes": [
+      [
+        "Puig de Sant Pere, Ara Balears",
+        "https://en.arabalears.cat/society/puig-sant-pere-from-tragedy-to-gentrification_130_5441786.html"
+      ],
+      [
+        "Llotja de Mallorca, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/llotja-de-mallorca"
+      ],
+      [
+        "Baluard de Sant Pere, Wikiwand",
+        "https://wikiwand.com/ca/articles/Baluard_de_Sant_Pere"
+      ]
+    ]
+  },
+  "sant-jaume-i-sant-nicolau": {
+    "lema": "Dos parroquias y un torrente",
+    "parrafos": [
+      "Los dos nombres son de iglesias. La parroquia de Sant Nicolau se fundó en 1302, porque la de Santa Eulàlia no daba abasto.",
+      "Sa Riera cruzaba el barrio por la Rambla, hasta que en el siglo XVII la sacaron fuera de la muralla. La avenida de Jaume III es mucho más joven: la trazó Gabriel Alomar a mediados del siglo XX."
+    ],
+    "fuentes": [
+      [
+        "Església de Sant Nicolau, Mallorca.com",
+        "https://www.mallorca.com/es/guia/lugares-de-interes/esglesia-de-sant-nicolau"
+      ],
+      [
+        "Jaume III, Última Hora",
+        "https://www.ultimahora.es/noticias/palma/2025/07/28/2436215/jaume-iii-milla-oro-palma-ante-esperada-metamorfosis.html"
+      ],
+      [
+        "Als der Fluss noch mitten durch Palma floss, Mallorca Magazin",
+        "https://www.mallorcamagazin.com/nachrichten/gesellschaft/2013/12/20/39053/durch-die-mitte.html"
+      ]
+    ]
+  },
+  "sindicat-mercat-i-missio": {
+    "lema": "La casa de los pueblos en la ciudad",
+    "parrafos": [
+      "El Sindicat de Fora era el consejo de los pueblos de Mallorca. Desde 1315 tenía aquí a sus síndicos, que defendían a la gente de fuera ante la ciudad. De su casa tomó nombre la calle, y de la calle, el barrio.",
+      "La Missió se llama así por un convento del siglo XVII, que hoy es un hotel."
+    ],
+    "fuentes": [
+      [
+        "Sindicat, Última Hora",
+        "https://www.ultimahora.es/noticias/palma/2025/05/12/2381251/palma-radiografia-del-barrio-sindicat.html"
+      ],
+      [
+        "Sindicat Forà, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/EC-GEC-0062862"
+      ],
+      [
+        "La Missió, Última Hora",
+        "https://www.ultimahora.es/noticias/palma/2025/06/16/2406577/missio-otro-escenarios-gentrificacion-casco-antiguo.html"
+      ]
+    ]
   }
 }

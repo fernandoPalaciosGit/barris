@@ -1,0 +1,37 @@
+{
+  "huella": "54aa21d61956",
+  "lema": "Divas draudzes un strauts",
+  "parrafos": [
+    "Abi vārdi nāk no baznīcām. Sant Nicolau draudzi nodibināja 1302. gadā, jo Santa Eulàlia vairs netika galā.",
+    "Sa Riera tecēja cauri rajonam pa Rambla, līdz 17. gadsimtā to novirzīja ārpus pilsētas mūra. Jaume III avēnija ir daudz jaunāka: Gabriel Alomar to iecerēja 20. gadsimta vidū."
+  ],
+  "visitas": {
+    "la-piedra-de-la-espera": {
+      "titulo": "Gaidīšanas akmens",
+      "dato": "Pie Sant Nicolau sienas ir akmens. Nostāsts vēsta, ka tur sēdējusi un gaidījusi svētā Catalina Tomàs.",
+      "historia": "Viņa bija meitene no Valldemossa, kalpoja kādā Palmas namā un gribēja kļūt par mūķeni. Viņa gaidīja, kad viņu uzņems Santa Magdalena klosterī. 1552. gadā viņa tur iestājās, un tur glabājas viņas mirstīgās atliekas.",
+      "donde": "Església de Sant Nicolau, ārpusē, pie apsīdas."
+    },
+    "el-primer-telefono": {
+      "titulo": "Salas pirmais tālrunis",
+      "dato": "Gran Hotel atvēra 1903. gadā. Tā bija pirmā viesnīca Maljorkā ar elektrisko gaismu un tālruni.",
+      "historia": "To projektēja Lluís Domènech i Montaner, un tā ir viena no pirmajām modernisma ēkām Palmā. 1941. gadā to slēdza, un tajā ierīkoja valsts iestādes, kas likvidēja arkas un kolonnas. Tagad tā ir atjaunota un kļuvusi par mākslas centru.",
+      "donde": "Gran Hotel, CaixaForum, Plaça de Weyler.",
+      "antes": "Fasādi var redzēt vienmēr. Izstādes ir par maksu."
+    },
+    "el-belen-del-naufragio": {
+      "titulo": "Vētras silīte",
+      "dato": "La Sang baznīcā ir 15. gadsimta Neapoles Ziemassvētku silīte. Saka, ka tā ir vecākā Eiropā, ko vēl izmanto.",
+      "historia": "Leģenda vēsta, ka ap 1536. gadu kāds itāļu kapteinis netālu no līča nokļuva vētrā un, sveiks sasniedzis krastu, uzdāvināja to mūkiem. Dievmātei ir tērpi, ko 1858. gadā dāvināja karaliene Isabel II. Kopš 2026. gada silīte atkal ir apskatāma, pēc vairāk nekā desmit gadiem.",
+      "donde": "Església de l’Anunciació, la Sang, Plaça de l’Hospital.",
+      "antes": "Noskaidro baznīcas darba laiku."
+    },
+    "el-rio-de-las-flores": {
+      "titulo": "Puķes upes gultnē",
+      "dato": "Rambla nāk no arābu vārda ramla, smilšu gultne. Te plūda sa Riera ūdens; tagad te ir puķu kioski.",
+      "historia": "1613. gadā strautu novirzīja un gultni aizbēra. Ir palikuši ap desmit kiosku, un vairākos jau paaudzēm tirgojas viena un tā pati ģimene.",
+      "donde": "La Rambla.",
+      "antes": "Kioski atveras no rīta."
+    }
+  }
+}

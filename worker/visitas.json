@@ -3,7 +3,13 @@
   "Bons Aires i Arxiduc": [],
   "Cala Major i Portopí": [],
   "Can Pastilla": [],
-  "Cort i la Seu": [],
+  "Cort i la Seu": [
+    "La campana con apellido. Ajuntament de Palma, en la plaça de Cort.",
+    "El olivo que se mudó. Plaça de Cort.",
+    "El banco de las excusas. Al pie de la fachada del Ajuntament, en la plaça de Cort.",
+    "Un ocho de luz. La Seu, la catedral de Palma.",
+    "El dragón era un cocodrilo. Museu Diocesà, detrás de la catedral."
+  ],
   "El Camp Redó": [],
   "El Coll d'en Rabassa": [],
   "El Fortí i el Camp d'en Serralta": [],
@@ -18,14 +24,27 @@
   "Foners i Nou Llevant": [],
   "Gènova i la Bonanova": [],
   "L'Arenal i les Meravelles": [],
-  "La Calatrava": [],
+  "La Calatrava": [
+    "El portero que llegó a santo. Església de Monti-sion, en el carrer de Monti-sion.",
+    "El mundo, dibujado en el barrio. Plaça del Temple, en la Calatrava.",
+    "Doce columnas de segunda mano. Banys Àrabs, en el barrio antiguo de Palma."
+  ],
   "La Indioteria": [],
-  "La Llotja i el Puig de Sant Pere": [],
+  "La Llotja i el Puig de Sant Pere": [
+    "La gárgola que tiene frío. La Llotja, en la plaça de la Llotja.",
+    "La muralla que quisieron tirar. Es Baluard, en la plaça de la Porta de Santa Catalina.",
+    "El paseo que fue un río. Passeig del Born, desde la font de les Tortugues."
+  ],
   "La Soledat": [],
   "La Vileta": [],
   "Pere Garau": [],
   "Port": [],
-  "Sant Jaume i Sant Nicolau": [],
+  "Sant Jaume i Sant Nicolau": [
+    "La piedra de la espera. Església de Sant Nicolau, por fuera, en la parte del ábside.",
+    "El primer teléfono de la isla. Gran Hotel, CaixaForum, en la plaça de Weyler.",
+    "El belén de la tempestad. Església de l’Anunciació, la Sang, en la plaça de l’Hospital.",
+    "Flores en el cauce. La Rambla."
+  ],
   "Sant Jordi": [],
   "Santa Catalina i el Jonquet": [
     "Quedan cinco. Plaça del Vapor, en el Jonquet.",
@@ -33,7 +52,11 @@
     "El teatro de las palomas. Teatre Mar i Terra, en el carrer de Sant Magí.",
     "Tres generaciones de fruteros. Plaça de la Navegació, en Santa Catalina."
   ],
-  "Sindicat, Mercat i Missió": [],
+  "Sindicat, Mercat i Missió": [
+    "La primera misa fue en una mezquita. Església de Sant Miquel, en el carrer de Sant Miquel.",
+    "Del claustro al cuartel. Basílica de Sant Francesc, en la plaça de Sant Francesc.",
+    "El mercado que llevan sus tenderos. Mercat de l’Olivar, en la plaça de l’Olivar."
+  ],
   "Son Armadans": [],
   "Son Espanyolet": [],
   "Son Ferriol": [],

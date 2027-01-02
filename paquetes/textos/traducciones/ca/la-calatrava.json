@@ -1,0 +1,30 @@
+{
+  "huella": "a832a2ff67a9",
+  "lema": "El barri d’uns monjos guerrers",
+  "parrafos": [
+    "Després de la conquesta de 1229, els cavallers de l’orde de Calatrava reberen terres aquí, a la punta de la ciutat. D’ells en queda el nom.",
+    "Després fou barri d’adobers. Al costat hi havia el Call, on havien de viure els jueus. El 1391 l’assaltaren i moriren unes 300 persones."
+  ],
+  "visitas": {
+    "el-portero-santo": {
+      "titulo": "El porter que arribà a sant",
+      "dato": "L’església de Monti-sion s’aixecà on hi havia hagut la sinagoga major. El seu sant no fou bisbe ni màrtir: obria la porta.",
+      "historia": "Els jesuïtes arribaren el 1561 i s’instal·laren aquí. Un d’ells, Alonso Rodríguez, fou porter de la casa durant molts d’anys. Està enterrat a la primera capella de l’esquerra.",
+      "donde": "Església de Monti-sion, al carrer de Monti-sion.",
+      "antes": "Confirma a quines hores obre l’església."
+    },
+    "el-mundo-en-seis-tablas": {
+      "titulo": "El món, dibuixat al barri",
+      "dato": "Cap al 1375, en una casa del barri jueu, un pare i un fill dibuixaren el món sencer. Avui es diu Atles Català i és a París.",
+      "historia": "Eren Cresques Abraham i el seu fill Jafudà. L’hi encarregà el príncep Joan d’Aragó per regalar-lo al seu cosí, el futur rei de França. Jafudà té aquí una estàtua, amb els seus mapes i un compàs.",
+      "donde": "Plaça del Temple, a la Calatrava."
+    },
+    "doce-columnas-de-segunda-mano": {
+      "titulo": "Dotze columnes de segona mà",
+      "dato": "Els Banys Àrabs són uns banys de la Palma musulmana, de fa uns mil anys. La cúpula es recolza en dotze columnes, i no n’hi ha dues d’iguals.",
+      "historia": "Es creu que les tragueren d’edificis més antics, potser romans. La llum entra pels forats rodons de la cúpula. A fora hi ha un jardí, que era l’hort de la casa de Can Fontirroig.",
+      "donde": "Banys Àrabs, al barri antic de Palma.",
+      "antes": "Es paga entrada. Confirma l’horari."
+    }
+  }
+}

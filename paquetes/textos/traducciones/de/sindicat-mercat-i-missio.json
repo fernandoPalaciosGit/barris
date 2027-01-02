@@ -1,0 +1,31 @@
+{
+  "huella": "ff83735f2735",
+  "lema": "Das Haus der Dörfer in der Stadt",
+  "parrafos": [
+    "Das Sindicat de Fora war der Rat der Dörfer Mallorcas. Seit 1315 saßen hier seine Syndici, die die Leute vom Land gegenüber der Stadt vertraten. Nach ihrem Haus heißt die Straße und nach der Straße das Viertel.",
+    "La Missió heißt nach einem Kloster aus dem 17. Jahrhundert, das heute ein Hotel ist."
+  ],
+  "visitas": {
+    "la-iglesia-que-fue-mezquita": {
+      "titulo": "Die erste Messe war in einer Moschee",
+      "dato": "Der Überlieferung nach wurde an dem Tag, als die Truppen Jaumes I. in die Stadt einzogen, hier die erste Messe gelesen, in einer Moschee.",
+      "historia": "Die Moschee diente als Kirche, bis man um 1390 eine andere begann. Vom Glockenturm heißt es oft, er sei das Minarett gewesen. Drinnen steht eine Madonna aus Stein, die der Legende nach auf der Galeere des Königs mitfuhr.",
+      "donde": "Església de Sant Miquel, im Carrer de Sant Miquel.",
+      "antes": "Erfrage, wann die Kirche geöffnet ist."
+    },
+    "el-convento-que-fue-carcel": {
+      "titulo": "Vom Kreuzgang zur Kaserne",
+      "dato": "Das Kloster Sant Francesc hatte viele Leben: Es war auch Kaserne und Gefängnis.",
+      "historia": "Die Franziskaner begannen es um 1281. In einer Kapelle ist das Grab von Ramon Llull, von 1487. Im 19. Jahrhundert wurden sie vertrieben und kehrten erst 1906 zurück. Geblieben ist ein Kreuzgang mit sehr schlanken Säulen, aus so weichem Stein, dass das Maßwerk der Bögen zerfällt.",
+      "donde": "Basílica de Sant Francesc, an der Plaça de Sant Francesc.",
+      "antes": "Der Kreuzgang kostet Eintritt. Prüfe die Öffnungszeiten."
+    },
+    "el-mercado-de-los-vendedores": {
+      "titulo": "Der Markt in der Hand seiner Händler",
+      "dato": "Der Mercat de l’Olivar öffnete 1951, nach fünf Jahren Bauzeit. Mancher Stand ist seit dem ersten Tag dabei.",
+      "historia": "1998 gründeten die Händler selbst eine Gesellschaft, übernahmen die Konzession und bauten alles um. 2003 waren sie fertig.",
+      "donde": "Mercat de l’Olivar, an der Plaça de l’Olivar.",
+      "antes": "Am besten vormittags. Erfrage, an welchen Tagen geöffnet ist."
+    }
+  }
+}

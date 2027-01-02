@@ -1,0 +1,107 @@
+[
+  {
+    "id": "el-portero-santo",
+    "titulo": "El portero que llegó a santo",
+    "dato": "La iglesia de Monti-sion se levantó donde estuvo la sinagoga mayor. Su santo no fue obispo ni mártir: abría la puerta.",
+    "historia": "Los jesuitas llegaron en 1561 y se instalaron aquí. Uno de ellos, Alonso Rodríguez, fue portero de la casa durante muchos años. Está enterrado en la primera capilla de la izquierda.",
+    "temas": [
+      "Raíces y linajes",
+      "Leyendas y lugares con nombre"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Església de Monti-sion, en el carrer de Monti-sion.",
+    "lugar": [
+      39.5677,
+      2.6525
+    ],
+    "antes": "Confirma a qué horas abre la iglesia.",
+    "fuentes": [
+      [
+        "Monti-sion, Mallorca.com",
+        "https://www.mallorca.com/es/guia/lugares-de-interes/monti-sion-2"
+      ],
+      [
+        "La Calatrava, Ara Balears",
+        "https://en.arabalears.cat/culture/history/calatrava-the-neighborhood-that-brought-freedom-to-mallorca_130_5789151.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "el-mundo-en-seis-tablas",
+    "titulo": "El mundo, dibujado en el barrio",
+    "dato": "Hacia 1375, en una casa del barrio judío, un padre y un hijo dibujaron el mundo entero. Hoy se llama Atlas Catalán y está en París.",
+    "historia": "Eran Abraham Cresques y su hijo Jafudà. Se lo encargó el príncipe Juan de Aragón para regalarlo a su primo, el futuro rey de Francia. Jafudà tiene aquí una estatua, con sus mapas y un compás.",
+    "temas": [
+      "Raíces y linajes",
+      "Oficios y piedra"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Plaça del Temple, en la Calatrava.",
+    "lugar": [
+      39.5678,
+      2.654
+    ],
+    "fuentes": [
+      [
+        "Abraham Cresques, Wikipedia",
+        "https://en.wikipedia.org/wiki/Abraham_Cresques"
+      ],
+      [
+        "Statue of Jehuda Cresques, Nomads Travel Guide",
+        "https://www.nomads-travel-guide.com/places/statue-of-jehuda-cresques"
+      ],
+      [
+        "La Calatrava, Ara Balears",
+        "https://en.arabalears.cat/culture/history/calatrava-the-neighborhood-that-brought-freedom-to-mallorca_130_5789151.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "doce-columnas-de-segunda-mano",
+    "titulo": "Doce columnas de segunda mano",
+    "dato": "Los Banys Àrabs son unos baños de la Palma musulmana, de hace unos mil años. La cúpula se apoya en doce columnas, y no hay dos iguales.",
+    "historia": "Se cree que las sacaron de edificios más antiguos, quizá romanos. La luz entra por los agujeros redondos de la cúpula. Fuera hay un jardín, que era el huerto de la casa de Can Fontirroig.",
+    "temas": [
+      "Raíces y linajes",
+      "Oficios y piedra"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Banys Àrabs, en el barrio antiguo de Palma.",
+    "lugar": [
+      39.5666,
+      2.6509
+    ],
+    "antes": "Se paga entrada. Confirma el horario.",
+    "fuentes": [
+      [
+        "Banys Àrabs, Mallorca.com",
+        "https://www.mallorca.com/es/guia/lugares-de-interes/banys-arabs"
+      ],
+      [
+        "Banys Àrabs, See Mallorca",
+        "https://seemallorca.com/sights/religious/banys-arabs-arab-baths"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "huella": "3d15559a4db9",
+  "lema": "Tirgotāji un zvejnieki",
+  "parrafos": [
+    "Lejā ir Llotja, kur tirgotāji slēdza darījumus. Augšā ir Puig, kas nosaukts svētā Pētera vārdā: viņam veltītā zvejnieku brālība pastāvēja jau 1576. gadā.",
+    "1943. gadā kāds plāns paredzēja nojaukt visu Puig. 1975. gadā sabruka divas mājas, un gāja bojā māte un viņas mazais dēls. Iedzīvotāji prasīja rajonu salabot, nevis nojaukt, un 1980. gadā radās plāns to izdarīt."
+  ],
+  "visitas": {
+    "la-gargola-que-tiene-frio": {
+      "titulo": "Ūdensmetējs, kuram salst",
+      "dato": "Kāds Llotja ūdensmetējs jau gadsimtiem sūdzas par laiku: „O com es fret”, ak, cik auksti.",
+      "historia": "Guillem Sagrera tirgotāju namu uzcēla no 1426. līdz 1447. gadam. Iekšā ir sešas vītas kolonnas bez kapiteļiem, kas augšā atveras kā palmas. Virs durvīm eņģelis sargā preces. Kad tirdzniecība panīka, nams kalpoja par noliktavu un lielgabalu fabriku.",
+      "donde": "La Llotja, Plaça de la Llotja.",
+      "antes": "No ārpuses to var redzēt vienmēr. Lai tiktu iekšā, skaties, vai ir izstāde."
+    },
+    "la-muralla-que-quisieron-tirar": {
+      "titulo": "Mūris, ko gribēja nojaukt",
+      "dato": "1963. gadā Sant Pere bastiona īpašnieki nojauca daļu pilsētas mūra, lai varētu būvēt.",
+      "historia": "Bastions bija no 1578. gada un līdz 1952. gadam piederēja armijai. Pilsēta protestēja, un drīz paziņoja, ka īpašnieks un būvuzņēmējs nonāks cietumā. Atlikušo daļu aizsargāja un atjaunoja. Kopš 2004. gada tas ir mākslas muzejs Es Baluard.",
+      "donde": "Es Baluard, Plaça de la Porta de Santa Catalina.",
+      "antes": "Muzejā ieeja ir par maksu. Noskaidro darba laiku."
+    },
+    "el-paseo-que-fue-rio": {
+      "titulo": "Promenāde, kas bija upe",
+      "dato": "Pa Born uz jūru plūda sa Riera. 1403. gada oktobrī tā pēkšņi pārplūda un nogalināja ap 5000 cilvēku.",
+      "historia": "1613. gadā to sāka vadīt ārpus pilsētas mūra, bet gultni aizbēra. Palika garš līdzenums, un no tā radās promenāde. Bruņurupuču strūklaka ir no 1833. gada un veltīta princesei, vēlākajai Isabel II.",
+      "donde": "Passeig del Born, no Font de les Tortugues."
+    }
+  }
+}

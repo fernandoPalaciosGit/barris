@@ -1,0 +1,30 @@
+{
+  "huella": "a832a2ff67a9",
+  "lema": "Karotāju mūku rajons",
+  "parrafos": [
+    "Pēc 1229. gada iekarošanas Kalatravas ordeņa bruņinieki te, pilsētas pašā malā, saņēma zemi. No viņiem palicis vārds.",
+    "Vēlāk te dzīvoja ādmiņi. Blakus bija Call, kur bija jādzīvo ebrejiem. 1391. gadā tam uzbruka, un gāja bojā ap 300 cilvēku."
+  ],
+  "visitas": {
+    "el-portero-santo": {
+      "titulo": "Durvju sargs, kas kļuva svēts",
+      "dato": "Monti-sion baznīcu uzcēla vietā, kur bija stāvējusi lielā sinagoga. Tās svētais nebija ne bīskaps, ne moceklis: viņš vēra durvis.",
+      "historia": "Jezuīti ieradās 1561. gadā un apmetās te. Viens no viņiem, Alonso Rodríguez, daudzus gadus bija nama durvju sargs. Viņš apglabāts pirmajā kapelā pa kreisi.",
+      "donde": "Església de Monti-sion, Carrer de Monti-sion.",
+      "antes": "Noskaidro, kad baznīca ir atvērta."
+    },
+    "el-mundo-en-seis-tablas": {
+      "titulo": "Pasaule, uzzīmēta šajā rajonā",
+      "dato": "Ap 1375. gadu kādā ebreju kvartāla namā tēvs un dēls uzzīmēja visu pasauli. Tagad to sauc par Katalāņu atlantu, un tas ir Parīzē.",
+      "historia": "Tie bija Abraham Cresques un viņa dēls Jafudà. Atlantu pasūtīja Aragonas princis Huans kā dāvanu brālēnam, nākamajam Francijas karalim. Jafudà te ir statuja ar kartēm un cirkuli.",
+      "donde": "Plaça del Temple, la Calatrava."
+    },
+    "doce-columnas-de-segunda-mano": {
+      "titulo": "Divpadsmit lietotas kolonnas",
+      "dato": "Banys Àrabs ir musulmaņu Palmas pirts, ap tūkstoš gadu veca. Kupols balstās uz divpadsmit kolonnām, un divu vienādu nav.",
+      "historia": "Domā, ka tās ņemtas no senākām ēkām, varbūt romiešu. Gaisma ieplūst pa apaļajiem caurumiem kupolā. Ārā ir dārzs, kas bija Can Fontirroig mājas sakņu dārzs.",
+      "donde": "Banys Àrabs, Palmas vecpilsētā.",
+      "antes": "Ieeja ir par maksu. Noskaidro darba laiku."
+    }
+  }
+}

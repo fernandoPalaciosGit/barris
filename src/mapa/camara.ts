@@ -107,26 +107,35 @@ export const vuelo = (a: Camara, b: Camara) => {
   }
 }
 
-/** Dos barriadas que se tocan, o casi: de una a otra se pasea, no se vuela. */
-export const vecinas = ([a0, b0, a1, b1]: Caja, [c0, d0, c1, d1]: Caja) => a0 <= c1 + 1 && c0 <= a1 + 1 && b0 <= d1 + 1 && d0 <= b1 + 1
-
-/** Al pasar a una vecina, cuánto más lejos o más cerca que su encuadre se puede seguir mirando. */
+/** Hasta cuántas veces más lejos que su encuadre se mira una zona sin que haga falta acercarse. */
 const HOLGURA = 1.5
-const LUPA = 3.5
 
 /**
- * Vista de una barriada vecina que conserva la altura de ahora siempre que se pueda. Si la persona se había acercado a
- * mano, sigue así de cerca, sobre el centro de la nueva, en vez de alejarse hasta que quepa entera.
+ * Vista de una zona elegida desde cerca: la misma distancia, nunca más lejos. Si cabe, se centra. Si no cabe, va al
+ * centro el sitio tocado, sin pasarse de los bordes de la zona.
+ * Sale `null` si se mira desde lejos, o si el sitio no está a la vista: entonces toca volar hasta su encuadre.
  */
-export const alLado = (actual: Camara, encuadre: Camara, aMano: boolean, [x, z]: [number, number], lienzo: Lienzo, zona: Zona): Camara => {
-  const deCerca = aMano && actual.d < encuadre.d
-  const d = deCerca ? Math.max(actual.d, encuadre.d / LUPA) : entre(actual.d, encuadre.d, encuadre.d * HOLGURA)
+export const sinAlejarse = (actual: Camara, encuadre: Camara, [x0, z0, x1, z1]: Caja, sitio: { x: number; z: number }, lienzo: Lienzo, zona: Zona): Camara | null => {
+  if (actual.d > encuadre.d * HOLGURA) return null
+  const toque = proyectar(actual, lienzo, sitio.x, 0, sitio.z)
+  if (toque.x < 0 || toque.x > lienzo.ancho || toque.y < 0 || toque.y > lienzo.alto) return null
+  // El hueco libre, medido en el suelo desde la cámara. A una misma distancia no cambia al moverse.
   const medio = { x: (zona.x0 + zona.x1) / 2, y: (zona.y0 + zona.y1) / 2 }
-  const [mira, c] = [suelo(encuadre, lienzo, medio), suelo({ x: 0, z: 0, d }, lienzo, medio)]
-  return { x: (deCerca ? x : mira.x) - c.x, z: (deCerca ? z : mira.z) - c.z, d }
+  const hueco = (x: number, y: number) => suelo({ x: 0, z: 0, d: actual.d }, lienzo, { x, y })
+  const correr = (a: number, b: number, dedo: number, A: number, B: number, centro: number) =>
+    b - a <= B - A ? (a + b - A - B) / 2 : entre(dedo - centro, a - A, b - B)
+  const c = hueco(medio.x, medio.y)
+  const camara = {
+    x: correr(x0, x1, sitio.x, hueco(zona.x0, medio.y).x, hueco(zona.x1, medio.y).x, c.x),
+    z: correr(z0, z1, sitio.z, hueco(medio.x, zona.y0).z, hueco(medio.x, zona.y1).z, c.z),
+    d: actual.d,
+  }
+  // Abajo el hueco abarca menos suelo que en medio: un sitio tocado junto a la orilla podría quedarse fuera.
+  const p = proyectar(camara, lienzo, sitio.x, 0, sitio.z)
+  return llevar(camara, lienzo, p, { x: entre(p.x, zona.x0, zona.x1), y: entre(p.y, zona.y0, zona.y1) })
 }
 
-/** Paseo entre vecinas: sin subir por el camino, con arranque y frenada más largos que los del vuelo. */
+/** Paseo entre vistas a la misma altura: sin subir por el camino, con arranque y frenada más largos que los del vuelo. */
 export const paseo = (a: Camara, b: Camara) => {
   const salto = Math.hypot(b.x - a.x, b.z - a.z) / Math.max(a.d, b.d)
   const cambio = Math.abs(Math.log(b.d / a.d))

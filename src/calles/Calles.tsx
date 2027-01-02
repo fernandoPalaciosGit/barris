@@ -1,9 +1,10 @@
 import { useEffect, useImperativeHandle, useRef, type Ref } from 'react'
+import type { Recuadro } from '../areas/vecinos.ts'
 import { registrar } from '../fallos/registro.ts'
 import { proyectar, type Camara, type Lienzo } from '../mapa/camara.ts'
 import type { Suelo } from '../ubicacion/Ubicacion.tsx'
 import type { Sitio } from '../ubicacion/tierra.ts'
-import { ASOMAN, centroEscrito, colocar, traerCalles, type Calle, type Puesto, type Recuadro } from './calles.ts'
+import { ASOMAN, centroEscrito, colocar, traerCalles, type Calle, type Puesto } from './calles.ts'
 import './calles.css'
 
 export type ManejoCalles = {

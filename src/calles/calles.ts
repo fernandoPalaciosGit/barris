@@ -1,5 +1,6 @@
 // Los nombres de las calles: dónde cabe cada uno en la pantalla y en qué calle cae un sitio. Sin React ni three.
 import { proyectar, suelo, type Camara, type Lienzo, type Punto } from '../mapa/camara.ts'
+import type { Recuadro } from '../areas/vecinos.ts'
 import { METROS, type Sitio } from '../ubicacion/tierra.ts'
 
 /** Pasos por unidad del mapa: los de scripts/palma/calles.py. */
@@ -94,7 +95,6 @@ const COMBA = 7
 const CABE = 0.62
 const MARGEN = 14
 
-export type Recuadro = [number, number, number, number]
 /** Un nombre puesto: sus dos puntas y su centro, en el mapa. */
 export type Puesto = { calle: Calle; linea: Linea; s: number; en: Sitio; a: Sitio; b: Sitio }
 

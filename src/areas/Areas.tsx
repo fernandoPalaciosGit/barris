@@ -1,4 +1,4 @@
-import { TEXTOS_AREAS } from '@pobles/textos/areas'
+import { TEXTOS_AREAS, type IdArea } from '@pobles/textos/areas'
 import '@fontsource-variable/literata/wght-italic.css'
 import { useEffect, useImperativeHandle, useRef, type Ref } from 'react'
 import { useIdioma, useTextos } from '../idiomas/idioma.ts'
@@ -6,6 +6,7 @@ import '../leyendas/mar.css'
 import { grano, proyectar, type Camara, type Lienzo, type Punto } from '../mapa/camara.ts'
 import { ANCHO, ISLA } from '../mapa/marco.ts'
 import { AREAS, fuerzaAreas } from './areas.ts'
+import { AGUANTA, colocar, emparejar, HASTA, ocupan, vecinoEn, type Pareja, type Recuadro } from './vecinos.ts'
 import './areas.css'
 
 export type ManejoAreas = {
@@ -13,6 +14,12 @@ export type ManejoAreas = {
   mover: (camara: Camara, lienzo: Lienzo, entera: number) => void
   /** El área cuyo nombre está bajo el dedo: alguno se escribe sobre el mar. */
   en: (punto: Punto) => string | null
+  /** Con el mapa parado, busca sitio para los nombres que van junto a los límites. Si la clave no cambia, no hace nada. */
+  nombrar: (clave: string, camara: Camara, lienzo: Lienzo, entera: number, fronteras: ArrayLike<number>, ocupado: () => Recuadro[], areaBajo: (punto: Punto) => IdArea | null) => void
+  /** El área cuyo nombre, junto a un límite, está bajo el dedo. */
+  vecino: (punto: Punto) => IdArea | null
+  /** Lo que ocupan ahora los nombres que van junto a los límites. */
+  ocupado: () => Recuadro[]
 }
 type Props = {
   ref: Ref<ManejoAreas>
@@ -38,6 +45,22 @@ export default function Areas({ ref, abierta, onAbrir, onListo }: Props) {
   const nodos = useRef(new Map<string, HTMLButtonElement>())
   const sitios = useRef<(Punto & { id: string; giro: number; ancho: number; alto: number })[]>([])
 
+  const cajaVecinos = useRef<HTMLDivElement>(null)
+  /** Los nombres puestos junto a los límites, y desde dónde se eligió su sitio. */
+  const vecinos = useRef({ parejas: [] as Pareja[], clave: '', d: 0 })
+  const vista = useRef<[Camara, Lienzo] | null>(null)
+  const ponerVecinos = (camara: Camara, lienzo: Lienzo) => {
+    const { parejas, d } = vecinos.current
+    vista.current = [camara, lienzo]
+    const vale = Math.abs(Math.log(camara.d / (d || 1))) < AGUANTA
+    const puestos = vale ? parejas.flatMap((p) => colocar(p, camara, lienzo)) : []
+    ;[...cajaVecinos.current!.children].forEach((nodo, i) => {
+      const puesto = puestos[i]
+      nodo.classList.toggle('visible', !!puesto)
+      if (puesto) (nodo as HTMLElement).style.transform = `translate(${puesto.x.toFixed(1)}px, ${puesto.y.toFixed(1)}px) rotate(${puesto.giro.toFixed(3)}rad) translate(-50%, -50%)`
+    })
+  }
+
   useEffect(onListo, [onListo])
   useImperativeHandle(ref, () => ({
     mover: (camara, lienzo, entera) => {
@@ -52,6 +75,26 @@ export default function Areas({ ref, abierta, onAbrir, onListo }: Props) {
         return { id, x, y, giro, ancho: ((nodo?.textContent?.length ?? 0) * letra) / 2, alto: letra }
       })
       sitios.current = fuerza > 0.5 ? nuevos : []
+      ponerVecinos(camara, lienzo)
+    },
+    nombrar: (clave, camara, lienzo, entera, fronteras, ocupado, areaBajo) => {
+      if (clave === vecinos.current.clave) return
+      const antes = Math.abs(Math.log(camara.d / (vecinos.current.d || 1))) < AGUANTA ? vecinos.current.parejas : []
+      const parejas = camara.d < entera * HASTA ? emparejar(fronteras, { camara, lienzo, ocupado: ocupado(), areaBajo, antes }) : []
+      vecinos.current = { parejas, clave, d: camara.d }
+      const rotulos = parejas.flatMap(({ lados }) => lados.map((id) => AREAS.find((a) => a.id === id)!.rotulo))
+      ;[...cajaVecinos.current!.children].forEach((nodo, i) => rotulos[i] && nodo.textContent !== rotulos[i] && (nodo.textContent = rotulos[i]))
+      ponerVecinos(camara, lienzo)
+    },
+    vecino: (punto) => {
+      const { parejas, d } = vecinos.current
+      if (!vista.current || Math.abs(Math.log(vista.current[0].d / (d || 1))) >= AGUANTA) return null
+      return vecinoEn(parejas, ...vista.current, punto)
+    },
+    ocupado: () => {
+      const { parejas, d } = vecinos.current
+      if (!vista.current || Math.abs(Math.log(vista.current[0].d / (d || 1))) >= AGUANTA) return []
+      return ocupan(parejas, ...vista.current)
     },
     en: ({ x, y }) =>
       sitios.current.find((s) => {
@@ -89,6 +132,13 @@ export default function Areas({ ref, abierta, onAbrir, onListo }: Props) {
           </li>
         ))}
       </ul>
+      {/* Repiten los de la lista, que son los que se oyen. Los toques los recoge .tacto. */}
+      <div className="vecinos" ref={cajaVecinos} lang="ca" aria-hidden="true">
+        <span />
+        <span />
+        <span />
+        <span />
+      </div>
       <div aria-live="polite">
         {area && (
           // Con la pantalla tumbada, lo que se cuenta va al lado contrario.

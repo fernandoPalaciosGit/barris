@@ -47,6 +47,10 @@ const cajaNombre = ({ x, y }: Rotulo, { nombre }: Pueblo, cerca: boolean, elegid
   return [x - medio, y - alto, x + medio, y + alto]
 }
 
+/** Lo que ocupan en la pantalla los nombres que se ven. */
+export const ocupadas = (rotulos: Rotulo[], vistos: Vistos, d: number, elegido: string | null) =>
+  rotulos.flatMap((r, i) => (vistos.has(r.id) ? [cajaNombre(r, PUEBLOS[i], d < GRANDES, r.id === elegido)] : []))
+
 const libre = (puestas: Recuadro[], c: Recuadro) => !puestas.some((o) => c[0] < o[2] && o[0] < c[2] && c[1] < o[3] && o[1] < c[3])
 
 /** Aire que se deja entre un rótulo y la pieza levantada, en píxeles. */
@@ -122,10 +126,6 @@ export const visibles = (rotulos: Rotulo[], { d, elegido, antes, nucleos, pisado
   }
   return vistos
 }
-
-/** Lo que ocupan en la pantalla los nombres que se ven. */
-export const ocupados = (rotulos: Rotulo[], vistos: Vistos, d: number, elegido: string | null): Recuadro[] =>
-  rotulos.flatMap((r, i) => (vistos.has(r.id) ? [cajaNombre(r, PUEBLOS[i], d < GRANDES, r.id === elegido)] : []))
 
 /** Alto mínimo que se deja al dedo sobre un nombre, a cada lado. */
 const DEDO = 16

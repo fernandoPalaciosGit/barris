@@ -6,7 +6,7 @@ import { grano, MAR_ADENTRO, proyectar, type Camara, type Lienzo, type Punto } f
 import { ANCHO } from '../mapa/marco.ts'
 import * as memoria from '../memoria.ts'
 import { ESPERA, Gesto, pararRosa } from './gestos.ts'
-import { aLaVista, escalaFigura, leerHalladas, type Leyenda } from './leyendas.ts'
+import { aLaVista, escalaFigura, leerHalladas, sitioRoqueta, type Leyenda } from './leyendas.ts'
 import './mar.css'
 
 const CLAVE = 'barris:leyendas'
@@ -129,10 +129,9 @@ export default function Mar({ ref, oculto, onListo }: Props) {
         return { ...p, l, ancho: l.ancho * talla, rumbo: { x: (h.x - p.x) / largo, y: (h.y - p.y) / largo }, visible: fuerza > 0.5 }
       })
       const piedra = oculto ? 0 : entre((k - MAR_ADENTRO + 0.2) / 0.14)
-      // Debajo de la isla o, con la pantalla tumbada, a su derecha.
-      const tumbada = lienzo.ancho > lienzo.alto
-      const { x, y } = tumbada ? proyectar(camara, lienzo, 1000, 0, 480) : proyectar(camara, lienzo, 500, 0, 1020)
-      roqueta.current?.style.setProperty('transform', `translate(${(tumbada ? x + 180 : x).toFixed(1)}px, ${(tumbada ? y - 75 : y).toFixed(1)}px)`)
+      const [rx, rz] = sitioRoqueta(lienzo)
+      const { x, y } = proyectar(camara, lienzo, rx, 0, rz)
+      roqueta.current?.style.setProperty('transform', `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px)`)
       roqueta.current?.style.setProperty('opacity', piedra.toFixed(2))
       roqueta.current?.style.setProperty('visibility', piedra > 0 ? 'visible' : 'hidden')
     },

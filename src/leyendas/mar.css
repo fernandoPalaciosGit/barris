@@ -65,10 +65,20 @@
 
 /* Lejos del todo, la isla es una piedra */
 .roqueta { position: absolute; left: 0; top: 0; width: 0; opacity: 0; visibility: hidden; color: #f8edcf; text-align: center; }
-.roqueta > * { display: block; width: 300px; margin-left: -150px; }
+.roqueta > * { display: block; width: 240px; margin-left: -120px; }
 .roqueta b { font: italic 500 2rem/1.2 'Literata Variable', serif; }
 .roqueta i { margin-top: 4px; font: italic 400 1.0625rem/1.3 'Literata Variable', serif; }
 .roqueta span { margin-top: 10px; font: 400 0.9375rem/1.4 'Literata Variable', serif; opacity: 0.85; text-wrap: balance; }
+/* De pie solo cabe a lo ancho de la bahía, y tumbada en un móvil, a poniente. */
+@media (orientation: portrait) {
+  .roqueta > * { width: 184px; margin-left: -92px; }
+}
+@media (orientation: landscape) and (max-height: 500px) {
+  .roqueta > * { width: 170px; margin-left: -85px; }
+  .roqueta b { font-size: 1.35rem; }
+  .roqueta i { margin-top: 0; font-size: 0.8125rem; }
+  .roqueta span { margin-top: 3px; font-size: 0.75rem; line-height: 1.25; }
+}
 @media (orientation: portrait) and (max-height: 620px) {
   .roqueta b { font-size: 1.5rem; }
   .roqueta i { margin-top: 0; font-size: 0.9375rem; }

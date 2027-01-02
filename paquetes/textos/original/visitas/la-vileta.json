@@ -1,0 +1,99 @@
+[
+  {
+    "id": "un-barrio-dentro-de-una-finca",
+    "titulo": "Las calles que no van rectas",
+    "dato": "En el núcleo viejo las calles se estrechan y se tuercen. Es lo primero que se construyó, desde 1740.",
+    "historia": "Basta cruzar a Son Serra para notar el cambio: allí, desde 1820, ya las trazaron a cordel. En un paseo corto se ve cómo cambió la manera de hacer un barrio en ochenta años.",
+    "temas": [
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Alrededor del carrer del Comte, en la Vileta.",
+    "lugar": [
+      39.5952,
+      2.6151
+    ],
+    "fuentes": [
+      [
+        "Son Palmer, El terme de Palma",
+        "https://eltermedepalma.net/2024/02/15/son-palmer-2/"
+      ],
+      [
+        "Son Serra-La Vileta, Wikipedia",
+        "https://es.wikipedia.org/wiki/Son_Serra-La_Vileta"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "una-iglesia-con-prisa",
+    "titulo": "La iglesia que se quedó pequeña",
+    "dato": "La Vileta tuvo iglesia en 1802. Once años después ya empezaban otra.",
+    "historia": "La nueva, de 1813, es la que se ve. Tardó un siglo en ser parroquia: hasta 1913 dependió de la de Santa Creu, en el centro de Palma.",
+    "temas": [
+      "Raíces y linajes",
+      "Fiesta y tradición"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Església de la Immaculada Concepció, en la Vileta.",
+    "lugar": [
+      39.5948,
+      2.6161
+    ],
+    "fuentes": [
+      [
+        "sa Vileta, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/sa-vileta"
+      ],
+      [
+        "La Immaculada Concepció, Mallorca.com",
+        "https://www.mallorca.com/es/guia/lugares-de-interes/la-immaculada-concepcio-2"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "la-casa-con-la-fecha-en-romano",
+    "titulo": "La casa que espera",
+    "dato": "Sobre el portal de Son Peretó pone MDCCCLV: el año en que renovaron las casas.",
+    "historia": "Eran tierras de almendros. El Ayuntamiento se quedó las casas en los noventa, y los vecinos llevan más de treinta años pidiendo que las arregle y les dé uso. Nadie sabe quién fue Peretó.",
+    "temas": [
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Cases de Son Peretó, junto al parque del mismo nombre. Se ven desde fuera.",
+    "lugar": [
+      39.5894,
+      2.623
+    ],
+    "fuentes": [
+      [
+        "Son Peretó, El terme de Palma",
+        "https://eltermedepalma.net/2022/01/07/son-pereto/"
+      ],
+      [
+        "Son Flor i Son Peretó, petición vecinal",
+        "https://www.change.org/p/son-flor-i-son-peret%C3%B3-han-de-ser-rehabilitades-per-l-ajuntament-de-palma"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  }
+]

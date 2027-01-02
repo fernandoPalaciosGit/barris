@@ -1,0 +1,102 @@
+[
+  {
+    "id": "el-castillo-redondo",
+    "titulo": "El castillo redondo",
+    "dato": "La cárcel de Bellver se llamaba l’Olla, la olla. Estaba en el sótano de la torre grande, separada del castillo por un puente.",
+    "historia": "El castillo se empezó hacia 1300 como casa del rey Jaume II. Es redondo, y una guía dice que no hay otro así en España. Después fue prisión: Jovellanos pasó aquí seis años, hasta 1808. En la terraza de arriba quedan dibujos y letras de los presos. Todo alrededor es un bosque de pinos.",
+    "temas": [
+      "Raíces y linajes",
+      "Naturaleza escondida"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Castell de Bellver, en medio del Bosc de Bellver.",
+    "lugar": [
+      39.5638,
+      2.6193
+    ],
+    "antes": "El bosque es libre. Para entrar en el castillo hace falta entrada.",
+    "fuentes": [
+      [
+        "Castell de Bellver, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/castell-de-bellver"
+      ],
+      [
+        "Castell de Bellver, Illes Balears",
+        "https://www.illesbalears.travel/en/mallorca/castle-bellver"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "cuarenta-dias-de-espera",
+    "titulo": "El parque donde se esperaba",
+    "dato": "Este jardín fue un lazareto. Aquí aguardaban los sospechosos de traer la peste, sin poder pisar la ciudad.",
+    "historia": "Se levantó a mediados del siglo XVII, por una epidemia que barrió el Mediterráneo. Quedan los arcos de la entrada y parte del muro. El parque es de 1970.",
+    "temas": [
+      "Leyendas y lugares con nombre",
+      "Naturaleza escondida"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Parc de la Quarentena, entre El Terreno y el paseo marítimo.",
+    "lugar": [
+      39.5611,
+      2.6264
+    ],
+    "fuentes": [
+      [
+        "El Terreno, Mallorca Global Mag",
+        "https://mallorcaglobalmag.es/en/el-terreno-bartomeu-bestard/"
+      ],
+      [
+        "Garden sa Quarantena, Illes Balears",
+        "https://www.illesbalears.travel/en/mallorca/garden-sa-quarantena"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "la-plaza-que-no-dormia",
+    "titulo": "La plaza que no dormía",
+    "dato": "En los años cincuenta y sesenta, la plaza Gomila se conocía en medio mundo por sus terrazas y sus salas de fiesta.",
+    "historia": "El barrio ya venía animado: en 1936 tenía 15 hoteles. Luego el paseo marítimo le quitó los baños de mar, y la noche se fue a otra parte.",
+    "temas": [
+      "Leyendas y lugares con nombre",
+      "Fiesta y tradición"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Plaça Gomila, en El Terreno.",
+    "lugar": [
+      39.5629,
+      2.6258
+    ],
+    "fuentes": [
+      [
+        "Paseo por El Terreno, Última Hora",
+        "https://www.ultimahora.es/noticias/local/2018/01/28/323469/paseo-por-terreno.html"
+      ],
+      [
+        "La ciudad turística toma forma, Palma XXI",
+        "https://palmaxxi.com/capitols/la-ciutat-turistica-pren-forma/"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  }
+]

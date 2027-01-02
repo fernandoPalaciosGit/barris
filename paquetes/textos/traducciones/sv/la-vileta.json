@@ -1,0 +1,28 @@
+{
+  "huella": "d77cc054b4c9",
+  "lema": "Den lilla staden",
+  "parrafos": [
+    "Vileta betyder liten stad. Den föddes på ett gods, Son Palmer, när ägaren delade upp det i tomter mellan 1740 och 1742. Folk kallade platsen el Patatí.",
+    "Här bodde bönder och män som bröt gips i gruvorna intill. Senare kom familjer från Palma för att tillbringa sommaren. Son Serra, grannen, fylldes av raka gator från 1820."
+  ],
+  "visitas": {
+    "un-barrio-dentro-de-una-finca": {
+      "titulo": "Gatorna som inte vill gå rakt",
+      "dato": "I den gamla kärnan blir gatorna smala och krokiga. Här byggde man först, från 1740.",
+      "historia": "Det räcker att gå över till Son Serra för att märka skillnaden: där drogs de raka från 1820. På en kort promenad ser man hur sättet att bygga en stadsdel ändrades på åttio år.",
+      "donde": "Kring Carrer del Comte, i la Vileta."
+    },
+    "una-iglesia-con-prisa": {
+      "titulo": "Kyrkan som inte räckte",
+      "dato": "La Vileta fick en kyrka 1802. Elva år senare började man redan på nästa.",
+      "historia": "Den nya, påbörjad 1813, är den man ser. Det tog ett sekel innan den blev församlingskyrka: till 1913 hörde den till Santa Creu i centrala Palma.",
+      "donde": "Kyrkan Immaculada Concepció, i la Vileta."
+    },
+    "la-casa-con-la-fecha-en-romano": {
+      "titulo": "Huset som väntar",
+      "dato": "Ovanför porten till Son Peretó står det MDCCCLV: året då husen rustades upp.",
+      "historia": "Här växte mandelträd. Kommunen tog över husen på nittiotalet, och de boende har i mer än trettio år bett att de ska lagas och användas. Ingen vet vem Peretó var.",
+      "donde": "Cases de Son Peretó, intill parken med samma namn. Ses utifrån."
+    }
+  }
+}

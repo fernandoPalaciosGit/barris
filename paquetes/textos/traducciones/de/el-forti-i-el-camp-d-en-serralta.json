@@ -1,0 +1,36 @@
+{
+  "huella": "4d90fe1f7e04",
+  "lema": "Das Fort, das seinen Namen hinterließ",
+  "parrafos": [
+    "El Fortí war wirklich ein Fort: ein Hornwerk, eine vorgeschobene Verteidigung vom Ende des 17. Jahrhunderts. Jahrzehntelang hieß der Platz auch so, Hornabeque.",
+    "Als Anfang des 20. Jahrhunderts die Stadtmauer fiel, war dies eines der ersten neuen Viertel. Häuser, eine Radrennbahn und ein Fußballplatz wuchsen zusammen auf."
+  ],
+  "visitas": {
+    "el-oval-vacio": {
+      "titulo": "Die Bahn, die auf Bäume wartete",
+      "dato": "1903 eröffnete hier eine Radrennbahn, eine der besten Spaniens. 1973 schloss sie.",
+      "historia": "Lange vorher, im 14. Jahrhundert, spannten und trockneten die Wollkämmer hier ihre Tücher. 1917 trat der Boxer Jack Johnson auf. Jetzt will die Stadt aus dem Oval einen Park machen.",
+      "donde": "Velòdrom del Tirador, neben der Riera. Von außen zu sehen.",
+      "antes": "Schau nach, wie weit die Arbeiten am Park sind."
+    },
+    "una-puerta-sin-estadio": {
+      "titulo": "Ein Tor ohne Stadion",
+      "dato": "Der RCD Mallorca spielte hier von 1945 bis 1999. Vom Platz ist ein Stück Fassade mit dem Tor geblieben.",
+      "historia": "Erst hieß er es Fortí, wie das Viertel, und ab 1960 Lluís Sitjar, nach einem Vereinspräsidenten. Abgerissen wurde er zwischen 2014 und 2015.",
+      "donde": "Ehemaliges Stadion Lluís Sitjar, nahe der Plaça Barcelona. Von außen zu sehen."
+    },
+    "el-obispo-de-los-patines": {
+      "titulo": "Der Bischof auf Rollschuhen",
+      "dato": "Der Platz heißt nach einem Bischof, Berenguer de Palou, der mit Jaume I. kam. Alle nennen ihn dels Patins, den mit den Rollschuhen.",
+      "historia": "1954 eröffnete hier eine Rollschuhbahn, mit einem Hockeyspiel der Balearen gegen Uruguay. Uruguay gewann. Davor stand in dieser Ecke die alte Stierkampfarena.",
+      "donde": "Plaça del Bisbe Berenguer de Palou."
+    },
+    "la-isla-en-postales": {
+      "titulo": "Die Insel auf Postkarten",
+      "dato": "Josep Planas i Montanyà fotografierte Mallorca, als es sich mit Touristen füllte. Allein an Postkarten sind rund 30.000 geblieben.",
+      "historia": "1947 eröffnete er sein erstes Geschäft in Palma, und hier, im Carrer de Sant Ferran, entwickelte er seine Bilder. Seine Enkelin Marina Planas pflegt das Archiv. Seit 2015 ist es ein Kulturzentrum.",
+      "donde": "Casa Planas, Carrer de Sant Ferran.",
+      "antes": "Geöffnet für Veranstaltungen und Besuche. Frag, wann."
+    }
+  }
+}

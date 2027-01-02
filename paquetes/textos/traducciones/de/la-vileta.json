@@ -1,0 +1,28 @@
+{
+  "huella": "d77cc054b4c9",
+  "lema": "Die kleine Stadt",
+  "parrafos": [
+    "Vileta heißt kleine Stadt. Sie entstand auf einem Gut, Son Palmer, als der Besitzer es zwischen 1740 und 1742 in Bauplätze aufteilte. Die Leute nannten den Ort el Patatí.",
+    "Hier wohnten Bauern und Männer, die in den nahen Gruben Gips abbauten. Später kamen Familien aus Palma für den Sommer. Son Serra, das Gut nebenan, füllte sich ab 1820 mit geraden Straßen."
+  ],
+  "visitas": {
+    "un-barrio-dentro-de-una-finca": {
+      "titulo": "Die Straßen, die nicht gerade wollen",
+      "dato": "Im alten Kern werden die Straßen eng und krumm. Hier baute man zuerst, ab 1740.",
+      "historia": "Man muss nur nach Son Serra hinübergehen, um den Unterschied zu merken: Dort zog man sie ab 1820 schnurgerade. Auf einem kurzen Spaziergang sieht man, wie sich der Bau eines Viertels in achtzig Jahren änderte.",
+      "donde": "Rund um den Carrer del Comte, in la Vileta."
+    },
+    "una-iglesia-con-prisa": {
+      "titulo": "Die Kirche, die nicht reichte",
+      "dato": "La Vileta bekam 1802 eine Kirche. Elf Jahre später begann man schon die nächste.",
+      "historia": "Die neue, 1813 begonnen, ist die, die man sieht. Es dauerte ein Jahrhundert, bis sie Pfarrkirche wurde: Bis 1913 gehörte sie zu Santa Creu im Zentrum von Palma.",
+      "donde": "Kirche der Immaculada Concepció, in la Vileta."
+    },
+    "la-casa-con-la-fecha-en-romano": {
+      "titulo": "Das Haus, das wartet",
+      "dato": "Über dem Portal von Son Peretó steht MDCCCLV: das Jahr, in dem die Häuser erneuert wurden.",
+      "historia": "Hier wuchsen Mandelbäume. Die Stadt übernahm die Häuser in den neunziger Jahren, und die Nachbarn bitten seit mehr als dreißig Jahren darum, sie herzurichten und zu nutzen. Wer Peretó war, weiß niemand.",
+      "donde": "Cases de Son Peretó, neben dem gleichnamigen Park. Von außen zu sehen."
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "huella": "e79f588e40cf",
+  "lema": "El poble de la roba amagada",
+  "parrafos": [
+    "Gènova podria venir del contraban. Hi hagué secrets, amagatalls on es guardava roba duita de Gènova, i el nom s’hi hauria quedat. Es contà el 1921, i als veïnats no els desagrada: la revista de la seva associació es diu «Gènero de Gènova».",
+    "El 1774 hi vivien 198 persones. Quedava fora de la murada, al camí d’Andratx, al peu de la serra de na Burguesa. L’església és del 1860."
+  ],
+  "visitas": {
+    "buscaban-agua": {
+      "titulo": "Cercaven aigua",
+      "dato": "El 1906 l’amo d’aquest terreny cavà per fer un aljub. Se li obrí una cova.",
+      "historia": "Baixa 36 metres entre columnes de pedra, davall un barri de cases corrents. A dins fa sempre la mateixa temperatura, uns 18 graus, tant si plou com si l’agost crema.",
+      "donde": "Coves de Gènova, al barri de Gènova.",
+      "antes": "S’hi entra amb guia. Confirma els dies de visita."
+    },
+    "la-virgen-que-llego-en-grua": {
+      "titulo": "La Mare de Déu que arribà amb grua",
+      "dato": "La idea de posar una figura en aquest cim és del 1924. L’estàtua arribà el 1985.",
+      "historia": "Als anys seixanta encarregaren un àngel de 17 metres i 70 tones, i el deixaren el 1969 perquè era car. Al final pujaren una Mare de Déu d’acer inoxidable damunt una torre de 22 metres. Unes 4.000 persones miraren com la hi posava la grua.",
+      "donde": "Mirador de na Burguesa, damunt Gènova."
+    },
+    "la-de-las-buenas-noticias": {
+      "titulo": "La de les bones noves",
+      "dato": "A aquesta Mare de Déu els mariners li demanaven la bona nova que més importa: tornar.",
+      "historia": "El llogaret ja consta el 1675. A finals del segle XVIII l’ermita queia, i la referen els doblers de la marquesa de Solleric, el marit de la qual tenia vaixells mercants i corsaris. La gent de mar hi penjava els seus exvots.",
+      "donde": "Santuari de la Bonanova."
+    }
+  }
+}

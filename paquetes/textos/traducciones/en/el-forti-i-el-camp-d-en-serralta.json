@@ -1,0 +1,36 @@
+{
+  "huella": "4d90fe1f7e04",
+  "lema": "The fort that left its name",
+  "parrafos": [
+    "El Fortí really was a fort: a hornwork, a forward defence built in the late 17th century. For decades the square was called just that, Hornabeque.",
+    "When the city wall came down, in the early 20th century, this was one of the first new neighbourhoods. Houses, a velodrome and a football ground grew up together."
+  ],
+  "visitas": {
+    "el-oval-vacio": {
+      "titulo": "The track that waited for trees",
+      "dato": "In 1903 a velodrome opened here, one of the best in Spain. It closed in 1973.",
+      "historia": "Long before, in the 14th century, the wool carders stretched and dried their cloth on this spot. In 1917 the boxer Jack Johnson put on a show here. Now the city wants to turn the oval into a park.",
+      "donde": "Velòdrom del Tirador, beside the Riera. Seen from outside.",
+      "antes": "See how the park works are coming along."
+    },
+    "una-puerta-sin-estadio": {
+      "titulo": "A gate without a stadium",
+      "dato": "Mallorca’s football club played here from 1945 to 1999. What is left of the ground is a piece of façade with its gate.",
+      "historia": "It was first called es Fortí, like the neighbourhood, and from 1960 Lluís Sitjar, after a club president. It was pulled down between 2014 and 2015.",
+      "donde": "Former Lluís Sitjar stadium, near the plaça Barcelona. Seen from outside."
+    },
+    "el-obispo-de-los-patines": {
+      "titulo": "The bishop on skates",
+      "dato": "The square is named after a bishop, Berenguer de Palou, who came with James I. Everyone calls it dels Patins, the one with the skates.",
+      "historia": "In 1954 a skating rink opened here, with a hockey match between the Balearics and Uruguay. Uruguay won. Before that, the old bullring stood in this same corner.",
+      "donde": "Plaça del Bisbe Berenguer de Palou."
+    },
+    "la-isla-en-postales": {
+      "titulo": "The island in postcards",
+      "dato": "Josep Planas i Montanyà photographed Mallorca as it filled with tourists. Of the postcards alone, some 30,000 remain.",
+      "historia": "He opened his first shop in Palma in 1947 and developed his pictures here, in the carrer de Sant Ferran. His granddaughter, Marina Planas, looks after the archive. Since 2015 it has been a cultural centre.",
+      "donde": "Casa Planas, carrer de Sant Ferran.",
+      "antes": "It opens for activities and visits. Check when."
+    }
+  }
+}

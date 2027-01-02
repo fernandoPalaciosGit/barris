@@ -1,0 +1,29 @@
+{
+  "huella": "986763623c37",
+  "lema": "La possessió dels Armadans",
+  "parrafos": [
+    "Son vol dir «això d’en»: aquí, dels Armadans. Antoni Armadans ajuntà dues terres el 1495 i en feu la possessió.",
+    "Joan March la comprà sencera el 1920 i començà a vendre-la en parcel·les dos anys després. D’aquí sortiren els carrers amb jardí, a una passa de la ciutat i al peu de Bellver."
+  ],
+  "visitas": {
+    "la-torre-y-la-esclava": {
+      "titulo": "La torre i l’infant",
+      "dato": "És el que queda de la possessió que donà nom al barri: una torre medieval entre xalets.",
+      "historia": "Conta la llegenda que una família rival pagà una esclava perquè tiràs l’hereu des de dalt, i que amb ell s’acabaren els Armadans. Sobre l’edat de la torre no hi ha acord: uns diuen segle XII, d’altres segle XV.",
+      "donde": "Carrer de Pilar Juncosa. És una casa particular: es mira des del carrer."
+    },
+    "espana-a-media-escala": {
+      "titulo": "Espanya a mitja escala",
+      "dato": "Aquí l’Alhambra és a dos carrers de la casa d’El Greco. Tot a la meitat de la seva mida.",
+      "historia": "És un poble inventat, amb 15 carrers i 12 places, que obrí el 1967. El dibuixà Fernando Chueca Goitia, que també treballà a la catedral de l’Almudena de Madrid. Barcelona ja en tenia un, però aquell nasqué per a una exposició i aquest, per als turistes.",
+      "donde": "Poble Espanyol, devora el bosc de Bellver.",
+      "antes": "Confirma els dies d’obertura."
+    },
+    "la-revista-del-barrio": {
+      "titulo": "La revista que dugué lluny el barri",
+      "dato": "Camilo José Cela llogà aquí un xalet a mitjan anys cinquanta. El 1956 fundà una revista i li posà el nom del barri.",
+      "historia": "Papeles de Son Armadans es llegí lluny de Mallorca i publicà escriptors exiliats en plena dictadura. Durà fins al 1979. El carrer del Bosc, on vivia, du avui el nom de Cela.",
+      "donde": "Carrer de Camilo José Cela."
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "huella": "4d90fe1f7e04",
+  "lema": "El fort que quedà en el nom",
+  "parrafos": [
+    "El Fortí fou de bon de veres un fort: un hornabec, una defensa avançada que es feu a finals del segle XVII. Durant dècades la plaça es digué així, Hornabeque.",
+    "Quan caigué la murada, a principis del segle XX, aquest fou un dels primers barris nous. Hi cresqueren junts les cases, un velòdrom i un camp de futbol."
+  ],
+  "visitas": {
+    "el-oval-vacio": {
+      "titulo": "La pista que esperà els arbres",
+      "dato": "El 1903 s’obrí aquí un velòdrom que fou dels millors d’Espanya. Tancà el 1973.",
+      "historia": "Molt abans, al segle XIV, els paraires estiraven i eixugaven aquí els seus draps. El 1917 passà per la pista el boxador Jack Johnson. Ara la ciutat vol convertir l’oval en parc.",
+      "donde": "Velòdrom del Tirador, devora la Riera. Es veu des de fora.",
+      "antes": "Mira com van les obres del parc."
+    },
+    "una-puerta-sin-estadio": {
+      "titulo": "Una porta sense estadi",
+      "dato": "El Mallorca jugà aquí des del 1945 fins al 1999. Del camp en queda un tros de façana amb la porta.",
+      "historia": "Es digué primer es Fortí, com el barri, i des del 1960 Lluís Sitjar, per un president del club. L’esbucaren entre 2014 i 2015.",
+      "donde": "Antic estadi Lluís Sitjar, prop de la plaça Barcelona. Es veu des de fora."
+    },
+    "el-obispo-de-los-patines": {
+      "titulo": "El bisbe dels patins",
+      "dato": "La plaça té nom de bisbe, Berenguer de Palou, que vengué amb Jaume I. Tothom li diu dels Patins.",
+      "historia": "El 1954 obriren aquí una pista de patinatge, i s’estrenà amb un partit d’hoquei entre Balears i Uruguai. Guanyà Uruguai. Abans, en aquest mateix racó, hi hagué la plaça de toros vella.",
+      "donde": "Plaça del Bisbe Berenguer de Palou."
+    },
+    "la-isla-en-postales": {
+      "titulo": "L’illa en postals",
+      "dato": "Josep Planas i Montanyà fotografià la Mallorca que s’omplia de turistes. Només de postals en queden unes 30.000.",
+      "historia": "Obrí la primera botiga a Palma el 1947 i revelava aquí, al carrer de Sant Ferran. La seva neta, Marina Planas, té cura de l’arxiu. Des del 2015 és un centre de cultura.",
+      "donde": "Casa Planas, carrer de Sant Ferran.",
+      "antes": "Obre per a activitats i visites. Confirma quan."
+    }
+  }
+}

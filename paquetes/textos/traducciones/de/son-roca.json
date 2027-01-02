@@ -1,0 +1,29 @@
+{
+  "huella": "9fbca41fdd17",
+  "lema": "Drei Güter und ein Arbeiterviertel",
+  "parrafos": [
+    "Hier stecken drei Familiennamen. Roca hieß eine Bauernfamilie. Ximelis kommt von den Ximénez de Aragüés, Besitzern im 16. Jahrhundert, im Mund der Leute abgeschliffen. Anglada war ein Geschlecht, das sein Gut 1449 kaufte.",
+    "Hier wuchsen Wein und Mandeln. Die Wohnblocks kamen zwischen 1969 und 1973, für die Arbeiter vom Bau und aus den Hotels."
+  ],
+  "visitas": {
+    "calles-con-nombre-de-cabo": {
+      "titulo": "Das Viertel der Kaps",
+      "dato": "Kein Meer in Sicht, aber die Straßen heißen hier Cap Blanc, Cap de Formentor oder Cap de ses Salines.",
+      "historia": "Es sind die Kaps von Mallorca, vergeben an 17 Blocks mit 1.302 Wohnungen. Dazwischen steht noch das Gutshaus, 2001 hergerichtet.",
+      "donde": "Carrer del Cap Blanc und Umgebung, in Son Ximelis."
+    },
+    "dos-almendros-por-arbol": {
+      "titulo": "Zwei Mandelbäume für jeden Baum",
+      "dato": "Wer ab 1838 in Son Anglada eine Parzelle kaufte, ging einen Handel ein: für jeden gefällten Baum zwei Mandelbäume.",
+      "historia": "Außerdem musste er sein Stück mit einer Mauer einfassen. So verkaufte die Besitzerin, Maria Francisca Dameto, nach und nach das Gut, zwischen dem Weg nach Esporles und dem Sturzbach Riera.",
+      "donde": "Son Anglada, an der Straße nach Puigpunyent."
+    },
+    "el-rey-de-las-cerillas": {
+      "titulo": "Der Streichholzfabrikant",
+      "dato": "Der Friedhof von la Vileta ist von 1868. In der ganzen Stadt gibt es nur noch einen weiteren Pfarrfriedhof, den von Gènova.",
+      "historia": "Hier liegt Ricard Roca, der Streichhölzer herstellte und der erste Präsident des Kunstvereins Círculo de Bellas Artes war. Sein Grab entwarf der Architekt Francesc Roca. In der Nähe liegen Gabriel Ribas von der Textilfabrik und der Dichter Miquel Ferrà.",
+      "donde": "Cementiri de la Vileta.",
+      "antes": "Frag nach den Öffnungszeiten des Friedhofs."
+    }
+  }
+}

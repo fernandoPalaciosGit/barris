@@ -1,7 +1,12 @@
 {
   "Aeroport": [],
   "Bons Aires i Arxiduc": [],
-  "Cala Major i Portopí": [],
+  "Cala Major i Portopí": [
+    "El faro que cambió de sitio. Faro de Portopí, en el puerto de Palma.",
+    "El taller que se hizo esperar. Fundació Miró Mallorca, en Cala Major.",
+    "El jardín de mar y viento. Jardines de Marivent, en Cala Major.",
+    "La capilla que estorbaba. Capilla de Sant Nicolau, en Portopí."
+  ],
   "Can Pastilla": [],
   "Cort i la Seu": [
     "La campana con apellido. Ajuntament de Palma, en la plaça de Cort.",
@@ -12,17 +17,30 @@
   ],
   "El Camp Redó": [],
   "El Coll d'en Rabassa": [],
-  "El Fortí i el Camp d'en Serralta": [],
+  "El Fortí i el Camp d'en Serralta": [
+    "La pista que esperó a los árboles. Velòdrom del Tirador, junto a la Riera. Se ve desde fuera.",
+    "Una puerta sin estadio. Antiguo estadio Lluís Sitjar, cerca de la plaça Barcelona. Se ve desde fuera.",
+    "El obispo de los patines. Plaça del Bisbe Berenguer de Palou.",
+    "La isla en postales. Casa Planas, carrer de Sant Ferran."
+  ],
   "El Molinar": [],
   "El Pil·larí": [],
   "El Rafal": [],
   "El Secar de la Real": [],
-  "El Terreno i Bellver": [],
+  "El Terreno i Bellver": [
+    "El castillo redondo. Castell de Bellver, en medio del Bosc de Bellver.",
+    "El parque donde se esperaba. Parc de la Quarentena, entre El Terreno y el paseo marítimo.",
+    "La plaza que no dormía. Plaça Gomila, en El Terreno."
+  ],
   "El Viver i Son Cladera": [],
   "Els Hostalets": [],
   "Establiments": [],
   "Foners i Nou Llevant": [],
-  "Gènova i la Bonanova": [],
+  "Gènova i la Bonanova": [
+    "Buscaban agua. Coves de Gènova, en el barrio de Gènova.",
+    "La Virgen que llegó en grúa. Mirador de na Burguesa, encima de Gènova.",
+    "La de las buenas noticias. Santuari de la Bonanova."
+  ],
   "L'Arenal i les Meravelles": [],
   "La Calatrava": [
     "El portero que llegó a santo. Església de Monti-sion, en el carrer de Monti-sion.",
@@ -36,7 +54,11 @@
     "El paseo que fue un río. Passeig del Born, desde la font de les Tortugues."
   ],
   "La Soledat": [],
-  "La Vileta": [],
+  "La Vileta": [
+    "Las calles que no van rectas. Alrededor del carrer del Comte, en la Vileta.",
+    "La iglesia que se quedó pequeña. Església de la Immaculada Concepció, en la Vileta.",
+    "La casa que espera. Cases de Son Peretó, junto al parque del mismo nombre. Se ven desde fuera."
+  ],
   "Pere Garau": [],
   "Port": [],
   "Sant Jaume i Sant Nicolau": [
@@ -57,12 +79,24 @@
     "Del claustro al cuartel. Basílica de Sant Francesc, en la plaça de Sant Francesc.",
     "El mercado que llevan sus tenderos. Mercat de l’Olivar, en la plaça de l’Olivar."
   ],
-  "Son Armadans": [],
+  "Son Armadans": [
+    "La torre y el niño. Carrer de Pilar Juncosa. Es una casa particular: se mira desde la calle.",
+    "España a media escala. Poble Espanyol, junto al bosque de Bellver.",
+    "La revista que llevó lejos el barrio. Carrer de Camilo José Cela."
+  ],
   "Son Espanyolet": [],
   "Son Ferriol": [],
   "Son Gotleu": [],
   "Son Oliva": [],
-  "Son Rapinya i Son Vida": [],
-  "Son Roca": [],
+  "Son Rapinya i Son Vida": [
+    "El Cristo de las siete esquinas. Iglesia de Son Rapinya.",
+    "El castillo más joven. Castell de Son Vida, hoy hotel. Desde arriba se ve la bahía.",
+    "El bosque que se peleó. Parc de Son Quint, al borde de Son Rapinya."
+  ],
+  "Son Roca": [
+    "El barrio de los cabos. Carrer del Cap Blanc y alrededores, en Son Ximelis.",
+    "Dos almendros por cada árbol. Son Anglada, en la carretera de Puigpunyent.",
+    "El fabricante de cerillas. Cementiri de la Vileta."
+  ],
   "Son Sardina i Son Espanyol": []
 }

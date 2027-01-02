@@ -1,0 +1,37 @@
+{
+  "huella": "47f6fc344881",
+  "lema": "Der Hafen der Kiefer",
+  "parrafos": [
+    "Cala Major ist die große Bucht. Portopí kommt von port del pi, Hafen der Kiefer: Eine Chronik des pisanischen Kreuzzugs von 1113 bis 1115 nennt ihn auf Latein schon so.",
+    "Fünf Türme bewachten einst die Einfahrt dieses Hafens. Zwei stehen noch. Im 19. Jahrhundert kamen wohlhabende Leute aus Palma mit der Straßenbahn zum Baden hierher."
+  ],
+  "visitas": {
+    "el-faro-que-cambio-de-sitio": {
+      "titulo": "Der Leuchtturm, der umzog",
+      "dato": "Der Leuchtturm von Portopí erscheint schon in einem Dokument von 1300, dem Testament von König Jaume II. Er ist einer der ältesten der Welt, die noch leuchten.",
+      "historia": "Früher stand er dort, wo heute die Burg Sant Carles ist. Die Kanonenschüsse der Burg zerbrachen sein Glas, und man verlegte ihn auf den Signalturm. Von dort meldeten Wächter mit Kugeln und Fahnen die ankommenden Schiffe. Das taten sie bis 1971.",
+      "donde": "Far de Portopí, im Hafen von Palma.",
+      "antes": "Er liegt im Hafengebiet: Erkundige dich vorher, wie man ihn besichtigt."
+    },
+    "el-taller-que-espero-media-vida": {
+      "titulo": "Das Atelier, das auf sich warten ließ",
+      "dato": "Joan Miró träumte jahrelang von einem großen Atelier. Ein Freund entwarf es ihm, der Architekt Josep Lluís Sert.",
+      "historia": "Miró ließ sich 1956 auf der Insel nieder. Später kaufte er das Haus nebenan, Son Boter aus dem 18. Jahrhundert, und zeichnete dort direkt auf die Wände.",
+      "donde": "Fundació Miró Mallorca, in Cala Major.",
+      "antes": "Son Boter ist manchmal wegen Bauarbeiten geschlossen. Auf der Website der Stiftung steht, welche Räume offen sind."
+    },
+    "el-jardin-de-mar-y-viento": {
+      "titulo": "Der Garten aus Meer und Wind",
+      "dato": "Marivent heißt auf Katalanisch genau das, wonach es klingt: Meer und Wind. Das Haus entstand zwischen 1923 und 1925 für einen Maler, Joan de Saridakis.",
+      "historia": "Seine Witwe verschenkte es unter einer Bedingung: Es sollte ein Museum für alle sein. 1973 wurde es der Sommersitz der Königsfamilie, und die Erben zogen vor Gericht. Heute darf man in einen Teil des Gartens, zwischen zwölf Bronzen von Miró.",
+      "donde": "Jardins de Marivent, in Cala Major.",
+      "antes": "Der Garten schließt, wenn die Königsfamilie auf der Insel ist. Frag nach den Terminen."
+    },
+    "la-capilla-que-estorbaba": {
+      "titulo": "Die Kapelle, die im Weg stand",
+      "dato": "König Jaume I. schenkte die Kapelle Sant Nicolau 1249 der Stadt. Sechs Jahrhunderte später stand sie einem Steinbruch im Weg.",
+      "historia": "Zwischen 1880 und 1890 riss man sie ab, um weiter Stein zu brechen, und baute eine neue. Die heutige ist also die Vertretung. Eine Zeit lang hieß diese ganze Ecke Sant Nicolau.",
+      "donde": "Kapelle Sant Nicolau, in Portopí."
+    }
+  }
+}

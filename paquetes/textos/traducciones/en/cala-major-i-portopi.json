@@ -1,0 +1,37 @@
+{
+  "huella": "47f6fc344881",
+  "lema": "The harbour of the pine",
+  "parrafos": [
+    "Cala Major is the big cove. Portopí comes from port del pi, the harbour of the pine: a chronicle of the Pisan crusade of 1113 to 1115 already calls it that in Latin.",
+    "Five towers once guarded the mouth of that harbour. Two remain. In the 19th century the well-to-do of Palma came here by tram to bathe."
+  ],
+  "visitas": {
+    "el-faro-que-cambio-de-sitio": {
+      "titulo": "The lighthouse that moved",
+      "dato": "The Portopí lighthouse already appears in a paper of 1300, the will of King Jaume II. It is one of the oldest in the world that are still lit.",
+      "historia": "It used to stand where the castle of Sant Carles is now. The castle’s cannon fire broke its glass, and it was moved to the signal tower. From there, lookouts used balls and flags to announce the ships coming in. They did so until 1971.",
+      "donde": "Far de Portopí, in the port of Palma.",
+      "antes": "It is in the port area: check first how it can be visited."
+    },
+    "el-taller-que-espero-media-vida": {
+      "titulo": "The studio worth waiting for",
+      "dato": "For years Joan Miró dreamed of a large studio. A friend designed it for him, the architect Josep Lluís Sert.",
+      "historia": "Miró settled on the island in 1956. Later he bought the house next door, Son Boter, from the 18th century, and drew straight onto its walls.",
+      "donde": "Fundació Miró Mallorca, in Cala Major.",
+      "antes": "Son Boter sometimes closes for building work. Check the foundation’s website to see which spaces are open."
+    },
+    "el-jardin-de-mar-y-viento": {
+      "titulo": "The garden of sea and wind",
+      "dato": "Marivent is just what it sounds like in Catalan: sea and wind. The house was built between 1923 and 1925 for a painter, Joan de Saridakis.",
+      "historia": "His widow gave it away on one condition: that it be a museum open to everyone. In 1973 it became the royal family’s summer home, and the heirs went to court. Today you can walk into part of the garden, among twelve bronzes by Miró.",
+      "donde": "Jardins de Marivent, in Cala Major.",
+      "antes": "The garden closes when the royal family is on the island. Check the dates."
+    },
+    "la-capilla-que-estorbaba": {
+      "titulo": "The chapel in the way",
+      "dato": "King James I gave the chapel of Sant Nicolau to the city in 1249. Six centuries later it was in the way of a quarry.",
+      "historia": "Between 1880 and 1890 they pulled it down to go on cutting stone, and put up another. So the one you see is the understudy. For a time this whole corner was known as Sant Nicolau.",
+      "donde": "Chapel of Sant Nicolau, in Portopí."
+    }
+  }
+}

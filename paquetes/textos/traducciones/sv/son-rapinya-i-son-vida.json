@@ -1,0 +1,29 @@
+{
+  "huella": "d6c04b00f0ed",
+  "lema": "Där Palma hämtade luft",
+  "parrafos": [
+    "Ingen vet riktigt var Rapinya kommer ifrån. De boende skämtar om att de rika i Palma kom för att rapinyar, roffa åt sig, mark till sina sommarhus. Godset hette också Son Llull.",
+    "Det styckades till tomter under andra hälften av 1800-talet, och en sommarby föddes. Spårvagnen band den till staden fram till femtiotalet."
+  ],
+  "visitas": {
+    "el-cristo-que-cambio-de-barrio": {
+      "titulo": "Kristus vid de sju hörnen",
+      "dato": "Kyrkan i Son Rapinya har en målning som är äldre än stadsdelen: en Kristus från 1500-talet.",
+      "historia": "Den kallas Sant Crist des Set Cantons, de sju hörnens Kristus. Förr fanns den i centrala Palma. Kyrkan påbörjades omkring 1880.",
+      "donde": "Kyrkan i Son Rapinya."
+    },
+    "un-castillo-de-1900": {
+      "titulo": "Den yngsta borgen",
+      "dato": "Borgen i Son Vida har aldrig sett något slag. En markis byggde den mellan 1900 och 1905.",
+      "historia": "Ett halvt sekel senare köptes godset av en amerikan, Steve Kusak, och en vinmakare från Mallorca, José Luis Ferrer, tillsammans med andra. Hotellet öppnade 1961, och Rainier av Monaco kom för att inviga golfbanan.",
+      "donde": "Castell de Son Vida, i dag hotell. Uppifrån ser man bukten."
+    },
+    "el-bosque-que-se-salvo": {
+      "titulo": "Skogen de kämpade för",
+      "dato": "Son Quint skulle bli lägenheter, golf och köpcentrum. De boende protesterade i årtionden.",
+      "historia": "Golfbanan blev av. Resten stoppades, och 2024 köpte kommunen ungefär tre miljoner kvadratmeter av godset för en och en halv miljon euro. Tanken är en stor allmän skog.",
+      "donde": "Parc de Son Quint, i utkanten av Son Rapinya.",
+      "antes": "Skogen är på gång. Se efter vilka stigar som är öppna."
+    }
+  }
+}

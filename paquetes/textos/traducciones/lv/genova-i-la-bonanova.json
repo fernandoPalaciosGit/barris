@@ -1,0 +1,29 @@
+{
+  "huella": "e79f588e40cf",
+  "lema": "Paslēptā auduma ciems",
+  "parrafos": [
+    "Gènova vārdu, iespējams, devusi kontrabanda. Slēptuvēs glabāja no Dženovas atvestu audumu, un nosaukums būtu palicis. To pastāstīja 1921. gadā, un iedzīvotājiem tas nav pretī: viņu biedrības žurnālu sauc „Gènero de Gènova”, Dženovas audums.",
+    "1774. gadā te dzīvoja 198 cilvēki. Ciems atradās ārpus pilsētas mūra, ceļā uz Andratx, Serra de na Burguesa pakājē. Baznīca ir no 1860. gada."
+  ],
+  "visitas": {
+    "buscaban-agua": {
+      "titulo": "Viņi meklēja ūdeni",
+      "dato": "1906. gadā zemes īpašnieks raka, lai ierīkotu ūdens tvertni. Viņa priekšā atvērās ala.",
+      "historia": "Tā ved 36 metrus lejup starp akmens kolonnām, zem rajona ar pavisam parastām mājām. Iekšā vienmēr ir vienāda temperatūra, ap 18 grādiem, vai nu līst, vai kvēlo augusts.",
+      "donde": "Coves de Gènova, Gènova rajonā.",
+      "antes": "Iekšā ved gids. Noskaidro apmeklējuma dienas."
+    },
+    "la-virgen-que-llego-en-grua": {
+      "titulo": "Madonna, kas ieradās ar celtni",
+      "dato": "Doma šajā augstienē novietot tēlu ir no 1924. gada. Statuja ieradās 1985. gadā.",
+      "historia": "Sešdesmitajos gados pasūtīja 17 metrus augstu un 70 tonnas smagu eņģeli, bet 1969. gadā no tā atteicās, jo bija par dārgu. Beigās uz 22 metrus augsta torņa uzcēla nerūsējošā tērauda Madonnu. Ap 4 000 cilvēku skatījās, kā celtnis viņu nolaiž.",
+      "donde": "Mirador de na Burguesa, virs Gènova."
+    },
+    "la-de-las-buenas-noticias": {
+      "titulo": "Labo ziņu Dievmāte",
+      "dato": "Bona nova nozīmē laba ziņa. Jūrnieki šai Dievmātei lūdza vissvarīgāko: pārnākt mājās.",
+      "historia": "Ciemats dokumentos minēts jau 1675. gadā. 18. gadsimta beigās kapela bruka, un to pārbūvēja par marķīzes de Solleric naudu; viņas vīram piederēja tirdzniecības un korsāru kuģi. Jūras ļaudis te karināja savas votīvās dāvanas.",
+      "donde": "Santuari de la Bonanova."
+    }
+  }
+}

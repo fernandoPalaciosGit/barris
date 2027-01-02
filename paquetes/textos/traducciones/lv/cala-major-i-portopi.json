@@ -1,0 +1,37 @@
+{
+  "huella": "47f6fc344881",
+  "lema": "Priedes osta",
+  "parrafos": [
+    "Cala Major ir lielais līcis. Portopí nāk no port del pi, priedes osta: pizāniešu krusta kara hronika par 1113. līdz 1115. gadu to latīniski jau sauc tieši tā.",
+    "Ostas ieeju reiz sargāja pieci torņi. Palikuši divi. 19. gadsimtā turīgie Palmas ļaudis ar tramvaju brauca šurp peldēties."
+  ],
+  "visitas": {
+    "el-faro-que-cambio-de-sitio": {
+      "titulo": "Bāka, kas mainīja vietu",
+      "dato": "Portopí bāka minēta jau 1300. gada papīrā, karaļa Jaume II testamentā. Tā ir viena no vecākajām bākām pasaulē, kas vēl deg.",
+      "historia": "Agrāk tā stāvēja tur, kur tagad ir Sant Carles pils. Pils lielgabalu šāvieni sita tai laukā stiklus, un to pārcēla uz signālu torni. No turienes sargi ar signāllodēm un karogiem ziņoja par kuģiem, kas tuvojas. Tā viņi darīja līdz 1971. gadam.",
+      "donde": "Portopí bāka, Palmas ostā.",
+      "antes": "Tā ir ostas teritorijā: vispirms noskaidro, kā to apmeklēt."
+    },
+    "el-taller-que-espero-media-vida": {
+      "titulo": "Darbnīca, kas lika sevi gaidīt",
+      "dato": "Joan Miró gadiem sapņoja par lielu darbnīcu. To viņam uzzīmēja draugs, arhitekts Josep Lluís Sert.",
+      "historia": "Miró apmetās salā 1956. gadā. Vēlāk viņš nopirka blakus māju, 18. gadsimta Son Boter, un tur zīmēja tieši uz sienām.",
+      "donde": "Fundació Miró Mallorca, Cala Major.",
+      "antes": "Son Boter reizēm slēdz remontdarbu dēļ. Fonda tīmekļa vietnē skaties, kuras telpas ir atvērtas."
+    },
+    "el-jardin-de-mar-y-viento": {
+      "titulo": "Jūras un vēja dārzs",
+      "dato": "Marivent katalāņu valodā nozīmē tieši to, kā izklausās: jūra un vējš. Māju uzcēla no 1923. līdz 1925. gadam gleznotājam Joan de Saridakis.",
+      "historia": "Viņa atraitne to uzdāvināja ar vienu nosacījumu: lai tas būtu visiem atvērts muzejs. 1973. gadā tā kļuva par karaliskās ģimenes vasaras māju, un mantinieki vērsās tiesā. Šodien var ieiet daļā dārza, starp divpadsmit Miró bronzām.",
+      "donde": "Jardins de Marivent, Cala Major.",
+      "antes": "Dārzu slēdz, kad karaliskā ģimene ir salā. Noskaidro datumus."
+    },
+    "la-capilla-que-estorbaba": {
+      "titulo": "Kapela, kas traucēja",
+      "dato": "Karalis Jaume I kapelu Sant Nicolau uzdāvināja pilsētai 1249. gadā. Pēc sešiem gadsimtiem tā traucēja akmeņlauztuvei.",
+      "historia": "No 1880. līdz 1890. gadam to nojauca, lai varētu lauzt akmeni tālāk, un uzcēla citu. Tātad tagadējā ir aizvietotāja. Kādu laiku visu šo stūri sauca par Sant Nicolau.",
+      "donde": "Sant Nicolau kapela, Portopí."
+    }
+  }
+}

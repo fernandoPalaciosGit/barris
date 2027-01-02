@@ -1,0 +1,109 @@
+[
+  {
+    "id": "calles-con-nombre-de-cabo",
+    "titulo": "El barrio de los cabos",
+    "dato": "No hay mar a la vista, pero aquí las calles se llaman Cap Blanc, Cap de Formentor o Cap de ses Salines.",
+    "historia": "Son los cabos de Mallorca, puestos a 17 bloques con 1.302 viviendas. En medio sigue la casa de la finca, que se arregló en 2001.",
+    "temas": [
+      "Leyendas y lugares con nombre",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Carrer del Cap Blanc y alrededores, en Son Ximelis.",
+    "lugar": [
+      39.6018,
+      2.6165
+    ],
+    "fuentes": [
+      [
+        "Son Ximelis, El terme de Palma",
+        "https://eltermedepalma.net/2024/02/01/son-ximelis/"
+      ],
+      [
+        "Son Roca i Son Ximelis, Mallorca.com",
+        "https://www.mallorca.com/es/guia/lugares/son-roca-son-ximelis"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "dos-almendros-por-arbol",
+    "titulo": "Dos almendros por cada árbol",
+    "dato": "Quien compraba una parcela en Son Anglada, desde 1838, firmaba un trato: por cada árbol que cortara, dos almendros.",
+    "historia": "También tenía que cercar su trozo con una pared. La dueña, Maria Francisca Dameto, fue vendiendo así la finca, entre el camino de Esporles y el torrente de la Riera.",
+    "temas": [
+      "Naturaleza escondida",
+      "Raíces y linajes"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "meses": [
+      1,
+      2
+    ],
+    "donde": "Son Anglada, en la carretera de Puigpunyent.",
+    "lugar": [
+      39.6066,
+      2.6136
+    ],
+    "fuentes": [
+      [
+        "Son Anglada, El terme de Palma",
+        "https://eltermedepalma.net/2023/07/18/son-anglada/"
+      ],
+      [
+        "Son Anglada, Última Hora",
+        "https://www.ultimahora.es/noticias/palma/2025/03/10/2338715/palma-peticiones-del-barrio-son-anglada.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "el-rey-de-las-cerillas",
+    "titulo": "El fabricante de cerillas",
+    "dato": "El cementerio de la Vileta es de 1868. Solo hay otro de parroquia en toda la ciudad, el de Gènova.",
+    "historia": "Aquí está Ricard Roca, que fabricaba cerillas y presidió el primer Círculo de Bellas Artes. Su tumba la dibujó el arquitecto Francesc Roca. Cerca queda Gabriel Ribas, el de la fábrica textil, y el poeta Miquel Ferrà.",
+    "temas": [
+      "Raíces y linajes",
+      "Oficios y piedra"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "meses": [
+      11
+    ],
+    "donde": "Cementiri de la Vileta.",
+    "lugar": [
+      39.6005,
+      2.603
+    ],
+    "antes": "Confirma el horario del cementerio.",
+    "fuentes": [
+      [
+        "El Vinyet, Ara Balears",
+        "https://en.arabalears.cat/culture/history/vinyet-palma-s-forgotten-summer-retreat_1_5518368.html"
+      ],
+      [
+        "Cementerio de la Vileta, Trail Running Mallorca",
+        "https://trailrunningmallorca.es/index.php/2015/11/23/cementerio-de-la-vileta-coll-des-vent-y-canteras-de-son-quint/"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  }
+]

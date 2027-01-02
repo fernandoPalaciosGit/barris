@@ -1,0 +1,102 @@
+[
+  {
+    "id": "el-cristo-que-cambio-de-barrio",
+    "titulo": "El Cristo de las siete esquinas",
+    "dato": "La iglesia de Son Rapinya guarda un cuadro más viejo que el barrio: un Cristo del siglo XVI.",
+    "historia": "Lo llaman el Sant Crist des Set Cantons, el de las siete esquinas. Antes estaba en el centro de Palma. La iglesia se empezó hacia 1880.",
+    "temas": [
+      "Leyendas y lugares con nombre",
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Iglesia de Son Rapinya.",
+    "lugar": [
+      39.5867,
+      2.6166
+    ],
+    "fuentes": [
+      [
+        "Son Rapinya, Gran Enciclopèdia Catalana",
+        "https://www.enciclopedia.cat/gran-enciclopedia-catalana/son-rapinya"
+      ],
+      [
+        "Son Rapinya, Última Hora",
+        "https://www.ultimahora.es/noticias/palma/2025/03/17/2345187/palma-radiografia-del-barrio-son-rapinya.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "un-castillo-de-1900",
+    "titulo": "El castillo más joven",
+    "dato": "El castillo de Son Vida no vio ninguna batalla. Lo levantó un marqués entre 1900 y 1905.",
+    "historia": "Medio siglo después compraron la finca un americano, Steve Kusak, y un bodeguero mallorquín, José Luis Ferrer, con otros socios. El hotel abrió en 1961, y Rainiero de Mónaco vino a estrenar el golf.",
+    "temas": [
+      "Oficios y piedra",
+      "Leyendas y lugares con nombre"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "En pareja",
+      "Con mis padres",
+      "A mi aire",
+      "Con niños"
+    ],
+    "donde": "Castell de Son Vida, hoy hotel. Desde arriba se ve la bahía.",
+    "lugar": [
+      39.592,
+      2.5961
+    ],
+    "fuentes": [
+      [
+        "Son Vida, Última Hora",
+        "https://www.ultimahora.es/noticias/palma/2025/06/30/2416339/palma-radiografia-urbanizacion-son-vidal.html"
+      ],
+      [
+        "El Vinyet, Ara Balears",
+        "https://en.arabalears.cat/culture/history/vinyet-palma-s-forgotten-summer-retreat_1_5518368.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "el-bosque-que-se-salvo",
+    "titulo": "El bosque que se peleó",
+    "dato": "Son Quint iba a ser pisos, golf y centro comercial. Los vecinos protestaron durante décadas.",
+    "historia": "El golf se hizo. Lo demás se frenó, y en 2024 el Ayuntamiento compró unos tres millones de metros cuadrados de finca por millón y medio de euros. La idea es un gran bosque público.",
+    "temas": [
+      "Naturaleza escondida",
+      "Raíces y linajes"
+    ],
+    "andar": "Media jornada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Parc de Son Quint, al borde de Son Rapinya.",
+    "lugar": [
+      39.5877,
+      2.611
+    ],
+    "antes": "El bosque está en marcha. Mira qué caminos están abiertos.",
+    "fuentes": [
+      [
+        "El Vinyet, Ara Balears",
+        "https://en.arabalears.cat/culture/history/vinyet-palma-s-forgotten-summer-retreat_1_5518368.html"
+      ],
+      [
+        "La asociación vecinal de Son Rapinya, Última Hora",
+        "https://www.ultimahora.es/noticias/palma/2026/08/02/2681145/asociacion-vecinal-son-rapinya-cumple-anos-antiguedad.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  }
+]

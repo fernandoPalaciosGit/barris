@@ -1,10 +1,12 @@
 import { useCallback, useEffect, useImperativeHandle, useRef, useState, type Ref } from 'react'
 import { useTextos } from '../idiomas/idioma.ts'
 import { encuadrar, grano, inclinacion, proyectar, suelo as sueloBajo } from '../mapa/camara.ts'
+import type { Recuadro } from '../areas/vecinos.ts'
+import { SENAL_DE_CALLE } from '../calles/calles.ts'
 import { MAPA } from '../mapa/marco.ts'
 import type { Navegador } from '../mapa/Navegador.ts'
 import { MEMORIA, Paso } from './Paso.ts'
-import { aMapa, METROS } from './tierra.ts'
+import { aMapa, METROS, type Sitio } from './tierra.ts'
 import './ubicacion.css'
 
 type Estado = 'apagada' | 'buscando' | 'viva' | 'dormida' | 'denegada' | 'sin-senal' | 'fuera'
@@ -13,6 +15,8 @@ export type Suelo = { id: string; y: number }
 export type ManejoUbicacion = {
   /** Se llama en cada fotograma del mapa. */
   mover: (levantado: (id: string) => number) => void
+  /** Lo que tapa el murciélago en la pantalla, para no escribir debajo. */
+  tapa: () => Recuadro | null
 }
 type Props = {
   ref: Ref<ManejoUbicacion>
@@ -22,6 +26,8 @@ type Props = {
   quieto: boolean
   nombre: (id: string) => string
   sueloEn: (sitio: { x: number; z: number }) => Suelo | null
+  /** La calle de un sitio, si está junto a alguna. `antes` es la que se decía. */
+  calleEn: (sitio: Sitio, antes: string | null) => Promise<string | null>
   /** Pide un fotograma del mapa. */
   pintar: () => void
 }
@@ -48,12 +54,13 @@ const dentro = ({ x, z }: { x: number; z: number }) => x >= MAPA[0] && z >= MAPA
  * El punto que dice dónde se está. Solo pregunta al móvil cuando se toca su botón, y deja de hacerlo al apagarlo, al
  * salir de la página o tras un rato sin tocarla ni andar. La posición no sale de este componente: ni se guarda, ni se envía, ni se apunta en los fallos.
  */
-export function Ubicacion({ ref, nav, oculto, quieto, nombre, sueloEn, pintar }: Props) {
+export function Ubicacion({ ref, nav, oculto, quieto, nombre, sueloEn, calleEn, pintar }: Props) {
   const { ubicacion: t } = useTextos()
   const [estado, setEstado] = useState<Estado>('apagada')
   const [sigue, setSigue] = useState(false)
   /** Pieza que se pisa. */
   const [en, setEn] = useState<string | null>(null)
+  const [calle, setCalle] = useState<string | null>(null)
   const [margen, setMargen] = useState(0)
   const paso = useRef(new Paso())
   const suelo = useRef<Suelo | null>(null)
@@ -94,7 +101,14 @@ export function Ubicacion({ ref, nav, oculto, quieto, nombre, sueloEn, pintar }:
       levantado.current = alto
       colocar()
     },
-  }), [colocar])
+    tapa: () => {
+      const { sitio } = paso.current
+      if (!sitio || !punto.current) return null
+      const alto = suelo.current ? suelo.current.y + levantado.current(suelo.current.id) : 0
+      const { x, y } = proyectar(nav.camara, nav.limites.lienzo, sitio.x, alto, sitio.z)
+      return [x - 32, y - 42, x + 32, y + 12]
+    },
+  }), [colocar, nav])
 
   // La persona ha arrastrado el mapa o ha abierto una pieza: el mapa deja de ir detrás.
   useEffect(() => nav.vigilarSeguimiento(() => setSigue(false)), [nav])
@@ -112,9 +126,9 @@ export function Ubicacion({ ref, nav, oculto, quieto, nombre, sueloEn, pintar }:
     setSigue(true)
   }, [nav])
 
-  const llamado = useRef({ centrar, sueloEn, pintar, quieto })
+  const llamado = useRef({ centrar, sueloEn, calleEn, pintar, quieto })
   useEffect(() => {
-    llamado.current = { centrar, sueloEn, pintar, quieto }
+    llamado.current = { centrar, sueloEn, calleEn, pintar, quieto }
   })
 
   useEffect(() => {
@@ -125,6 +139,8 @@ export function Ubicacion({ ref, nav, oculto, quieto, nombre, sueloEn, pintar }:
     let antes = 0
     let pintado = { x: 0, z: 0 }
     let toque = Date.now()
+    let suCalle: string | null = null
+    let aviso = 0
     const tocado = () => (toque = Date.now())
 
     const andar = (ms: number) => {
@@ -139,6 +155,14 @@ export function Ubicacion({ ref, nav, oculto, quieto, nombre, sueloEn, pintar }:
       cuadro = falta ? requestAnimationFrame(andar) : 0
       if (!falta) antes = 0
     }
+    /** Los nombres pueden tardar en bajar: solo vale la respuesta al último aviso. Sin ellos se dice la barriada. */
+    const buscarCalle = async (precision: number) => {
+      const este = ++aviso
+      const ve = precision <= SENAL_DE_CALLE ? await llamado.current.calleEn(suPaso.sitio!, suCalle).catch(() => null) : null
+      if (este !== aviso) return
+      suCalle = ve
+      setCalle(ve)
+    }
     const alLlegar = ({ coords }: GeolocationPosition) => {
       const sitio = aMapa(coords.longitude, coords.latitude)
       if (!dentro(sitio)) return setEstado('fuera')
@@ -148,6 +172,7 @@ export function Ubicacion({ ref, nav, oculto, quieto, nombre, sueloEn, pintar }:
       setEn(suelo.current?.id ?? null)
       setMargen(Math.round(coords.accuracy / 10) * 10)
       setEstado('viva')
+      void buscarCalle(coords.accuracy)
       if (primera) llamado.current.centrar()
       cuadro ||= requestAnimationFrame(andar)
     }
@@ -185,6 +210,7 @@ export function Ubicacion({ ref, nav, oculto, quieto, nombre, sueloEn, pintar }:
     document.addEventListener('visibilitychange', mirar)
     for (const t of TOQUES) document.addEventListener(t, tocado, { capture: true, passive: true })
     return () => {
+      aviso++
       for (const t of TOQUES) document.removeEventListener(t, tocado, { capture: true })
       document.removeEventListener('visibilitychange', mirar)
       parar()
@@ -199,6 +225,7 @@ export function Ubicacion({ ref, nav, oculto, quieto, nombre, sueloEn, pintar }:
     suelo.current = null
     setSigue(false)
     setEn(null)
+    setCalle(null)
   }
   const tocar = () => {
     if (estado === 'viva' && !sigue) return centrar()
@@ -210,7 +237,7 @@ export function Ubicacion({ ref, nav, oculto, quieto, nombre, sueloEn, pintar }:
   const dice = {
     apagada: null,
     buscando: t.buscando,
-    viva: sigue ? [en ? t.en(nombre(en)) : t.aqui, margen > MARGEN_CLARO && t.margen(margen)].filter(Boolean).join(', ') : null,
+    viva: sigue ? [en ? t.en([calle, nombre(en)].filter(Boolean).join(', ')) : t.aqui, margen > MARGEN_CLARO && t.margen(margen)].filter(Boolean).join(', ') : null,
     dormida: t.dormida,
     denegada: t.denegada,
     'sin-senal': t.sinSenal,

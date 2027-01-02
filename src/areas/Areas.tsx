@@ -6,7 +6,7 @@ import '../leyendas/mar.css'
 import { grano, proyectar, type Camara, type Lienzo, type Punto } from '../mapa/camara.ts'
 import { ANCHO, ISLA } from '../mapa/marco.ts'
 import { AREAS, fuerzaAreas } from './areas.ts'
-import { AGUANTA, colocar, emparejar, HASTA, vecinoEn, type Pareja, type Recuadro } from './vecinos.ts'
+import { AGUANTA, colocar, emparejar, HASTA, ocupan, vecinoEn, type Pareja, type Recuadro } from './vecinos.ts'
 import './areas.css'
 
 export type ManejoAreas = {
@@ -18,6 +18,8 @@ export type ManejoAreas = {
   nombrar: (clave: string, camara: Camara, lienzo: Lienzo, entera: number, fronteras: ArrayLike<number>, ocupado: () => Recuadro[], areaBajo: (punto: Punto) => IdArea | null) => void
   /** El área cuyo nombre, junto a un límite, está bajo el dedo. */
   vecino: (punto: Punto) => IdArea | null
+  /** Lo que ocupan ahora los nombres que van junto a los límites. */
+  ocupado: () => Recuadro[]
 }
 type Props = {
   ref: Ref<ManejoAreas>
@@ -88,6 +90,11 @@ export default function Areas({ ref, abierta, onAbrir, onListo }: Props) {
       const { parejas, d } = vecinos.current
       if (!vista.current || Math.abs(Math.log(vista.current[0].d / (d || 1))) >= AGUANTA) return null
       return vecinoEn(parejas, ...vista.current, punto)
+    },
+    ocupado: () => {
+      const { parejas, d } = vecinos.current
+      if (!vista.current || Math.abs(Math.log(vista.current[0].d / (d || 1))) >= AGUANTA) return []
+      return ocupan(parejas, ...vista.current)
     },
     en: ({ x, y }) =>
       sitios.current.find((s) => {

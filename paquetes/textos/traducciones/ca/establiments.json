@@ -1,0 +1,28 @@
+{
+  "huella": "c16233ab20a5",
+  "lema": "El poble de les parcel·les",
+  "parrafos": [
+    "Un establiment era un tros de possessió que l’amo donava a conrar. Aquí se’n partiren unes quantes des del segle XVI, i el poble quedà amb aquest nom. El 1584 eren 14 parcel·les.",
+    "Fou municipi amb ajuntament propi des del 1837 fins que Palma l’absorbí a principis del segle XX. El 1992 encara es fundà una associació per recuperar-lo."
+  ],
+  "visitas": {
+    "la-casa-del-viento": {
+      "titulo": "La casa del vent",
+      "dato": "Chopin i George Sand no començaren a Valldemossa. La seva primera casa a l’illa, el novembre de 1838, es deia Son Vent i era aquí.",
+      "historia": "Arribaren les pluges, la casa s’omplí d’humitat i ell emmalaltí. El senyor Gómez, que els la llogava, els tragué per por del contagi i els feu pagar l’emblanquinada. El 9 de desembre ja no hi eren.",
+      "donde": "Establiments, des de l’església. Son Vent és una casa particular i no es visita."
+    },
+    "un-tranvia-de-33-anos": {
+      "titulo": "El tramvia que pujava a fora vila",
+      "dato": "Entre 1926 i 1959 un tramvia elèctric arribava fins aquí des del carrer de Sant Miquel, al centre de Palma.",
+      "historia": "Passava pel Secar de la Real, entre horts. Després vengué l’autobús. La creu de pedra del camí continua al seu lloc i serveix per imaginar l’entrada del poble.",
+      "donde": "Creu d’Establiments, a la carretera."
+    },
+    "vells-i-nous": {
+      "titulo": "Els vells i els nous",
+      "dato": "Hi ha dos Establiments, els Vells i els Nous, i no es duen gaires anys.",
+      "historia": "Els vells nasqueren de partir la possessió de Son Gual i es digueren primer Rutló. Els nous sortiren d’una altra, Sarrià. El 1685 els vells tenien 69 parcel·les i els nous, 33. Un grup de teatre del poble rescatà el 1979 el nom de Rutló.",
+      "donde": "Pel camí de Sarrià, cap a sa Capelleta."
+    }
+  }
+}

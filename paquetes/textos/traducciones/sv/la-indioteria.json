@@ -1,0 +1,29 @@
+{
+  "huella": "688885aa589c",
+  "lema": "Kalkonernas slätt",
+  "parrafos": [
+    "Indiot är kalkon på mallorkinska. Det berättas att man födde upp kalkoner vid husen i Son Arpina, och slätten behöll namnet. 1879 finns det redan i skrift.",
+    "Det var åker tills industriområdet Son Castelló kom 1967, och lägenheterna för dem som arbetade där."
+  ],
+  "visitas": {
+    "la-iglesia-de-las-murallas": {
+      "titulo": "Kyrkan av stadsmur",
+      "dato": "En del av Palmas murar finns här, förvandlad till kyrka: Sant Josep del Terme byggdes av deras stenar.",
+      "historia": "Den första lades 1878 och kyrkan välsignades 1899. Den är nygotisk, av Joaquín Pavía, och blev aldrig färdig.",
+      "donde": "Kyrkan Sant Josep del Terme."
+    },
+    "las-blancas-y-las-verdes": {
+      "titulo": "De vita och de gröna",
+      "dato": "Här kallas husen efter färgen. De vita byggdes mellan 1969 och 1972, där det hade legat en apelsinlund.",
+      "historia": "Det är över 600 bostäder. De gröna, 320, kom 1974. Leta först efter dem på håll: färgen fungerar ännu som karta.",
+      "donde": "Vivendes blanques och verdes."
+    },
+    "la-estacion-del-tren-de-soller": {
+      "titulo": "Stationen bland åkrarna",
+      "dato": "Tåget till Sóller har gått förbi här sedan 1912. Stationen hör till Son Sardina, byn intill.",
+      "historia": "Innan det blev ett turisttåg förde det Palma närmare en by av bönder och mjölnare. Att se det passera kostar ingenting.",
+      "donde": "Son Sardinas station.",
+      "antes": "Kolla om tåget stannar den dagen."
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "huella": "aaec47345401",
+  "lema": "L’eixample de l’arxiduc",
+  "parrafos": [
+    "Quan Palma tomà les murades, cresqué per aquí. El pla el dibuixà Bernat Calvet el 1901, en semicercle al voltant de la ciutat vella.",
+    "Un carrer es dedicà a l’arxiduc Lluís Salvador, l’austríac que recorregué l’illa i la descrigué, i el nom passà al barri. D’on venen els bons aires no ho hem trobat escrit."
+  ],
+  "visitas": {
+    "carreras-de-avestruces": {
+      "titulo": "La plaça on corregueren estruços",
+      "dato": "El Coliseu Balear s’aixecà en uns deu mesos i obrí el 21 de juliol de 1929. El dibuixà Gaspar Bennàzar.",
+      "historia": "Hi hagué toros, concerts i fins i tot curses d’estruços. El 1967 hi feren 33 corregudes, més que a Madrid, que en feu 31. Per això molta gent diu al barri Plaça de Toros.",
+      "donde": "Coliseu Balear. Per fora es veu sempre.",
+      "antes": "Per dins només obre quan hi ha acte."
+    },
+    "el-bosque-de-los-galgos": {
+      "titulo": "El bosc dels llebrers",
+      "dato": "Des del 1932 fins al 1999 aquí corregueren llebrers. Ara hi ha un bosc enmig de la ciutat, obert el 2022.",
+      "historia": "En fer les obres sortiren uns 100 metres de la síquia de la Font de la Vila, la que duia l’aigua a la ciutat musulmana des del segle X. Els arbres són joves: s’hi torna cada any a veure quant han crescut.",
+      "donde": "Bosc urbà del Canòdrom."
+    },
+    "la-casa-de-la-esquina": {
+      "titulo": "La casa del cantó",
+      "dato": "Can Segura fou segurament la casa particular més important de les que s’aixecaren a les avingudes, on abans hi havia la murada.",
+      "historia": "És del 1907, modernista, de Francesc Roca. La quarta planta no és seva: s’afegí el 1945. Cerca des de l’acera de davant on canvia de mà.",
+      "donde": "Can Segura, a l’avinguda del Comte de Sallent. Es mira des del carrer."
+    },
+    "el-archiduque-en-relieve": {
+      "titulo": "L’arxiduc, en relleu",
+      "dato": "L’obelisc d’aquesta plaça du relleus de Jaume Mir dedicats a l’arxiduc, dels anys cinquanta.",
+      "historia": "A prop, a les Set Aigües, hi hagué des de cap al 1449 un hospital per a leprosos, fora de les murades. No en queda res. Fa pensar el que una ciutat esculpeix i el que oblida.",
+      "donde": "Plaça del Cardenal Reig."
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "huella": "688885aa589c",
+  "lema": "El pla dels indiots",
+  "parrafos": [
+    "Conten que a les cases de Son Arpina criaven indiots, i el pla quedà amb aquest nom. El 1879 ja surt escrit.",
+    "Era camp fins que arribaren el polígon de Son Castelló, el 1967, i els pisos per als qui hi feien feina."
+  ],
+  "visitas": {
+    "la-iglesia-de-las-murallas": {
+      "titulo": "L’església feta de murada",
+      "dato": "Una part de les murades de Palma és aquí, convertida en església: Sant Josep del Terme es feu amb les seves pedres.",
+      "historia": "La primera pedra es posà el 1878 i l’església es beneí el 1899. És neogòtica, de Joaquín Pavía, i quedà sense acabar.",
+      "donde": "Església de Sant Josep del Terme."
+    },
+    "las-blancas-y-las-verdes": {
+      "titulo": "Les blanques i les verdes",
+      "dato": "Aquí les cases es coneixen pel color. Les blanques s’aixecaren entre 1969 i 1972 on hi havia un tarongerar.",
+      "historia": "Són més de 600 habitatges. Les verdes, 320, arribaren el 1974. Cerca-les primer de lluny: el color encara fa de mapa.",
+      "donde": "Vivendes blanques i verdes."
+    },
+    "la-estacion-del-tren-de-soller": {
+      "titulo": "L’estació entre horts",
+      "dato": "El tren de Sóller passa per aquí des del 1912. L’estació és la de Son Sardina, el poble del costat.",
+      "historia": "Abans de ser un tren de turistes acostà Palma a un poble de pagesos i moliners. Veure’l passar no costa res.",
+      "donde": "Estació de Son Sardina.",
+      "antes": "Mira si el tren s’hi atura aquell dia."
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "huella": "12349eafff6d",
+  "lema": "Das Gut des Pere Oliva",
+  "parrafos": [
+    "Der Name gehörte einem Bauern, Pere Oliva, der hier 1632 ein Gut mit Anrecht auf das Quellwasser der Stadt hatte. Einen Olivenbaum muss man nicht suchen.",
+    "Ab 1931 wurde es in Bauplätze geteilt, und fast alles, was man sieht, ist jünger als 1965. Gleich daneben war s’Olivera ein anderes Gut, dessen erste Häuser aus den vierziger Jahren stammen."
+  ],
+  "visitas": {
+    "el-parque-que-fue-fabrica": {
+      "titulo": "Der Park, der eine Fabrik war",
+      "dato": "Hier stand ein Metallwerk, die Femu. Um 1922 begann sie mit Schrauben, im Bürgerkrieg stellte sie Waffen her.",
+      "historia": "Später machte sie Bohrer, so gute, dass britische Firmen sie kauften. Besiegt hat sie der Tourismus, der ihr die Arbeiter nahm. 2006 wurde sie abgerissen, der Name blieb an einem Park.",
+      "donde": "Parc de la Femu."
+    },
+    "cincuenta-casas-y-almendros": {
+      "titulo": "Fünfzig Häuser und Mandelbäume",
+      "dato": "Ein Bewohner, der mit drei Jahren herkam, erinnert sich an s’Olivera mit kaum fünfzig Häusern, zwischen Mandel- und Johannisbrotbäumen.",
+      "historia": "Heute leben hier rund 5.000 Menschen. Der Spaziergang ist eine Suche nach den niedrigen Häusern, die zwischen den Blocks geblieben sind. Jedes ist eine Seite aus dem alten Viertel.",
+      "donde": "Straßen von s’Olivera, beim Carrer de l’Olivera."
+    },
+    "el-amanecer-de-los-anos-treinta": {
+      "titulo": "Ein Viertel namens Morgendämmerung",
+      "dato": "In den dreißiger Jahren wurde ein Stück Feld am Weg nach Sóller bebaut und Amanecer genannt, Morgendämmerung.",
+      "historia": "Die Fabrik Femu lag nebenan. Die Pfarrkirche, Cor de Maria, kam 1954. Ein Name wie ein Versprechen, für einen frühen Besuch.",
+      "donde": "Església del Cor de Maria."
+    }
+  }
+}

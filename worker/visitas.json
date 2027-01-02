@@ -1,6 +1,11 @@
 {
   "Aeroport": [],
-  "Bons Aires i Arxiduc": [],
+  "Bons Aires i Arxiduc": [
+    "La plaza donde corrieron avestruces. Coliseu Balear. Por fuera se ve siempre.",
+    "El bosque de los galgos. Bosc urbà del Canòdrom.",
+    "La casa de la esquina. Can Segura, en la avinguda del Comte de Sallent. Se mira desde la calle.",
+    "El archiduque, en relieve. Plaça del Cardenal Reig."
+  ],
   "Cala Major i Portopí": [
     "El faro que cambió de sitio. Faro de Portopí, en el puerto de Palma.",
     "El taller que se hizo esperar. Fundació Miró Mallorca, en Cala Major.",
@@ -15,7 +20,12 @@
     "Un ocho de luz. La Seu, la catedral de Palma.",
     "El dragón era un cocodrilo. Museu Diocesà, detrás de la catedral."
   ],
-  "El Camp Redó": [],
+  "El Camp Redó": [
+    "El matadero con premio. S’Escorxador.",
+    "El mercado que nunca se llenó. Antiguo mercado del Camp Redó. Se ve desde fuera.",
+    "La última casa de campo. Ca l’Ardiaca. Se mira desde fuera.",
+    "El barrio que se llamó Corea. Junto a la iglesia de Sant Francesc de Paula."
+  ],
   "El Coll d'en Rabassa": [],
   "El Fortí i el Camp d'en Serralta": [
     "La pista que esperó a los árboles. Velòdrom del Tirador, junto a la Riera. Se ve desde fuera.",
@@ -26,7 +36,11 @@
   "El Molinar": [],
   "El Pil·larí": [],
   "El Rafal": [],
-  "El Secar de la Real": [],
+  "El Secar de la Real": [
+    "El monasterio que se mudó dos veces. Monestir de la Real.",
+    "Los libros de Ramon Llull. Monestir de la Real.",
+    "El trato del agua. Caminos entre la Real y Son Espases."
+  ],
   "El Terreno i Bellver": [
     "El castillo redondo. Castell de Bellver, en medio del Bosc de Bellver.",
     "El parque donde se esperaba. Parc de la Quarentena, entre El Terreno y el paseo marítimo.",
@@ -34,7 +48,11 @@
   ],
   "El Viver i Son Cladera": [],
   "Els Hostalets": [],
-  "Establiments": [],
+  "Establiments": [
+    "La casa del viento. Establiments, desde la iglesia. Son Vent es una casa particular y no se visita.",
+    "El tranvía que subía al campo. Creu d’Establiments, en la carretera.",
+    "Los viejos y los nuevos. Por el camí de Sarrià, hacia sa Capelleta."
+  ],
   "Foners i Nou Llevant": [],
   "Gènova i la Bonanova": [
     "Buscaban agua. Coves de Gènova, en el barrio de Gènova.",
@@ -47,7 +65,11 @@
     "El mundo, dibujado en el barrio. Plaça del Temple, en la Calatrava.",
     "Doce columnas de segunda mano. Banys Àrabs, en el barrio antiguo de Palma."
   ],
-  "La Indioteria": [],
+  "La Indioteria": [
+    "La iglesia hecha de muralla. Església de Sant Josep del Terme.",
+    "Las blancas y las verdes. Vivendes blanques i verdes.",
+    "La estación entre huertas. Estació de Son Sardina."
+  ],
   "La Llotja i el Puig de Sant Pere": [
     "La gárgola que tiene frío. La Llotja, en la plaça de la Llotja.",
     "La muralla que quisieron tirar. Es Baluard, en la plaça de la Porta de Santa Catalina.",
@@ -84,10 +106,18 @@
     "España a media escala. Poble Espanyol, junto al bosque de Bellver.",
     "La revista que llevó lejos el barrio. Carrer de Camilo José Cela."
   ],
-  "Son Espanyolet": [],
+  "Son Espanyolet": [
+    "Casas de verano, casas de obrero. Calle Son Espanyolet y alrededores.",
+    "El colegio que estaba demasiado lejos. Col·legi Sagrat Cor. Se mira desde fuera.",
+    "Una ventana gótica entre tiendas. Son Cotoner."
+  ],
   "Son Ferriol": [],
   "Son Gotleu": [],
-  "Son Oliva": [],
+  "Son Oliva": [
+    "El parque que fue fábrica. Parc de la Femu.",
+    "Cincuenta casas y almendros. Calles de s’Olivera, junto al carrer de l’Olivera.",
+    "Un barrio llamado Amanecer. Església del Cor de Maria."
+  ],
   "Son Rapinya i Son Vida": [
     "El Cristo de las siete esquinas. Iglesia de Son Rapinya.",
     "El castillo más joven. Castell de Son Vida, hoy hotel. Desde arriba se ve la bahía.",
@@ -98,5 +128,9 @@
     "Dos almendros por cada árbol. Son Anglada, en la carretera de Puigpunyent.",
     "El fabricante de cerillas. Cementiri de la Vileta."
   ],
-  "Son Sardina i Son Espanyol": []
+  "Son Sardina i Son Espanyol": [
+    "El rector que dio la cara. Església de Son Sardina.",
+    "Molinos sin viento. Son Sardina, por el camino de las acequias.",
+    "La universidad en una finca. Campus de la Universitat de les Illes Balears."
+  ]
 }

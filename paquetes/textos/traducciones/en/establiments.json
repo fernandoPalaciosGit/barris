@@ -1,0 +1,28 @@
+{
+  "huella": "c16233ab20a5",
+  "lema": "The village of plots",
+  "parrafos": [
+    "An establiment was a piece of an estate that the owner handed over to be farmed. Several were divided here from the 16th century, and the village kept the name. In 1584 there were 14 plots.",
+    "It was a municipality with its own town hall from 1837 until Palma absorbed it in the early 20th century. As late as 1992 an association was founded to win it back."
+  ],
+  "visitas": {
+    "la-casa-del-viento": {
+      "titulo": "The house of the wind",
+      "dato": "Chopin and George Sand did not start out in Valldemossa. Their first house on the island, in November 1838, was called Son Vent, and it was here.",
+      "historia": "The rains came, the house filled with damp and he fell ill. Mr Gómez, who let it to them, threw them out for fear of infection and made them pay for the whitewashing. By 9 December they were gone.",
+      "donde": "Establiments, from the church. Son Vent is a private house and cannot be visited."
+    },
+    "un-tranvia-de-33-anos": {
+      "titulo": "The tram that climbed to the country",
+      "dato": "Between 1926 and 1959 an electric tram came all the way here from the carrer de Sant Miquel, in the heart of Palma.",
+      "historia": "It ran through the Secar de la Real, among market gardens. Then came the bus. The stone cross on the road is still in its place, and helps you picture the way into the village.",
+      "donde": "Creu d’Establiments, on the main road."
+    },
+    "vells-i-nous": {
+      "titulo": "The old and the new",
+      "dato": "There are two Establiments, the Old and the New, and few years between them.",
+      "historia": "The old one was born when the estate of Son Gual was divided, and was first called Rutló. The new one came out of another, Sarrià. In 1685 the old had 69 plots and the new had 33. In 1979 a local theatre group rescued the name Rutló.",
+      "donde": "Along the camí de Sarrià, towards sa Capelleta."
+    }
+  }
+}

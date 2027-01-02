@@ -1,0 +1,28 @@
+{
+  "huella": "12349eafff6d",
+  "lema": "Pere Oliva’s farm",
+  "parrafos": [
+    "The name is that of a farmer, Pere Oliva, who had an estate here in 1632 with rights to the city’s spring water. No need to look for an olive tree.",
+    "It began to be split into building plots in 1931, and almost everything you see is later than 1965. Next door, s’Olivera was another estate, and its first houses are from the forties."
+  ],
+  "visitas": {
+    "el-parque-que-fue-fabrica": {
+      "titulo": "The park that was a factory",
+      "dato": "A metalworks stood here, the Femu. It began with screws around 1922 and made weapons during the Civil War.",
+      "historia": "Later it made drill bits, good enough for British firms to buy them. Tourism beat it, by drawing its workers away. It was pulled down in 2006 and the name stayed on a park.",
+      "donde": "Parc de la Femu."
+    },
+    "cincuenta-casas-y-almendros": {
+      "titulo": "Fifty houses and almond trees",
+      "dato": "A resident who came here aged three remembers s’Olivera with barely fifty houses, among almond and carob trees.",
+      "historia": "Today some 5,000 people live here. The walk is a search for the low houses left between the blocks. Each one is a page of the old neighbourhood.",
+      "donde": "Streets of s’Olivera, by the carrer de l’Olivera."
+    },
+    "el-amanecer-de-los-anos-treinta": {
+      "titulo": "A neighbourhood called Dawn",
+      "dato": "In the thirties a stretch of fields by the Sóller road was developed and given the name Amanecer, dawn.",
+      "historia": "The Femu factory was next door. The parish church, Cor de Maria, came in 1954. A name with a promise in it, for an early visit.",
+      "donde": "Església del Cor de Maria."
+    }
+  }
+}

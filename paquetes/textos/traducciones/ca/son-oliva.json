@@ -1,0 +1,28 @@
+{
+  "huella": "12349eafff6d",
+  "lema": "La possessió d’en Pere Oliva",
+  "parrafos": [
+    "El llinatge és d’un pagès, Pere Oliva, que tenia aquí una finca el 1632 amb dret a l’aigua de la font de la ciutat. No s’ha de cercar l’olivera.",
+    "Es començà a partir en solars el 1931, i quasi tot el que es veu és posterior al 1965. Devora, s’Olivera fou una altra possessió, i les primeres cases són dels anys quaranta."
+  ],
+  "visitas": {
+    "el-parque-que-fue-fabrica": {
+      "titulo": "El parc que fou fàbrica",
+      "dato": "Aquí hi hagué una fàbrica metal·lúrgica, la Femu. Començà amb cargols cap al 1922 i durant la Guerra Civil feu armes.",
+      "historia": "Després feu broques, i tan bones que les compraven empreses britàniques. La guanyà el turisme, que se’n duia els obrers. L’esbucaren el 2006 i en quedà el nom en un parc.",
+      "donde": "Parc de la Femu."
+    },
+    "cincuenta-casas-y-almendros": {
+      "titulo": "Cinquanta cases i ametlers",
+      "dato": "Un veí que hi arribà amb tres anys recorda s’Olivera amb tot just cinquanta cases, entre ametlers i garrovers.",
+      "historia": "Avui hi viuen unes 5.000 persones. La passejada és cercar les cases baixes que queden entre els pisos. Cada una és una pàgina del barri d’abans.",
+      "donde": "Carrers de s’Olivera, devora el carrer de l’Olivera."
+    },
+    "el-amanecer-de-los-anos-treinta": {
+      "titulo": "Un barri que es diu Amanecer",
+      "dato": "Als anys trenta s’urbanitzà un tros de camp vora el camí de Sóller i li posaren Amanecer, sortida de sol.",
+      "historia": "Tenia la fàbrica Femu al costat. La parròquia, Cor de Maria, arribà el 1954. Un nom de promesa, per venir-hi prest.",
+      "donde": "Església del Cor de Maria."
+    }
+  }
+}

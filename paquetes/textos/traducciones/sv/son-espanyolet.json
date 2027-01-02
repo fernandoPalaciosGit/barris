@@ -1,0 +1,28 @@
+{
+  "huella": "363443590092",
+  "lema": "Den lilla Espanyol",
+  "parrafos": [
+    "Espanyol hette ägarna till godset, som bildades mellan 1440 och 1472. Eftersom det redan fanns ett annat Son Espanyol fick det här diminutivet.",
+    "Det såldes i tomter mellan 1872 och 1876. Familjer från Palma kom för sommaren och arbetare för hela året, och deras hus står ännu vägg i vägg."
+  ],
+  "visitas": {
+    "casas-de-verano-casas-de-obrero": {
+      "titulo": "Sommarhus och arbetarhus",
+      "dato": "På några få gator samsas sommarbostaden från slutet av 1800-talet med arbetarens hus, och det är inte svårt att skilja dem åt.",
+      "historia": "Titta på dörrar, lister och trädgårdar. Flera fasader är skyddade. Själva godsets hus revs däremot mellan 1989 och 2005.",
+      "donde": "Carrer de Son Espanyolet med omnejd."
+    },
+    "las-41-primeras-alumnas": {
+      "titulo": "Skolan som låg för långt bort",
+      "dato": "Sagrat Cor började på ett gods i Llucmajor med 18 flickor. Det låg så långt bort att skolan flyttade hit.",
+      "historia": "Den öppnade i oktober 1905 med 41 elever, och året därpå drogs gator runt omkring. Dagens byggnad ersatte den första, som revs 1972.",
+      "donde": "Col·legi Sagrat Cor. Titta utifrån."
+    },
+    "la-ventana-gotica-del-supermercado": {
+      "titulo": "Ett gotiskt fönster bland butikerna",
+      "dato": "Familjen Cotoners gods blev köpcentrum mellan 1990 och 1992. Vid arbetena kom ett gotiskt fönster fram.",
+      "historia": "Familjen hade godset redan på 1500-talet. En del av husen räddades och gick upp i köpcentret. Man kommer för att handla och kan titta på en gammal gårdsvägg.",
+      "donde": "Son Cotoner."
+    }
+  }
+}

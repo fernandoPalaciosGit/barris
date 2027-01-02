@@ -1,0 +1,34 @@
+{
+  "huella": "ead602e9ccaa",
+  "lema": "Dos barris en un",
+  "parrafos": [
+    "És el nom d’una possessió del segle XVII que tenia reg i bestiar: el camp redó, el camp rodó.",
+    "La ciutat arribà de cop als anys cinquanta. Hi ha aquí un escorxador premiat i uns blocs als quals posaren nom de guerra."
+  ],
+  "visitas": {
+    "el-matadero-premiado": {
+      "titulo": "L’escorxador amb premi",
+      "dato": "El 1906 un escorxador guanyà un premi de belles arts a Madrid. Era aquest, de Gaspar Bennàzar.",
+      "historia": "S’hi mataren bísties fins al 1982. Avui el conjunt de patis i naus de pedra és un centre cultural, i s’hi entra per gust.",
+      "donde": "S’Escorxador."
+    },
+    "el-mercado-de-las-plantas-vacias": {
+      "titulo": "El mercat que mai no s’omplí",
+      "dato": "El mercat del Camp Redó es feu el 1969 amb quatre plantes. Només se n’usaren dues.",
+      "historia": "Aguantà mig segle i tancà el 2019. Després hi posaren oficines municipals. És un bon lloc per veure què esperava de si mateixa una ciutat.",
+      "donde": "Antic mercat del Camp Redó. Es veu des de fora."
+    },
+    "la-ultima-casa-de-finca": {
+      "titulo": "La darrera casa de fora vila",
+      "dato": "Entre els pisos hi queda una casa de possessió, Ca l’Ardiaca, del segle XVII. És l’única del barri.",
+      "historia": "Un ardiaca és un càrrec de la catedral. La possessió veïna, la que donà nom al barri, tenia pastures i dret a una síquia. Costa d’imaginar, i per això val la pena acostar-s’hi.",
+      "donde": "Ca l’Ardiaca. Es mira des de fora."
+    },
+    "un-barrio-llamado-corea": {
+      "titulo": "El barri que es digué Corea",
+      "dato": "A aquests blocs del 1954 els posaren el nom del dictador. La gent els digué Corea, per la guerra que sortia llavors als diaris.",
+      "historia": "Eren 568 pisos per a treballadors vinguts de fora. Algun s’ha arreglat i d’altres s’han esbucat. Guanyà el nom del carrer.",
+      "donde": "Devora l’església de Sant Francesc de Paula."
+    }
+  }
+}

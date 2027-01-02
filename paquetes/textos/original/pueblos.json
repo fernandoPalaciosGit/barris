@@ -1147,5 +1147,161 @@
         "https://www.mallorcadiario.com/placa-dels-patins"
       ]
     ]
+  },
+  "establiments": {
+    "lema": "El pueblo de las parcelas",
+    "parrafos": [
+      "Un establiment era un trozo de finca que el dueño daba a cultivar. Aquí se partieron varias desde el siglo XVI, y el pueblo se quedó con ese nombre. En 1584 eran 14 parcelas.",
+      "Fue municipio con ayuntamiento propio desde 1837 hasta que Palma lo absorbió a principios del siglo XX. En 1992 todavía se fundó una asociación para recuperarlo."
+    ],
+    "fuentes": [
+      [
+        "Establiments, Districte Nord",
+        "https://districtenord.wordpress.com/26-2/"
+      ],
+      [
+        "Establiments, Wikipedia",
+        "https://en.wikipedia.org/wiki/Establiments"
+      ]
+    ]
+  },
+  "el-secar-de-la-real": {
+    "lema": "El huerto del gobernador",
+    "parrafos": [
+      "Real no viene del rey. Probablemente sea el árabe arriat, huerto: el del gobernador musulmán de la ciudad.",
+      "Todo giró alrededor de un monasterio, dueño de tierras y de agua. Cuando el Estado lo vendió, en el siglo XIX, sus campos pasaron a particulares. En 1887 eran 188 edificios sueltos, sin un centro."
+    ],
+    "fuentes": [
+      [
+        "Secar de la Real, Districte Nord",
+        "https://districtenord.wordpress.com/secar-de-la-real/"
+      ],
+      [
+        "Es Secar de la Real, Mallorca Diario",
+        "https://www.mallorcadiario.com/es-secar"
+      ],
+      [
+        "Monestir de la Real, Illes Balears",
+        "https://www.illesbalears.travel/en/mallorca/convent-or-monastery-monasterio-de-santa-maria-de-la-real"
+      ]
+    ]
+  },
+  "son-sardina-i-son-espanyol": {
+    "lema": "El pueblo que trajo el agua",
+    "parrafos": [
+      "Son Sardina era una finca de los condes de Aiamans. De dónde salió esa sardina, tan lejos del mar, no lo explica nadie. Son Espanyol era otra finca, más arriba.",
+      "Había agua, molinos y huertas, y la gente se fue quedando alrededor. Hacia 1880 llegaron casas de verano, y en 1888 una fábrica de tejidos."
+    ],
+    "fuentes": [
+      [
+        "Son Sardina i sa Garriga, Districte Nord",
+        "https://districtenord.wordpress.com/son-sardina-sa-garriga/"
+      ],
+      [
+        "Son Sardina, Mallorca Diario",
+        "https://www.mallorcadiario.com/son-sardina"
+      ],
+      [
+        "Son Espanyol, Districte Nord",
+        "https://districtenord.wordpress.com/son-espanyol/"
+      ]
+    ]
+  },
+  "el-camp-redo": {
+    "lema": "Dos barrios en uno",
+    "parrafos": [
+      "Es el nombre de una finca del siglo XVII que tenía riego y ganado: camp redó, campo redondo.",
+      "La ciudad llegó de golpe en los años cincuenta. Hay aquí un matadero premiado y unos bloques a los que pusieron nombre de guerra."
+    ],
+    "fuentes": [
+      [
+        "Camp Redó, Districte Nord",
+        "https://districtenord.wordpress.com/camp-redo/"
+      ],
+      [
+        "Es Camp Redó, Mallorca Diario",
+        "https://www.mallorcadiario.com/es-camp-redo"
+      ]
+    ]
+  },
+  "bons-aires-i-arxiduc": {
+    "lema": "El ensanche del archiduque",
+    "parrafos": [
+      "Cuando Palma tiró sus murallas, creció por aquí. El plan lo dibujó Bernat Calvet en 1901, en semicírculo alrededor de la ciudad vieja.",
+      "Una calle se dedicó al archiduque Luis Salvador, el austriaco que recorrió la isla y la describió, y el nombre pasó al barrio. De dónde vienen los buenos aires no lo hemos encontrado escrito."
+    ],
+    "fuentes": [
+      [
+        "Bons Aires, Districte Nord",
+        "https://districtenord.wordpress.com/bons-aires/"
+      ],
+      [
+        "Arxiduc, Districte Nord",
+        "https://districtenord.wordpress.com/arxiduc/"
+      ],
+      [
+        "Arxiduc, Última Hora",
+        "https://www.ultimahora.es/noticias/palma/2025/05/05/2377225/palma-radiografia-del-barrio-arxiduc.html"
+      ]
+    ]
+  },
+  "son-oliva": {
+    "lema": "La finca de Pere Oliva",
+    "parrafos": [
+      "El apellido es de un labrador, Pere Oliva, que tenía aquí una finca en 1632 con derecho al agua de la fuente de la ciudad. No hay que buscar el olivo.",
+      "Se empezó a partir en solares en 1931, y casi todo lo que se ve es posterior a 1965. Al lado, s’Olivera fue otra finca, y sus primeras casas son de los años cuarenta."
+    ],
+    "fuentes": [
+      [
+        "Son Oliva i Son Costa, Districte Nord",
+        "https://districtenord.wordpress.com/son-oliva-son-costa/"
+      ],
+      [
+        "S’Olivera, Mallorca Diario",
+        "https://www.mallorcadiario.com/solivera-la-nueva-palma"
+      ],
+      [
+        "L’Olivera, Districte Nord",
+        "https://districtenord.wordpress.com/lolivera/"
+      ]
+    ]
+  },
+  "la-indioteria": {
+    "lema": "El llano de los pavos",
+    "parrafos": [
+      "Indiot es pavo en mallorquín. Cuentan que en las casas de Son Arpina los criaban, y el llano se quedó con el nombre. En 1879 ya sale escrito.",
+      "Era campo hasta que llegaron el polígono de Son Castelló, en 1967, y los pisos para los que trabajaban en él."
+    ],
+    "fuentes": [
+      [
+        "Sa Indioteria, Districte Nord",
+        "https://districtenord.wordpress.com/sa-indioteria/"
+      ],
+      [
+        "Sa Indioteria, Mallorca Diario",
+        "https://www.mallorcadiario.com/sa-indioteria"
+      ],
+      [
+        "La Indioteria, Última Hora",
+        "https://www.ultimahora.es/noticias/palma/2024/02/19/2105559/palma-indioteria-barrio-emblema-periferia.html"
+      ]
+    ]
+  },
+  "son-espanyolet": {
+    "lema": "El pequeño de los Espanyol",
+    "parrafos": [
+      "Espanyol era el apellido de los dueños de la finca, que se formó entre 1440 y 1472. Como ya había otro Son Espanyol, a este le pusieron el diminutivo.",
+      "Se vendió en solares entre 1872 y 1876. Vinieron familias de Palma a pasar el verano y obreros a vivir todo el año, y sus casas siguen pared con pared."
+    ],
+    "fuentes": [
+      [
+        "Son Espanyolet, El terme de Palma",
+        "https://eltermedepalma.net/2021/11/06/son-espanyolet/"
+      ],
+      [
+        "The grief of Son Espanyolet, Ara Balears",
+        "https://en.arabalears.cat/society/from-grandma-s-house-to-the-nordic-attic-the-grief-of-son-espanyolet_130_5725257.html"
+      ]
+    ]
   }
 }

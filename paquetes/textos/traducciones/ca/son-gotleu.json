@@ -1,0 +1,28 @@
+{
+  "huella": "739fe43694a5",
+  "lema": "El que hi havia abans dels blocs",
+  "parrafos": [
+    "Son Gotleu era una possessió, i al voltant en tenia d’altres: Son Negre, la Rafalera, Ses Sorts. Fins al 1962 això era camp.",
+    "Aquell any començaren els blocs. Palma doblà la població en vint anys, i molta de la gent que arribava trobà aquí la seva primera clau."
+  ],
+  "visitas": {
+    "una-plaza-para-orson-welles": {
+      "titulo": "La possessió de davall la plaça",
+      "dato": "Davall la plaça d’Orson Welles hi havia Son Negre, una de les possessions del pla.",
+      "historia": "El solar estigué a punt d’omplir-se de pisos. Quedà obert, i el nom del cineasta passà el 1993 a una associació del barri. Seu a un banc i lleva els blocs amb la imaginació: surten els sembrats.",
+      "donde": "Plaça d’Orson Welles."
+    },
+    "la-banda-de-la-parroquia": {
+      "titulo": "La banda que sortí de la parròquia",
+      "dato": "A la parròquia del Corpus Christi, feta el 1967, nasqué deu anys després una banda de música.",
+      "historia": "El 1995 tenia 72 músics i era la més grossa de Mallorca. Costa trobar una manera millor de fer sentir un barri nou.",
+      "donde": "Parròquia del Corpus Christi."
+    },
+    "los-edificios-blancos": {
+      "titulo": "Els edificis blancs",
+      "dato": "Dinou blocs solts de cinc pisos, entre el carrer d’Indalecio Prieto i la plaça. Aquí en diuen els edificis blancs.",
+      "historia": "El barri tengué fins i tot cinema, el Novedades, amb 400 butaques, obert el 1968. Ara és un local per a gent gran, potser els mateixos que llavors compraven l’entrada.",
+      "donde": "Entre el carrer d’Indalecio Prieto i la plaça d’Orson Welles."
+    }
+  }
+}

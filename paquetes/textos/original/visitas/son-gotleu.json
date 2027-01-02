@@ -1,0 +1,101 @@
+[
+  {
+    "id": "una-plaza-para-orson-welles",
+    "titulo": "La finca bajo la plaza",
+    "dato": "Debajo de la plaza de Orson Welles estaba Son Negre, una de las fincas del llano.",
+    "historia": "El solar estuvo a punto de llenarse de pisos. Quedó abierto, y el nombre del cineasta pasó en 1993 a una asociación del barrio. Siéntate en un banco y quita los bloques con la imaginación: salen los sembrados.",
+    "temas": [
+      "Raíces y linajes",
+      "Leyendas y lugares con nombre"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Plaça d’Orson Welles.",
+    "lugar": [
+      39.5796,
+      2.6712
+    ],
+    "fuentes": [
+      [
+        "The forgotten agricultural past of Son Gotleu, Ara Balears",
+        "https://en.arabalears.cat/culture/history/the-forgotten-agricultural-past-of-son-gotleu_130_5760366.html"
+      ],
+      [
+        "Son Gotleu busca su pasado, Última Hora",
+        "https://www.ultimahora.es/noticias/palma/2026/02/01/2560371/son-gotleu-busca-pasado-barrio-obrero.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "la-banda-de-la-parroquia",
+    "titulo": "La banda que salió de la parroquia",
+    "dato": "En la parroquia de Corpus Christi, hecha en 1967, nació diez años después una banda de música.",
+    "historia": "En 1995 tenía 72 músicos y era la más grande de Mallorca. Cuesta encontrar mejor manera de que un barrio nuevo se haga oír.",
+    "temas": [
+      "Leyendas y lugares con nombre",
+      "Fiesta y tradición"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Parròquia del Corpus Christi.",
+    "lugar": [
+      39.5802,
+      2.6723
+    ],
+    "fuentes": [
+      [
+        "The forgotten agricultural past of Son Gotleu, Ara Balears",
+        "https://en.arabalears.cat/culture/history/the-forgotten-agricultural-past-of-son-gotleu_130_5760366.html"
+      ],
+      [
+        "Son Gotleu busca su pasado, Última Hora",
+        "https://www.ultimahora.es/noticias/palma/2026/02/01/2560371/son-gotleu-busca-pasado-barrio-obrero.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "los-edificios-blancos",
+    "titulo": "Los edificios blancos",
+    "dato": "Diecinueve bloques sueltos de cinco pisos, entre la calle Indalecio Prieto y la plaza. Aquí los llaman los edificios blancos.",
+    "historia": "El barrio tuvo hasta cine, el Novedades, con 400 butacas, abierto en 1968. Ahora es un local para mayores, quizá los mismos que entonces compraban la entrada.",
+    "temas": [
+      "Oficios y piedra",
+      "Raíces y linajes"
+    ],
+    "andar": "Un paseo",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Entre el carrer d’Indalecio Prieto y la plaça d’Orson Welles.",
+    "lugar": [
+      39.5792,
+      2.6702
+    ],
+    "fuentes": [
+      [
+        "The forgotten agricultural past of Son Gotleu, Ara Balears",
+        "https://en.arabalears.cat/culture/history/the-forgotten-agricultural-past-of-son-gotleu_130_5760366.html"
+      ],
+      [
+        "Son Gotleu busca su pasado, Última Hora",
+        "https://www.ultimahora.es/noticias/palma/2026/02/01/2560371/son-gotleu-busca-pasado-barrio-obrero.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  }
+]

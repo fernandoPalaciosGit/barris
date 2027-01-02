@@ -1,0 +1,29 @@
+{
+  "huella": "ea86b89ff176",
+  "lema": "Dzelzceļa inženieris",
+  "parrafos": [
+    "Pere Garau bija būvinženieris, kas izplānoja Soljeras dzelzceļu. Viņš nomira 1919. gadā, un rajons, kas toreiz dzima, paturēja viņa vārdu.",
+    "Pirms tam te bija Son Coc muiža, ko sāka dalīt 1910. gadā, un la Paloma, nosaukta pēc anīsa dzēriena rūpnīcas. Inženieris un liķieris: ir bijuši sliktāki dibinātāji."
+  ],
+  "visitas": {
+    "el-mercado-de-los-coches-funebres": {
+      "titulo": "Tirgus, kas varēja būt kas cits",
+      "dato": "Šajā gabalā bija paredzēta katafalku garāža. Kaimiņi protestēja un dabūja tirgu.",
+      "historia": "To 1934. gadā projektēja Guillem Forteza, un atvēra to četrdesmito gadu sākumā. Te iepērkas sarunājoties, un ne tikai vienā valodā.",
+      "donde": "Mercat de Pere Garau.",
+      "antes": "Noskaidro, kurās dienās stendi ir arī uz ielas."
+    },
+    "ses-cent-cases": {
+      "titulo": "Simts māju, kuru ir 102",
+      "dato": "Pastnieku kooperatīvs gribēja pieklājīgas mājas strādniekiem. To sauca La Redención del Hogar, un tas izdevās.",
+      "historia": "Tās no divdesmitajiem gadiem līdz 1934. gadam cēla Carles Garau, inženiera dēls. Katrai bija pirmais un otrais stāvs, pagalms un cisterna. Visi saka Ses Cent Cases, simts māju, un to ir 102.",
+      "donde": "Ses Cent Cases, Carrer de l’Arquebisbe Aspàreg. Te dzīvo cilvēki: skaties no ielas."
+    },
+    "una-rueda-de-columnas": {
+      "titulo": "Kolonnu ritenis",
+      "dato": "Oficiāli laukums nosaukts republikāņu politiķa Francesc Garcia Orell vārdā. Ļaudis to sauc par Kolonnu laukumu.",
+      "historia": "Kolonnas stāv pa divām, aplī, un tur pergolu. To zīmēja Guillem Forteza, tas pats, kas tirgu, un uzbūvēja trīsdesmitajos gados. Apej pilnu apli pa iekšpusi.",
+      "donde": "Plaça de les Columnes."
+    }
+  }
+}

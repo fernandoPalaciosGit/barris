@@ -1,0 +1,101 @@
+[
+  {
+    "id": "el-mercado-de-los-coches-funebres",
+    "titulo": "El mercado que pudo ser otra cosa",
+    "dato": "Este solar iba a ser el garaje de los coches fúnebres. Los vecinos protestaron, y tuvieron mercado.",
+    "historia": "Lo proyectó Guillem Forteza en 1934 y abrió a principios de los años cuarenta. Aquí la compra se hace hablando, y en más de un idioma.",
+    "temas": [
+      "Mercado y mesa",
+      "Leyendas y lugares con nombre"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Mercat de Pere Garau.",
+    "lugar": [
+      39.5748,
+      2.6643
+    ],
+    "antes": "Mira qué días hay puestos en la calle.",
+    "fuentes": [
+      [
+        "L’esplendorós passat industrial de Pere Garau, Ara Balears",
+        "https://www.arabalears.cat/societat/l-esplendoros-passat-industrial-pere-garau_130_4927213.html"
+      ],
+      [
+        "Pere Garau, biografía de un barrio, Última Hora",
+        "https://www.ultimahora.es/noticias/palma/2024/01/21/2089671/palma-pere-garau-biografia-barrio-historico.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "ses-cent-cases",
+    "titulo": "Las cien casas, que son 102",
+    "dato": "Una cooperativa de carteros quiso casas dignas para obreros. Se llamó La Redención del Hogar, y lo consiguió.",
+    "historia": "Las levantó entre los años veinte y 1934 Carles Garau, el hijo del ingeniero. Cada una tenía planta baja, piso, corral y cisterna. Todo el mundo las llama Ses Cent Cases, y hay 102.",
+    "temas": [
+      "Raíces y linajes",
+      "Oficios y piedra"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Ses Cent Cases, en el carrer de l’Arquebisbe Aspàreg. Vive gente: se mira desde la calle.",
+    "lugar": [
+      39.5757,
+      2.6665
+    ],
+    "fuentes": [
+      [
+        "L’esplendorós passat industrial de Pere Garau, Ara Balears",
+        "https://www.arabalears.cat/societat/l-esplendoros-passat-industrial-pere-garau_130_4927213.html"
+      ],
+      [
+        "Pere Garau, Mallorca Diario",
+        "https://www.mallorcadiario.com/pere-garau-una-barriada-en-permanente-transformacion"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  },
+  {
+    "id": "una-rueda-de-columnas",
+    "titulo": "Una rueda de columnas",
+    "dato": "Oficialmente lleva el nombre de un político republicano, Francesc Garcia Orell. La gente la llama plaza de las Columnas.",
+    "historia": "Las columnas van de dos en dos, en círculo, y sostienen una pérgola. La dibujó Guillem Forteza, el mismo del mercado, y se hizo en los años treinta. Da una vuelta entera por dentro.",
+    "temas": [
+      "Raíces y linajes"
+    ],
+    "andar": "Casi nada",
+    "companias": [
+      "Con mis padres",
+      "Con niños",
+      "En pareja",
+      "A mi aire"
+    ],
+    "donde": "Plaça de les Columnes.",
+    "lugar": [
+      39.5731,
+      2.6608
+    ],
+    "fuentes": [
+      [
+        "L’esplendorós passat industrial de Pere Garau, Ara Balears",
+        "https://www.arabalears.cat/societat/l-esplendoros-passat-industrial-pere-garau_130_4927213.html"
+      ],
+      [
+        "Pere Garau, biografía de un barrio, Última Hora",
+        "https://www.ultimahora.es/noticias/palma/2024/01/21/2089671/palma-pere-garau-biografia-barrio-historico.html"
+      ]
+    ],
+    "comprobado": "2027-01-02"
+  }
+]

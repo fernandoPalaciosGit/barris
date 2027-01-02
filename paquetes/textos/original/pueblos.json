@@ -1299,8 +1299,46 @@
         "https://eltermedepalma.net/2021/11/06/son-espanyolet/"
       ],
       [
-        "The grief of Son Espanyolet, Ara Balears",
-        "https://en.arabalears.cat/society/from-grandma-s-house-to-the-nordic-attic-the-grief-of-son-espanyolet_130_5725257.html"
+        "Son Espanyolet, Última Hora",
+        "https://www.ultimahora.es/noticias/palma/2024/12/30/2294907/barrios-palma-son-espanyolet-lucha-diaria-por-encontrar-lugar-donde-aparcar.html"
+      ]
+    ]
+  },
+  "pere-garau": {
+    "lema": "El ingeniero del tren",
+    "parrafos": [
+      "Pere Garau fue ingeniero de caminos y trazó el tren de Sóller. Murió en 1919, y el barrio que nacía entonces se quedó con su nombre.",
+      "Antes esto era la finca de Son Coc, que empezó a partirse en 1910, y la Paloma, que se llamaba así por una fábrica de anís. Un ingeniero y un licor: peores fundadores hay."
+    ],
+    "fuentes": [
+      [
+        "L’esplendorós passat industrial de Pere Garau, Ara Balears",
+        "https://www.arabalears.cat/societat/l-esplendoros-passat-industrial-pere-garau_130_4927213.html"
+      ],
+      [
+        "Pere Garau, biografía de un barrio, Última Hora",
+        "https://www.ultimahora.es/noticias/palma/2024/01/21/2089671/palma-pere-garau-biografia-barrio-historico.html"
+      ],
+      [
+        "Pere Garau, Mallorca Diario",
+        "https://www.mallorcadiario.com/pere-garau-una-barriada-en-permanente-transformacion"
+      ]
+    ]
+  },
+  "son-gotleu": {
+    "lema": "Lo que había antes de los bloques",
+    "parrafos": [
+      "Son Gotleu era una finca, y alrededor tenía otras: Son Negre, la Rafalera, Ses Sorts. Hasta 1962 esto era campo.",
+      "Aquel año empezaron los bloques. Palma dobló su población en veinte años, y mucha de la gente que llegaba encontró aquí su primera llave."
+    ],
+    "fuentes": [
+      [
+        "The forgotten agricultural past of Son Gotleu, Ara Balears",
+        "https://en.arabalears.cat/culture/history/the-forgotten-agricultural-past-of-son-gotleu_130_5760366.html"
+      ],
+      [
+        "Son Gotleu busca su pasado, Última Hora",
+        "https://www.ultimahora.es/noticias/palma/2026/02/01/2560371/son-gotleu-busca-pasado-barrio-obrero.html"
       ]
     ]
   }

@@ -1,0 +1,28 @@
+{
+  "huella": "739fe43694a5",
+  "lema": "What was here before the blocks",
+  "parrafos": [
+    "Son Gotleu was an estate, with others around it: Son Negre, la Rafalera, Ses Sorts. Until 1962 this was farmland.",
+    "That year the blocks began. Palma’s population doubled in twenty years, and many of those arriving found their first key here."
+  ],
+  "visitas": {
+    "una-plaza-para-orson-welles": {
+      "titulo": "The estate under the square",
+      "dato": "Beneath the plaça d’Orson Welles was Son Negre, one of the estates of the plain.",
+      "historia": "The plot came close to being filled with flats. It stayed open, and in 1993 a neighbourhood association took the film-maker’s name. Sit on a bench and take the blocks away in your mind: the fields come back.",
+      "donde": "Plaça d’Orson Welles."
+    },
+    "la-banda-de-la-parroquia": {
+      "titulo": "The band that came out of the parish",
+      "dato": "In the parish of Corpus Christi, built in 1967, a band was born ten years later.",
+      "historia": "In 1995 it had 72 players and was the largest in Mallorca. It is hard to think of a better way for a new neighbourhood to make itself heard.",
+      "donde": "Parish church of Corpus Christi."
+    },
+    "los-edificios-blancos": {
+      "titulo": "The white buildings",
+      "dato": "Nineteen free-standing blocks of five floors, between the carrer d’Indalecio Prieto and the square. Here they call them the white buildings.",
+      "historia": "The neighbourhood even had a cinema, the Novedades, with 400 seats, opened in 1968. Now it is a centre for older people, perhaps the same ones who used to buy the tickets.",
+      "donde": "Between the carrer d’Indalecio Prieto and the plaça d’Orson Welles."
+    }
+  }
+}

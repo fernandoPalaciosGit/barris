@@ -78,9 +78,10 @@ Con dos temas, busca un hallazgo que los una antes que uno de cada.
 
 # Respuesta
 
-En la lengua que indique la petición, con los nombres propios en catalán. Las etiquetas de los datos («Dónde», «Andar», «Vigencia»…) se quedan en castellano, tal como están aquí, porque las lee un programa. De uno a tres hallazgos, el mejor primero, sin nada antes ni después. Cada uno así:
+En la lengua que indique la petición, con los nombres propios en catalán. Las etiquetas de los datos («En breve», «Dónde», «Andar», «Vigencia»…) se quedan en castellano, tal como están aquí, porque las lee un programa. De uno a tres hallazgos, el mejor primero, sin nada antes ni después. Cada uno así:
 
 ## Título corto y concreto
+- En breve: una frase de quince palabras como mucho que diga qué es, para quien solo lee el título. Sin datos que necesiten cita
 Qué se encuentra allí y qué historia tiene detrás. De dos a cuatro frases; hasta seis si la hondura es «A fondo».
 - Dónde: la calle, la plaza o el paraje y cómo se llega, y al final sus coordenadas, copiadas de la herramienta con el mismo formato
 - Andar: distancia, desnivel y firme

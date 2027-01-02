@@ -57,6 +57,18 @@ export async function* leerAvisos(cuerpo: ReadableStream<Uint8Array>): AsyncGene
   }
 }
 
+/** Ha contestado alguien, así que red hay: si no dice el motivo, el problema es del servidor. */
+const motivoDe = async (respuesta: Response) => {
+  const { motivo = 'servicio' } = (await respuesta.json().catch(() => ({}))) as { motivo?: Motivo }
+  return new ErrorConsulta(motivo)
+}
+
+/** Quita un hallazgo para todo el mundo. */
+export const retirar = async (id: number, codigo: string) => {
+  const respuesta = await sinSilencio(fetch('/api/quitar', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ id, codigo }) }))
+  if (!respuesta.ok) throw await motivoDe(respuesta)
+}
+
 /** `alAceptar`: el servidor ha dado por buenas la palabra y la petición. */
 export async function* preguntar(peticion: Peticion, signal: AbortSignal, alAceptar: () => void): AsyncGenerator<Aviso> {
   const respuesta = await sinSilencio(
@@ -67,11 +79,7 @@ export async function* preguntar(peticion: Peticion, signal: AbortSignal, alAcep
       signal,
     }),
   )
-  if (!respuesta.ok || !respuesta.body) {
-    // Ha contestado alguien, así que red hay: si no dice el motivo, el problema es del servidor.
-    const { motivo = 'servicio' } = (await respuesta.json().catch(() => ({}))) as { motivo?: Motivo }
-    throw new ErrorConsulta(motivo)
-  }
+  if (!respuesta.ok || !respuesta.body) throw await motivoDe(respuesta)
   alAceptar()
   yield* leerAvisos(respuesta.body)
 }

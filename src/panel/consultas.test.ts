@@ -4,12 +4,16 @@ import { TEMAS } from '@pobles/textos'
 import { avisoDe } from '../consulta/avisos.ts'
 import { type Aviso, type Busqueda } from '../consulta/protocolo.ts'
 import { es } from '../idiomas/es.ts'
+import { leerPalabra, olvidarPalabra } from '../palabra.ts'
 import { useConsultas } from './useConsultas.ts'
 
 const BUSQUEDA: Busqueda = { pueblo: 'Sineu', desde: '2027-01-02', hasta: '2027-01-03', compania: 'En pareja', andar: 'Un paseo', temas: [TEMAS[0]], hondura: 'A fondo', idioma: 'es' }
 const lineas = (...avisos: Aviso[]) => avisos.map((a) => JSON.stringify(a) + '\n').join('')
 
-beforeEach(() => localStorage.clear())
+beforeEach(() => {
+  localStorage.clear()
+  olvidarPalabra()
+})
 afterEach(() => {
   cleanup()
   vi.restoreAllMocks()
@@ -20,19 +24,34 @@ afterEach(() => {
 const buscar = async (respuesta: () => Response | Promise<Response>) => {
   vi.stubGlobal('fetch', async () => respuesta())
   const { result } = renderHook(() => useConsultas())
-  act(() => void result.current.lanzar('Sineu', BUSQUEDA, 'muestra'))
+  act(() => void result.current.lanzar('Sineu', BUSQUEDA, { codigo: 'muestra', quien: '' }))
   await waitFor(() => expect(result.current.consultas.Sineu.error ?? (result.current.consultas.Sineu.respuesta.estado !== 'en-curso')).toBeTruthy())
   return result.current
 }
 
-it('si no se puede guardar la palabra, la respuesta llega igual', async () => {
+it('si el móvil no deja guardar nada, la respuesta llega igual', async () => {
   vi.spyOn(Storage.prototype, 'setItem').mockImplementation(() => {
     throw new DOMException('lleno', 'QuotaExceededError')
   })
-  const { consultas, conocida } = await buscar(() => new Response(lineas({ tipo: 'texto', texto: '## Uno' }, { tipo: 'fin' })))
+  const { consultas } = await buscar(() => new Response(lineas({ tipo: 'texto', texto: '## Uno' }, { tipo: 'fin' })))
   expect(consultas.Sineu).toMatchObject({ respuesta: { texto: '## Uno', estado: 'lista' } })
   expect(consultas.Sineu.error).toBeUndefined()
-  expect(conocida).toBe(true)
+  // Al menos hasta cerrar la página.
+  expect(leerPalabra()).toBe('muestra')
+})
+
+it('la palabra se recuerda cuando el servidor la acepta, y se olvida si deja de valer', async () => {
+  await buscar(() => Response.json({ motivo: 'codigo' }, { status: 401 }))
+  expect(leerPalabra()).toBe('')
+  await buscar(() => new Response(lineas({ tipo: 'fin' })))
+  expect(localStorage.getItem('barris:codigo')).toBe('muestra')
+  const cuerpos: { codigo?: string }[] = []
+  vi.stubGlobal('fetch', async (_: string, { body }: { body: string }) => (cuerpos.push(JSON.parse(body)), Response.json({ motivo: 'codigo' }, { status: 401 })))
+  const { result } = renderHook(() => useConsultas())
+  expect(result.current.conocida).toBe(true)
+  act(() => void result.current.lanzar('Sineu', BUSQUEDA, { quien: '' }))
+  await waitFor(() => expect(result.current.conocida).toBe(false))
+  expect(cuerpos.map((c) => c.codigo)).toEqual(['muestra'])
 })
 
 it('una línea ilegible no se lleva las demás', async () => {
@@ -65,7 +84,7 @@ it('si se corta la conexión, vuelve a engancharse sin empezar otra', async () =
     return respuestas.shift()!()
   })
   const { result } = renderHook(() => useConsultas())
-  act(() => void result.current.lanzar('Sineu', BUSQUEDA, 'muestra'))
+  act(() => void result.current.lanzar('Sineu', BUSQUEDA, { codigo: 'muestra', quien: '' }))
   await waitFor(() => expect(result.current.consultas.Sineu.cerrada).toBe(true), { timeout: 3000 })
   expect(result.current.consultas.Sineu.respuesta).toMatchObject({ texto: '## A medias', estado: 'lista' })
   expect(pedidas.map((p) => p.recuperar)).toEqual([undefined, true])
@@ -73,17 +92,17 @@ it('si se corta la conexión, vuelve a engancharse sin empezar otra', async () =
 })
 
 const pendiente = (hace: number) => {
-  localStorage.setItem('barris:codigo', 'muestra')
   localStorage.setItem('barris:busqueda', JSON.stringify({ id: 'Sineu', busqueda: BUSQUEDA, empezada: Date.now() - hace }))
 }
 
-it('si el móvil cerró la página, al abrirla recupera la búsqueda', async () => {
+it('si el móvil cerró la página, al abrirla recupera la búsqueda aunque no sepa la palabra', async () => {
   pendiente(60_000)
   const fetch = vi.fn<(url: string, init: { body: string }) => Promise<Response>>(async () => new Response(lineas({ tipo: 'texto', texto: '## Uno' }, { tipo: 'fin' })))
   vi.stubGlobal('fetch', fetch)
   const { result } = renderHook(() => useConsultas())
   await waitFor(() => expect(result.current.consultas.Sineu?.cerrada).toBe(true))
-  expect(JSON.parse(fetch.mock.calls[0][1].body)).toMatchObject({ pueblo: 'Sineu', recuperar: true, codigo: 'muestra' })
+  expect(JSON.parse(fetch.mock.calls[0][1].body)).toEqual({ ...BUSQUEDA, recuperar: true })
+  expect(leerPalabra()).toBe('')
 })
 
 it('si ya no está, lo dice y no insiste', async () => {

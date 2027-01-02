@@ -14,11 +14,17 @@ type Props = {
   /** Los datos se guardan detrás de «Su historia y cómo ir», como en las demás visitas. */
   plegada?: boolean
   onPueblo: (id: string) => void
+  /** Va debajo del resumen: de qué trata y quién lo encontró. */
   children?: ReactNode
+  /** Cierra la ficha. */
+  pie?: ReactNode
 }
 
+/** El dato que resume la ficha: se lee bajo el título, sin etiqueta. */
+const EN_BREVE = 'En breve'
+
 /** Un hallazgo de Claude, recién llegado o guardado. */
-export function Propuesta({ propuesta: { titulo, parrafos, datos }, fuentes, idioma: suyo, pueblo, plegada = false, onPueblo, children }: Props) {
+export function Propuesta({ propuesta: { titulo, parrafos, datos: todos }, fuentes, idioma: suyo, pueblo, plegada = false, onPueblo, children, pie }: Props) {
   const idioma = useIdioma()
   const t = useTextos()
   const pintar = (linea: string) =>
@@ -33,6 +39,8 @@ export function Propuesta({ propuesta: { titulo, parrafos, datos }, fuentes, idi
         </button>
       )
     })
+  const breve = todos.find(([etiqueta]) => etiqueta === EN_BREVE)?.[1]
+  const datos = todos.filter(([etiqueta]) => etiqueta !== EN_BREVE)
   const ficha = datos.length > 0 && (
     <dl>
       {datos.map(([etiqueta, valor], i) => {
@@ -53,6 +61,7 @@ export function Propuesta({ propuesta: { titulo, parrafos, datos }, fuentes, idi
   return (
     <article lang={suyo}>
       <h3>{titulo}</h3>
+      {breve && <p className="breve">{pintar(breve)}</p>}
       {children}
       {parrafos.map((p, i) => (
         <p key={i}>{pintar(p)}</p>
@@ -61,9 +70,13 @@ export function Propuesta({ propuesta: { titulo, parrafos, datos }, fuentes, idi
         <details>
           <summary lang={idioma}>{t.visitas.masDetalle}</summary>
           {ficha}
+          {pie}
         </details>
       ) : (
-        ficha
+        <>
+          {ficha}
+          {pie}
+        </>
       )}
     </article>
   )

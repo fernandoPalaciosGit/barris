@@ -42,10 +42,11 @@ Para probar las consultas, copia `.dev.vars.example` como `.dev.vars`. Viene con
 - `src/memoria.ts`: único acceso a `localStorage`, que el navegador puede negar.
 - `worker/buscador.ts`: el objeto (Durable Object) donde corre cada búsqueda, uno por petición distinta. Sigue aunque el móvil se vaya, y quien pide lo mismo se engancha a ella.
 - `worker/prompt.ts`: el prompt. Si cambia el formato, cambia también `enPropuestas` y `trocear`.
-- `worker/almacen.ts`: todo el SQL. `migrations/` tiene el esquema; una migración ya aplicada no se edita, se añade otra. La base guarda el identificador de la barriada (`idDe`), no su nombre. En `consultas`, `motivo` dice por qué se cortó una y `dudosos`, cuántos hallazgos se guardaron sin enseñarse.
-- `worker/comprobar.ts`: separa los hallazgos de la respuesta y pide a Haiku que los clasifique y compruebe antes de guardarlos.
-- `worker/revisar.ts`: lo dudoso se revisa otra vez. Haiku abre las páginas citadas y quita lo que no respaldan ni ellas ni los fragmentos que se copiaron al buscar; si queda historia y se ha abierto al menos una página de las que cita, o cita dos sitios distintos (el nomenclátor, el callejero y GBIF no cuentan), pasa a firme y se publica. Corre con la misma tarea que las traducciones, un hallazgo por pasada.
-- `worker/traducir.ts`: traduce los hallazgos firmes a las demás lenguas. Corre cada 5 minutos (`triggers` en `wrangler.jsonc`), hasta dos hallazgos por pasada, y no guarda una traducción que haya tocado etiquetas, citas, barrios o coordenadas.
+- `worker/almacen.ts`: todo el SQL. `migrations/` tiene el esquema; una migración ya aplicada no se edita, se añade otra. La base guarda el identificador de la barriada (`idDe`), no su nombre. En `consultas`, `motivo` dice por qué se cortó una (`base`: falló al guardar) y `dudosos`, cuántos hallazgos se guardaron sin enseñarse.
+- `worker/comprobar.ts`: separa los hallazgos de la respuesta y pide a Haiku que los clasifique y compruebe. Antes de eso ya están guardados (`apuntar`), ocultos. Se publican todos menos los que tienen un problema (`NO_PUBLICABLE`: portal o patio privado, nido, cueva, persona viva, o que esté en otra barriada). Si la comprobación falla, o una respuesta pagada no llegó a guardarse, `acabarPendientes` lo termina cada 5 minutos.
+- `worker/revisar.ts`: lo que tiene reparos se revisa otra vez, esté publicado o no. Haiku abre las páginas citadas y quita lo que no respaldan ni ellas ni los fragmentos que se copiaron al buscar. Si queda historia y se ha abierto al menos una página de las que cita, o cita dos sitios distintos (el nomenclátor, el callejero y GBIF no cuentan), ese texto sustituye al de antes y queda publicado. Si no, sigue como estaba. Corre con la misma tarea que las traducciones, un hallazgo por pasada.
+- `src/visitas/Quitar.tsx`: quita un hallazgo para todos. En la base queda con `quitado = 1`: no se vuelve a proponer, y para recuperarlo basta ponerlo a 0 en D1.
+- `worker/traducir.ts`: traduce los hallazgos publicados a las demás lenguas, cuando ya no les queda revisión pendiente. Corre cada 5 minutos (`triggers` en `wrangler.jsonc`), hasta dos hallazgos por pasada, y no guarda una traducción que haya tocado etiquetas, citas, barrios o coordenadas.
 - `src/visitas/hallados.ts`: junta en la lista de un pueblo las visitas fijas y los hallazgos.
 - `worker/grabado.ts`: respuestas de muestra para local y vistas previas.
 - `worker/visitas.json`: títulos de las visitas fijas, para que Claude no las repita. Lo escribe `pnpm test -u`.
@@ -64,10 +65,10 @@ Para probar las consultas, copia `.dev.vars.example` como `.dev.vars`. Viene con
 ## Coste y seguridad
 
 - La clave de la API vive solo en el Worker. El navegador nunca la ve.
-- A la consulta se llega por la entrada del final de las visitas, que pide la palabra de paso la primera vez en cada móvil. La protegen la palabra de paso y el tope de 5 consultas por minuto, en el Worker.
+- A la consulta se llega por la entrada del final de las visitas, que pide la palabra de paso. Quitar un hallazgo también. Se escribe una sola vez, en cualquiera de los dos sitios, y ese navegador la recuerda (`src/palabra.ts`) hasta que deje de valer. La protegen la palabra de paso y el tope de 5 consultas por minuto, en el Worker.
 - El Worker solo acepta barriadas y opciones conocidas, y durante 12 horas (`HORAS_PARA_RECUPERAR`) devuelve desde D1 la misma respuesta a la misma petición, sin gastar.
-- Si el móvil pierde la conexión o cierra la página, la búsqueda sigue y la app se vuelve a enganchar con `recuperar: true`, que nunca empieza otra. Publicar una versión nueva a mitad sí puede cortarla.
-- Lo firme y vigente lo lee cualquiera, sin palabra, en `GET /api/hallazgos?pueblo=…&idioma=…`. No pregunta a Claude.
+- Si el móvil pierde la conexión o cierra la página, la búsqueda sigue y la app se vuelve a enganchar con `recuperar: true`, que nunca empieza otra y por eso no pide la palabra. Publicar una versión nueva a mitad sí puede cortarla.
+- Lo publicado y vigente lo lee cualquiera, sin palabra y con la firma de quien buscó si la puso, en `GET /api/hallazgos?pueblo=…&idioma=…`. No pregunta a Claude.
 - La palabra viaja en el cuerpo de la petición: las cabeceras quedan escritas en el registro de Cloudflare.
 - Mientras Claude piensa, el Worker manda una línea vacía cada 2 segundos, porque algunas redes cierran una conexión callada. Se prueba sin gastar con `CLAUDE=grabado-lento`, que calla 40 segundos.
 - Entre toda la familia hay `CONSULTAS_AL_DIA` consultas diarias, contadas en D1. Con todas gastadas, la app no ofrece la búsqueda hasta el día siguiente: lo sabe por la cabecera `x-quedan-busquedas` de la lista de la barriada. No hay límite por barriada. Si D1 no responde, no se consulta.
@@ -79,7 +80,7 @@ En el panel de Cloudflare, el Worker `barris` > Observability guarda 7 días de 
 
 - `"tipo":"navegador"`: un fallo en el móvil de alguien, con la parte de la app, la versión y el navegador. No lleva el pueblo, la salida ni la palabra.
 - `"tipo":"consulta"`: una línea por búsqueda, con cómo acabó (`completa`, `cuenta`, `servicio`, `rechazo` o `corte`), los segundos, cuántos la estaban mirando al acabar (`conectados`), las citas que trae (`citas`) y el gasto en tokens (`entrada`, `salida`, `cacheEscrita` y `cacheLeida`, cada uno con su precio) y en búsquedas. `cuenta` es que la clave no vale o no queda saldo.
-- `"tipo":"revision"`: una línea por hallazgo dudoso revisado, con lo que pasó al abrir cada página (`visitas`), si se abrió alguna de las que siguen citadas (`abierta`), los sitios que quedan citados, los datos quitados y los tokens.
+- `"tipo":"revision"`: una línea por hallazgo con reparos revisado, con lo que pasó al abrir cada página (`visitas`), si se abrió alguna de las que siguen citadas (`abierta`), los sitios que quedan citados, los datos quitados y los tokens.
 - `"tipo":"traduccion"`: una línea por hallazgo traducido, con las lenguas que faltaban, las hechas y los tokens.
 
 ## Publicación

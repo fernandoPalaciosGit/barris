@@ -26,5 +26,6 @@ export function useGuardados(pueblo: string, vez: unknown) {
     })
     return () => corte.abort()
   }, [pueblo, idioma, vez])
-  return { guardados: llegado.lista, alDia: llegado.vez === vez, quedan }
+  const olvidar = (id: number) => setLlegado((antes) => ({ ...antes, lista: antes.lista.filter((g) => g.id !== id) }))
+  return { olvidar, guardados: llegado.lista, alDia: llegado.vez === vez, quedan }
 }

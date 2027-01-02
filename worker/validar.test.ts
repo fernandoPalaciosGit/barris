@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest'
 import { trocear } from '../src/consulta/respuesta.ts'
 import { hoyEnMallorca } from '../src/consulta/fechas.ts'
 import { mensaje } from './prompt.ts'
-import { validar } from './validar.ts'
+import { leerQuien, validar } from './validar.ts'
 
 const HOY = '2026-12-27' // domingo
 const buena = {
@@ -46,6 +46,8 @@ describe('validar', () => {
     expect(hoyEnMallorca(new Date('2026-12-26T23:30:00Z'))).toBe('2026-12-27')
   })
 })
+
+it.each([[' Ana  María ', 'Ana María'], ['Mª José', 'Mª José'], ['Ana 2', null], ['<b>', null], ['a'.repeat(25), null], ['', null], [3, null]])('la firma %j queda en %j', (quien, leida) => expect(leerQuien({ quien })).toBe(leida))
 
 it('el mensaje da los días de la semana', () => {
   expect(mensaje(validar(buena, HOY)!, HOY, [])).toContain('del sábado, 2 de enero de 2027 al domingo, 3 de enero de 2027')

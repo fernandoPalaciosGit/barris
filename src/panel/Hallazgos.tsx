@@ -14,7 +14,7 @@ type Props = {
 }
 
 /** La respuesta de Claude según llega. */
-export function Hallazgos({ pueblo, consulta: { busqueda, respuesta, error }, onPueblo }: Props) {
+export function Hallazgos({ pueblo, consulta: { busqueda, respuesta, error, quitados }, onPueblo }: Props) {
   const t = useTextos()
   const { busquedas, texto, fuentes, estado } = respuesta
 
@@ -26,7 +26,7 @@ export function Hallazgos({ pueblo, consulta: { busqueda, respuesta, error }, on
         </p>
       )}
       {!error && estado === 'en-curso' && <Buscando pueblo={pueblo} paso={texto ? undefined : busquedas.at(-1)} />}
-      {enPropuestas(texto).map((propuesta, i) => (
+      {enPropuestas(texto).filter(({ titulo }) => !quitados?.includes(titulo)).map((propuesta, i) => (
         <Fragment key={i}>
           {i > 0 && <Linde orden={i} />}
           <Propuesta propuesta={propuesta} fuentes={fuentes} idioma={busqueda.idioma} pueblo={pueblo} onPueblo={onPueblo} />

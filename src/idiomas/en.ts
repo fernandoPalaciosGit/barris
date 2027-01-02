@@ -140,7 +140,8 @@ export const en: Textos = {
     masDetalle: 'Its story and how to get there',
     verMas: (n) => `See ${n} more`,
     recienEncontrado: 'Just found',
-    sinConfirmar: 'Unconfirmed: only you can see it, until you close barris',
+    sinPublicar: 'Saved, not published yet',
+    loBusco: (quien) => `Found by ${quien}`,
     abrirMapa: 'Open in maps',
     todoElAno: 'All year',
     cuando: (dias, meses) =>
@@ -166,6 +167,15 @@ export const en: Textos = {
     'Para contar': 'To share',
   },
 
+  quitar: {
+    quitar: 'Remove this find',
+    seguro: 'Remove it for everyone?',
+    aviso: 'Only do this if you know it is not reliable or should not be seen. It disappears from every phone and will not be suggested again.',
+    si: 'Yes, remove',
+    cancelar: 'Cancel',
+    fallo: 'It could not be removed. Check your connection and try again.',
+  },
+
   busqueda: {
     nombre: 'Family search',
     palabra: 'The word is',
@@ -176,6 +186,8 @@ export const en: Textos = {
     hayAlgo: (pueblo) => `Something is hidden in ${pueblo}`,
     yaLaSabes: 'You already know the word. Tap to look for it.',
     seAbreCon: 'It opens with a word only the family knows.',
+    quien: 'Who is searching',
+    quienNota: 'If you add a name, anyone can see it on the page.',
     buscandoEn: (pueblo) => `Searching in ${pueblo}…`,
     mientrasTanto: 'It takes a minute or two. You can read other visits or close this panel: whatever turns up will be added to the list. If you leave the app, it will still be here when you come back.',
     verComoVa: 'See how it’s going',

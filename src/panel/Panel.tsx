@@ -15,7 +15,7 @@ import { mismaBusqueda, resumir } from './formulario.ts'
 import { Hallazgos } from './Hallazgos.tsx'
 import { Preguntas } from './Preguntas.tsx'
 import { Secreto } from './Secreto.tsx'
-import { useConsultas, type Consulta } from './useConsultas.ts'
+import { useConsultas, type Consulta, type Paso } from './useConsultas.ts'
 import { useFrase } from './useFrase.ts'
 
 /** Fracción de la pantalla que ocupa el panel a medio abrir. */
@@ -40,7 +40,7 @@ export function Panel({ id, lateral, onCerrar, onPueblo, onLanzar }: Props) {
   if (id && id !== ultimo) setUltimo(id)
   const [alto, setAlto] = useState<Drawer.Root.SnapPoint | null>(MEDIO)
   const { hoy, gustos, ajustada, cambiar, quitar } = useFrase()
-  const { consultas, buscandoEn, lanzar, conocida } = useConsultas()
+  const { consultas, buscandoEn, lanzar, olvidar, conocida } = useConsultas()
 
   return (
     <Drawer.Root
@@ -74,10 +74,11 @@ export function Panel({ id, lateral, onCerrar, onPueblo, onLanzar }: Props) {
                 onGustos={cambiar}
                 onQuitar={quitar}
                 onDesplegar={() => setAlto(ENTERO)}
-                onLanzar={(codigo) => {
+                onLanzar={(paso) => {
                   onLanzar()
-                  void lanzar(ultimo, { pueblo: pueblo(ultimo).nombre, ...gustos, idioma }, codigo)
+                  void lanzar(ultimo, { pueblo: pueblo(ultimo).nombre, ...gustos, idioma }, paso)
                 }}
+                onOlvidar={(titulo) => olvidar(ultimo, titulo)}
                 onPueblo={(otro) => {
                   setAlto(MEDIO)
                   onPueblo(otro)
@@ -101,15 +102,17 @@ type ContenidoProps = {
   consulta: Consulta | undefined
   /** Hay una búsqueda en marcha, en este pueblo o en otro. */
   buscandoEn: string | undefined
+  /** Ya se sabe la palabra de la familia. */
   conocida: boolean
   onGustos: (cambio: Partial<Gustos>) => void
   onQuitar: () => void
   onDesplegar: () => void
-  onLanzar: (codigo?: string) => void
+  onLanzar: (paso: Paso) => void
+  onOlvidar: (titulo: string) => void
   onPueblo: (id: string) => void
 }
 
-function Contenido({ id, lateral, hoy, gustos, ajustada, consulta, buscandoEn, conocida, onGustos, onQuitar, onDesplegar, onLanzar, onPueblo }: ContenidoProps) {
+function Contenido({ id, lateral, hoy, gustos, ajustada, consulta, buscandoEn, conocida, onGustos, onQuitar, onDesplegar, onLanzar, onOlvidar, onPueblo }: ContenidoProps) {
   const idioma = useIdioma()
   const t = useTextos()
   const fallida = consulta?.error === 'codigo'
@@ -120,7 +123,7 @@ function Contenido({ id, lateral, hoy, gustos, ajustada, consulta, buscandoEn, c
   const { presentacion, visitas, recargar } = useFicha(id)
   const filtrando = ajustada || ajustando
   const { nombre } = pueblo(id)
-  const { guardados, alDia, quedan } = useGuardados(nombre, consulta?.cerrada)
+  const { guardados, alDia, quedan, olvidar } = useGuardados(nombre, consulta?.cerrada)
   // Con el tope del día gastado, la búsqueda no existe hasta mañana.
   const sePuedeBuscar = quedan && consulta?.error !== 'tope'
   const enCurso = consulta?.respuesta.estado === 'en-curso' && !consulta.error
@@ -134,7 +137,7 @@ function Contenido({ id, lateral, hoy, gustos, ajustada, consulta, buscandoEn, c
   /** Aún no tiene visitas: no hay lista que filtrar, y lo que se responde solo sirve para buscar. */
   const vacia = Array.isArray(lista) && lista.length === 0
   const soloBuscar = vacia && sePuedeBuscar
-  const aparte = encontrado && !enCurso && recientes.length === 0
+  const aparte = encontrado && !enCurso && recientes.length === 0 && !consulta.quitados
   const ver = (nueva: Vista) => {
     setVista(nueva)
     setAjustando(false)
@@ -146,12 +149,12 @@ function Contenido({ id, lateral, hoy, gustos, ajustada, consulta, buscandoEn, c
     onGustos({})
     ver('siempre')
   }
-  const buscar = (codigo?: string) => {
+  const buscar = (paso: Paso) => {
     ver('hallazgos')
     // Lo que ya se encontró con esta misma frase se enseña, no se vuelve a pagar.
     const repetida = encontrado && consulta.respuesta.estado !== 'cortada' && mismaBusqueda(consulta.busqueda, { pueblo: nombre, ...gustos, idioma })
     // Otra búsqueda cortaría la que está en marcha, que ya se está pagando.
-    if (!repetida && !buscandoEn) onLanzar(codigo)
+    if (!repetida && !buscandoEn) onLanzar(paso)
   }
   const secreto = (abierto: boolean) => (
     <Secreto key={`${vista}${fallida}`} pueblo={nombre} silueta={pueblo(id).silueta} peticion={resumir(gustos, hoy, t)} conocida={conocida} abierto={abierto} fallida={fallida && vista === 'hallazgos'} onBuscar={buscar} />
@@ -178,7 +181,8 @@ function Contenido({ id, lateral, hoy, gustos, ajustada, consulta, buscandoEn, c
           </svg>
         </Drawer.Close>
       </header>
-      <Drawer.Content className="cuerpo" ref={cuerpo}>
+      {/* Para escribir hace falta sitio: a media altura, el formulario no cabe. */}
+      <Drawer.Content className="cuerpo" ref={cuerpo} onFocus={(e) => e.target instanceof HTMLInputElement && onDesplegar()}>
         <div className="caminos">
           {(vista === 'hallazgos' || vista === 'secreto') && (
             <button type="button" className="volver" {...SIN_ARRASTRE} onClick={() => ver('siempre')}>
@@ -225,7 +229,14 @@ function Contenido({ id, lateral, hoy, gustos, ajustada, consulta, buscandoEn, c
                 {Array.isArray(lista) && lista.length > 0 && t.panel.paraTuSalida(encajan, lista.length)}
               </p>
             )}
-            <Visitas onReintentar={recargar} onPueblo={onPueblo} visitas={lista} idioma={presentacion?.idioma ?? idioma} pueblo={nombre} gustos={filtrando ? gustos : null}>
+            <Visitas
+              onReintentar={recargar}
+              onPueblo={onPueblo}
+              onQuitado={(hallazgo, titulo) => {
+                olvidar(hallazgo)
+                onOlvidar(titulo)
+              }}
+              visitas={lista} idioma={presentacion?.idioma ?? idioma} pueblo={nombre} gustos={filtrando ? gustos : null}>
               {buscandoEn ? buscandoEn !== nombre && <Buscando pueblo={buscandoEn} /> : sePuedeBuscar && secreto(false)}
             </Visitas>
           </>

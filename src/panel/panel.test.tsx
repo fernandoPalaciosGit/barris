@@ -1,4 +1,4 @@
-import { act, cleanup, fireEvent, render, renderHook, screen, waitFor } from '@testing-library/react'
+import { act, cleanup, fireEvent, render, renderHook, screen, waitFor, within } from '@testing-library/react'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { TEMAS } from '@pobles/textos'
 import { diaDeSemana } from '../consulta/fechas.ts'
@@ -7,6 +7,7 @@ import { VACIA } from '../consulta/respuesta.ts'
 import { es } from '../idiomas/es.ts'
 import { TEXTOS } from '../idiomas/idiomas.ts'
 import { puebloLlamado } from '../pueblos/pueblos.ts'
+import { olvidarPalabra } from '../palabra.ts'
 import { Brujula } from './Brujula.tsx'
 import { Fechas } from './Fechas.tsx'
 import { elegirTemas, mismaBusqueda, resumir } from './formulario.ts'
@@ -60,30 +61,32 @@ describe('hallazgos', () => {
 })
 
 describe('entrada secreta', () => {
-  const montar = (props: { conocida: boolean; abierto?: boolean; fallida?: boolean }) => {
+  const montar = (props: { conocida?: boolean; abierto?: boolean; fallida?: boolean } = {}) => {
     const onBuscar = vi.fn()
-    render(<Secreto pueblo="Pere Garau" silueta={puebloLlamado('Pere Garau')!.silueta} peticion="En pareja, hoy." onBuscar={onBuscar} {...props} />)
+    render(<Secreto pueblo="Pere Garau" silueta={puebloLlamado('Pere Garau')!.silueta} peticion="En pareja, hoy." onBuscar={onBuscar} conocida={false} {...props} />)
     return onBuscar
   }
-  it('pide la palabra antes de buscar', () => {
-    const onBuscar = montar({ conocida: false })
+  const enviar = () => fireEvent.submit(screen.getByLabelText('La palabra es').closest('form')!)
+  beforeEach(() => localStorage.clear())
+  it('pide la palabra antes de buscar, y recuerda la firma', () => {
+    const onBuscar = montar()
     fireEvent.click(screen.getByRole('button'))
-    fireEvent.change(screen.getByLabelText('La palabra es'), { target: { value: ' muestra ' } })
-    expect(onBuscar).not.toHaveBeenCalled()
-    fireEvent.submit(screen.getByRole('textbox').closest('form')!)
-    expect(onBuscar).toHaveBeenCalledWith('muestra')
-  })
-  it('si el móvil ya la tiene, enseña lo que va a preguntar y espera al segundo toque', () => {
-    const onBuscar = montar({ conocida: true })
-    fireEvent.click(screen.getByRole('button'))
-    expect(screen.queryByRole('textbox')).toBeNull()
     expect(screen.getByText('En pareja, hoy.')).toBeTruthy()
+    fireEvent.change(screen.getByLabelText('La palabra es'), { target: { value: ' muestra ' } })
+    fireEvent.change(screen.getByLabelText('Quién busca'), { target: { value: 'Ana ' } })
     expect(onBuscar).not.toHaveBeenCalled()
+    enviar()
+    expect(onBuscar).toHaveBeenCalledWith({ codigo: 'muestra', quien: 'Ana' })
+    cleanup()
+    const otraVez = montar({ abierto: true, conocida: true })
+    expect(screen.queryByLabelText('La palabra es')).toBeNull()
+    expect((screen.getByLabelText('Quién busca') as HTMLInputElement).value).toBe('Ana')
     fireEvent.submit(screen.getByRole('button', { name: 'Buscar' }).closest('form')!)
-    expect(onBuscar).toHaveBeenCalledWith(undefined)
+    expect(otraVez).toHaveBeenCalledWith({ quien: 'Ana' })
+    localStorage.clear()
   })
   it('avisa si la palabra no era esa', () => {
-    montar({ conocida: false, abierto: true, fallida: true })
+    montar({ abierto: true, fallida: true })
     expect(screen.getByRole('alert').textContent).toContain('Esa no es la palabra')
   })
 })
@@ -212,6 +215,7 @@ describe('lo guardado en la base', () => {
   const montar = () => render(<Panel id="pere-garau" lateral={false} onCerrar={vi.fn()} onPueblo={vi.fn()} onLanzar={vi.fn()} />)
   beforeEach(() => {
     localStorage.clear()
+    olvidarPalabra()
     Element.prototype.scrollTo = vi.fn()
   })
   afterEach(() => {
@@ -239,12 +243,10 @@ describe('lo guardado en la base', () => {
   })
 
   it.each([['si', true], ['no', false]])('con la cabecera en «%s», la búsqueda se ofrece o no existe', async (quedan, hay) => {
-    localStorage.setItem('barris:codigo', 'muestra')
     vi.stubGlobal('fetch', async () => Response.json([guardado(1)], { headers: { [CABECERA_QUEDAN]: quedan } }))
     montar()
     await waitFor(() => expect(titulos()).toContain('Guardado 1'))
     expect(document.querySelector('.secreto') !== null).toBe(hay)
-    expect(screen.queryByRole('button', { name: 'Buscar lo escondido' }) !== null).toBe(hay)
     expect(screen.queryByRole('alert')).toBeNull()
   })
 
@@ -259,7 +261,6 @@ describe('lo guardado en la base', () => {
   })
 
   it('mientras se busca se puede leer la lista, y al acabar lo encontrado va delante', async () => {
-    localStorage.setItem('barris:codigo', 'muestra')
     let flujo!: ReadableStreamDefaultController<Uint8Array>
     let guardados: Guardado[] = []
     vi.stubGlobal('fetch', async (url: string) =>
@@ -267,7 +268,8 @@ describe('lo guardado en la base', () => {
     )
     const decir = (...avisos: Aviso[]) => flujo.enqueue(new TextEncoder().encode(lineas(...avisos)))
     montar()
-    fireEvent.click(await screen.findByRole('button', { name: 'Buscar lo escondido' }))
+    fireEvent.click(await screen.findByRole('button', { name: /Hay algo escondido/ }))
+    fireEvent.change(screen.getByLabelText('La palabra es'), { target: { value: 'muestra' } })
     fireEvent.submit(screen.getByRole('button', { name: 'Buscar' }).closest('form')!)
     fireEvent.click(await screen.findByRole('button', { name: 'Ver visitas mientras tanto' }))
     expect((await screen.findByRole('status')).textContent).toBe('Buscando en Pere Garau…')
@@ -276,13 +278,56 @@ describe('lo guardado en la base', () => {
     expect(titulos().length).toBeGreaterThan(0)
 
     guardados = [guardado(1)]
-    decir({ tipo: 'texto', texto: '## Guardado 1\nUn dato.\n- Vigencia: todo el año\n## Dudoso\nOtro.\n- Vigencia: todo el año' }, { tipo: 'fin' })
-    await waitFor(() => expect(titulos().slice(0, 2)).toEqual(['Guardado 1', 'Dudoso']))
+    decir({ tipo: 'texto', texto: '## Guardado 1\nUn dato.\n- Vigencia: todo el año\n## Delicado\nOtro.\n- Vigencia: todo el año' }, { tipo: 'fin' })
+    await waitFor(() => expect(titulos().slice(0, 2)).toEqual(['Guardado 1', 'Delicado']))
     flujo.close()
-    await screen.findByText(/^Sin confirmar/)
+    await screen.findByText('Guardado, aún sin publicar')
     expect(screen.getAllByText('Recién encontrado')).toHaveLength(1)
     expect(titulos().filter((t) => t === 'Guardado 1')).toHaveLength(1)
     expect(screen.queryByRole('status')).toBeNull()
+  })
+
+  it('la ficha dice de qué va, su tema y quién la buscó', async () => {
+    const texto = guardado(1).texto.replace('\nUn dato', '\n- En breve: un pozo que canta\nUn dato')
+    vi.stubGlobal('fetch', async () => Response.json([{ ...guardado(1), texto, quien: 'Ana' }]))
+    montar()
+    const ficha = (await screen.findByText('un pozo que canta')).closest('article')!
+    expect(ficha.textContent).toContain('Naturaleza escondida · Casi nada')
+    expect(ficha.textContent).toContain('Lo buscó Ana')
+    expect(ficha.textContent).not.toContain('En breve')
+  })
+
+  it('quitar avisa, pide la palabra y la saca de la lista', async () => {
+    const enviados: unknown[] = []
+    vi.stubGlobal('fetch', async (url: string, init?: { body: string }) => {
+      if (url !== '/api/quitar') return Response.json([guardado(1), guardado(2)])
+      enviados.push(JSON.parse(init!.body))
+      return enviados.length === 1 ? Response.json({ motivo: 'codigo' }, { status: 401 }) : new Response(null, { status: 204 })
+    })
+    montar()
+    await waitFor(() => expect(titulos()).toContain('Guardado 1'))
+    const ficha = screen.getByText('Guardado 1').closest('article')!
+    fireEvent.click(within(ficha).getByText('Quitar este hallazgo'))
+    expect(within(ficha).getByText(/no es fidedigno/)).toBeTruthy()
+    const probar = (palabra: string) => {
+      const campo = within(ficha).getByLabelText('La palabra es')
+      fireEvent.change(campo, { target: { value: palabra } })
+      fireEvent.submit(campo.closest('form')!)
+    }
+    probar('otra')
+    await within(ficha).findByText(/Esa no es la palabra/)
+    expect(titulos()).toContain('Guardado 1')
+    probar('muestra')
+    await waitFor(() => expect(titulos()).not.toContain('Guardado 1'))
+    expect(titulos()).toContain('Guardado 2')
+    // Con la palabra ya sabida, solo avisa; y vale también para buscar.
+    const otra = screen.getByText('Guardado 2').closest('article')!
+    fireEvent.click(within(otra).getByText('Quitar este hallazgo'))
+    expect(within(otra).queryByLabelText('La palabra es')).toBeNull()
+    fireEvent.click(within(otra).getByText('Sí, quitar'))
+    await waitFor(() => expect(titulos()).not.toContain('Guardado 2'))
+    expect(enviados).toEqual([{ id: 1, codigo: 'otra' }, { id: 1, codigo: 'muestra' }, { id: 2, codigo: 'muestra' }])
+    expect(screen.getByRole('button', { name: 'Buscar lo escondido' })).toBeTruthy()
   })
 })
 

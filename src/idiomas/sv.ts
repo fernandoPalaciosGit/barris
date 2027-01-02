@@ -140,7 +140,8 @@ export const sv: Textos = {
     masDetalle: 'Historien och hur du tar dig dit',
     verMas: (n) => `Visa ${n} till`,
     recienEncontrado: 'Nyss hittat',
-    sinConfirmar: 'Obekräftat: bara du ser det, tills du stänger barris',
+    sinPublicar: 'Sparat, inte publicerat än',
+    loBusco: (quien) => `Söktes av ${quien}`,
     abrirMapa: 'Öppna i kartor',
     todoElAno: 'Hela året',
     cuando: (dias, meses) =>
@@ -166,6 +167,15 @@ export const sv: Textos = {
     'Para contar': 'Att berätta',
   },
 
+  quitar: {
+    quitar: 'Ta bort det här fyndet',
+    seguro: 'Ta bort det för alla?',
+    aviso: 'Gör det bara om du vet att det inte stämmer eller inte borde synas. Det försvinner från alla mobiler och föreslås inte igen.',
+    si: 'Ja, ta bort',
+    cancelar: 'Avbryt',
+    fallo: 'Det gick inte att ta bort. Kontrollera anslutningen och försök igen.',
+  },
+
   busqueda: {
     nombre: 'Familjens sökning',
     palabra: 'Ordet är',
@@ -176,6 +186,8 @@ export const sv: Textos = {
     hayAlgo: (pueblo) => `Något är gömt i ${pueblo}`,
     yaLaSabes: 'Du kan redan ordet. Tryck för att leta.',
     seAbreCon: 'Det öppnas med ett ord som bara familjen kan.',
+    quien: 'Vem söker',
+    quienNota: 'Om du skriver ett namn kan alla se det vid fyndet.',
     buscandoEn: (pueblo) => `Söker i ${pueblo}…`,
     mientrasTanto: 'Det tar en minut eller två. Du kan läsa om andra besök eller stänga panelen: det som hittas läggs till i listan. Om du lämnar appen finns sökningen kvar när du kommer tillbaka.',
     verComoVa: 'Se hur det går',

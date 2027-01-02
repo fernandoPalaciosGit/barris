@@ -5,20 +5,16 @@ import { esFecha } from '../src/consulta/fechas.ts'
 import { HONDURAS, type Aviso, type Busqueda } from '../src/consulta/protocolo.ts'
 import { TEXTOS, type Textos } from '../src/idiomas/idiomas.ts'
 import { puebloLlamado } from '../src/pueblos/pueblos.ts'
-import type { Conocido, Gasto, Hallazgo, Vigencia } from './almacen.ts'
+import { apuntar, apuntarComprobacion, clasificar, conocidos, NO_PUBLICABLE, porComprobar, porRescatar, sinComprobar, type Borrador, type Conocido, type Gasto, type Hallazgo, type Vigencia } from './almacen.ts'
 import { esDeDatos } from './pistas.ts'
+import { sinGasto } from './traducir.ts'
 
 const MODELO = 'claude-haiku-5-5'
-/** Si la persona cierra la web, Cloudflare solo concede 30 segundos más. */
-const ESPERA_MS = 25_000
-/** Con menos sitios citados, alguien tiene que abrir la página antes de publicar: lo hace revisar.ts. */
+const ESPERA_MS = 90_000
+/** Con menos sitios citados, conviene que alguien abra la página: lo hace revisar.ts. */
 export const SITIOS_SIN_ABRIR = 2
 
-/** Así empieza el reparo que no se arregla con una cita. */
-export const NO_PUBLICABLE = 'No se puede publicar así: '
-
 export type Contenido = Extract<Aviso, { tipo: 'texto' | 'cita' }>
-type Borrador = { titulo: string; avisos: Contenido[] }
 
 const escrito = (linea: Contenido[]) => linea.map((a) => (a.tipo === 'texto' ? a.texto : '')).join('')
 
@@ -51,7 +47,7 @@ const juntar = (lineas: Contenido[][]): Contenido[] => {
 
 /**
  * Separa la respuesta en hallazgos, con el formato acordado en prompt.ts. Descarta los que no traen
- * texto o vigencia, como el apartado «Esta vez no», y quita «Cuándo», que solo vale para las fechas pedidas.
+ * texto o ningún dato, como el apartado «Esta vez no», y quita «Cuándo», que solo vale para las fechas pedidas.
  */
 export const separar = (avisos: Aviso[]): Borrador[] => {
   const grupos: { titulo: string; lineas: Contenido[][] }[] = []
@@ -64,7 +60,7 @@ export const separar = (avisos: Aviso[]): Borrador[] => {
   const es = (etiqueta: keyof Textos['datos']) => (l: Contenido[]) =>
     Object.values(TEXTOS).some(({ datos }) => escrito(l).trim().startsWith(`- ${datos[etiqueta]}:`))
   return grupos
-    .filter(({ titulo, lineas }) => titulo && lineas.some(es('Vigencia')) && lineas.slice(1).some((l) => !escrito(l).trim().startsWith('- ')))
+    .filter(({ titulo, lineas }) => titulo && lineas.some((l) => escrito(l).trim().startsWith('- ')) && lineas.slice(1).some((l) => !escrito(l).trim().startsWith('- ')))
     .map(({ titulo, lineas }) => ({ titulo, avisos: juntar(lineas.filter((l) => !es('Cuándo')(l))) }))
 }
 
@@ -140,7 +136,7 @@ const leerVigencia = (tipo: string, meses: number[], desde: string, hasta: strin
   return validos.length ? { tipo: 'temporada', meses: validos } : null
 }
 
-/** Pide a Haiku que clasifique los hallazgos. Lanza si no contesta bien: entonces no se guarda nada. */
+/** Pide a Haiku que clasifique los hallazgos. Lanza si no contesta bien o se deja alguno: entonces hay que repetirlo. */
 export const comprobar = async (
   cliente: Anthropic,
   borradores: Borrador[],
@@ -161,25 +157,53 @@ export const comprobar = async (
   if (respuesta.stop_reason !== 'end_turn' || !respuesta.parsed_output) throw new Error(`comprobación: ${respuesta.stop_reason}`)
   const fichas = respuesta.parsed_output.hallazgos
 
-  const hallazgos = borradores.flatMap(({ titulo, avisos }, i): Hallazgo[] => {
+  const hallazgos = borradores.map(({ titulo, avisos }, i): Hallazgo => {
     const ficha = fichas.find((f) => f.numero === i + 1)
     const vigencia = ficha && leerVigencia(ficha.vigencia, ficha.meses, ficha.desde, ficha.hasta)
-    if (!ficha || !vigencia) return []
+    if (!ficha) throw new Error('comprobación: falta una ficha')
     const temas = TEMAS.filter((t) => ficha.temas.includes(t))
-    return [
-      {
-        titulo,
-        avisos,
-        temas: temas.length ? temas : peticion.temas,
-        andar: ANDARES.indexOf(ficha.andar),
-        hondura: HONDURAS.indexOf(peticion.hondura),
-        compania: peticion.compania,
-        idioma: peticion.idioma,
-        vigencia,
-        reparos: [...(cuantosSitios(avisos) < SITIOS_SIN_ABRIR ? ['Cita menos de dos sitios: hay que leer la página entera'] : []), ...ficha.sin_respaldo, ...ficha.problemas.map((p) => `${NO_PUBLICABLE}${p}`)],
-        repetido: guardados.find((g) => g.id === ficha.repetido) ?? null,
-      },
-    ]
+    return {
+      titulo,
+      avisos,
+      temas: temas.length ? temas : peticion.temas,
+      andar: ANDARES.indexOf(ficha.andar),
+      hondura: HONDURAS.indexOf(peticion.hondura),
+      compania: peticion.compania,
+      idioma: peticion.idioma,
+      vigencia: vigencia ?? { tipo: 'siempre' },
+      reparos: [
+        ...(vigencia ? [] : ['No queda claro cuándo es']),
+        ...(cuantosSitios(avisos) < SITIOS_SIN_ABRIR ? ['Cita menos de dos sitios: hay que leer la página entera'] : []),
+        ...ficha.sin_respaldo,
+        ...ficha.problemas.map((p) => `${NO_PUBLICABLE}${p}`),
+      ],
+      repetido: guardados.find((g) => g.id === ficha.repetido) ?? null,
+    }
   })
   return { hallazgos, gasto: { entrada: respuesta.usage.input_tokens, salida: respuesta.usage.output_tokens, busquedas: 0 } }
+}
+
+/** Comprueba lo que trajo una consulta y decide qué se publica. Si falla, sigue guardado y se vuelve a intentar. */
+export const comprobarConsulta = async (db: D1Database, cliente: Anthropic, consulta: number, hoy: string) => {
+  const pendiente = await sinComprobar(db, consulta)
+  if (!pendiente) return
+  const { barriada, peticion, fichas } = pendiente
+  try {
+    const { hallazgos, gasto } = await comprobar(cliente, fichas, peticion, hoy, await conocidos(db, barriada, consulta))
+    await clasificar(db, consulta, barriada, hoy, hallazgos.map((h, i) => ({ ...h, id: fichas[i].id })), gasto)
+  } catch (error) {
+    if (!sinGasto(error)) await apuntarComprobacion(db, consulta)
+    throw error
+  }
+}
+
+/** Un rato para que la propia búsqueda acabe de guardar y comprobar lo suyo. */
+const RESPIRO_MS = 5 * 60_000
+
+/** Lo que una búsqueda dejó a medias: guarda la respuesta que se quedó sin guardar y comprueba lo pendiente. Una consulta por pasada. */
+export const acabarPendientes = async (db: D1Database, cliente: Anthropic, hoy: string, ahora = Date.now()) => {
+  const perdida = await porRescatar(db, ahora - RESPIRO_MS)
+  if (perdida) await apuntar(db, perdida.consulta, perdida.barriada, perdida.peticion, hoy, separar(perdida.avisos), null)
+  const consulta = await porComprobar(db, ahora - RESPIRO_MS)
+  if (consulta !== null) await comprobarConsulta(db, cliente, consulta, hoy)
 }

@@ -149,7 +149,8 @@ export const lv: Textos = {
     masDetalle: 'Stāsts un kā nokļūt',
     verMas: (n) => `Skatīt vēl ${n}`,
     recienEncontrado: 'Tikko atrasts',
-    sinConfirmar: 'Neapstiprināts: redzi tikai tu, līdz aizvērsi barris',
+    sinPublicar: 'Saglabāts, vēl nav publicēts',
+    loBusco: (quien) => `Meklēja ${quien}`,
     abrirMapa: 'Atvērt kartēs',
     todoElAno: 'Visu gadu',
     cuando: (dias, meses) => [dias && lista(dias.map((d) => DIENAS[semana(d)])), meses && lista(meses.map((m) => MENESI[mes(m)]))].filter(Boolean).join(', '),
@@ -169,6 +170,15 @@ export const lv: Textos = {
     'Para contar': 'Ko pastāstīt',
   },
 
+  quitar: {
+    quitar: 'Noņemt šo atradumu',
+    seguro: 'Noņemt to visiem?',
+    aviso: 'Dari to tikai tad, ja zini, ka tas nav ticams vai to nevajadzētu rādīt. Tas pazudīs no visiem telefoniem un vairs netiks piedāvāts.',
+    si: 'Jā, noņemt',
+    cancelar: 'Atcelt',
+    fallo: 'Neizdevās noņemt. Pārbaudi savienojumu un mēģini vēlreiz.',
+  },
+
   busqueda: {
     nombre: 'Ģimenes meklēšana',
     palabra: 'Vārds ir',
@@ -179,6 +189,8 @@ export const lv: Textos = {
     hayAlgo: (pueblo) => `${pueblo}: šeit kaut kas ir apslēpts`,
     yaLaSabes: 'Vārdu tu jau zini. Pieskaries, lai meklētu.',
     seAbreCon: 'To atver vārds, ko zina tikai ģimene.',
+    quien: 'Kas meklē',
+    quienNota: 'Ja ierakstīsi vārdu, to atradumā redzēs visi.',
     buscandoEn: (pueblo) => `Meklēju šeit: ${pueblo}…`,
     mientrasTanto: 'Tas aizņem minūti vai divas. Vari lasīt par citām vietām vai aizvērt šo paneli: atrastais tiks pievienots sarakstam. Ja iziesi no lietotnes, atgriežoties meklēšana joprojām būs šeit.',
     verComoVa: 'Skatīt, kā veicas',

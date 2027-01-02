@@ -12,7 +12,7 @@ const SISTEMA = `Traduces fichas de lugares y costumbres de los barrios de Palma
 
 Un programa lee el resultado, así que conserva exactamente:
 - Las mismas líneas y en el mismo orden, con su «## » o su «- » al principio.
-- La etiqueta con la que empieza cada línea de datos, sin traducir: «Dónde:», «Andar:», «Vigencia:», «Certeza:», «Antes de ir:», «Para contar:».
+- La etiqueta con la que empieza cada línea de datos, sin traducir: «En breve:», «Dónde:», «Andar:», «Vigencia:», «Certeza:», «Antes de ir:», «Para contar:».
 - Las marcas de fuente, como [1], detrás de lo mismo que respaldan.
 - Los barrios entre dobles corchetes, como [[Pere Garau]], sin cambiar ni una letra.
 - Las cifras y las coordenadas.

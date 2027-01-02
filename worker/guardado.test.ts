@@ -5,10 +5,11 @@ import { afterAll, beforeEach, describe, expect, it, vi } from 'vitest'
 import { getPlatformProxy } from 'wrangler'
 import { hoyEnMallorca } from '../src/consulta/fechas.ts'
 import { CABECERA_QUEDAN, type Aviso, type Busqueda } from '../src/consulta/protocolo.ts'
-import { conocidos, guardar, publicados, reservar, vigente, type Hallazgo } from './almacen.ts'
-import { comprobar, cuantosSitios, separar } from './comprobar.ts'
+import { apuntar, archivar, clasificar, conocidos, publicados, quitar, reservar, sinComprobar, type Hallazgo } from './almacen.ts'
+import { acabarPendientes, comprobar, cuantosSitios, separar } from './comprobar.ts'
 import { Buscador } from './buscador.ts'
 import worker, { type Entorno } from './index.ts'
+import { grabado } from './grabado.ts'
 import { enAvisos, revisarDudoso, soloRecorta } from './revisar.ts'
 import { enTexto, traducirPendientes } from './traducir.ts'
 
@@ -50,7 +51,9 @@ const firme: Hallazgo = {
 const consultas = async () => (await db.prepare('SELECT estado, motivo, nuevos, dudosos, uso FROM consultas ORDER BY id').all()).results
 const anotar = async (...hallazgos: Hallazgo[]) => {
   const id = (await reservar(db, HOY, PERE_GARAU, peticion, 100))!
-  await guardar(db, id, PERE_GARAU, HOY, hallazgos, uso)
+  await apuntar(db, id, PERE_GARAU, peticion, HOY, hallazgos as never, uso)
+  const fichas = (await sinComprobar(db, id))!.fichas
+  await clasificar(db, id, PERE_GARAU, HOY, hallazgos.map((h, i) => ({ ...h, id: fichas[i].id })), uso.respuesta)
   return (await consultas()).at(-1)!.nuevos
 }
 
@@ -69,18 +72,35 @@ it('calcula la caducidad según la vigencia', async () => {
   expect((await conocidos(db, PERE_GARAU)).map((h) => h.caduca).sort()).toEqual(['2027-01-17', '2027-12-27', '2028-06-27'])
 })
 
-it('lo dudoso no pisa a lo firme, y solo cuenta como nuevo lo firme que no se tenía', async () => {
-  const dudoso = { ...firme, reparos: ['Sin cita'] }
-  expect(await anotar(dudoso)).toBe(0)
+const DELICADO = 'No se puede publicar así: cruza una finca'
+const titulos = async () => (await publicados(db, PERE_GARAU, 'es', HOY)).map((h) => h.texto.split('\n')[0].slice(3))
+const con = (titulo: string, cambio: Partial<Hallazgo> = {}): Hallazgo => ({ ...firme, titulo, avisos: [{ tipo: 'texto', texto: `## ${titulo}\nTexto.` }], ...cambio })
+
+it('se publica todo menos lo delicado, que queda guardado', async () => {
+  expect(await anotar(con('Firme'), con('Sin respaldo', { reparos: ['el año'] }), con('Delicado', { reparos: [DELICADO] }))).toBe(2)
+  expect((await titulos()).sort()).toEqual(['Firme', 'Sin respaldo'])
+  expect(await conocidos(db, PERE_GARAU)).toHaveLength(3)
+})
+
+it('lo que tiene reparos no pisa a lo que no los tiene', async () => {
+  const dudoso = { reparos: ['Sin cita'] }
+  expect(await anotar(con('Primero', dudoso))).toBe(1)
   let [guardado] = await conocidos(db, PERE_GARAU)
-  expect(vigente(guardado, HOY)).toBe(false)
-
-  expect(await anotar({ ...firme, titulo: 'Confirmado', repetido: guardado })).toBe(1)
+  expect(await anotar(con('Confirmado', { repetido: guardado }))).toBe(0)
   ;[guardado] = await conocidos(db, PERE_GARAU)
-  expect(guardado).toMatchObject({ titulo: 'Confirmado', firme: true })
-
-  expect(await anotar({ ...dudoso, titulo: 'Peor', repetido: guardado }, { ...firme, titulo: 'Al día', repetido: guardado })).toBe(0)
+  await anotar(con('Peor', { ...dudoso, repetido: guardado }), con('Al día', { repetido: guardado }))
+  await anotar(con('Peor', { ...dudoso, repetido: guardado }))
   expect((await conocidos(db, PERE_GARAU)).map((h) => h.titulo)).toEqual(['Al día'])
+})
+
+it('lo quitado deja de verse, no vuelve y se cuenta como sabido', async () => {
+  await anotar(con('Uno'), con('Dos'))
+  const uno = (await conocidos(db, PERE_GARAU)).find((h) => h.titulo === 'Uno')!
+  await quitar(db, uno.id)
+  expect(await titulos()).toEqual(['Dos'])
+  expect(await anotar(con('Uno otra vez', { repetido: { ...uno, quitado: true } }))).toBe(0)
+  expect(await titulos()).toEqual(['Dos'])
+  expect((await conocidos(db, PERE_GARAU)).filter((h) => h.quitado).map((h) => h.titulo)).toEqual(['Uno'])
 })
 
 it('una lengua no pisa a otra mientras lo guardado siga valiendo', async () => {
@@ -97,9 +117,10 @@ it('una lengua no pisa a otra mientras lo guardado siga valiendo', async () => {
 
 it('si algo falla al guardar, no queda nada a medias', async () => {
   const id = (await reservar(db, HOY, PERE_GARAU, peticion, 100))!
-  await expect(guardar(db, id, PERE_GARAU, HOY, [firme, { ...firme, andar: 9 }], uso)).rejects.toThrow()
-  expect(await conocidos(db, PERE_GARAU)).toEqual([])
-  expect((await consultas())[0].estado).toBe('en-curso')
+  await apuntar(db, id, PERE_GARAU, peticion, HOY, [con('Uno'), con('Dos')] as never, uso)
+  const fichas = (await sinComprobar(db, id))!.fichas
+  await expect(clasificar(db, id, PERE_GARAU, HOY, fichas.map((f, i) => ({ ...con('Otro', { andar: i ? 9 : 1 }), id: f.id })), uso.respuesta)).rejects.toThrow()
+  expect((await sinComprobar(db, id))!.fichas.map((f) => f.titulo)).toEqual(['Uno', 'Dos'])
 })
 
 it('guarda el identificador y no el nombre, y las coordenadas en columnas cuando las hay', async () => {
@@ -111,13 +132,9 @@ it('guarda el identificador y no el nombre, y las coordenadas en columnas cuando
   ])
 })
 
-it('cuenta como dudoso solo lo que queda guardado sin enseñarse', async () => {
-  await anotar(firme)
-  const [repetido] = await conocidos(db, PERE_GARAU)
-  const dudoso = { ...firme, reparos: ['Sin cita'] }
-  // El segundo repite uno firme, que se queda como estaba.
-  await anotar(dudoso, { ...dudoso, repetido })
-  expect((await consultas()).at(-1)).toMatchObject({ nuevos: 0, dudosos: 1 })
+it('cuenta como dudoso lo que queda guardado sin enseñarse', async () => {
+  await anotar(con('Uno'), con('Dos', { reparos: ['el año'] }), con('Tres', { reparos: [DELICADO] }))
+  expect((await consultas()).at(-1)).toMatchObject({ nuevos: 2, dudosos: 1 })
 })
 
 const cita = (url: string): Aviso => ({ tipo: 'cita', url, titulo: 'F', fragmento: 'f' })
@@ -132,7 +149,7 @@ it('separa los hallazgos, sin «Cuándo» y con cada cita en su sitio', () => {
     cita('https://b.es'),
     texto('- Cuándo: el sábado'),
     cita('https://c.es'),
-    texto('\n- Certeza: alta\n\n## Sin vigencia\nCuerpo\n\n## Esta vez no\nNada.'),
+    texto('\n- Certeza: alta\n\n## Sin datos\nCuerpo\n\n## Esta vez no\nNada.'),
     { tipo: 'fin' } as const,
   ]
   expect(separar(avisos)).toEqual([
@@ -148,7 +165,7 @@ it('reconoce las etiquetas aunque lleguen traducidas', () => {
   expect(uno.avisos).toEqual([texto('## U\nCos.\n- Vigència: tot l’any\n- Certeza: alta')])
 })
 
-it('duda si las fuentes son del mismo sitio o falta respaldo, y descarta una vigencia imposible', async () => {
+it('duda si las fuentes son del mismo sitio, falta respaldo o no se sabe cuándo es', async () => {
   const ficha = { temas: [], andar: 'Un paseo', vigencia: 'siempre', meses: [], desde: '', hasta: '', sin_respaldo: [], problemas: [], repetido: 7 }
   const fichas = [ficha, { ...ficha, repetido: 99 }, { ...ficha, sin_respaldo: ['el año'] }, { ...ficha, vigencia: 'temporada', meses: [13] }, { ...ficha, problemas: ['invita a saltar una barrera'] }]
   const fetch = async () =>
@@ -160,7 +177,7 @@ it('duda si las fuentes son del mismo sitio o falta respaldo, y descarta una vig
     })
   const con = (...urls: string[]) => ({ titulo: 'T', avisos: [{ tipo: 'texto' as const, texto: '## T' }, ...urls.map((u) => cita(u) as Extract<Aviso, { tipo: 'cita' }>)] })
   const dos = con('https://a.es/1', 'https://b.es')
-  const guardado = { id: 7, titulo: 'T', firme: true, caduca: HOY, avisos: [] }
+  const guardado = { id: 7, titulo: 'T', firme: true, quitado: false, caduca: HOY, avisos: [] }
   const { hallazgos, gasto } = await comprobar(
     new Anthropic({ apiKey: 'x', fetch }),
     [dos, con('https://a.es/1', 'https://www.a.es/2'), dos, dos, dos],
@@ -168,8 +185,8 @@ it('duda si las fuentes son del mismo sitio o falta respaldo, y descarta una vig
     HOY,
     [guardado],
   )
-  expect(hallazgos.map((h) => h.reparos)).toEqual([[], ['Cita menos de dos sitios: hay que leer la página entera'], ['el año'], ['No se puede publicar así: invita a saltar una barrera']])
-  expect(hallazgos.map((h) => h.repetido)).toEqual([guardado, null, guardado, guardado])
+  expect(hallazgos.map((h) => h.reparos)).toEqual([[], ['Cita menos de dos sitios: hay que leer la página entera'], ['el año'], ['No queda claro cuándo es'], ['No se puede publicar así: invita a saltar una barrera']])
+  expect(hallazgos.map((h) => h.repetido)).toEqual([guardado, null, guardado, guardado, guardado])
   expect(hallazgos[0].temas).toEqual(peticion.temas)
   expect(gasto).toEqual({ entrada: 5, salida: 6, busquedas: 0 })
 })
@@ -207,13 +224,13 @@ it('de punta a punta con la respuesta grabada: contesta, guarda y corta al llega
   const { estado, cuerpo } = await pedir()
   expect(estado).toBe(200)
   expect(cuerpo.trimEnd().endsWith('{"tipo":"fin"}')).toBe(true)
-  expect((await conocidos(db, PERE_GARAU)).map((h) => h.firme).sort()).toEqual([false, true])
+  expect((await conocidos(db, PERE_GARAU)).map((h) => h.firme)).toEqual([true, true])
   expect(await consultas()).toEqual([
     {
       estado: 'hecha',
       motivo: null,
-      nuevos: 1,
-      dudosos: 1,
+      nuevos: 2,
+      dudosos: 0,
       uso: JSON.stringify({ respuesta: { entrada: 1000, salida: 200, busquedas: 0, cacheEscrita: 0, cacheLeida: 0 }, comprobacion: { entrada: 1000, salida: 200, busquedas: 0 } }),
     },
   ])
@@ -272,10 +289,10 @@ it('mientras Claude piensa, la conexión no se queda callada', async () => {
   expect(cuerpo.trimEnd().endsWith('{"tipo":"fin"}')).toBe(true)
 })
 
-it('la búsqueda siguiente sabe lo publicado del pueblo, y no lo dudoso', async () => {
+it('la búsqueda siguiente sabe todo lo guardado del pueblo', async () => {
   vi.spyOn(console, 'error').mockImplementation(() => {})
   Object.assign(crypto.subtle, { timingSafeEqual: () => true })
-  await anotar({ ...firme, titulo: 'La mina' }, { ...firme, titulo: 'El pozo', reparos: ['Sin cita'] })
+  await anotar({ ...firme, titulo: 'La mina' }, { ...firme, titulo: 'El pozo', reparos: [DELICADO] })
   const cuerpos: string[] = []
   vi.stubGlobal('fetch', async (_: unknown, init?: { body?: unknown }) => {
     cuerpos.push(String(init?.body))
@@ -285,7 +302,7 @@ it('la búsqueda siguiente sabe lo publicado del pueblo, y no lo dudoso', async 
   vi.unstubAllGlobals()
   const { content } = JSON.parse(cuerpos[0]).messages[0] as { content: string }
   expect(content).toContain('- La mina. Texto.')
-  expect(content).not.toContain('El pozo')
+  expect(content).toContain('- El pozo. Texto.')
 })
 
 it('sin base no se consulta', async () => {
@@ -337,7 +354,7 @@ const titulo = async (idioma: 'es' | 'ca' | 'de') => (await publicados(db, PERE_
 
 it('cualquiera lee lo firme y vigente, en su lengua cuando está traducido', async () => {
   vi.spyOn(console, 'log').mockImplementation(() => {})
-  await anotar(firme, { ...firme, titulo: 'Dudoso', reparos: ['Sin cita'] }, { ...firme, titulo: 'Pasado', vigencia: { tipo: 'fechas', desde: '2026-12-01', hasta: '2026-12-02' } })
+  await anotar(firme, { ...firme, titulo: 'Delicado', reparos: [DELICADO] }, { ...firme, titulo: 'Pasado', vigencia: { tipo: 'fechas', desde: '2026-12-01', hasta: '2026-12-02' } })
   expect(await titulo('es')).toEqual(['## Muestra'])
   expect(await titulo('de')).toEqual([])
   const { pedidas, cliente } = traductor()
@@ -367,6 +384,62 @@ it('una traducción rota no se enseña ni se paga sin fin, y una caída no gasta
   expect(await titulo('ca')).toEqual(['## Muestra'])
   // Las cinco la primera vez; después, solo la que falta.
   expect(pedidas).toHaveLength(7)
+})
+
+it('lo que no se pudo comprobar sigue guardado y se comprueba después; lo que no se guardó, se rescata', async () => {
+  vi.spyOn(console, 'error').mockImplementation(() => {})
+  const espia = vi.spyOn(Anthropic.Messages.prototype, 'parse').mockRejectedValue(new Error('plazo agotado'))
+  expect((await pedir()).estado).toBe(200)
+  espia.mockRestore()
+  expect((await conocidos(db, PERE_GARAU)).map((h) => h.firme)).toEqual([false, false])
+  const cliente = new Anthropic({ apiKey: 'x', fetch: grabado as typeof globalThis.fetch })
+  const hoy = hoyEnMallorca()
+  const visibles = async () => (await publicados(db, PERE_GARAU, 'es', hoy)).length
+  // Recién terminada, la deja en paz.
+  await acabarPendientes(db, cliente, hoy)
+  expect(await visibles()).toBe(0)
+  const luego = Date.now() + 6 * 60_000
+  await acabarPendientes(db, cliente, hoy, luego)
+  expect(await visibles()).toBe(2)
+
+  // Como quedaban antes las cortadas al comprobar: la respuesta, y ningún hallazgo.
+  await db.batch([db.prepare('DELETE FROM hallazgos'), db.prepare("UPDATE consultas SET estado = 'cortada'")])
+  await acabarPendientes(db, cliente, hoy, luego)
+  expect(await visibles()).toBe(2)
+  await acabarPendientes(db, cliente, hoy, luego)
+  expect(await visibles()).toBe(2)
+})
+
+it('una respuesta sin guardar no se borra al pasar el plazo', async () => {
+  const id = (await reservar(db, HOY, PERE_GARAU, peticion, 9))!
+  await archivar(db, id, [{ tipo: 'fin' }], 1000, 0)
+  await archivar(db, (await reservar(db, HOY, PERE_GARAU, peticion, 9))!, [{ tipo: 'fin' }], 9000, 10)
+  expect(await db.prepare('SELECT respuesta FROM consultas WHERE id = ?').bind(id).first('respuesta')).toBe('[{"tipo":"fin"}]')
+})
+
+it('quitar pide la palabra, y recuperar una búsqueda no', async () => {
+  Object.assign(crypto.subtle, { timingSafeEqual: (a: Uint8Array, b: Uint8Array) => a.every((x, i) => x === b[i]) })
+  await anotar(con('Uno'))
+  const [{ id }] = await conocidos(db, PERE_GARAU)
+  const entorno = { DB: db, ANTHROPIC_API_KEY: 'x', CODIGO_FAMILIAR: 'Muestra', LIMITE: { limit: async () => ({ success: true }) } } as unknown as Entorno
+  const retirar = async (cuerpo: object) => (await worker.fetch(new Request('https://x.es/api/quitar', { method: 'POST', body: JSON.stringify(cuerpo) }) as never, entorno, {} as ExecutionContext)).status
+  expect(await retirar({ id })).toBe(401)
+  expect(await retirar({ id, codigo: 'otra' })).toBe(401)
+  expect(await retirar({ id: 'x', codigo: 'muestra' })).toBe(400)
+  expect(await titulos()).toEqual(['Uno'])
+  expect(await retirar({ id, codigo: 'muestra' })).toBe(204)
+  expect(await titulos()).toEqual([])
+  const real = { CLAUDE: undefined, ANTHROPIC_API_KEY: 'x', CODIGO_FAMILIAR: 'otra' }
+  expect((await pedir(real, true)).estado).toBe(404)
+  expect((await pedir(real)).estado).toBe(401)
+})
+
+it('la firma sale en la ficha', async () => {
+  const id = (await reservar(db, HOY, PERE_GARAU, peticion, 9, 'Ana'))!
+  await apuntar(db, id, PERE_GARAU, peticion, HOY, [con('Uno')] as never, uso)
+  const [{ id: ficha }] = (await sinComprobar(db, id))!.fichas
+  await clasificar(db, id, PERE_GARAU, HOY, [{ ...con('Uno'), id: ficha }], uso.respuesta)
+  expect((await publicados(db, PERE_GARAU, 'es', HOY))[0].quien).toBe('Ana')
 })
 
 it('la lista de un pueblo se pide sin palabra', async () => {
@@ -419,7 +492,13 @@ describe('segunda revisión de lo dudoso', () => {
   const quedan = () => db.prepare('SELECT por_revisar FROM hallazgos').first('por_revisar')
   beforeEach(() => void vi.spyOn(console, 'log').mockImplementation(() => {}))
 
-  it('publica lo que se sostiene al leer las páginas', async () => {
+  it('lo delicado que se arregla al recortar se publica', async () => {
+    await anotar({ ...dudoso, reparos: [DELICADO] })
+    expect(await titulos()).toEqual([])
+    await revisarDudoso(db, revisor({ sirve: true, quitado: ['x'], ficha: RECORTADA }).cliente, HOY)
+    expect(await titulos()).toEqual(['La mina'])
+  })
+  it('deja lo que se sostiene al leer las páginas', async () => {
     await anotar(dudoso)
     const { cuerpos, cliente } = revisor({ sirve: true, quitado: ['paró en mayo de 2024'], ficha: RECORTADA }, { type: 'web_fetch_tool_result_error', error_code: 'url_not_accessible' })
     await revisarDudoso(db, cliente, HOY)
@@ -436,14 +515,15 @@ describe('segunda revisión de lo dudoso', () => {
   ])('%s', async (_, veredicto, pagina, intentos) => {
     await anotar(dudoso)
     await revisarDudoso(db, revisor(veredicto, pagina).cliente, HOY)
-    expect(await publicados(db, PERE_GARAU, 'es', HOY)).toEqual([])
+    // Sigue publicado, tal como llegó.
+    expect((await publicados(db, PERE_GARAU, 'es', HOY)).map((h) => h.texto)).toEqual([FICHA])
     expect(await quedan()).toBe(intentos)
   })
   it('basta una página citada si se ha abierto, y tiene que ser la que se cita', async () => {
     const veredicto = { sirve: true, quitado: ['x'], ficha: UNA_FUENTE }
     await anotar(dudoso)
     await revisarDudoso(db, revisor(veredicto, undefined, 'https://b.es/2').cliente, HOY)
-    expect(await publicados(db, PERE_GARAU, 'es', HOY)).toEqual([])
+    expect((await publicados(db, PERE_GARAU, 'es', HOY)).map((h) => h.texto)).toEqual([FICHA])
     await db.prepare('DELETE FROM hallazgos').run()
     await anotar({ ...dudoso, avisos: enAvisos(UNA_FUENTE, FUENTES, citas) })
     await revisarDudoso(db, revisor(veredicto).cliente, HOY)

@@ -1,0 +1,39 @@
+{
+  "huella": "247af8082324",
+  "lema": "Una promesa i uns joncs",
+  "parrafos": [
+    "Són dos noms per a dos llocs que es toquen. El Jonquet és el lloc on neixen els joncs, un alt damunt la badia. Santa Catalina era un hospital per a pobres, que fundà cap al 1343 el mercader Ramon Salelles. Es conta que ho havia promès en un naufragi, si en sortia viu.",
+    "Era fora murada, i allà a prop gairebé no deixaven construir. Era un barri de pescadors, mariners, moliners i corders. El 1865 el marquès de la Romana aconseguí permís per aixecar 60 cases, i començà a créixer de bon de veres.",
+    "La mar arribava al peu del Jonquet. A mitjan segle XX es va fer el Passeig Marítim, i d’ençà d’aleshores entre els molins i l’aigua passa una avinguda."
+  ],
+  "visitas": {
+    "quedan-cinco-molinos": {
+      "titulo": "En queden cinc",
+      "dato": "Dalt del Jonquet hi arribà a haver set molins de vent, en filera davant la mar. En queden cinc.",
+      "historia": "Molien farina, i els primers són del segle XIV. El molí d’en Moll acabà esmicolant teules velles. El tomà una tempesta el 20 de novembre de 1975, el dia que morí Franco. Només en queda la base, en un jardí.",
+      "donde": "Plaça del Vapor, al Jonquet.",
+      "antes": "Es veuen des del carrer. El molí d’en Garleta és museu i té obres previstes: demana abans si obre."
+    },
+    "el-molino-del-contrabandista": {
+      "titulo": "El molí del contrabandista",
+      "dato": "El molí de sa Garriguera fou sala de festes. Es deia Jack el Negro, com el contrabandista d’una pel·lícula que es rodà a Mallorca.",
+      "historia": "La pel·lícula és de 1950, i la sala obrí poc després. Als anys setanta hi tocaven Els Valldemossa, dues vegades cada nit, sobretot per a turistes escandinaus. Després quedà buit, i el 2014 l’Ajuntament en tapià les entrades.",
+      "donde": "Molí de sa Garriguera, dalt del Jonquet.",
+      "antes": "És privat i està en mal estat. Es mira des de fora."
+    },
+    "el-teatro-de-las-palomas": {
+      "titulo": "El teatre dels coloms",
+      "dato": "El Teatre Mar i Terra l’aixecà el 1898 una societat del barri. Conten els veïns que un dia Jules Verne s’assegué entre el públic.",
+      "historia": "Això de Verne és llegenda. La resta està escrita: fou societat de socors, casa de monges franciscanes i escola, i acabà de colomer. L’Ajuntament el comprà el 2004 perquè no caigués, i tornà a obrir el 2010.",
+      "donde": "Teatre Mar i Terra, al carrer de Sant Magí.",
+      "antes": "Per dins, millor amb una funció: mira la programació."
+    },
+    "tres-generaciones-de-fruteros": {
+      "titulo": "Tres generacions de fruiters",
+      "dato": "El mercat de Santa Catalina és el més antic de Palma. L’edifici és de cap al 1920, tot i que hi ha qui el compta des del 1905.",
+      "historia": "A les parades es veu com ha canviat el barri. Hi ha fruiters que van per la tercera generació, i a la mateixa coa esperen la veïna de sempre, el cuiner i qui ve d’un iot.",
+      "donde": "Plaça de la Navegació, a Santa Catalina.",
+      "antes": "Tanca els diumenges. Si és festiu, confirma si obre."
+    }
+  }
+}

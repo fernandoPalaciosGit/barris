@@ -21,8 +21,8 @@ export type Presentacion = {
   /** Lo que significa el pueblo, en una línea. */
   lema: string
   parrafos: string[]
-  /** Qué se ve en el escudo, en pocas palabras. */
-  figuras: string
+  /** Qué se ve en el escudo, en pocas palabras. Las barriadas no tienen. */
+  figuras?: string
   fuentes: Fuente[]
 }
 

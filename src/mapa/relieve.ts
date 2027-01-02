@@ -1,4 +1,5 @@
-import { areaEn } from '../areas/areas.ts'
+import { areaEn, CORTES } from '../areas/areas.ts'
+import { medirOrla, type Orla } from '../areas/orla.ts'
 
 // Lectura del relieve, sin three ni React: la hace relieve.worker.ts, para no parar la página al abrir.
 
@@ -20,7 +21,7 @@ export type Trazado = {
   /** Extremos de cada tramo del borde. */
   linde: Float32Array<ArrayBuffer>
 }
-export type Relieve = { piezas: Trazado[]; interiores: Float32Array<ArrayBuffer>; fronteras: Float32Array<ArrayBuffer>; orilla: Float32Array<ArrayBuffer> }
+export type Relieve = { piezas: Trazado[]; interiores: Float32Array<ArrayBuffer>; fronteras: Float32Array<ArrayBuffer>; orilla: Float32Array<ArrayBuffer>; orla: Orla }
 export type Encargo = { datos: ArrayBuffer; ids: string[] }
 
 /**
@@ -42,7 +43,8 @@ export const leerRelieve = ({ datos, ids }: Encargo): Relieve => {
     cursor += 12
     return trazar(ids[i], enteros(puntos * 3), enteros(indices), enteros(lados))
   })
-  return { piezas, ...repartirLindes(piezas) }
+  const lindes = repartirLindes(piezas)
+  return { piezas, ...lindes, orla: medirOrla([...lindes.fronteras, ...CORTES]) }
 }
 
 /** Tapa con relieve más las paredes de marés que se ven al levantar la pieza. */

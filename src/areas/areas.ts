@@ -1,6 +1,7 @@
 import type { IdArea } from '@pobles/textos/areas'
 import fortiYCamp from '../nucleos/datos/el-forti-i-el-camp-d-en-serralta.json'
 import fonersYNouLlevant from '../nucleos/datos/foners-i-nou-llevant.json'
+import { entreZonas } from '../nucleos/entreZonas.ts'
 
 type Sitio = [x: number, z: number]
 export type Area = {
@@ -34,6 +35,11 @@ export const PARTIDAS = (
     ['foners-i-nou-llevant', 'Can Pere Antoni', 'platja', fonersYNouLlevant],
   ] as const
 ).map(([barriada, nombre, area, zonas]) => ({ barriada, area, aparte: zonas.find((z) => z.nombre === nombre)!, resto: zonas.filter((z) => z.nombre !== nombre) }))
+
+/** Por dónde se parten, tramo a tramo: x, metros de altitud y z de cada extremo. */
+export const CORTES = PARTIDAS.flatMap(({ aparte, resto }) => entreZonas([aparte, { ...resto[0], anillos: resto.flatMap((z) => z.anillos) }]))
+  .flat()
+  .flatMap(([x, z, metros]) => [x / 100, metros, z / 100])
 
 /** Lo que se separa un punto del contorno de la zona apartada: negativo, por dentro. */
 const alBorde = (a: number[], x: number, z: number) => {

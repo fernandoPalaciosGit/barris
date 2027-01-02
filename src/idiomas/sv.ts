@@ -72,6 +72,7 @@ export const sv: Textos = {
   areas: {
     lista: 'Palmas distrikt',
     clase: 'Distrikt',
+    enMapa: 'Se distriktet på kartan',
   },
 
   leyendas: {

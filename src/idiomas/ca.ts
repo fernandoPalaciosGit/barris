@@ -74,6 +74,7 @@ export const ca: Textos = {
   areas: {
     lista: 'Districtes de Palma',
     clase: 'Districte',
+    enMapa: 'Veure el districte al mapa',
   },
 
   leyendas: {

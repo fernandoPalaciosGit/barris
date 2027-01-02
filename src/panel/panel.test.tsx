@@ -152,7 +152,7 @@ it('al elegir una respuesta, las preguntas se recogen en etiquetas y no queda na
   vi.stubGlobal('fetch', vi.fn())
   // jsdom no sabe desplazar.
   Element.prototype.scrollTo = vi.fn()
-  render(<Panel id="el-rafal" lateral={false} onCerrar={vi.fn()} onPueblo={vi.fn()} onLanzar={vi.fn()} />)
+  render(<Panel id="el-rafal" lateral={false} onCerrar={vi.fn()} onPueblo={vi.fn()} onLanzar={vi.fn()} onArea={vi.fn()} />)
   const elegir = async (pregunta: RegExp, opcion: string) => {
     const pestana = screen.getByRole('combobox', { name: pregunta })
     fireEvent.click(pestana)
@@ -180,18 +180,32 @@ it('si nada coincide del todo, la lista habla sola', async () => {
   localStorage.clear()
   guardarFrase({ ...BUSQUEDA, compania: 'Con mis padres' }, '2026-12-30')
   // La muestra no tiene ninguna visita de naturaleza escondida.
-  render(<Panel id="pere-garau" lateral={false} onCerrar={vi.fn()} onPueblo={vi.fn()} onLanzar={vi.fn()} />)
+  render(<Panel id="pere-garau" lateral={false} onCerrar={vi.fn()} onPueblo={vi.fn()} onLanzar={vi.fn()} onArea={vi.fn()} />)
   await waitFor(() => expect(document.querySelectorAll('.visitas article').length).toBeGreaterThan(0))
   expect(screen.queryByText(/encaja|parecido/)).toBeNull()
   expect(document.querySelectorAll('.visitas .reparo')).toHaveLength(document.querySelectorAll('.visitas article').length)
   localStorage.clear()
 })
 
+it('al final de la lectura se ve el distrito, y tocarlo lleva a él en el mapa', async () => {
+  localStorage.clear()
+  const onArea = vi.fn()
+  render(<Panel id="santa-catalina-i-el-jonquet" lateral={false} onCerrar={vi.fn()} onPueblo={vi.fn()} onLanzar={vi.fn()} onArea={onArea} />)
+  fireEvent.click(await screen.findByRole('button', { name: 'Leer su historia' }))
+  const ver = await screen.findByRole('button', { name: 'Ver el distrito en el mapa' })
+  expect(screen.getByRole('heading', { name: 'Ponent' })).toBeTruthy()
+  expect(document.querySelectorAll('.situa .este')).toHaveLength(1)
+  expect(document.querySelectorAll('.situa .suya')).toHaveLength(9)
+  fireEvent.click(ver)
+  expect(onArea).toHaveBeenCalledWith('ponent')
+  localStorage.clear()
+})
+
 it('una barriada por escribir lo dice, y se puede elegir qué buscar en ella', async () => {
   localStorage.clear()
   Element.prototype.scrollTo = vi.fn()
-  render(<Panel id="son-gotleu" lateral={false} onCerrar={vi.fn()} onPueblo={vi.fn()} onLanzar={vi.fn()} />)
-  expect(await screen.findByText('Las visitas de Son Gotleu están por escribir.')).toBeTruthy()
+  render(<Panel id="aeroport" lateral={false} onCerrar={vi.fn()} onPueblo={vi.fn()} onLanzar={vi.fn()} onArea={vi.fn()} />)
+  expect(await screen.findByText('Las visitas de Aeroport están por escribir.')).toBeTruthy()
   expect(screen.queryByRole('button', { name: 'Filtrar visitas' })).toBeNull()
   expect(screen.queryByRole('button', { name: 'Leer su historia' })).toBeNull()
   fireEvent.click(screen.getByRole('button', { name: '¿Cómo es tu salida?' }))
@@ -212,7 +226,7 @@ describe('lo guardado en la base', () => {
   })
   const lineas = (...avisos: Aviso[]) => avisos.map((a) => JSON.stringify(a) + '\n').join('')
   const titulos = () => [...document.querySelectorAll('.visitas h3')].map((h) => h.textContent)
-  const montar = () => render(<Panel id="pere-garau" lateral={false} onCerrar={vi.fn()} onPueblo={vi.fn()} onLanzar={vi.fn()} />)
+  const montar = () => render(<Panel id="pere-garau" lateral={false} onCerrar={vi.fn()} onPueblo={vi.fn()} onLanzar={vi.fn()} onArea={vi.fn()} />)
   beforeEach(() => {
     localStorage.clear()
     olvidarPalabra()
@@ -253,8 +267,8 @@ describe('lo guardado en la base', () => {
   it('una barriada vacía y sin búsquedas para hoy no enseña un botón que no lleva a nada', async () => {
     const cabecera = vi.fn(() => 'no')
     vi.stubGlobal('fetch', async () => ({ ok: true, json: async () => [], headers: { get: cabecera } }))
-    render(<Panel id="son-gotleu" lateral={false} onCerrar={vi.fn()} onPueblo={vi.fn()} onLanzar={vi.fn()} />)
-    expect(await screen.findByText('Las visitas de Son Gotleu están por escribir.')).toBeTruthy()
+    render(<Panel id="aeroport" lateral={false} onCerrar={vi.fn()} onPueblo={vi.fn()} onLanzar={vi.fn()} onArea={vi.fn()} />)
+    expect(await screen.findByText('Las visitas de Aeroport están por escribir.')).toBeTruthy()
     await waitFor(() => expect(cabecera).toHaveBeenCalled())
     await waitFor(() => expect(document.querySelector('.pie')).toBeNull())
     expect(document.querySelector('.secreto')).toBeNull()

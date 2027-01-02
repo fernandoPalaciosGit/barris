@@ -81,6 +81,7 @@ export const lv: Textos = {
   areas: {
     lista: 'Palmas distrikti',
     clase: 'Distrikts',
+    enMapa: 'Skatīt distriktu kartē',
   },
 
   leyendas: {

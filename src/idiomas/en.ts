@@ -72,6 +72,7 @@ export const en: Textos = {
   areas: {
     lista: 'Districts of Palma',
     clase: 'District',
+    enMapa: 'See the district on the map',
   },
 
   leyendas: {

@@ -63,7 +63,10 @@ export function App() {
         </div>
       </main>
       </Pegatina>
-      <Panel id={elegido} lateral={lateral} onCerrar={() => setElegido(null)} onPueblo={setElegido} onLanzar={() => setLatido((n) => n + 1)} />
+      <Panel id={elegido} lateral={lateral} onCerrar={() => setElegido(null)} onPueblo={setElegido} onLanzar={() => setLatido((n) => n + 1)} onArea={(id) => {
+        setElegido(null)
+        setArea(id)
+      }} />
     </CSPProvider>
   )
 }
